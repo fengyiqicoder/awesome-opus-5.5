@@ -231,6 +231,6 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 </tr>
 </table>
 
-Other sections: [🎮 Games](games.md) · [🌍 3D Worlds & Scenes](3d-worlds.md) · [🎬 Animation & Film (with source)](animation.md) · [📺 Video-only Demos](video-demos.md)
+Other sections: [🎮 Games](games.md) · [🌍 3D Worlds & Scenes](3d-worlds.md) · [🎬 Animation & Film (with source)](animation.md) · [🎞 Motion Graphics & Promos](video-motion-graphics.md) · [📚 Explainers & Education](video-explainers.md) · [🧊 3D & Simulations](video-3d.md) · [🕹 Gameplay Videos](video-gameplay.md) · [🎵 Music, MVs & Short Films](video-music-and-film.md)
 
 [← Back to the main list](../README.md)

@@ -22,7 +22,7 @@ Claude Opus 5.5 で作られた公開作品 123 件と動画デモ 120 件。リ
 
 ## 📑 目次
 
-[⭐ 人気の作品](#-人気の作品) · [🎮 ゲーム](#-ゲーム) 50 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 32 · [🧰 Web ページとツール](#-web-ページとツール) 33 · [🎬 アニメーションと映像](#-アニメーションと映像) 8 · [📺 動画デモ](#-動画デモ) 120 · [🤝 投稿・貢献](#-投稿貢献)
+[⭐ 人気の作品](#-人気の作品) · [🎮 ゲーム](#-ゲーム) 50 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 32 · [🧰 Web ページとツール](#-web-ページとツール) 33 · [🎬 アニメーションと映像](#-アニメーションと映像) 8 · [🎞 モーショングラフィックスと PV](#-モーショングラフィックスと-pv) 15 · [📚 解説と教育](#-解説と教育) 21 · [🧊 3D とシミュレーション](#-3d-とシミュレーション) 27 · [🕹 ゲームプレイ動画](#-ゲームプレイ動画) 25 · [🎵 音楽・MV・短編](#-音楽mv短編) 32 · [🤝 投稿・貢献](#-投稿貢献)
 
 ## ⭐ 人気の作品
 
@@ -651,6 +651,8 @@ Claude Opus 5.5 で作られた公開作品 123 件と動画デモ 120 件。リ
 
 作者は動画のみを投稿し、公開リンクはありません。プレビューをクリックすると元の投稿を見られます。
 
+### 🎞 モーショングラフィックスと PV
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -660,29 +662,9 @@ Claude Opus 5.5 で作られた公開作品 123 件と動画デモ 120 件。リ
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/126.gif" width="100%" alt="乳房で走る牛"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">乳房で走る牛</a></b><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.7k · <a href="https://x.com/AIMind_Ai/status/2107435499686154557">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="assets/gifs/127.gif" width="100%" alt="1 つのプロンプトで作った 15 秒のモーションデザイン・ショーリール"></a><br>
 <b><a href="https://x.com/stephanlivera/status/2103315922098470926">1 つのプロンプトで作った 15 秒のモーションデザイン・ショーリール</a></b><br>
 <sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · ♥ 17.2k · <a href="https://x.com/stephanlivera/status/2103315922098470926">▶ 動画</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2103534482930491441"><img src="assets/gifs/128.gif" width="100%" alt="プロンプトとムードボードから一晩で作った映像"></a><br>
-<b><a href="https://x.com/anabology/status/2103534482930491441">プロンプトとムードボードから一晩で作った映像</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 16.5k · <a href="https://x.com/anabology/status/2103534482930491441">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2117776295534997818"><img src="assets/gifs/129.gif" width="100%" alt="24 時間で作った完全オリジナルのゲーム"></a><br>
-<b><a href="https://x.com/xikhar/status/2117776295534997818">24 時間で作った完全オリジナルのゲーム</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 15.8k · <a href="https://x.com/xikhar/status/2117776295534997818">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -694,11 +676,72 @@ Claude Opus 5.5 で作られた公開作品 123 件と動画デモ 120 件。リ
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="The Clodyssey"></a><br>
-<b><a href="https://x.com/anabology/status/2105325733312884869">The Clodyssey</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ 動画</a></sub><br>
+<a href="https://x.com/cambreedesigns/status/2104999693113766152"><img src="assets/gifs/138.gif" width="100%" alt="3 つのプロンプトで作ったポートフォリオサイト"></a><br>
+<b><a href="https://x.com/cambreedesigns/status/2104999693113766152">3 つのプロンプトで作ったポートフォリオサイト</a></b><br>
+<sub><a href="https://x.com/cambreedesigns">@cambreedesigns</a> · ♥ 6.6k · <a href="https://x.com/cambreedesigns/status/2104999693113766152">▶ 動画</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/VictorTaelin/status/2104568082169749982"><img src="assets/gifs/140.gif" width="100%" alt="あるプログラミング言語の紹介動画"></a><br>
+<b><a href="https://x.com/VictorTaelin/status/2104568082169749982">あるプログラミング言語の紹介動画</a></b><br>
+<sub><a href="https://x.com/VictorTaelin">@VictorTaelin</a> · ♥ 6.2k · <a href="https://x.com/VictorTaelin/status/2104568082169749982">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/uxmiles/status/2104618175803609305"><img src="assets/gifs/156.gif" width="100%" alt="3 つのプロンプトで作ったローンチ動画"></a><br>
+<b><a href="https://x.com/uxmiles/status/2104618175803609305">3 つのプロンプトで作ったローンチ動画</a></b><br>
+<sub><a href="https://x.com/uxmiles">@uxmiles</a> · ♥ 4.7k · <a href="https://x.com/uxmiles/status/2104618175803609305">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DilumSanjaya/status/2111864428010582082"><img src="assets/gifs/179.gif" width="100%" alt="コーヒーショップの居心地いいサイト案"></a><br>
+<b><a href="https://x.com/DilumSanjaya/status/2111864428010582082">コーヒーショップの居心地いいサイト案</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 3.5k · <a href="https://x.com/DilumSanjaya/status/2111864428010582082">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/deedydas/status/2102787937482252537"><img src="assets/gifs/185.gif" width="100%" alt="1 分・約 $2 で作ったローンチ動画"></a><br>
+<b><a href="https://x.com/deedydas/status/2102787937482252537">1 分・約 $2 で作ったローンチ動画</a></b><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 3.3k · <a href="https://x.com/deedydas/status/2102787937482252537">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2119353034165891308"><img src="assets/gifs/186.gif" width="100%" alt="ライト／ダークモード切り替えのセット"></a><br>
+<b><a href="https://x.com/chetaslua/status/2119353034165891308">ライト／ダークモード切り替えのセット</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.3k · <a href="https://x.com/chetaslua/status/2119353034165891308">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/8co28/status/2102572322016370781"><img src="assets/gifs/188.gif" width="100%" alt="歌詞動画ジェネレーター JIZURA"></a><br>
+<b><a href="https://x.com/8co28/status/2102572322016370781">歌詞動画ジェネレーター JIZURA</a></b><br>
+<sub><a href="https://x.com/8co28">@8co28</a> · ♥ 3.1k · <a href="https://x.com/8co28/status/2102572322016370781">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aiehon_aya/status/2103403361022419005"><img src="assets/gifs/201.gif" width="100%" alt="ビートに合わせたモーショングラフィックス"></a><br>
+<b><a href="https://x.com/aiehon_aya/status/2103403361022419005">ビートに合わせたモーショングラフィックス</a></b><br>
+<sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · ♥ 2.7k · <a href="https://x.com/aiehon_aya/status/2103403361022419005">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aicreataro/status/2108091976574988390"><img src="assets/gifs/228.gif" width="100%" alt="音と動きを Blender で可視化"></a><br>
+<b><a href="https://x.com/aicreataro/status/2108091976574988390">音と動きを Blender で可視化</a></b><br>
+<sub><a href="https://x.com/aicreataro">@aicreataro</a> · ♥ 1.6k · <a href="https://x.com/aicreataro/status/2108091976574988390">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-motion-graphics.ja.md">すべて見る（15）→</a></b></p>
+
+### 📚 解説と教育
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DotCSV/status/2102737776219168939"><img src="assets/gifs/132.gif" width="100%" alt="ニューラルネットの学習を描いたドット絵アニメ"></a><br>
 <b><a href="https://x.com/DotCSV/status/2102737776219168939">ニューラルネットの学習を描いたドット絵アニメ</a></b><br>
@@ -706,12 +749,85 @@ Claude Opus 5.5 で作られた公開作品 123 件と動画デモ 120 件。リ
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2104001664793600012"><img src="assets/gifs/133.gif" width="100%" alt="ブラウザ 3D ゲーム、第 3 版"></a><br>
-<b><a href="https://x.com/xikhar/status/2104001664793600012">ブラウザ 3D ゲーム、第 3 版</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 8.9k · <a href="https://x.com/xikhar/status/2104001664793600012">▶ 動画</a></sub><br>
+<a href="https://x.com/enes_code/status/2110941423680061472"><img src="assets/gifs/135.gif" width="100%" alt="Tesla Roadster はどうやって飛ぶのか"></a><br>
+<b><a href="https://x.com/enes_code/status/2110941423680061472">Tesla Roadster はどうやって飛ぶのか</a></b><br>
+<sub><a href="https://x.com/enes_code">@enes_code</a> · ♥ 8.3k · <a href="https://x.com/enes_code/status/2110941423680061472">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/deedydas/status/2103141339651350646"><img src="assets/gifs/143.gif" width="100%" alt="研究論文から作った 3Blue1Brown 風の動画"></a><br>
+<b><a href="https://x.com/deedydas/status/2103141339651350646">研究論文から作った 3Blue1Brown 風の動画</a></b><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 5.5k · <a href="https://x.com/deedydas/status/2103141339651350646">▶ 動画</a></sub><br>
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MatoToushi/status/2103643548163928183"><img src="assets/gifs/160.gif" width="100%" alt="東京の終電マップ"></a><br>
+<b><a href="https://x.com/MatoToushi/status/2103643548163928183">東京の終電マップ</a></b><br>
+<sub><a href="https://x.com/MatoToushi">@MatoToushi</a> · ♥ 4.3k · <a href="https://x.com/MatoToushi/status/2103643548163928183">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gavinpurcell/status/2103304514329854102"><img src="assets/gifs/162.gif" width="100%" alt="Netflix 風の超知能ドキュメンタリー"></a><br>
+<b><a href="https://x.com/gavinpurcell/status/2103304514329854102">Netflix 風の超知能ドキュメンタリー</a></b><br>
+<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 4.3k · <a href="https://x.com/gavinpurcell/status/2103304514329854102">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/devteamdrew/status/2105353836638744578"><img src="assets/gifs/167.gif" width="100%" alt="Claude の推論レベルを全部可視化"></a><br>
+<b><a href="https://x.com/devteamdrew/status/2105353836638744578">Claude の推論レベルを全部可視化</a></b><br>
+<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 4.0k · <a href="https://x.com/devteamdrew/status/2105353836638744578">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lucian__03/status/2103494418477260830"><img src="assets/gifs/182.gif" width="100%" alt="Nvidia Blackwell GPU の中へ 3D で潜る"></a><br>
+<b><a href="https://x.com/lucian__03/status/2103494418477260830">Nvidia Blackwell GPU の中へ 3D で潜る</a></b><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 3.4k · <a href="https://x.com/lucian__03/status/2103494418477260830">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AiBreakfast/status/2108532134696903162"><img src="assets/gifs/187.gif" width="100%" alt="Claude に意識はあるのかを問う動画"></a><br>
+<b><a href="https://x.com/AiBreakfast/status/2108532134696903162">Claude に意識はあるのかを問う動画</a></b><br>
+<sub><a href="https://x.com/AiBreakfast">@AiBreakfast</a> · ♥ 3.2k · <a href="https://x.com/AiBreakfast/status/2108532134696903162">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/techartist_/status/2114035463153742180"><img src="assets/gifs/194.gif" width="100%" alt="GCSE のエネルギー単元の 3D 本"></a><br>
+<b><a href="https://x.com/techartist_/status/2114035463153742180">GCSE のエネルギー単元の 3D 本</a></b><br>
+<sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2114035463153742180">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/techartist_/status/2117659337057517831"><img src="assets/gifs/195.gif" width="100%" alt="電気を学ぶインタラクティブな 3D 物理の本"></a><br>
+<b><a href="https://x.com/techartist_/status/2117659337057517831">電気を学ぶインタラクティブな 3D 物理の本</a></b><br>
+<sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2117659337057517831">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/thebuggeddev/status/2104402407358919124"><img src="assets/gifs/196.gif" width="100%" alt="電磁場の可視化"></a><br>
+<b><a href="https://x.com/thebuggeddev/status/2104402407358919124">電磁場の可視化</a></b><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 2.8k · <a href="https://x.com/thebuggeddev/status/2104402407358919124">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2102844654169575547"><img src="assets/gifs/197.gif" width="100%" alt="すべてコードで作った AI の歴史"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2102844654169575547">すべてコードで作った AI の歴史</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.7k · <a href="https://x.com/kimmonismus/status/2102844654169575547">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-explainers.ja.md">すべて見る（21）→</a></b></p>
+
+### 🧊 3D とシミュレーション
+
+<table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/victormustar/status/2103110908444631120"><img src="assets/gifs/134.gif" width="100%" alt="組み立てられる LEGO Microduck"></a><br>
@@ -720,9 +836,96 @@ Claude Opus 5.5 で作られた公開作品 123 件と動画デモ 120 件。リ
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/enes_code/status/2110941423680061472"><img src="assets/gifs/135.gif" width="100%" alt="Tesla Roadster はどうやって飛ぶのか"></a><br>
-<b><a href="https://x.com/enes_code/status/2110941423680061472">Tesla Roadster はどうやって飛ぶのか</a></b><br>
-<sub><a href="https://x.com/enes_code">@enes_code</a> · ♥ 8.3k · <a href="https://x.com/enes_code/status/2110941423680061472">▶ 動画</a></sub><br>
+<a href="https://x.com/dangreenheck/status/2102878170089169235"><img src="assets/gifs/141.gif" width="100%" alt="$1,874 分のトークンで作った海辺の島の町"></a><br>
+<b><a href="https://x.com/dangreenheck/status/2102878170089169235">$1,874 分のトークンで作った海辺の島の町</a></b><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 5.8k · <a href="https://x.com/dangreenheck/status/2102878170089169235">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/arafune/status/2118582485412131107"><img src="assets/gifs/146.gif" width="100%" alt="大半を Opus 5.5 自身がモデリングした Blender シーン"></a><br>
+<b><a href="https://x.com/arafune/status/2118582485412131107">大半を Opus 5.5 自身がモデリングした Blender シーン</a></b><br>
+<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="プロンプトだけで Blender に作った雰囲気あるコインランドリー"></a><br>
+<b><a href="https://x.com/hayashimon1/status/2108913484805406859">プロンプトだけで Blender に作った雰囲気あるコインランドリー</a></b><br>
+<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2114567234857353617"><img src="assets/gifs/153.gif" width="100%" alt="Unreal Engine で作った街まるごと"></a><br>
+<b><a href="https://x.com/xikhar/status/2114567234857353617">Unreal Engine で作った街まるごと</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.1k · <a href="https://x.com/xikhar/status/2114567234857353617">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2126470165609222301"><img src="assets/gifs/158.gif" width="100%" alt="The Paper Rails、ペーパークラフトの世界"></a><br>
+<b><a href="https://x.com/xikhar/status/2126470165609222301">The Paper Rails、ペーパークラフトの世界</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 4.4k · <a href="https://x.com/xikhar/status/2126470165609222301">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/everestchris6/status/2110036224320884998"><img src="assets/gifs/161.gif" width="100%" alt="間取り図から歩ける 3D の家へ"></a><br>
+<b><a href="https://x.com/everestchris6/status/2110036224320884998">間取り図から歩ける 3D の家へ</a></b><br>
+<sub><a href="https://x.com/everestchris6">@everestchris6</a> · ♥ 4.3k · <a href="https://x.com/everestchris6/status/2110036224320884998">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DilumSanjaya/status/2104253761137127597"><img src="assets/gifs/163.gif" width="100%" alt="ロボットとして描いたデューンのサンドワーム"></a><br>
+<b><a href="https://x.com/DilumSanjaya/status/2104253761137127597">ロボットとして描いたデューンのサンドワーム</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 4.2k · <a href="https://x.com/DilumSanjaya/status/2104253761137127597">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/elvar_official/status/2116192984299344372"><img src="assets/gifs/168.gif" width="100%" alt="参考画像 1 枚からの完全なメカ分解図"></a><br>
+<b><a href="https://x.com/elvar_official/status/2116192984299344372">参考画像 1 枚からの完全なメカ分解図</a></b><br>
+<sub><a href="https://x.com/elvar_official">@elvar_official</a> · ♥ 4.0k · <a href="https://x.com/elvar_official/status/2116192984299344372">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/literallydenis/status/2103088660887318850"><img src="assets/gifs/176.gif" width="100%" alt="40 分で作った three.js シーン"></a><br>
+<b><a href="https://x.com/literallydenis/status/2103088660887318850">40 分で作った three.js シーン</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 3.6k · <a href="https://x.com/literallydenis/status/2103088660887318850">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2111582260818239777"><img src="assets/gifs/180.gif" width="100%" alt="コードだけで作った古代ギリシャの世界"></a><br>
+<b><a href="https://x.com/LexnLin/status/2111582260818239777">コードだけで作った古代ギリシャの世界</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.4k · <a href="https://x.com/LexnLin/status/2111582260818239777">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Solvaix/status/2122759994672120184"><img src="assets/gifs/181.gif" width="100%" alt="家の設備配管を一から全部ルーティング"></a><br>
+<b><a href="https://x.com/Solvaix/status/2122759994672120184">家の設備配管を一から全部ルーティング</a></b><br>
+<sub><a href="https://x.com/Solvaix">@Solvaix</a> · ♥ 3.4k · <a href="https://x.com/Solvaix/status/2122759994672120184">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-3d.ja.md">すべて見る（27）→</a></b></p>
+
+### 🕹 ゲームプレイ動画
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2117776295534997818"><img src="assets/gifs/129.gif" width="100%" alt="24 時間で作った完全オリジナルのゲーム"></a><br>
+<b><a href="https://x.com/xikhar/status/2117776295534997818">24 時間で作った完全オリジナルのゲーム</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 15.8k · <a href="https://x.com/xikhar/status/2117776295534997818">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2104001664793600012"><img src="assets/gifs/133.gif" width="100%" alt="ブラウザ 3D ゲーム、第 3 版"></a><br>
+<b><a href="https://x.com/xikhar/status/2104001664793600012">ブラウザ 3D ゲーム、第 3 版</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 8.9k · <a href="https://x.com/xikhar/status/2104001664793600012">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -740,49 +943,96 @@ Claude Opus 5.5 で作られた公開作品 123 件と動画デモ 120 件。リ
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cambreedesigns/status/2104999693113766152"><img src="assets/gifs/138.gif" width="100%" alt="3 つのプロンプトで作ったポートフォリオサイト"></a><br>
-<b><a href="https://x.com/cambreedesigns/status/2104999693113766152">3 つのプロンプトで作ったポートフォリオサイト</a></b><br>
-<sub><a href="https://x.com/cambreedesigns">@cambreedesigns</a> · ♥ 6.6k · <a href="https://x.com/cambreedesigns/status/2104999693113766152">▶ 動画</a></sub><br>
+<a href="https://x.com/karankendre/status/2103821040174698674"><img src="assets/gifs/144.gif" width="100%" alt="飛行機シミュレーターゲーム"></a><br>
+<b><a href="https://x.com/karankendre/status/2103821040174698674">飛行機シミュレーターゲーム</a></b><br>
+<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 5.4k · <a href="https://x.com/karankendre/status/2103821040174698674">▶ 動画</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="『レッド・デッド・リデンプション 2』の中の Minecraft"></a><br>
+<b><a href="https://x.com/0xAidanAi/status/2108303873538683065">『レッド・デッド・リデンプション 2』の中の Minecraft</a></b><br>
+<sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noahwachnik/status/2102470200415166699"><img src="assets/gifs/151.gif" width="100%" alt="ブラウザでの Minecraft テスト"></a><br>
+<b><a href="https://x.com/noahwachnik/status/2102470200415166699">ブラウザでの Minecraft テスト</a></b><br>
+<sub><a href="https://x.com/noahwachnik">@noahwachnik</a> · ♥ 5.2k · <a href="https://x.com/noahwachnik/status/2102470200415166699">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2103778468660162615"><img src="assets/gifs/154.gif" width="100%" alt="$2,175 分のトークンで作った昔ながらの MMO RPG"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">$2,175 分のトークンで作った昔ながらの MMO RPG</a></b><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 5.1k · <a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/soyukke_game/status/2102641525071155565"><img src="assets/gifs/155.gif" width="100%" alt="ゲーム：「トロッコ問題は問題ではない」"></a><br>
+<b><a href="https://x.com/soyukke_game/status/2102641525071155565">ゲーム：「トロッコ問題は問題ではない」</a></b><br>
+<sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · ♥ 5.1k · <a href="https://x.com/soyukke_game/status/2102641525071155565">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/prasenx/status/2107451914954911838"><img src="assets/gifs/165.gif" width="100%" alt="9 万枚のスクリーンショットで Opus 5.5 が直したゲーム"></a><br>
+<b><a href="https://x.com/prasenx/status/2107451914954911838">9 万枚のスクリーンショットで Opus 5.5 が直したゲーム</a></b><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 4.1k · <a href="https://x.com/prasenx/status/2107451914954911838">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Rubzem/status/2104253584737230926"><img src="assets/gifs/166.gif" width="100%" alt="1 つのプロンプトで作ったシームレスな『No Man's Sky』風ゲーム"></a><br>
+<b><a href="https://x.com/Rubzem/status/2104253584737230926">1 つのプロンプトで作ったシームレスな『No Man's Sky』風ゲーム</a></b><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 4.0k · <a href="https://x.com/Rubzem/status/2104253584737230926">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_MaxBlade/status/2102513817855094922"><img src="assets/gifs/169.gif" width="100%" alt="マルチプレイの芝刈りシミュレーター"></a><br>
+<b><a href="https://x.com/_MaxBlade/status/2102513817855094922">マルチプレイの芝刈りシミュレーター</a></b><br>
+<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 3.9k · <a href="https://x.com/_MaxBlade/status/2102513817855094922">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-gameplay.ja.md">すべて見る（25）→</a></b></p>
+
+### 🎵 音楽・MV・短編
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/126.gif" width="100%" alt="乳房で走る牛"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">乳房で走る牛</a></b><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.7k · <a href="https://x.com/AIMind_Ai/status/2107435499686154557">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anabology/status/2103534482930491441"><img src="assets/gifs/128.gif" width="100%" alt="プロンプトとムードボードから一晩で作った映像"></a><br>
+<b><a href="https://x.com/anabology/status/2103534482930491441">プロンプトとムードボードから一晩で作った映像</a></b><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 16.5k · <a href="https://x.com/anabology/status/2103534482930491441">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="The Clodyssey"></a><br>
+<b><a href="https://x.com/anabology/status/2105325733312884869">The Clodyssey</a></b><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="assets/gifs/139.gif" width="100%" alt="女の子が Claude に好きなものを尋ねるアニメーション"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2102437977435893771">女の子が Claude に好きなものを尋ねるアニメーション</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 6.2k · <a href="https://x.com/kevin_t_ngo/status/2102437977435893771">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/VictorTaelin/status/2104568082169749982"><img src="assets/gifs/140.gif" width="100%" alt="あるプログラミング言語の紹介動画"></a><br>
-<b><a href="https://x.com/VictorTaelin/status/2104568082169749982">あるプログラミング言語の紹介動画</a></b><br>
-<sub><a href="https://x.com/VictorTaelin">@VictorTaelin</a> · ♥ 6.2k · <a href="https://x.com/VictorTaelin/status/2104568082169749982">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/dangreenheck/status/2102878170089169235"><img src="assets/gifs/141.gif" width="100%" alt="$1,874 分のトークンで作った海辺の島の町"></a><br>
-<b><a href="https://x.com/dangreenheck/status/2102878170089169235">$1,874 分のトークンで作った海辺の島の町</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 5.8k · <a href="https://x.com/dangreenheck/status/2102878170089169235">▶ 動画</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/_brightmirror/status/2104078568137675107"><img src="assets/gifs/142.gif" width="100%" alt="悲観的な友人に見せる短編"></a><br>
 <b><a href="https://x.com/_brightmirror/status/2104078568137675107">悲観的な友人に見せる短編</a></b><br>
 <sub><a href="https://x.com/_brightmirror">@_brightmirror</a> · ♥ 5.8k · <a href="https://x.com/_brightmirror/status/2104078568137675107">▶ 動画</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/deedydas/status/2103141339651350646"><img src="assets/gifs/143.gif" width="100%" alt="研究論文から作った 3Blue1Brown 風の動画"></a><br>
-<b><a href="https://x.com/deedydas/status/2103141339651350646">研究論文から作った 3Blue1Brown 風の動画</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 5.5k · <a href="https://x.com/deedydas/status/2103141339651350646">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/karankendre/status/2103821040174698674"><img src="assets/gifs/144.gif" width="100%" alt="飛行機シミュレーターゲーム"></a><br>
-<b><a href="https://x.com/karankendre/status/2103821040174698674">飛行機シミュレーターゲーム</a></b><br>
-<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 5.4k · <a href="https://x.com/karankendre/status/2103821040174698674">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -794,27 +1044,49 @@ Claude Opus 5.5 で作られた公開作品 123 件と動画デモ 120 件。リ
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/arafune/status/2118582485412131107"><img src="assets/gifs/146.gif" width="100%" alt="大半を Opus 5.5 自身がモデリングした Blender シーン"></a><br>
-<b><a href="https://x.com/arafune/status/2118582485412131107">大半を Opus 5.5 自身がモデリングした Blender シーン</a></b><br>
-<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ 動画</a></sub><br>
+<a href="https://x.com/minchoi/status/2106027834217259394"><img src="assets/gifs/149.gif" width="100%" alt="プロンプト 1 つと音楽、12 時間後"></a><br>
+<b><a href="https://x.com/minchoi/status/2106027834217259394">プロンプト 1 つと音楽、12 時間後</a></b><br>
+<sub><a href="https://x.com/minchoi">@minchoi</a> · ♥ 5.2k · <a href="https://x.com/minchoi/status/2106027834217259394">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="プロンプトだけで Blender に作った雰囲気あるコインランドリー"></a><br>
-<b><a href="https://x.com/hayashimon1/status/2108913484805406859">プロンプトだけで Blender に作った雰囲気あるコインランドリー</a></b><br>
-<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ 動画</a></sub><br>
+<a href="https://x.com/trikcode/status/2106599643014414696"><img src="assets/gifs/150.gif" width="100%" alt="Claude が自分の頭の中を見せる"></a><br>
+<b><a href="https://x.com/trikcode/status/2106599643014414696">Claude が自分の頭の中を見せる</a></b><br>
+<sub><a href="https://x.com/trikcode">@trikcode</a> · ♥ 5.2k · <a href="https://x.com/trikcode/status/2106599643014414696">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="『レッド・デッド・リデンプション 2』の中の Minecraft"></a><br>
-<b><a href="https://x.com/0xAidanAi/status/2108303873538683065">『レッド・デッド・リデンプション 2』の中の Minecraft</a></b><br>
-<sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ 動画</a></sub><br>
+<a href="https://x.com/pleometric/status/2103082510607610023"><img src="assets/gifs/152.gif" width="100%" alt="一晩のワークフローを追った映像"></a><br>
+<b><a href="https://x.com/pleometric/status/2103082510607610023">一晩のワークフローを追った映像</a></b><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 5.1k · <a href="https://x.com/pleometric/status/2103082510607610023">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/aug5thmusic/status/2102758849619062796"><img src="assets/gifs/157.gif" width="100%" alt="バッハ風のフーガ"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2102758849619062796">バッハ風のフーガ</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 4.4k · <a href="https://x.com/aug5thmusic/status/2102758849619062796">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIWarper/status/2106466745661980904"><img src="assets/gifs/159.gif" width="100%" alt="レトロアニメ風のシーケンス"></a><br>
+<b><a href="https://x.com/AIWarper/status/2106466745661980904">レトロアニメ風のシーケンス</a></b><br>
+<sub><a href="https://x.com/AIWarper">@AIWarper</a> · ♥ 4.4k · <a href="https://x.com/AIWarper/status/2106466745661980904">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shfred0/status/2102495989194236158"><img src="assets/gifs/164.gif" width="100%" alt="Claude が自分の一生を筆致でアニメに"></a><br>
+<b><a href="https://x.com/shfred0/status/2102495989194236158">Claude が自分の一生を筆致でアニメに</a></b><br>
+<sub><a href="https://x.com/shfred0">@shfred0</a> · ♥ 4.2k · <a href="https://x.com/shfred0/status/2102495989194236158">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.ja.md">すべて見る（120）→</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.ja.md">すべて見る（32）→</a></b></p>
+
+<div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
 ## 🤝 投稿・貢献
 

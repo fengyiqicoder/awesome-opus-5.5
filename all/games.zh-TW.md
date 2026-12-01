@@ -346,6 +346,6 @@
 </tr>
 </table>
 
-其他分類：[🌍 3D 世界與場景](3d-worlds.zh-TW.md) · [🧰 網頁與工具](web-and-tools.zh-TW.md) · [🎬 動畫與短片](animation.zh-TW.md) · [📺 影片展示](video-demos.zh-TW.md)
+其他分類：[🌍 3D 世界與場景](3d-worlds.zh-TW.md) · [🧰 網頁與工具](web-and-tools.zh-TW.md) · [🎬 動畫與短片](animation.zh-TW.md) · [🎞 動態設計與宣傳片](video-motion-graphics.zh-TW.md) · [📚 講解與科普](video-explainers.zh-TW.md) · [🧊 3D 與模擬](video-3d.zh-TW.md) · [🕹 遊戲實機](video-gameplay.zh-TW.md) · [🎵 音樂、MV 與短片](video-music-and-film.zh-TW.md)
 
 [← 回到首頁](../README.zh-TW.md)

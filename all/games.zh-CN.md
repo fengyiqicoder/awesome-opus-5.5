@@ -346,6 +346,6 @@
 </tr>
 </table>
 
-其他分类：[🌍 3D 世界与场景](3d-worlds.zh-CN.md) · [🧰 网页与工具](web-and-tools.zh-CN.md) · [🎬 动画与短片（附源码）](animation.zh-CN.md) · [📺 只有视频](video-demos.zh-CN.md)
+其他分类：[🌍 3D 世界与场景](3d-worlds.zh-CN.md) · [🧰 网页与工具](web-and-tools.zh-CN.md) · [🎬 动画与短片（附源码）](animation.zh-CN.md) · [🎞 动效与宣传片](video-motion-graphics.zh-CN.md) · [📚 讲解与科普](video-explainers.zh-CN.md) · [🧊 3D 与模拟](video-3d.zh-CN.md) · [🕹 游戏实机](video-gameplay.zh-CN.md) · [🎵 音乐、MV 与短片](video-music-and-film.zh-CN.md)
 
 [← 回到首页](../README.zh-CN.md)

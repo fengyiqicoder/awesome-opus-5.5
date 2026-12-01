@@ -6,7 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Works](https://img.shields.io/badge/可打开作品-123-6b4eff)](#-游戏)
-[![Demos](https://img.shields.io/badge/视频演示-120-ff7a59)](#-只有视频)
+[![Demos](https://img.shields.io/badge/视频演示-120-ff7a59)](#-视频演示)
 [![Links checked](https://img.shields.io/badge/链接实测-2026--12--01-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -22,7 +22,7 @@
 
 ## 📑 目录
 
-[⭐ 最受欢迎](#-最受欢迎) · [🎮 游戏](#-游戏) 50 · [🌍 3D 世界与场景](#-3d-世界与场景) 32 · [🧰 网页与工具](#-网页与工具) 33 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 8 · [📺 只有视频](#-只有视频) 120 · [🤝 投稿](#-投稿)
+[⭐ 最受欢迎](#-最受欢迎) · [🎮 游戏](#-游戏) 50 · [🌍 3D 世界与场景](#-3d-世界与场景) 32 · [🧰 网页与工具](#-网页与工具) 33 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 8 · [🎞 动效与宣传片](#-动效与宣传片) 15 · [📚 讲解与科普](#-讲解与科普) 21 · [🧊 3D 与模拟](#-3d-与模拟) 27 · [🕹 游戏实机](#-游戏实机) 25 · [🎵 音乐、MV 与短片](#-音乐mv-与短片) 32 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受欢迎
 
@@ -647,9 +647,11 @@
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
-## 📺 只有视频
+## 📺 视频演示
 
-作者只发了视频、没公开作品链接。点封面看原帖视频。
+作者只发了视频、没公开作品链接。点封面看原帖视频。按内容分成下面几类。
+
+### 🎞 动效与宣传片
 
 <table>
 <tr>
@@ -660,29 +662,9 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/126.gif" width="100%" alt="一头用乳房跑步的奶牛"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">一头用乳房跑步的奶牛</a></b><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.7k · <a href="https://x.com/AIMind_Ai/status/2107435499686154557">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="assets/gifs/127.gif" width="100%" alt="一句话让它做 15 秒动效简历作品集"></a><br>
 <b><a href="https://x.com/stephanlivera/status/2103315922098470926">一句话让它做 15 秒动效简历作品集</a></b><br>
 <sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · ♥ 17.2k · <a href="https://x.com/stephanlivera/status/2103315922098470926">▶ 视频</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2103534482930491441"><img src="assets/gifs/128.gif" width="100%" alt="一夜生成的电影感短片"></a><br>
-<b><a href="https://x.com/anabology/status/2103534482930491441">一夜生成的电影感短片</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 16.5k · <a href="https://x.com/anabology/status/2103534482930491441">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2117776295534997818"><img src="assets/gifs/129.gif" width="100%" alt="24 小时做出的一整个原创游戏"></a><br>
-<b><a href="https://x.com/xikhar/status/2117776295534997818">24 小时做出的一整个原创游戏</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 15.8k · <a href="https://x.com/xikhar/status/2117776295534997818">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -694,11 +676,72 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="《The Clodyssey》：又一夜生成的短片"></a><br>
-<b><a href="https://x.com/anabology/status/2105325733312884869">《The Clodyssey》：又一夜生成的短片</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ 视频</a></sub><br>
+<a href="https://x.com/cambreedesigns/status/2104999693113766152"><img src="assets/gifs/138.gif" width="100%" alt="3 句提示词做的作品集网站"></a><br>
+<b><a href="https://x.com/cambreedesigns/status/2104999693113766152">3 句提示词做的作品集网站</a></b><br>
+<sub><a href="https://x.com/cambreedesigns">@cambreedesigns</a> · ♥ 6.6k · <a href="https://x.com/cambreedesigns/status/2104999693113766152">▶ 视频</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/VictorTaelin/status/2104568082169749982"><img src="assets/gifs/140.gif" width="100%" alt="给一门编程语言做的片头"></a><br>
+<b><a href="https://x.com/VictorTaelin/status/2104568082169749982">给一门编程语言做的片头</a></b><br>
+<sub><a href="https://x.com/VictorTaelin">@VictorTaelin</a> · ♥ 6.2k · <a href="https://x.com/VictorTaelin/status/2104568082169749982">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/uxmiles/status/2104618175803609305"><img src="assets/gifs/156.gif" width="100%" alt="3 句提示词的发布视频"></a><br>
+<b><a href="https://x.com/uxmiles/status/2104618175803609305">3 句提示词的发布视频</a></b><br>
+<sub><a href="https://x.com/uxmiles">@uxmiles</a> · ♥ 4.7k · <a href="https://x.com/uxmiles/status/2104618175803609305">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DilumSanjaya/status/2111864428010582082"><img src="assets/gifs/179.gif" width="100%" alt="小咖啡店的温馨网站概念"></a><br>
+<b><a href="https://x.com/DilumSanjaya/status/2111864428010582082">小咖啡店的温馨网站概念</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 3.5k · <a href="https://x.com/DilumSanjaya/status/2111864428010582082">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/deedydas/status/2102787937482252537"><img src="assets/gifs/185.gif" width="100%" alt="1 分钟、$2 做的发布视频"></a><br>
+<b><a href="https://x.com/deedydas/status/2102787937482252537">1 分钟、$2 做的发布视频</a></b><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 3.3k · <a href="https://x.com/deedydas/status/2102787937482252537">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2119353034165891308"><img src="assets/gifs/186.gif" width="100%" alt="一组明暗模式切换开关"></a><br>
+<b><a href="https://x.com/chetaslua/status/2119353034165891308">一组明暗模式切换开关</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.3k · <a href="https://x.com/chetaslua/status/2119353034165891308">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/8co28/status/2102572322016370781"><img src="assets/gifs/188.gif" width="100%" alt="歌词动态 PV 生成器 JIZURA"></a><br>
+<b><a href="https://x.com/8co28/status/2102572322016370781">歌词动态 PV 生成器 JIZURA</a></b><br>
+<sub><a href="https://x.com/8co28">@8co28</a> · ♥ 3.1k · <a href="https://x.com/8co28/status/2102572322016370781">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aiehon_aya/status/2103403361022419005"><img src="assets/gifs/201.gif" width="100%" alt="按节拍对齐的动态图形"></a><br>
+<b><a href="https://x.com/aiehon_aya/status/2103403361022419005">按节拍对齐的动态图形</a></b><br>
+<sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · ♥ 2.7k · <a href="https://x.com/aiehon_aya/status/2103403361022419005">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aicreataro/status/2108091976574988390"><img src="assets/gifs/228.gif" width="100%" alt="随声音和动作变化的 Blender 视觉"></a><br>
+<b><a href="https://x.com/aicreataro/status/2108091976574988390">随声音和动作变化的 Blender 视觉</a></b><br>
+<sub><a href="https://x.com/aicreataro">@aicreataro</a> · ♥ 1.6k · <a href="https://x.com/aicreataro/status/2108091976574988390">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-motion-graphics.zh-CN.md">查看全部 15 个 →</a></b></p>
+
+### 📚 讲解与科普
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DotCSV/status/2102737776219168939"><img src="assets/gifs/132.gif" width="100%" alt="神经网络训练过程的像素动画"></a><br>
 <b><a href="https://x.com/DotCSV/status/2102737776219168939">神经网络训练过程的像素动画</a></b><br>
@@ -706,12 +749,85 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2104001664793600012"><img src="assets/gifs/133.gif" width="100%" alt="在浏览器里跑的 3D 游戏（第三版）"></a><br>
-<b><a href="https://x.com/xikhar/status/2104001664793600012">在浏览器里跑的 3D 游戏（第三版）</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 8.9k · <a href="https://x.com/xikhar/status/2104001664793600012">▶ 视频</a></sub><br>
+<a href="https://x.com/enes_code/status/2110941423680061472"><img src="assets/gifs/135.gif" width="100%" alt="特斯拉 Roadster 怎么飞起来的"></a><br>
+<b><a href="https://x.com/enes_code/status/2110941423680061472">特斯拉 Roadster 怎么飞起来的</a></b><br>
+<sub><a href="https://x.com/enes_code">@enes_code</a> · ♥ 8.3k · <a href="https://x.com/enes_code/status/2110941423680061472">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/deedydas/status/2103141339651350646"><img src="assets/gifs/143.gif" width="100%" alt="从论文生成 3Blue1Brown 风格讲解视频"></a><br>
+<b><a href="https://x.com/deedydas/status/2103141339651350646">从论文生成 3Blue1Brown 风格讲解视频</a></b><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 5.5k · <a href="https://x.com/deedydas/status/2103141339651350646">▶ 视频</a></sub><br>
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MatoToushi/status/2103643548163928183"><img src="assets/gifs/160.gif" width="100%" alt="东京末班车地图"></a><br>
+<b><a href="https://x.com/MatoToushi/status/2103643548163928183">东京末班车地图</a></b><br>
+<sub><a href="https://x.com/MatoToushi">@MatoToushi</a> · ♥ 4.3k · <a href="https://x.com/MatoToushi/status/2103643548163928183">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gavinpurcell/status/2103304514329854102"><img src="assets/gifs/162.gif" width="100%" alt="给普通人看的超级智能纪录片"></a><br>
+<b><a href="https://x.com/gavinpurcell/status/2103304514329854102">给普通人看的超级智能纪录片</a></b><br>
+<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 4.3k · <a href="https://x.com/gavinpurcell/status/2103304514329854102">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/devteamdrew/status/2105353836638744578"><img src="assets/gifs/167.gif" width="100%" alt="Claude 各个推理档位的可视化"></a><br>
+<b><a href="https://x.com/devteamdrew/status/2105353836638744578">Claude 各个推理档位的可视化</a></b><br>
+<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 4.0k · <a href="https://x.com/devteamdrew/status/2105353836638744578">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lucian__03/status/2103494418477260830"><img src="assets/gifs/182.gif" width="100%" alt="从机房钻进 Blackwell GPU 的 3D 动画"></a><br>
+<b><a href="https://x.com/lucian__03/status/2103494418477260830">从机房钻进 Blackwell GPU 的 3D 动画</a></b><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 3.4k · <a href="https://x.com/lucian__03/status/2103494418477260830">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AiBreakfast/status/2108532134696903162"><img src="assets/gifs/187.gif" width="100%" alt="Claude 有没有意识的视频"></a><br>
+<b><a href="https://x.com/AiBreakfast/status/2108532134696903162">Claude 有没有意识的视频</a></b><br>
+<sub><a href="https://x.com/AiBreakfast">@AiBreakfast</a> · ♥ 3.2k · <a href="https://x.com/AiBreakfast/status/2108532134696903162">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/techartist_/status/2114035463153742180"><img src="assets/gifs/194.gif" width="100%" alt="GCSE 能量章节的 3D 互动书"></a><br>
+<b><a href="https://x.com/techartist_/status/2114035463153742180">GCSE 能量章节的 3D 互动书</a></b><br>
+<sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2114035463153742180">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/techartist_/status/2117659337057517831"><img src="assets/gifs/195.gif" width="100%" alt="GCSE 物理「电学」交互 3D 书"></a><br>
+<b><a href="https://x.com/techartist_/status/2117659337057517831">GCSE 物理「电学」交互 3D 书</a></b><br>
+<sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2117659337057517831">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/thebuggeddev/status/2104402407358919124"><img src="assets/gifs/196.gif" width="100%" alt="电磁场可视化"></a><br>
+<b><a href="https://x.com/thebuggeddev/status/2104402407358919124">电磁场可视化</a></b><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 2.8k · <a href="https://x.com/thebuggeddev/status/2104402407358919124">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2102844654169575547"><img src="assets/gifs/197.gif" width="100%" alt="全代码做的 AI 简史短片"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2102844654169575547">全代码做的 AI 简史短片</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.7k · <a href="https://x.com/kimmonismus/status/2102844654169575547">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-explainers.zh-CN.md">查看全部 21 个 →</a></b></p>
+
+### 🧊 3D 与模拟
+
+<table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/victormustar/status/2103110908444631120"><img src="assets/gifs/134.gif" width="100%" alt="能用真乐高拼出来的 Microduck"></a><br>
@@ -720,9 +836,96 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/enes_code/status/2110941423680061472"><img src="assets/gifs/135.gif" width="100%" alt="特斯拉 Roadster 怎么飞起来的"></a><br>
-<b><a href="https://x.com/enes_code/status/2110941423680061472">特斯拉 Roadster 怎么飞起来的</a></b><br>
-<sub><a href="https://x.com/enes_code">@enes_code</a> · ♥ 8.3k · <a href="https://x.com/enes_code/status/2110941423680061472">▶ 视频</a></sub><br>
+<a href="https://x.com/dangreenheck/status/2102878170089169235"><img src="assets/gifs/141.gif" width="100%" alt="价值 $1,874 token 的海岛小镇"></a><br>
+<b><a href="https://x.com/dangreenheck/status/2102878170089169235">价值 $1,874 token 的海岛小镇</a></b><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 5.8k · <a href="https://x.com/dangreenheck/status/2102878170089169235">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/arafune/status/2118582485412131107"><img src="assets/gifs/146.gif" width="100%" alt="Opus 5.5 在 Blender 里自己建模的场景"></a><br>
+<b><a href="https://x.com/arafune/status/2118582485412131107">Opus 5.5 在 Blender 里自己建模的场景</a></b><br>
+<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="只靠提示词在 Blender 里做的自助洗衣店"></a><br>
+<b><a href="https://x.com/hayashimon1/status/2108913484805406859">只靠提示词在 Blender 里做的自助洗衣店</a></b><br>
+<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2114567234857353617"><img src="assets/gifs/153.gif" width="100%" alt="在 Unreal Engine 里搭的整座城市"></a><br>
+<b><a href="https://x.com/xikhar/status/2114567234857353617">在 Unreal Engine 里搭的整座城市</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.1k · <a href="https://x.com/xikhar/status/2114567234857353617">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2126470165609222301"><img src="assets/gifs/158.gif" width="100%" alt="纸艺风格的轨道世界 The Paper Rails"></a><br>
+<b><a href="https://x.com/xikhar/status/2126470165609222301">纸艺风格的轨道世界 The Paper Rails</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 4.4k · <a href="https://x.com/xikhar/status/2126470165609222301">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/everestchris6/status/2110036224320884998"><img src="assets/gifs/161.gif" width="100%" alt="把平面图变成可走动的 3D 房子"></a><br>
+<b><a href="https://x.com/everestchris6/status/2110036224320884998">把平面图变成可走动的 3D 房子</a></b><br>
+<sub><a href="https://x.com/everestchris6">@everestchris6</a> · ♥ 4.3k · <a href="https://x.com/everestchris6/status/2110036224320884998">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DilumSanjaya/status/2104253761137127597"><img src="assets/gifs/163.gif" width="100%" alt="沙丘沙虫变成机器人概念"></a><br>
+<b><a href="https://x.com/DilumSanjaya/status/2104253761137127597">沙丘沙虫变成机器人概念</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 4.2k · <a href="https://x.com/DilumSanjaya/status/2104253761137127597">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/elvar_official/status/2116192984299344372"><img src="assets/gifs/168.gif" width="100%" alt="照一张图拆解成零件的机械动画"></a><br>
+<b><a href="https://x.com/elvar_official/status/2116192984299344372">照一张图拆解成零件的机械动画</a></b><br>
+<sub><a href="https://x.com/elvar_official">@elvar_official</a> · ♥ 4.0k · <a href="https://x.com/elvar_official/status/2116192984299344372">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/literallydenis/status/2103088660887318850"><img src="assets/gifs/176.gif" width="100%" alt="40 分钟的 three.js 场景"></a><br>
+<b><a href="https://x.com/literallydenis/status/2103088660887318850">40 分钟的 three.js 场景</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 3.6k · <a href="https://x.com/literallydenis/status/2103088660887318850">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2111582260818239777"><img src="assets/gifs/180.gif" width="100%" alt="全用代码做的古希腊世界"></a><br>
+<b><a href="https://x.com/LexnLin/status/2111582260818239777">全用代码做的古希腊世界</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.4k · <a href="https://x.com/LexnLin/status/2111582260818239777">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Solvaix/status/2122759994672120184"><img src="assets/gifs/181.gif" width="100%" alt="给一栋房子从零布完水电暖通"></a><br>
+<b><a href="https://x.com/Solvaix/status/2122759994672120184">给一栋房子从零布完水电暖通</a></b><br>
+<sub><a href="https://x.com/Solvaix">@Solvaix</a> · ♥ 3.4k · <a href="https://x.com/Solvaix/status/2122759994672120184">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-3d.zh-CN.md">查看全部 27 个 →</a></b></p>
+
+### 🕹 游戏实机
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2117776295534997818"><img src="assets/gifs/129.gif" width="100%" alt="24 小时做出的一整个原创游戏"></a><br>
+<b><a href="https://x.com/xikhar/status/2117776295534997818">24 小时做出的一整个原创游戏</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 15.8k · <a href="https://x.com/xikhar/status/2117776295534997818">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2104001664793600012"><img src="assets/gifs/133.gif" width="100%" alt="在浏览器里跑的 3D 游戏（第三版）"></a><br>
+<b><a href="https://x.com/xikhar/status/2104001664793600012">在浏览器里跑的 3D 游戏（第三版）</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 8.9k · <a href="https://x.com/xikhar/status/2104001664793600012">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -740,49 +943,96 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cambreedesigns/status/2104999693113766152"><img src="assets/gifs/138.gif" width="100%" alt="3 句提示词做的作品集网站"></a><br>
-<b><a href="https://x.com/cambreedesigns/status/2104999693113766152">3 句提示词做的作品集网站</a></b><br>
-<sub><a href="https://x.com/cambreedesigns">@cambreedesigns</a> · ♥ 6.6k · <a href="https://x.com/cambreedesigns/status/2104999693113766152">▶ 视频</a></sub><br>
+<a href="https://x.com/karankendre/status/2103821040174698674"><img src="assets/gifs/144.gif" width="100%" alt="飞机模拟器游戏"></a><br>
+<b><a href="https://x.com/karankendre/status/2103821040174698674">飞机模拟器游戏</a></b><br>
+<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 5.4k · <a href="https://x.com/karankendre/status/2103821040174698674">▶ 视频</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="在《荒野大镖客 2》里加入我的世界"></a><br>
+<b><a href="https://x.com/0xAidanAi/status/2108303873538683065">在《荒野大镖客 2》里加入我的世界</a></b><br>
+<sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noahwachnik/status/2102470200415166699"><img src="assets/gifs/151.gif" width="100%" alt="浏览器里的 Minecraft 测试"></a><br>
+<b><a href="https://x.com/noahwachnik/status/2102470200415166699">浏览器里的 Minecraft 测试</a></b><br>
+<sub><a href="https://x.com/noahwachnik">@noahwachnik</a> · ♥ 5.2k · <a href="https://x.com/noahwachnik/status/2102470200415166699">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2103778468660162615"><img src="assets/gifs/154.gif" width="100%" alt="花 $2,175 做出的老派 MMO RPG"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">花 $2,175 做出的老派 MMO RPG</a></b><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 5.1k · <a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/soyukke_game/status/2102641525071155565"><img src="assets/gifs/155.gif" width="100%" alt="游戏《电车难题不是问题》"></a><br>
+<b><a href="https://x.com/soyukke_game/status/2102641525071155565">游戏《电车难题不是问题》</a></b><br>
+<sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · ♥ 5.1k · <a href="https://x.com/soyukke_game/status/2102641525071155565">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/prasenx/status/2107451914954911838"><img src="assets/gifs/165.gif" width="100%" alt="截图 9 万张自我修正的游戏"></a><br>
+<b><a href="https://x.com/prasenx/status/2107451914954911838">截图 9 万张自我修正的游戏</a></b><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 4.1k · <a href="https://x.com/prasenx/status/2107451914954911838">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Rubzem/status/2104253584737230926"><img src="assets/gifs/166.gif" width="100%" alt="一句提示词的无缝太空探索游戏"></a><br>
+<b><a href="https://x.com/Rubzem/status/2104253584737230926">一句提示词的无缝太空探索游戏</a></b><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 4.0k · <a href="https://x.com/Rubzem/status/2104253584737230926">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_MaxBlade/status/2102513817855094922"><img src="assets/gifs/169.gif" width="100%" alt="多人割草模拟器"></a><br>
+<b><a href="https://x.com/_MaxBlade/status/2102513817855094922">多人割草模拟器</a></b><br>
+<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 3.9k · <a href="https://x.com/_MaxBlade/status/2102513817855094922">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-gameplay.zh-CN.md">查看全部 25 个 →</a></b></p>
+
+### 🎵 音乐、MV 与短片
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/126.gif" width="100%" alt="一头用乳房跑步的奶牛"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">一头用乳房跑步的奶牛</a></b><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.7k · <a href="https://x.com/AIMind_Ai/status/2107435499686154557">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anabology/status/2103534482930491441"><img src="assets/gifs/128.gif" width="100%" alt="一夜生成的电影感短片"></a><br>
+<b><a href="https://x.com/anabology/status/2103534482930491441">一夜生成的电影感短片</a></b><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 16.5k · <a href="https://x.com/anabology/status/2103534482930491441">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="《The Clodyssey》：又一夜生成的短片"></a><br>
+<b><a href="https://x.com/anabology/status/2105325733312884869">《The Clodyssey》：又一夜生成的短片</a></b><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="assets/gifs/139.gif" width="100%" alt="一个女孩问 Claude「你爱什么」的动画"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2102437977435893771">一个女孩问 Claude「你爱什么」的动画</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 6.2k · <a href="https://x.com/kevin_t_ngo/status/2102437977435893771">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/VictorTaelin/status/2104568082169749982"><img src="assets/gifs/140.gif" width="100%" alt="给一门编程语言做的片头"></a><br>
-<b><a href="https://x.com/VictorTaelin/status/2104568082169749982">给一门编程语言做的片头</a></b><br>
-<sub><a href="https://x.com/VictorTaelin">@VictorTaelin</a> · ♥ 6.2k · <a href="https://x.com/VictorTaelin/status/2104568082169749982">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/dangreenheck/status/2102878170089169235"><img src="assets/gifs/141.gif" width="100%" alt="价值 $1,874 token 的海岛小镇"></a><br>
-<b><a href="https://x.com/dangreenheck/status/2102878170089169235">价值 $1,874 token 的海岛小镇</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 5.8k · <a href="https://x.com/dangreenheck/status/2102878170089169235">▶ 视频</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/_brightmirror/status/2104078568137675107"><img src="assets/gifs/142.gif" width="100%" alt="给悲观派朋友看的短片"></a><br>
 <b><a href="https://x.com/_brightmirror/status/2104078568137675107">给悲观派朋友看的短片</a></b><br>
 <sub><a href="https://x.com/_brightmirror">@_brightmirror</a> · ♥ 5.8k · <a href="https://x.com/_brightmirror/status/2104078568137675107">▶ 视频</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/deedydas/status/2103141339651350646"><img src="assets/gifs/143.gif" width="100%" alt="从论文生成 3Blue1Brown 风格讲解视频"></a><br>
-<b><a href="https://x.com/deedydas/status/2103141339651350646">从论文生成 3Blue1Brown 风格讲解视频</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 5.5k · <a href="https://x.com/deedydas/status/2103141339651350646">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/karankendre/status/2103821040174698674"><img src="assets/gifs/144.gif" width="100%" alt="飞机模拟器游戏"></a><br>
-<b><a href="https://x.com/karankendre/status/2103821040174698674">飞机模拟器游戏</a></b><br>
-<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 5.4k · <a href="https://x.com/karankendre/status/2103821040174698674">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -794,27 +1044,49 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/arafune/status/2118582485412131107"><img src="assets/gifs/146.gif" width="100%" alt="Opus 5.5 在 Blender 里自己建模的场景"></a><br>
-<b><a href="https://x.com/arafune/status/2118582485412131107">Opus 5.5 在 Blender 里自己建模的场景</a></b><br>
-<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ 视频</a></sub><br>
+<a href="https://x.com/minchoi/status/2106027834217259394"><img src="assets/gifs/149.gif" width="100%" alt="一句提示词加一首歌，跑 12 小时的成片"></a><br>
+<b><a href="https://x.com/minchoi/status/2106027834217259394">一句提示词加一首歌，跑 12 小时的成片</a></b><br>
+<sub><a href="https://x.com/minchoi">@minchoi</a> · ♥ 5.2k · <a href="https://x.com/minchoi/status/2106027834217259394">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="只靠提示词在 Blender 里做的自助洗衣店"></a><br>
-<b><a href="https://x.com/hayashimon1/status/2108913484805406859">只靠提示词在 Blender 里做的自助洗衣店</a></b><br>
-<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ 视频</a></sub><br>
+<a href="https://x.com/trikcode/status/2106599643014414696"><img src="assets/gifs/150.gif" width="100%" alt="Claude 展示自己的内心"></a><br>
+<b><a href="https://x.com/trikcode/status/2106599643014414696">Claude 展示自己的内心</a></b><br>
+<sub><a href="https://x.com/trikcode">@trikcode</a> · ♥ 5.2k · <a href="https://x.com/trikcode/status/2106599643014414696">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="在《荒野大镖客 2》里加入我的世界"></a><br>
-<b><a href="https://x.com/0xAidanAi/status/2108303873538683065">在《荒野大镖客 2》里加入我的世界</a></b><br>
-<sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ 视频</a></sub><br>
+<a href="https://x.com/pleometric/status/2103082510607610023"><img src="assets/gifs/152.gif" width="100%" alt="照着通宵工作流做的短片"></a><br>
+<b><a href="https://x.com/pleometric/status/2103082510607610023">照着通宵工作流做的短片</a></b><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 5.1k · <a href="https://x.com/pleometric/status/2103082510607610023">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/aug5thmusic/status/2102758849619062796"><img src="assets/gifs/157.gif" width="100%" alt="巴赫风格的赋格曲"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2102758849619062796">巴赫风格的赋格曲</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 4.4k · <a href="https://x.com/aug5thmusic/status/2102758849619062796">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIWarper/status/2106466745661980904"><img src="assets/gifs/159.gif" width="100%" alt="复古动漫片段"></a><br>
+<b><a href="https://x.com/AIWarper/status/2106466745661980904">复古动漫片段</a></b><br>
+<sub><a href="https://x.com/AIWarper">@AIWarper</a> · ♥ 4.4k · <a href="https://x.com/AIWarper/status/2106466745661980904">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shfred0/status/2102495989194236158"><img src="assets/gifs/164.gif" width="100%" alt="Claude 用笔触动画讲自己的一生"></a><br>
+<b><a href="https://x.com/shfred0/status/2102495989194236158">Claude 用笔触动画讲自己的一生</a></b><br>
+<sub><a href="https://x.com/shfred0">@shfred0</a> · ♥ 4.2k · <a href="https://x.com/shfred0/status/2102495989194236158">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.zh-CN.md">查看全部 120 个 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.zh-CN.md">查看全部 32 个 →</a></b></p>
+
+<div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
 ## 🤝 投稿
 

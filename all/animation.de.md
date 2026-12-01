@@ -61,6 +61,6 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 </tr>
 </table>
 
-Andere Abschnitte: [🎮 Spiele](games.de.md) · [🌍 3D-Welten & Szenen](3d-worlds.de.md) · [🧰 Webseiten & Tools](web-and-tools.de.md) · [📺 Video-Demos](video-demos.de.md)
+Andere Abschnitte: [🎮 Spiele](games.de.md) · [🌍 3D-Welten & Szenen](3d-worlds.de.md) · [🧰 Webseiten & Tools](web-and-tools.de.md) · [🎞 Motion Graphics & Promos](video-motion-graphics.de.md) · [📚 Erklärvideos & Bildung](video-explainers.de.md) · [🧊 3D & Simulationen](video-3d.de.md) · [🕹 Gameplay-Videos](video-gameplay.de.md) · [🎵 Musik, Musikvideos & Kurzfilme](video-music-and-film.de.md)
 
 [← Zurück zur Liste](../README.de.md)

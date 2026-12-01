@@ -61,6 +61,6 @@
 </tr>
 </table>
 
-Другие разделы: [🎮 Игры](games.ru.md) · [🌍 3D-миры и сцены](3d-worlds.ru.md) · [🧰 Сайты и инструменты](web-and-tools.ru.md) · [📺 Видеодемо](video-demos.ru.md)
+Другие разделы: [🎮 Игры](games.ru.md) · [🌍 3D-миры и сцены](3d-worlds.ru.md) · [🧰 Сайты и инструменты](web-and-tools.ru.md) · [🎞 Моушн-дизайн и промо](video-motion-graphics.ru.md) · [📚 Объяснения и обучение](video-explainers.ru.md) · [🧊 3D и симуляции](video-3d.ru.md) · [🕹 Геймплей](video-gameplay.ru.md) · [🎵 Музыка, клипы и короткие фильмы](video-music-and-film.ru.md)
 
 [← Назад к списку](../README.ru.md)

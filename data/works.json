@@ -2,6 +2,7 @@
  {
   "id": 1,
   "section": "网页与工具",
+  "sub": null,
   "title": "HackerTube",
   "title_zh": "HackerTube 用 HN 评论筛出的视频站",
   "description": "A video site built from 43M Hacker News comments over 20 years, filtered down to 6,454 videos people keep recommending. No login; the creator says it took about 2 hours with Opus 5.5.",
@@ -18,6 +19,7 @@
  {
   "id": 2,
   "section": "游戏",
+  "sub": null,
   "title": "usaciv: the United States as a strategy game",
   "title_zh": "usaciv 用真实数据做的美国文明地图",
   "description": "A Civilization-style map of the US filled with real data. Opus 5.5 pulled and reconciled 31 public sources (Census, BEA, BLS, NOAA, FAA and more) onto one 25 km hex grid over 7 hours and 45K lines of code.",
@@ -39,6 +41,7 @@
  {
   "id": 3,
   "section": "游戏",
+  "sub": null,
   "title": "The Little Prince: Across the Stars",
   "title_zh": "The Little Prince: Across the Stars 小王子 3D 剧情游戏",
   "description": "A 3D story game that turns every planet in The Little Prince into an explorable scene. Built over 16 days with Opus 5.5, Tripo and Blender.",
@@ -60,6 +63,7 @@
  {
   "id": 4,
   "section": "网页与工具",
+  "sub": null,
   "title": "The Plane of Focus: an interactive lens lab",
   "title_zh": "The Plane of Focus 交互镜头实验室",
   "description": "An interactive lens lab that explains camera focus: turn the focus ring and watch the glass elements shift the sharp plane through the scene. One shot, 1 h 26 min, $25.66 in API cost.",
@@ -81,6 +85,7 @@
  {
   "id": 5,
   "section": "网页与工具",
+  "sub": null,
   "title": "Learn Arduino: interactive 3D lessons",
   "title_zh": "Learn Arduino 一步一个电路的 3D 入门课",
   "description": "An interactive 3D Arduino course that walks beginners through one circuit at a time, made with Opus 5.5.",
@@ -102,6 +107,7 @@
  {
   "id": 6,
   "section": "3D 场景",
+  "sub": null,
   "title": "Gigacity",
   "title_zh": "Gigacity 无限程序化城市",
   "description": "An endless, fully procedural city running in the browser on WebGPU. The creator says 100% of the code was written by Opus 5.5.",
@@ -123,6 +129,7 @@
  {
   "id": 7,
   "section": "网页与工具",
+  "sub": null,
   "title": "A field of physics, audited by machine",
   "title_zh": "A field of physics, audited by machine 理论天体物理论文审计",
   "description": "The creator had Opus 5.5 audit theoretical astrophysics: about 150,000 papers indexed, 50,000 audited, and nearly 1,000 major, widely cited errors found. The results are a browsable site with .md context files.",
@@ -139,6 +146,7 @@
  {
   "id": 8,
   "section": "网页与工具",
+  "sub": null,
   "title": "Raptor 3 rocket engine you can take apart",
   "title_zh": "Raptor 3 火箭发动机拆解",
   "description": "An interactive Raptor 3 in the browser: cut it open, follow the oxygen and methane through both turbopumps, then throttle it and watch the shock diamonds move.",
@@ -160,6 +168,7 @@
  {
   "id": 9,
   "section": "3D 场景",
+  "sub": null,
   "title": "Sakura River Valley",
   "title_zh": "Sakura River Valley 樱花河谷乘船",
   "description": "A playable boat ride through Japanese landscapes with dynamic weather, day and night lighting, realistic textures and 3D characters, including water reflections and physics.",
@@ -181,6 +190,7 @@
  {
   "id": 10,
   "section": "游戏",
+  "sub": null,
   "title": "Kid Goku: Beyond the Clouds",
   "title_zh": "Kid Goku: Beyond the Clouds 龙珠同人跑酷",
   "description": "A Dragon Ball fan runner game set on Mount Paozu, a tribute to the first episode. Made with Opus 5.5, Crayon and three.js.",
@@ -202,6 +212,7 @@
  {
   "id": 11,
   "section": "游戏",
+  "sub": null,
   "title": "Wildbrush",
   "title_zh": "Wildbrush 拿画笔当武器的开放世界",
   "description": "A Breath of the Wild–inspired game the creator built with his two sons: open world, dungeon puzzles, mini bosses and a final boss. The hero fights with a giant paintbrush whose colors do different things, and can fly on it.",
@@ -223,6 +234,7 @@
  {
   "id": 12,
   "section": "网页与工具",
+  "sub": null,
   "title": "Claude Opus 5.5: 100 HTML files",
   "title_zh": "Claude Opus 5.5 100 HTML Files 一百个单文件作品",
   "description": "Opus 5.5 was asked for 100 single-file HTML pieces with three rules: look stunning, never repeat, go fully creative. Many are complete playable games; prompts are included.",
@@ -242,6 +254,7 @@
  {
   "id": 13,
   "section": "游戏",
+  "sub": null,
   "title": "Backrooms: Dimension 9",
   "title_zh": "Backrooms: Dimension 9 无限后室",
   "description": "An infinite, self-evolving Backrooms game in the browser. Opus 5.5 follows the creator's directive to keep generating new rooms, characters and entities; multiplayer with proximity chat.",
@@ -263,6 +276,7 @@
  {
   "id": 14,
   "section": "游戏",
+  "sub": null,
   "title": "A game about the Antikythera mechanism",
   "title_zh": "Antikythera mechanism 安提基特拉机械游戏",
   "description": "A game inspired by the Antikythera mechanism, the first known computer. Everything you see and hear is generated in real time by code, in one 3 MB HTML file.",
@@ -284,6 +298,7 @@
  {
   "id": 15,
   "section": "3D 场景",
+  "sub": null,
   "title": "Clearwater: real-time shallow water",
   "title_zh": "Clearwater 实时浅水",
   "description": "Real-time, photoreal shallow water in the browser. Open-sourced after many people asked for the code.",
@@ -307,6 +322,7 @@
  {
   "id": 16,
   "section": "视频与动画（附源码）",
+  "sub": null,
   "title": "Battle of Austerlitz: a 5-minute film in code",
   "title_zh": "Battle of Austerlitz 奥斯特里茨战役 5 分钟纯代码电影",
   "description": "Napoleon's Battle of Austerlitz as a complete 5-minute film, all in code: it wrote the engine, soldiers, score and voice, the hills come from real satellite terrain, and the sun rises where it did on 2 December 1805. 90 minutes to build, 4 hours to render, about $40; code and prompt in the repo.",
@@ -328,6 +344,7 @@
  {
   "id": 17,
   "section": "视频与动画（附源码）",
+  "sub": null,
   "title": "Nocturne in Blue and Gold: the painted Rickroll",
   "title_zh": "Nocturne in Blue and Gold 油画版 Rickroll",
   "description": "A one-minute moving oil painting of the Rickroll with its own synthesized soundtrack, drawn entirely in code (WebGL2 + Web Audio).",
@@ -349,6 +366,7 @@
  {
   "id": 18,
   "section": "游戏",
+  "sub": null,
   "title": "Pixel Plays",
   "title_zh": "Pixel Plays 等距像素小游戏合集",
   "description": "A set of small browser games in isometric 3D pixel style, open source.",
@@ -372,6 +390,7 @@
  {
   "id": 19,
   "section": "游戏",
+  "sub": null,
   "title": "Soccar: a Rocket League clone in the browser",
   "title_zh": "Soccar 火箭联盟网页版",
   "description": "An unofficial Rocket League fan remake that runs in the browser; the creator says the physics and mechanics are the most convincing they have seen in a remake.",
@@ -393,6 +412,7 @@
  {
   "id": 20,
   "section": "3D 场景",
+  "sub": null,
   "title": "Dark Souls holographic card",
   "title_zh": "Dark Souls holo card 黑魂全息卡",
   "description": "A holographic card that combines layered 2D artwork and a depth map with 3D elements like the sword and the card extrusion, made with Opus 5.5.",
@@ -414,6 +434,7 @@
  {
   "id": 21,
   "section": "网页与工具",
+  "sub": null,
   "title": "NAND-16: a computer built from NAND gates",
   "title_zh": "NAND-16 用与非门搭的计算机",
   "description": "A working computer built from scratch: 277k logic gates simulated in JavaScript, an OS on top, and games running on the OS.",
@@ -435,6 +456,7 @@
  {
   "id": 22,
   "section": "游戏",
+  "sub": null,
   "title": "Hanakawa",
   "title_zh": "Hanakawa 日式划船游戏",
   "description": "A Japanese-style boating game that runs in the browser, with the water and scenery as the highlight. Made with Opus 5.5.",
@@ -456,6 +478,7 @@
  {
   "id": 23,
   "section": "游戏",
+  "sub": null,
   "title": "New York: a multiplayer open-world city",
   "title_zh": "New York 开放世界纽约（多人）",
   "description": "An open-world New York game that Opus 5.5 kept looping on and improving for almost a day. It is multiplayer.",
@@ -477,6 +500,7 @@
  {
   "id": 24,
   "section": "游戏",
+  "sub": null,
   "title": "Voxel Musou: Zhao Yun vs 300 soldiers",
   "title_zh": "Voxel Musou 体素版真三国无双",
   "description": "A voxel Dynasty Warriors-style action game built with Opus 5.5 ultracode: Zhao Yun against 300 soldiers, with combos, dodges and Musou attacks. Built on three.js.",
@@ -500,6 +524,7 @@
  {
   "id": 25,
   "section": "网页与工具",
+  "sub": null,
   "title": "DuoDesk: one desk for all your devices",
   "title_zh": "DuoDesk 多设备共用一套键鼠",
   "description": "A free, open-source tool built with Opus 5.5: one mouse, keyboard and clipboard across Windows and Mac, drag files between screens, and use an old laptop or tablet as a second screen. No account, no cloud.",
@@ -521,6 +546,7 @@
  {
   "id": 26,
   "section": "网页与工具",
+  "sub": null,
   "title": "Felix Rieseberg homepage",
   "title_zh": "Felix Rieseberg 个人主页（音乐、影片、Blender 模型都是 Opus 做的）",
   "description": "The creator rebuilt his homepage with Opus 5.5 and pushed it hard: it made the music and films, drew the textures and modeled things in Blender.",
@@ -537,6 +563,7 @@
  {
   "id": 27,
   "section": "网页与工具",
+  "sub": null,
   "title": "Cleanly",
   "title_zh": "Cleanly 免费开源的电脑清理工具",
   "description": "A free, open-source cleaner for Mac and Windows modeled on CleanMyMac. The creator lays out the build steps with Opus 5.5, from UI concepts to a WebGL shader background.",
@@ -558,6 +585,7 @@
  {
   "id": 28,
   "section": "3D 场景",
+  "sub": null,
   "title": "Koi Pond Garden",
   "title_zh": "Koi Pond Garden 日式锦鲤池",
   "description": "An interactive Japanese garden koi pond in a single HTML file, with a tutorial from the creator.",
@@ -581,6 +609,7 @@
  {
   "id": 29,
   "section": "网页与工具",
+  "sub": null,
   "title": "pixelfx: 244 pixel-art effects in code",
   "title_zh": "pixelfx 244 个代码像素特效",
   "description": "244 pixel-art effects, each a small piece of code with no images. Opus 5.5 wrote each one, rendered it, looked at the frames and fixed it; the set is open source along with the Skill used to make them.",
@@ -604,6 +633,7 @@
  {
   "id": 30,
   "section": "游戏",
+  "sub": null,
   "title": "Opus 2K: NBA 2K-style basketball in the browser",
   "title_zh": "Opus 2K 网页篮球",
   "description": "An NBA 2K-style basketball game you can play in the browser, made with three.js and Genex game-dev tools for agents.",
@@ -625,6 +655,7 @@
  {
   "id": 31,
   "section": "网页与工具",
+  "sub": null,
   "title": "Kravio support dashboard",
   "title_zh": "Kravio 客服后台面板",
   "description": "A customer-support dashboard made from a single prompt.",
@@ -646,6 +677,7 @@
  {
   "id": 32,
   "section": "视频与动画（附源码）",
+  "sub": null,
   "title": "Let There Be",
   "title_zh": "Let There Be 输入一个词生成画面和音乐",
   "description": "Type a word and every frame and every note is generated live in code, with no image, video or audio files. The creator says Opus 5.5 designed it from its own ideas.",
@@ -667,6 +699,7 @@
  {
   "id": 33,
   "section": "游戏",
+  "sub": null,
   "title": "Minecraft in the browser",
   "title_zh": "Minecraft 浏览器版",
   "description": "A Minecraft-style block game that runs in the browser and looks better than you would expect.",
@@ -688,6 +721,7 @@
  {
   "id": 34,
   "section": "3D 场景",
+  "sub": null,
   "title": "River Voyage",
   "title_zh": "River Voyage 龙船河上航行",
   "description": "A ship sculpted entirely in code, dragon, sails and riverside architecture included. The creator had Opus score every part of the scene and keep improving it until each part reached 8 out of 10.",
@@ -709,6 +743,7 @@
  {
   "id": 35,
   "section": "3D 场景",
+  "sub": null,
   "title": "A tiny world in a glass box",
   "title_zh": "玻璃盒里的小世界",
   "description": "Grab a cloud to squeeze rain out of it, shake the box for lightning, draw wind with a brush, and watch the day-night cycle and the seasons.",
@@ -730,6 +765,7 @@
  {
   "id": 36,
   "section": "3D 场景",
+  "sub": null,
   "title": "Procedural Building Configurator",
   "title_zh": "Procedural Building Configurator 程序化建筑配置器",
   "description": "Three procedural buildings ported from Blender geometry nodes to the web. The node graphs run live in three.js inside a procedural city, with light and camera presets; source and .blend files included.",
@@ -751,6 +787,7 @@
  {
   "id": 37,
   "section": "3D 场景",
+  "sub": null,
   "title": "Theatre: an Evangelion-themed scene",
   "title_zh": "Theatre 新世纪福音战士主题 3D 场景",
   "description": "A Three.js and WebGL experiment based on Neon Genesis Evangelion, made in about 45 minutes with three prompts.",
@@ -772,6 +809,7 @@
  {
   "id": 38,
   "section": "网页与工具",
+  "sub": null,
   "title": "Sunset landing page (with prompts)",
   "title_zh": "Sunset 落地页（附提示词）",
   "description": "A landing page built live in a 47-minute tutorial: Opus 5.5 pulls references through Mobbin MCP and combines three.js scenes into a consistent multi-section page. Prompts included.",
@@ -795,6 +833,7 @@
  {
   "id": 39,
   "section": "游戏",
+  "sub": null,
   "title": "Learn to Park",
   "title_zh": "Learn to Park 停车练习",
   "description": "A three.js parking practice game; the creator failed his driving test three times and wishes he had had this.",
@@ -816,6 +855,7 @@
  {
   "id": 40,
   "section": "游戏",
+  "sub": null,
   "title": "Tidewater",
   "title_zh": "Tidewater 海边小镇钓鱼游戏",
   "description": "A cozy fishing game grown out of a coastal-town demo: catch fish, sell them and buy tackle and boat parts. It now uses native WebGPU, and an optimization pass took it from 60 to 100 FPS.",
@@ -839,6 +879,7 @@
  {
   "id": 41,
   "section": "游戏",
+  "sub": null,
   "title": "Coral City: an open-world browser game",
   "title_zh": "Coral City 开放世界",
   "description": "Perplexity Computer, running Opus 5.5, rented its own GPUs, ran headless Blender, did procedural design, downloaded assets and made the audio for this open-world browser game. About $2,000 in credits.",
@@ -860,6 +901,7 @@
  {
   "id": 42,
   "section": "3D 场景",
+  "sub": null,
   "title": "Poseidia: the city of the golden gates",
   "title_zh": "Poseidia 亚特兰蒂斯之城",
   "description": "A three.js tour of Poseidia, the last surviving island of Atlantis; the trailer was made by Opus 5.5 too. The creator says it took about two hours.",
@@ -881,6 +923,7 @@
  {
   "id": 43,
   "section": "网页与工具",
+  "sub": null,
   "title": "All Roads Lead To",
   "title_zh": "All Roads Lead To 全美最快路线地图",
   "description": "See the fastest routes into every US city, find the fairest place in America to meet up, and view the \"watersheds\" of the largest cities. Made by Opus 5.5.",
@@ -897,6 +940,7 @@
  {
   "id": 44,
   "section": "网页与工具",
+  "sub": null,
   "title": "Little Habitats",
   "title_zh": "Little Habitats 会自己长的小花园",
   "description": "A tiny garden that grows itself, as a web page made with Opus 5.5.",
@@ -918,6 +962,7 @@
  {
   "id": 45,
   "section": "游戏",
+  "sub": null,
   "title": "Pressure Wash Panic",
   "title_zh": "Pressure Wash Panic 高压水枪",
   "description": "A casual game where you are a pressure washer: clean everything but avoid the plants, the car and the cats. Blender and Tripo for assets, Rust + Wasm + WebGPU; works on mobile.",
@@ -939,6 +984,7 @@
  {
   "id": 46,
   "section": "游戏",
+  "sub": null,
   "title": "Iso 3D: 1v1 basketball",
   "title_zh": "Iso 3D 1v1 篮球",
   "description": "A 1v1 basketball game to 11 under the lights, with leaderboards and Elo ratings, built with three.js.",
@@ -960,6 +1006,7 @@
  {
   "id": 47,
   "section": "3D 场景",
+  "sub": null,
   "title": "District Seven, Lower Level",
   "title_zh": "第七区 下层 赛博箱庭城市",
   "description": "A three.js diorama city: a flooded lower district under giant elevated tracks. Switch between 7 cameras, follow residents, fly a drone, ride the maglev and change the weather; buildings, signs, people and rain are all generated in code.",
@@ -981,6 +1028,7 @@
  {
   "id": 48,
   "section": "游戏",
+  "sub": null,
   "title": "Pixel Shanghai: Lane Radio",
   "title_zh": "像素上海：弄堂电台",
   "description": "The creator gave Opus 5.5 an old pixel-art short and it turned it into a game: collect 42 memories of Shanghai around the city. Characters and map via Nano Banana Pro, music and sound synthesized live in the page. One shot.",
@@ -1002,6 +1050,7 @@
  {
   "id": 49,
   "section": "3D 场景",
+  "sub": null,
   "title": "Kigumi: Japanese architecture in 3D joinery",
   "title_zh": "Kigumi 日本建筑立体木组图",
   "description": "Five traditional Japanese buildings assembled as 3D timber-joinery diagrams, using only Three.js and Canvas 2D code.",
@@ -1023,6 +1072,7 @@
  {
   "id": 50,
   "section": "游戏",
+  "sub": null,
   "title": "Vox Arcana: a voice-spell magic FPS",
   "title_zh": "Vox Arcana 语音念咒魔法 FPS",
   "description": "A magic FPS where you cast procedurally generated spells by voice. The creator just ran a self-improvement loop to get this toon-shaded look. Edge is recommended for voice recognition.",
@@ -1044,6 +1094,7 @@
  {
   "id": 51,
   "section": "网页与工具",
+  "sub": null,
   "title": "Letters Abroad",
   "title_zh": "Letters Abroad 和 AI 笔友写信学外语",
   "description": "A language-learning app where you exchange letters with an AI pen pal and learn from context. The creator says Opus 5.5 built the 3D models and transitions.",
@@ -1065,6 +1116,7 @@
  {
   "id": 52,
   "section": "网页与工具",
+  "sub": null,
   "title": "Orbital Elements Viewer",
   "title_zh": "Orbital Elements Viewer 轨道六要素",
   "description": "An interactive 3D tool for learning the six orbital elements; drag to view the orbit from any angle.",
@@ -1086,6 +1138,7 @@
  {
   "id": 53,
   "section": "网页与工具",
+  "sub": null,
   "title": "Black Hole Lensing Lab",
   "title_zh": "Black Hole Lensing Lab 黑洞引力透镜",
   "description": "Drag the black hole and the sky behind it bends into arcs and a full ring. One prompt for the first version, then three rounds of polishing by teams of 3 Agents: 5 h 28 min end to end, about $90 at API prices.",
@@ -1107,6 +1160,7 @@
  {
   "id": 54,
   "section": "游戏",
+  "sub": null,
   "title": "Silt & Signal",
   "title_zh": "Silt & Signal 奇幻科幻开放世界",
   "description": "An open-world fantasy sci-fi game with a full quest line, 7–8 levels and a story, still in progress. Made with Opus 5.5, Crayon and three.js.",
@@ -1128,6 +1182,7 @@
  {
   "id": 55,
   "section": "游戏",
+  "sub": null,
   "title": "Arkenfall",
   "title_zh": "Arkenfall 开放世界",
   "description": "An open-world game in the browser with zero assets: terrain, creatures, a boss fight, animation, sound and music are all code. It also cut the trailer and made the soundtrack.",
@@ -1149,6 +1204,7 @@
  {
   "id": 56,
   "section": "3D 场景",
+  "sub": null,
   "title": "Monolith Wilds",
   "title_zh": "Monolith Wilds 一句提示词的 3D 世界",
   "description": "A detailed 3D world full of strange builds, made from one prompt in under 8 hours. The prompt is in the creator's replies.",
@@ -1170,6 +1226,7 @@
  {
   "id": 57,
   "section": "游戏",
+  "sub": null,
   "title": "Mori-tsuki: a spearfishing game",
   "title_zh": "Mori-tsuki 鱼叉捕鱼游戏",
   "description": "A spearfishing game that was nearly done from one prompt; the rest was bug fixes and tweaks. Used 16% of a 3,000-yen plan.",
@@ -1191,6 +1248,7 @@
  {
   "id": 58,
   "section": "网页与工具",
+  "sub": null,
   "title": "Pulsr",
   "title_zh": "Pulsr 开源的 Apple Watch 恢复和睡眠教练",
   "description": "An open-source Apple Watch app modeled on WHOOP: recovery, strain, sleep advice and an on-device AI coach. The creator says it took 2 hours with Opus 5.5.",
@@ -1212,6 +1270,7 @@
  {
   "id": 59,
   "section": "3D 场景",
+  "sub": null,
   "title": "Peach Blossom Spring",
   "title_zh": "桃源 · 桃花源记",
   "description": "A three.js take on the classic Chinese tale Peach Blossom Spring, refined over many rounds, with free 3D models the model found itself. Click the button at the bottom right to enter.",
@@ -1233,6 +1292,7 @@
  {
   "id": 60,
   "section": "网页与工具",
+  "sub": null,
   "title": "Breathing and Respiration",
   "title_zh": "Breathing and Respiration 呼吸与气体交换 3D 生物课",
   "description": "An interactive 3D biology lesson on how oxygen gets from the air into cells: breathing, gas exchange, circulation and respiration, each with a demo, an exercise and questions. Built with Opus 5.5 and three.js.",
@@ -1254,6 +1314,7 @@
  {
   "id": 61,
   "section": "3D 场景",
+  "sub": null,
   "title": "Pelican on a bike",
   "title_zh": "鹈鹕骑单车",
   "description": "A pelican-riding-a-bicycle test made on Opus 5.5 release day. The same creator also made 3D recreations of a QQ Speed race and a CrossFire transport ship.",
@@ -1273,6 +1334,7 @@
  {
   "id": 62,
   "section": "游戏",
+  "sub": null,
   "title": "QQ Speed racer, CrossFire map and more",
   "title_zh": "QQ 飞车同人 3D 与穿越火线运输船",
   "description": "Three browser 3D games, one prompt each: a QQ Speed fan racer, the CrossFire transport-ship map and a pelican on a bike. Code and prompts are open source.",
@@ -1293,6 +1355,7 @@
  {
   "id": 63,
   "section": "游戏",
+  "sub": null,
   "title": "Dino, Reskinned",
   "title_zh": "Dino, Reskinned 换皮版 Chrome 小恐龙",
   "description": "The classic Chrome Dino game with a twist, made with Opus 5.5 on xhigh.",
@@ -1314,6 +1377,7 @@
  {
   "id": 64,
   "section": "游戏",
+  "sub": null,
   "title": "Nachat's Summer Vacation",
   "title_zh": "なちゃっとの夏休み 五个 3D 小游戏",
   "description": "Five small 3D games that can each be played to the end, made in two days with Opus 5.5 by a first-time 3D game maker.",
@@ -1335,6 +1399,7 @@
  {
   "id": 65,
   "section": "3D 场景",
+  "sub": null,
   "title": "Tropical beach, all code",
   "title_zh": "热带海滩，全靠代码",
   "description": "A tropical beach where the waves, palms, shadows and even the sounds are generated in code.",
@@ -1356,6 +1421,7 @@
  {
   "id": 66,
   "section": "3D 场景",
+  "sub": null,
   "title": "Inside an AI Data Center",
   "title_zh": "Inside an AI Data Center 数据中心内部",
   "description": "A fully interactive 3D look inside an AI data center: overload a rack to watch its GPUs throttle, then follow the heat out the roof. One shot, 1 h 53 min, $38.99 in API cost.",
@@ -1377,6 +1443,7 @@
  {
   "id": 67,
   "section": "网页与工具",
+  "sub": null,
   "title": "\"Some subtle art\" generator",
   "title_zh": "Subtle Art 一句话生成艺术",
   "description": "A generative art page Opus 5.5 made from the one-line prompt \"make me some subtle art\", shared on launch day by an Anthropic engineer.",
@@ -1393,6 +1460,7 @@
  {
   "id": 68,
   "section": "网页与工具",
+  "sub": null,
   "title": "Spark Pixel dashboard",
   "title_zh": "Spark Pixel 数据仪表盘",
   "description": "A dashboard design the creator drew earlier, brought to life as a working web page with Opus 5.5.",
@@ -1414,6 +1482,7 @@
  {
   "id": 69,
   "section": "3D 场景",
+  "sub": null,
   "title": "Autumn Line",
   "title_zh": "Autumn Line 照片变卡通 3D 场景",
   "description": "One prompt: build a highly detailed cel-shaded 3D scene that faithfully captures this photo. It stayed within Claude Pro session limits; about $38 in API terms.",
@@ -1435,6 +1504,7 @@
  {
   "id": 70,
   "section": "网页与工具",
+  "sub": null,
   "title": "Trinetra",
   "title_zh": "Trinetra 湿婆第三只眼",
   "description": "A website built in 2 hours that you enter through the third eye of Shiva.",
@@ -1456,6 +1526,7 @@
  {
   "id": 71,
   "section": "游戏",
+  "sub": null,
   "title": "KARTS.COM World Tour Grand Prix",
   "title_zh": "KARTS.COM 世界巡回卡丁车",
   "description": "A 3D kart racer across 20 city tracks. Opus 5.5 and Blender built the tracks; characters were drawn with Nano Banana and ChatGPT and turned into 3D with Tripo3D, all brought together in Three.js.",
@@ -1477,6 +1548,7 @@
  {
   "id": 72,
   "section": "视频与动画（附源码）",
+  "sub": null,
   "title": "What it's like to be Claude",
   "title_zh": "Being Claude 小太阳的自画像",
   "description": "Asked to draw what it is like to be Claude, Opus 5.5 made itself a tiny sun that gets overwhelmed and saves its memories in a jar.",
@@ -1498,6 +1570,7 @@
  {
   "id": 73,
   "section": "视频与动画（附源码）",
+  "sub": null,
   "title": "A day on the coral reef",
   "title_zh": "サンゴ礁の一日 珊瑚礁的一天像素动画",
   "description": "A pixel animation in one 470-line HTML file. All sprites are dot arrays in the code; a school of 54 fish and about 15 species move on their own using boids and state machines, in 30 colors at 320×180.",
@@ -1519,6 +1592,7 @@
  {
   "id": 74,
   "section": "网页与工具",
+  "sub": null,
   "title": "How do bike gears work?",
   "title_zh": "How do bike gears work? 自行车变速原理",
   "description": "An interactive explainer of how bike gears work, made with Opus 5.5 in about 10 iterations.",
@@ -1540,6 +1614,7 @@
  {
   "id": 75,
   "section": "游戏",
+  "sub": null,
   "title": "A Minecraft clone with water physics",
   "title_zh": "我的世界复刻（带水物理）",
   "description": "A Minecraft clone with water physics and fairly complete mechanics. The creator notes it was very slow to generate.",
@@ -1561,6 +1636,7 @@
  {
   "id": 76,
   "section": "3D 场景",
+  "sub": null,
   "title": "The ocean in a 58.5KB file",
   "title_zh": "58.5KB 的海洋",
   "description": "A swimmable ocean in a single 58.5KB file. The prompt came from @sashikantsingh_.",
@@ -1582,6 +1658,7 @@
  {
   "id": 77,
   "section": "3D 场景",
+  "sub": null,
   "title": "Nairobi National Museum, a 3D walk",
   "title_zh": "Nairobi National Museum 内罗毕国家博物馆 3D 漫游",
   "description": "A walkable 3D tour of the Nairobi National Museum with 14 rooms, hotspots, maps and WASD or touch navigation.",
@@ -1603,6 +1680,7 @@
  {
   "id": 78,
   "section": "游戏",
+  "sub": null,
   "title": "Roadster Hours",
   "title_zh": "Roadster Hours 特斯拉 Roadster 翻转特技",
   "description": "A Tesla Roadster flip-stunt game with a new map, better propulsion and more stunts, made with Opus 5.5, Crayon and three.js.",
@@ -1624,6 +1702,7 @@
  {
   "id": 79,
   "section": "网页与工具",
+  "sub": null,
   "title": "stillwet: paintings by AI models",
   "title_zh": "stillwet 油画引擎",
   "description": "An oil-painting engine and harness with canvas, brushes, paint, no undo and simulated drying, used to see whether Opus 5.5 can paint originals in the style of Caspar David Friedrich without reference images.",
@@ -1645,6 +1724,7 @@
  {
   "id": 80,
   "section": "网页与工具",
+  "sub": null,
   "title": "Little Neighbourhood",
   "title_zh": "Little Neighbourhood 小街坊",
   "description": "The creator gave a Fable piece to Opus 5.5 and asked it to make a launch film about helping people; it became this playable neighbourhood page.",
@@ -1666,6 +1746,7 @@
  {
   "id": 81,
   "section": "3D 场景",
+  "sub": null,
   "title": "Deep-sea fish school (WebGPU)",
   "title_zh": "深海鱼群 WebGPU 水下模拟",
   "description": "A realistic underwater fish-school simulation in three.js WebGPU, with natural schooling movement.",
@@ -1687,6 +1768,7 @@
  {
   "id": 82,
   "section": "3D 场景",
+  "sub": null,
   "title": "The 1857 Napoleon field cannon",
   "title_zh": "1857 拿破仑野战炮",
   "description": "An interactive 1857 Napoleon field cannon with no Blender, assets or textures, only procedural Three.js WebGPU and TSL shaders. The technical drawings are live orthographic renders of the same model.",
@@ -1708,6 +1790,7 @@
  {
   "id": 83,
   "section": "游戏",
+  "sub": null,
   "title": "Hollow Crown",
   "title_zh": "Hollow Crown 浏览器动作游戏",
   "description": "A full game made with the Unity CLI and Opus 5.5, playable in the browser. Opus also played it with several characters and cut the demo video itself.",
@@ -1729,6 +1812,7 @@
  {
   "id": 84,
   "section": "游戏",
+  "sub": null,
   "title": "A one-shot browser game with no libraries",
   "title_zh": "Browser game engine 不用任何库的一次成型游戏",
   "description": "A browser game made in one shot with no libraries; the audio and textures were all made by Opus 5.5.",
@@ -1750,6 +1834,7 @@
  {
   "id": 85,
   "section": "游戏",
+  "sub": null,
   "title": "Junk Yard: a 1996 pinball machine tribute",
   "title_zh": "Junk Yard 弹珠台致敬站",
   "description": "Opus 5.5 rebuilt the 1996 Williams pinball machine the creator played in high school in one shot, then built a tribute site with the playable game, a 3D model of the machine and the story of the rebuild.",
@@ -1771,6 +1856,7 @@
  {
   "id": 86,
   "section": "游戏",
+  "sub": null,
   "title": "Brant Airster",
   "title_zh": "Brant Airster 能飞的摩托",
   "description": "Inspired by the Tesla Roadster: a bike that drives on roads and takes off into the sky, all in code, with a smooth switch between driving and flying.",
@@ -1792,6 +1878,7 @@
  {
   "id": 87,
   "section": "网页与工具",
+  "sub": null,
   "title": "Dopa Drill",
   "title_zh": "Dopa Drill 越做越嗨的算术练习",
   "description": "A browser arithmetic drill where effects and sound get bigger with every correct answer. A joke app made to test Opus 5.5; source is open.",
@@ -1813,6 +1900,7 @@
  {
   "id": 88,
   "section": "游戏",
+  "sub": null,
   "title": "Crossroads RTX ON",
   "title_zh": "Crossroads RTX ON 写实版 Roblox 地图",
   "description": "The classic Roblox map Crossroads reimagined as a real-world scene, one shot in 3 hours with up to 10 subagents. The prompt was just \"Reimagine this as a real-world scene\".",
@@ -1834,6 +1922,7 @@
  {
   "id": 89,
   "section": "3D 场景",
+  "sub": null,
   "title": "Solstice",
   "title_zh": "Solstice 浏览器里的虚幻式光照",
   "description": "A Rust + WebGPU library modeled on how Unreal Engine handles lighting and Nanite, aiming for Unreal quality in the browser. Opus 5.5 Medium, 1 h 20 min in total.",
@@ -1855,6 +1944,7 @@
  {
   "id": 90,
   "section": "网页与工具",
+  "sub": null,
   "title": "The Ghost Census",
   "title_zh": "The Ghost Census 幽灵人口普查",
   "description": "A Halloween project Opus 5.5 proposed itself: pick a location and see how many people died within 100 meters of it through history, up to a century ago.",
@@ -1871,6 +1961,7 @@
  {
   "id": 91,
   "section": "视频与动画（附源码）",
+  "sub": null,
   "title": "SwiftUI Agent Thinking Text Animations",
   "title_zh": "SwiftUI Agent Thinking Text Animations 184 个文字动画",
   "description": "184 SwiftUI text animations made with Opus 5.5 for iOS, macOS, visionOS and watchOS, with the Xcode project.",
@@ -1892,6 +1983,7 @@
  {
   "id": 92,
   "section": "视频与动画（附源码）",
+  "sub": null,
   "title": "UI Morph, colorful",
   "title_zh": "UI Morph 彩色界面变形动画",
   "description": "A code-only UI morph motion video. One shot: all code in one index.html, rendered frame by frame with Playwright and turned into an mp4 with ffmpeg.",
@@ -1913,6 +2005,7 @@
  {
   "id": 93,
   "section": "游戏",
+  "sub": null,
   "title": "Seiryu Fishing",
   "title_zh": "清流フィッシング 清流钓鱼",
   "description": "Fish for the trout you can see in a crystal-clear stream. Made with Three.js in under a day.",
@@ -1934,6 +2027,7 @@
  {
   "id": 94,
   "section": "3D 场景",
+  "sub": null,
   "title": "Model Museum",
   "title_zh": "Model Museum AI 历史博物馆",
   "description": "A museum of 9 years of AI history where every room is explorable. One shot took 1 h 30 min and $29.78 in API cost; $78.19 total after a few fixes.",
@@ -1955,6 +2049,7 @@
  {
   "id": 95,
   "section": "游戏",
+  "sub": null,
   "title": "That game from the mobile ads",
   "title_zh": "广告里那个游戏",
   "description": "The creator asked for \"that game from the ads\" and Opus 5.5 made it in one shot.",
@@ -1976,6 +2071,7 @@
  {
   "id": 96,
   "section": "游戏",
+  "sub": null,
   "title": "Skyhold",
   "title_zh": "Skyhold 天空岛平衡建造",
   "description": "A sky-island building game made in under 3 hours: houses arrive by balloon, the island tilts as you build, and past 15° it starts sliding. Five islands plus a daily island; 7,511 lines of three.js, no assets.",
@@ -1997,6 +2093,7 @@
  {
   "id": 97,
   "section": "游戏",
+  "sub": null,
   "title": "DYSTOPIA",
   "title_zh": "DYSTOPIA 雨夜赛博城市",
   "description": "A rain-soaked noir cyber city running on WebGPU in the browser. Drive and fly a spinner, launch a drone to scan cars and buildings; the procedural city is 4 km across with eight districts.",
@@ -2018,6 +2115,7 @@
  {
   "id": 98,
   "section": "游戏",
+  "sub": null,
   "title": "Tidebreaker",
   "title_zh": "Tidebreaker 奥日风平台跳跃",
   "description": "A platformer inspired by the atmosphere of Ori and the Blind Forest, with an epic giant boss chase scene. Plays on web and mobile.",
@@ -2039,6 +2137,7 @@
  {
   "id": 99,
   "section": "网页与工具",
+  "sub": null,
   "title": "Glide: a liquid-glass sidebar for Windows",
   "title_zh": "Glide Windows 液态玻璃侧边栏",
   "description": "A small pill on the edge of the screen with clipboard history, screenshot and record buttons, recent captures, a file shelf, todos and what is playing. Open source, built with Opus 5.5.",
@@ -2060,6 +2159,7 @@
  {
   "id": 100,
   "section": "游戏",
+  "sub": null,
   "title": "Merge Conflict: Clawd vs Codex",
   "title_zh": "Merge Conflict：Clawd vs Codex 对战",
   "description": "A Clawd versus Codex game made by Opus 5.5.",
@@ -2081,6 +2181,7 @@
  {
   "id": 101,
   "section": "网页与工具",
+  "sub": null,
   "title": "Bosphore 1819",
   "title_zh": "Bosphore 1819 可交互的 200 年前伊斯坦布尔地图",
   "description": "A 200-year-old French map of Istanbul made interactive: every label in French, Ottoman and modern Turkish, with English translations.",
@@ -2102,6 +2203,7 @@
  {
   "id": 102,
   "section": "3D 场景",
+  "sub": null,
   "title": "Roomtone",
   "title_zh": "Roomtone 设计你的公寓",
   "description": "Design an apartment in the browser: rooms, walls, doors, glass, furniture, wallpaper, an upstairs and a roof, then sunset to night. Built with three.js and Opus 5.5.",
@@ -2123,6 +2225,7 @@
  {
   "id": 103,
   "section": "3D 场景",
+  "sub": null,
   "title": "Inside a Game Boy",
   "title_zh": "Game Boy 内部结构",
   "description": "A fully playable Game Boy from one prompt: play Tetris and see inside the device. Made with Opus 5.5 and Jig.",
@@ -2144,6 +2247,7 @@
  {
   "id": 104,
   "section": "游戏",
+  "sub": null,
   "title": "DOUBLE FEATURE",
   "title_zh": "DOUBLE FEATURE 茶杯头风格小游戏",
   "description": "A Cuphead-inspired mini-game built with Claude Opus 5.5, leaning on cartoon shapes and sounds.",
@@ -2165,6 +2269,7 @@
  {
   "id": 105,
   "section": "网页与工具",
+  "sub": null,
   "title": "Tsunami what-if simulator",
   "title_zh": "津波防灾模拟",
   "description": "Pick a place on the map and see how a hypothetical tsunami would flow into that town, computed with shallow-water equations in WebGPU. Rebuilt with Opus 5.5 and open source. A what-if demo, not a forecast.",
@@ -2188,6 +2293,7 @@
  {
   "id": 106,
   "section": "游戏",
+  "sub": null,
   "title": "Last Train to the Sea",
   "title_zh": "Last Train to the Sea 吉卜力风海底列车模拟",
   "description": "A Ghibli-themed underwater train sim, built and updated with Opus 5.5, Crayon and three.js.",
@@ -2209,6 +2315,7 @@
  {
   "id": 107,
   "section": "3D 场景",
+  "sub": null,
   "title": "Kaiju simulation",
   "title_zh": "Kaiju 怪兽模拟",
   "description": "A kaiju simulation in pure three.js code, running as a Claude Artifact.",
@@ -2230,6 +2337,7 @@
  {
   "id": 108,
   "section": "游戏",
+  "sub": null,
   "title": "Rainbow Rush",
   "title_zh": "Rainbow Rush 太空赛车",
   "description": "A Mario Kart-inspired space racer through asteroids and Saturn's rings, with 4-player co-op. Made with Opus 5.5 and three.js.",
@@ -2251,6 +2359,7 @@
  {
   "id": 109,
   "section": "3D 场景",
+  "sub": null,
   "title": "The Museum of Wrong Physics",
   "title_zh": "The Museum of Wrong Physics 物理错乱博物馆",
   "description": "A museum where physics is broken: sideways gravity, water flowing upward, time running backward and slow light. No assets; everything is generated in code.",
@@ -2272,6 +2381,7 @@
  {
   "id": 110,
   "section": "网页与工具",
+  "sub": null,
   "title": "Watch Claude paint",
   "title_zh": "看 Claude 画画",
   "description": "Upload any photo and watch Claude paint it in the style of Monet, Van Gogh and others.",
@@ -2293,6 +2403,7 @@
  {
   "id": 111,
   "section": "3D 场景",
+  "sub": null,
   "title": "Wheat Field Under the Swirling Sky",
   "title_zh": "Wheat Field Under the Swirling Sky 梵高麦田",
   "description": "A Van Gogh-inspired Gaussian splat wheat field. Opus 5.5 took 53 minutes and about $12.14.",
@@ -2314,6 +2425,7 @@
  {
   "id": 112,
   "section": "3D 场景",
+  "sub": null,
   "title": "Bottle Studio",
   "title_zh": "Bottle Studio 浏览器里的威士忌酒瓶",
   "description": "A premium whisky bottle design rendered in the browser with three.js, in one open-source HTML file.",
@@ -2337,6 +2449,7 @@
  {
   "id": 114,
   "section": "游戏",
+  "sub": null,
   "title": "Mars GT",
   "title_zh": "Mars GT 火星开车",
   "description": "A drivable demo from one reference image: take a GT down a hill on a green Mars. Car, terrain, trees, buildings and engine sound are all code; 42 sessions, 23 h 42 min, about $259 at API pricing.",
@@ -2358,6 +2471,7 @@
  {
   "id": 115,
   "section": "3D 场景",
+  "sub": null,
   "title": "Boring Forest",
   "title_zh": "Boring Forest 会发光的森林",
   "description": "A forest where you can throw fireflies at mushrooms, splash into the water, chase fish and see the rainbow by the waterfall. A performance pass with four Opus 5.5 sessions, under 5 hours and $41, doubled the frame rate.",
@@ -2379,6 +2493,7 @@
  {
   "id": 116,
   "section": "游戏",
+  "sub": null,
   "title": "SCORCH: desert pod racing",
   "title_zh": "SCORCH 沙漠飞梭赛车",
   "description": "A pod racer that runs in the browser, made in a few hours; the creator says Opus 5.5 handled the graphics, sound and music.",
@@ -2400,6 +2515,7 @@
  {
   "id": 117,
   "section": "游戏",
+  "sub": null,
   "title": "Snakeboard",
   "title_zh": "Snakeboard 3D 贪吃蛇",
   "description": "A fully 3D snake game: jump, climb and move through sand, water and other terrain at 60 fps.",
@@ -2421,6 +2537,7 @@
  {
   "id": 118,
   "section": "游戏",
+  "sub": null,
   "title": "Myth: The Fallen Levels",
   "title_zh": "Myth: The Fallen Levels 网页版神话",
   "description": "Opus 5.5 ported Myth, the old Bungie game, to WebAssembly. In theory it supports the full single-player campaign and PvP multiplayer.",
@@ -2437,6 +2554,7 @@
  {
   "id": 119,
   "section": "游戏",
+  "sub": null,
   "title": "Magic: The Gathering GB",
   "title_zh": "Magic: The Gathering GB 万智牌 Game Boy 版",
   "description": "A 2023 Reddit concept video of Magic: The Gathering as a Game Boy game, made real with Opus 5.5: early-era rules, about 158 classic cards and boosters to open.",
@@ -2458,6 +2576,7 @@
  {
   "id": 120,
   "section": "视频与动画（附源码）",
+  "sub": null,
   "title": "One-minute horror",
   "title_zh": "1分ホラー 一分钟恐怖片",
   "description": "A one-minute horror film in Three.js, framed as the last minute of a found videotape in handheld first person. Picture and sound are all code; the prompt is in the post.",
@@ -2479,6 +2598,7 @@
  {
   "id": 121,
   "section": "网页与工具",
+  "sub": null,
   "title": "AI data center you can take apart",
   "title_zh": "AI Data Center 可拆的 AI 数据中心",
   "description": "An AI data center you can take apart in the browser: open a 72-GPU rack, follow the cooling water, pull a tray, then kill the pumps and watch the chips hit 100 °C.",
@@ -2500,6 +2620,7 @@
  {
   "id": 122,
   "section": "游戏",
+  "sub": null,
   "title": "Degen U: learn crypto by playing",
   "title_zh": "Degen U 边玩边学加密货币",
   "description": "A playable world built overnight that walks through the history of finance, memecoins and perps, with collectibles, six boss battles and a mobile UI.",
@@ -2521,6 +2642,7 @@
  {
   "id": 123,
   "section": "游戏",
+  "sub": null,
   "title": "GlobeHunt",
   "title_zh": "环球寻物 地球上的寻物游戏",
   "description": "A find-the-object game on a 3D globe. Opus 5.5 planned it, with CesiumJS, GPT Image, Tripo and Blender for the models; the whole process is open source.",
@@ -2544,6 +2666,7 @@
  {
   "id": 124,
   "section": "3D 场景",
+  "sub": null,
   "title": "Yoikawa Fireworks Festival",
   "title_zh": "宵川花火大会 浏览器里的烟花大会",
   "description": "The creator could not get fireworks festival tickets this year, so built a whole festival in the browser with Opus 5.5 and Three.js, with careful sound and lingering smoke.",
@@ -2565,6 +2688,7 @@
  {
   "id": 125,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "Warehouse software that plays like a strategy game",
   "title_zh": "像玩策略游戏一样管理仓库的工业软件界面",
   "description": "",
@@ -2586,6 +2710,7 @@
  {
   "id": 126,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A cow that runs on its udder",
   "title_zh": "一头用乳房跑步的奶牛",
   "description": "",
@@ -2607,6 +2732,7 @@
  {
   "id": 127,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "A 15-second motion-design showreel from one prompt",
   "title_zh": "一句话让它做 15 秒动效简历作品集",
   "description": "",
@@ -2628,6 +2754,7 @@
  {
   "id": 128,
   "section": "video-only",
+  "sub": "video-story",
   "title": "An overnight film from a prompt and a moodboard",
   "title_zh": "一夜生成的电影感短片",
   "description": "",
@@ -2649,6 +2776,7 @@
  {
   "id": 129,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A full original game in 24 hours",
   "title_zh": "24 小时做出的一整个原创游戏",
   "description": "",
@@ -2670,6 +2798,7 @@
  {
   "id": 130,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "UI motion design, all in code",
   "title_zh": "全代码的 UI 动效视频",
   "description": "",
@@ -2691,6 +2820,7 @@
  {
   "id": 131,
   "section": "video-only",
+  "sub": "video-story",
   "title": "The Clodyssey",
   "title_zh": "《The Clodyssey》：又一夜生成的短片",
   "description": "",
@@ -2712,6 +2842,7 @@
  {
   "id": 132,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "Pixel-art animation of a neural network training",
   "title_zh": "神经网络训练过程的像素动画",
   "description": "",
@@ -2733,6 +2864,7 @@
  {
   "id": 133,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A browser 3D game, third iteration",
   "title_zh": "在浏览器里跑的 3D 游戏（第三版）",
   "description": "",
@@ -2754,6 +2886,7 @@
  {
   "id": 134,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A buildable LEGO Microduck",
   "title_zh": "能用真乐高拼出来的 Microduck",
   "description": "",
@@ -2775,6 +2908,7 @@
  {
   "id": 135,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "How the Tesla Roadster could fly",
   "title_zh": "特斯拉 Roadster 怎么飞起来的",
   "description": "",
@@ -2796,6 +2930,7 @@
  {
   "id": 136,
   "section": "video-only",
+  "sub": "video-game",
   "title": "Call of Duty: World at War zombies map, ported to the web",
   "title_zh": "把《使命召唤：战争世界》僵尸地图搬到网页",
   "description": "",
@@ -2817,6 +2952,7 @@
  {
   "id": 137,
   "section": "video-only",
+  "sub": "video-game",
   "title": "Attack on Titan in Minecraft, multiplayer",
   "title_zh": "Minecraft 里的《进击的巨人》多人模式",
   "description": "",
@@ -2838,6 +2974,7 @@
  {
   "id": 138,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "A portfolio site from 3 prompts",
   "title_zh": "3 句提示词做的作品集网站",
   "description": "",
@@ -2859,6 +2996,7 @@
  {
   "id": 139,
   "section": "video-only",
+  "sub": "video-story",
   "title": "An animation where a girl asks Claude what it loves",
   "title_zh": "一个女孩问 Claude「你爱什么」的动画",
   "description": "",
@@ -2880,6 +3018,7 @@
  {
   "id": 140,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "An intro video for a programming language",
   "title_zh": "给一门编程语言做的片头",
   "description": "",
@@ -2901,6 +3040,7 @@
  {
   "id": 141,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A coastal island town worth $1,874 of tokens",
   "title_zh": "价值 $1,874 token 的海岛小镇",
   "description": "",
@@ -2922,6 +3062,7 @@
  {
   "id": 142,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A short film for your doomer friend",
   "title_zh": "给悲观派朋友看的短片",
   "description": "",
@@ -2943,6 +3084,7 @@
  {
   "id": 143,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A 3Blue1Brown-style video from a research paper",
   "title_zh": "从论文生成 3Blue1Brown 风格讲解视频",
   "description": "",
@@ -2964,6 +3106,7 @@
  {
   "id": 144,
   "section": "video-only",
+  "sub": "video-game",
   "title": "An airplane simulator game",
   "title_zh": "飞机模拟器游戏",
   "description": "",
@@ -2985,6 +3128,7 @@
  {
   "id": 145,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A video predicting the next 50 years",
   "title_zh": "预测未来 50 年的短片",
   "description": "",
@@ -3006,6 +3150,7 @@
  {
   "id": 146,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A Blender scene modeled mostly by Opus 5.5 itself",
   "title_zh": "Opus 5.5 在 Blender 里自己建模的场景",
   "description": "",
@@ -3027,6 +3172,7 @@
  {
   "id": 147,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A moody laundromat in Blender, prompts only",
   "title_zh": "只靠提示词在 Blender 里做的自助洗衣店",
   "description": "",
@@ -3048,6 +3194,7 @@
  {
   "id": 148,
   "section": "video-only",
+  "sub": "video-game",
   "title": "Minecraft inside Red Dead Redemption 2",
   "title_zh": "在《荒野大镖客 2》里加入我的世界",
   "description": "",
@@ -3069,6 +3216,7 @@
  {
   "id": 149,
   "section": "video-only",
+  "sub": "video-story",
   "title": "One prompt plus music, 12 hours later",
   "title_zh": "一句提示词加一首歌，跑 12 小时的成片",
   "description": "",
@@ -3090,6 +3238,7 @@
  {
   "id": 150,
   "section": "video-only",
+  "sub": "video-story",
   "title": "Claude shows the inside of its own mind",
   "title_zh": "Claude 展示自己的内心",
   "description": "",
@@ -3111,6 +3260,7 @@
  {
   "id": 151,
   "section": "video-only",
+  "sub": "video-game",
   "title": "The Minecraft test, in the browser",
   "title_zh": "浏览器里的 Minecraft 测试",
   "description": "",
@@ -3132,6 +3282,7 @@
  {
   "id": 152,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A film following the overnight workflow",
   "title_zh": "照着通宵工作流做的短片",
   "description": "",
@@ -3153,6 +3304,7 @@
  {
   "id": 153,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A whole city in Unreal Engine",
   "title_zh": "在 Unreal Engine 里搭的整座城市",
   "description": "",
@@ -3174,6 +3326,7 @@
  {
   "id": 154,
   "section": "video-only",
+  "sub": "video-game",
   "title": "An old-school MMO RPG for $2,175 of tokens",
   "title_zh": "花 $2,175 做出的老派 MMO RPG",
   "description": "",
@@ -3195,6 +3348,7 @@
  {
   "id": 155,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A game: \"The trolley problem is not a problem\"",
   "title_zh": "游戏《电车难题不是问题》",
   "description": "",
@@ -3216,6 +3370,7 @@
  {
   "id": 156,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "A launch video from 3 prompts",
   "title_zh": "3 句提示词的发布视频",
   "description": "",
@@ -3237,6 +3392,7 @@
  {
   "id": 157,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A fugue in the style of Bach",
   "title_zh": "巴赫风格的赋格曲",
   "description": "",
@@ -3258,6 +3414,7 @@
  {
   "id": 158,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "The Paper Rails, a papercraft world",
   "title_zh": "纸艺风格的轨道世界 The Paper Rails",
   "description": "",
@@ -3279,6 +3436,7 @@
  {
   "id": 159,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A retro anime sequence",
   "title_zh": "复古动漫片段",
   "description": "",
@@ -3300,6 +3458,7 @@
  {
   "id": 160,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A map of Tokyo's last trains",
   "title_zh": "东京末班车地图",
   "description": "",
@@ -3321,6 +3480,7 @@
  {
   "id": 161,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A floor plan turned into a walkable 3D house",
   "title_zh": "把平面图变成可走动的 3D 房子",
   "description": "",
@@ -3342,6 +3502,7 @@
  {
   "id": 162,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A Netflix-style documentary about superintelligence",
   "title_zh": "给普通人看的超级智能纪录片",
   "description": "",
@@ -3363,6 +3524,7 @@
  {
   "id": 163,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A Dune sandworm as a robot concept",
   "title_zh": "沙丘沙虫变成机器人概念",
   "description": "",
@@ -3384,6 +3546,7 @@
  {
   "id": 164,
   "section": "video-only",
+  "sub": "video-story",
   "title": "Claude animates its own life in brush strokes",
   "title_zh": "Claude 用笔触动画讲自己的一生",
   "description": "",
@@ -3405,6 +3568,7 @@
  {
   "id": 165,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A game Opus 5.5 fixed through 90,000 screenshots",
   "title_zh": "截图 9 万张自我修正的游戏",
   "description": "",
@@ -3426,6 +3590,7 @@
  {
   "id": 166,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A seamless No Man's Sky-style game from one prompt",
   "title_zh": "一句提示词的无缝太空探索游戏",
   "description": "",
@@ -3447,6 +3612,7 @@
  {
   "id": 167,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A visualization of every Claude effort level",
   "title_zh": "Claude 各个推理档位的可视化",
   "description": "",
@@ -3468,6 +3634,7 @@
  {
   "id": 168,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A full mechanical teardown from one reference picture",
   "title_zh": "照一张图拆解成零件的机械动画",
   "description": "",
@@ -3489,6 +3656,7 @@
  {
   "id": 169,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A multiplayer lawn-mowing simulator",
   "title_zh": "多人割草模拟器",
   "description": "",
@@ -3510,6 +3678,7 @@
  {
   "id": 170,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A music video for a song about the Functional Emotions paper",
   "title_zh": "为「功能性情绪」论文之歌做的 MV",
   "description": "",
@@ -3531,6 +3700,7 @@
  {
   "id": 171,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A three.js game, a month in",
   "title_zh": "做了一个多月的 three.js 游戏",
   "description": "",
@@ -3552,6 +3722,7 @@
  {
   "id": 172,
   "section": "video-only",
+  "sub": "video-story",
   "title": "Its imagined TikTok feed, animated",
   "title_zh": "它想象中自己的 TikTok 首页",
   "description": "",
@@ -3573,6 +3744,7 @@
  {
   "id": 173,
   "section": "video-only",
+  "sub": "video-game",
   "title": "Fortnite in Minecraft, Minecraft in GTA 5",
   "title_zh": "《堡垒之夜》跑在我的世界里，我的世界跑在 GTA 5 里",
   "description": "",
@@ -3594,6 +3766,7 @@
  {
   "id": 174,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A Roblox anime Super Smash Bros game",
   "title_zh": "Roblox 动漫大乱斗游戏",
   "description": "",
@@ -3615,6 +3788,7 @@
  {
   "id": 175,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A kart racing game in one shot",
   "title_zh": "一次做成的卡丁车游戏",
   "description": "",
@@ -3636,6 +3810,7 @@
  {
   "id": 176,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A three.js scene in 40 minutes",
   "title_zh": "40 分钟的 three.js 场景",
   "description": "",
@@ -3657,6 +3832,7 @@
  {
   "id": 177,
   "section": "video-only",
+  "sub": "video-game",
   "title": "Karen Warfare",
   "title_zh": "Karen Warfare 网页游戏",
   "description": "",
@@ -3678,6 +3854,7 @@
  {
   "id": 178,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A rainy-night convenience store game from three sentences",
   "title_zh": "三句话做出的雨夜便利店游戏",
   "description": "",
@@ -3699,6 +3876,7 @@
  {
   "id": 179,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "A cozy website concept for a coffee shop",
   "title_zh": "小咖啡店的温馨网站概念",
   "description": "",
@@ -3720,6 +3898,7 @@
  {
   "id": 180,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "An ancient Greek world made only of code",
   "title_zh": "全用代码做的古希腊世界",
   "description": "",
@@ -3741,6 +3920,7 @@
  {
   "id": 181,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "Routing every MEP system in a house from scratch",
   "title_zh": "给一栋房子从零布完水电暖通",
   "description": "",
@@ -3762,6 +3942,7 @@
  {
   "id": 182,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A 3D dive into an Nvidia Blackwell GPU",
   "title_zh": "从机房钻进 Blackwell GPU 的 3D 动画",
   "description": "",
@@ -3783,6 +3964,7 @@
  {
   "id": 183,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A video where picture and sound are all code",
   "title_zh": "画面和声音全由代码生成的视频",
   "description": "",
@@ -3804,6 +3986,7 @@
  {
   "id": 184,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "Seven days on a single human eye",
   "title_zh": "花 7 天做的一只人眼",
   "description": "",
@@ -3825,6 +4008,7 @@
  {
   "id": 185,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "A launch video in a minute for about $2",
   "title_zh": "1 分钟、$2 做的发布视频",
   "description": "",
@@ -3846,6 +4030,7 @@
  {
   "id": 186,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "A set of light/dark mode toggles",
   "title_zh": "一组明暗模式切换开关",
   "description": "",
@@ -3867,6 +4052,7 @@
  {
   "id": 187,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A video on whether Claude is conscious",
   "title_zh": "Claude 有没有意识的视频",
   "description": "",
@@ -3888,6 +4074,7 @@
  {
   "id": 188,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "JIZURA, a lyric-video generator",
   "title_zh": "歌词动态 PV 生成器 JIZURA",
   "description": "",
@@ -3909,6 +4096,7 @@
  {
   "id": 189,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A piano piece it composed, animated in JavaScript",
   "title_zh": "它作的钢琴曲和配套动画",
   "description": "",
@@ -3930,6 +4118,7 @@
  {
   "id": 190,
   "section": "video-only",
+  "sub": "video-story",
   "title": "Claude introduces itself with a song and a video",
   "title_zh": "Claude 用歌和视频介绍自己",
   "description": "",
@@ -3951,6 +4140,7 @@
  {
   "id": 191,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "Four Agents, 90 minutes, built from scratch",
   "title_zh": "4 个 Agent 跑一个半小时的从零作品",
   "description": "",
@@ -3972,6 +4162,7 @@
  {
   "id": 192,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "How a new bed fits in a kid's room",
   "title_zh": "新床放进孩子房间的样子",
   "description": "",
@@ -3993,6 +4184,7 @@
  {
   "id": 193,
   "section": "video-only",
+  "sub": "video-story",
   "title": "Piano music and 3D animation written in Python, rendered in Blender",
   "title_zh": "Python 写曲、Blender 渲染的钢琴动画",
   "description": "",
@@ -4014,6 +4206,7 @@
  {
   "id": 194,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A 3D book on GCSE energy",
   "title_zh": "GCSE 能量章节的 3D 互动书",
   "description": "",
@@ -4035,6 +4228,7 @@
  {
   "id": 195,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "An interactive 3D physics book on electricity",
   "title_zh": "GCSE 物理「电学」交互 3D 书",
   "description": "",
@@ -4056,6 +4250,7 @@
  {
   "id": 196,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "An electromagnetic field visualization",
   "title_zh": "电磁场可视化",
   "description": "",
@@ -4077,6 +4272,7 @@
  {
   "id": 197,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A history of AI, made entirely in code",
   "title_zh": "全代码做的 AI 简史短片",
   "description": "",
@@ -4098,6 +4294,7 @@
  {
   "id": 198,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A song made with only Synthesizer V",
   "title_zh": "只给 Synthesizer V 就做出的歌",
   "description": "",
@@ -4119,6 +4316,7 @@
  {
   "id": 199,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A video made over three days",
   "title_zh": "3 天做出的视频作品",
   "description": "",
@@ -4140,6 +4338,7 @@
  {
   "id": 200,
   "section": "video-only",
+  "sub": "video-story",
   "title": "\"The biggest scam in humanity\", without words",
   "title_zh": "不用文字讲「人类最大的骗局」",
   "description": "",
@@ -4161,6 +4360,7 @@
  {
   "id": 201,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "Beat-synced motion graphics",
   "title_zh": "按节拍对齐的动态图形",
   "description": "",
@@ -4182,6 +4382,7 @@
  {
   "id": 202,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A claymation in Blender from one prompt",
   "title_zh": "一句提示词用 Blender 做的黏土动画",
   "description": "",
@@ -4203,6 +4404,7 @@
  {
   "id": 203,
   "section": "video-only",
+  "sub": "video-story",
   "title": "An animated pixel-art wizard, pure code",
   "title_zh": "纯代码的像素魔法师动画",
   "description": "",
@@ -4224,6 +4426,7 @@
  {
   "id": 204,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A live warehouse from NVIDIA's SimReady models",
   "title_zh": "用 NVIDIA 免费模型搭的实时仓库",
   "description": "",
@@ -4245,6 +4448,7 @@
  {
   "id": 205,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A film about everything Claude finds beautiful",
   "title_zh": "Claude 眼中的美",
   "description": "",
@@ -4266,6 +4470,7 @@
  {
   "id": 206,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A three.js game, 20 days without reading code",
   "title_zh": "20 天没看一行代码做的 three.js 游戏",
   "description": "",
@@ -4287,6 +4492,7 @@
  {
   "id": 207,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "CPython formalized in Lean",
   "title_zh": "用 Lean 形式化整个 CPython",
   "description": "",
@@ -4308,6 +4514,7 @@
  {
   "id": 208,
   "section": "video-only",
+  "sub": "video-game",
   "title": "Fly a plane through an entire hurricane",
   "title_zh": "驾驶飞机穿过整个飓风的 3D 游戏",
   "description": "",
@@ -4329,6 +4536,7 @@
  {
   "id": 209,
   "section": "video-only",
+  "sub": "video-story",
   "title": "An animation where every frame is Python",
   "title_zh": "每一帧都是 Python 的动画",
   "description": "",
@@ -4350,6 +4558,7 @@
  {
   "id": 210,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "How browsers work in 40 seconds",
   "title_zh": "40 秒讲清浏览器怎么工作",
   "description": "",
@@ -4371,6 +4580,7 @@
  {
   "id": 211,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A Dark Souls-style piece from early access",
   "title_zh": "抢先体验时做的黑魂风作品",
   "description": "",
@@ -4392,6 +4602,7 @@
  {
   "id": 212,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A music video on optimizing CUDA kernels",
   "title_zh": "讲 CUDA 内核优化的 MV",
   "description": "",
@@ -4413,6 +4624,7 @@
  {
   "id": 213,
   "section": "video-only",
+  "sub": "video-game",
   "title": "Realistic Minecraft meets Star Wars",
   "title_zh": "写实 Minecraft 加星球大战",
   "description": "",
@@ -4434,6 +4646,7 @@
  {
   "id": 214,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A clear mountain stream in Three.js",
   "title_zh": "Three.js 清流",
   "description": "",
@@ -4455,6 +4668,7 @@
  {
   "id": 215,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "San Francisco rebuilt in Unreal Engine",
   "title_zh": "在虚幻引擎里重建旧金山",
   "description": "",
@@ -4476,6 +4690,7 @@
  {
   "id": 216,
   "section": "video-only",
+  "sub": "video-game",
   "title": "Destiny 2 imported into Roblox",
   "title_zh": "把《命运 2》搬进 Roblox",
   "description": "",
@@ -4497,6 +4712,7 @@
  {
   "id": 217,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "Karpathy's tweet as an animated explainer",
   "title_zh": "一句提示词把 Karpathy 推文做成动画",
   "description": "",
@@ -4518,6 +4734,7 @@
  {
   "id": 218,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "The creator's apartment as a walkable three.js scene",
   "title_zh": "把自己的公寓做成可漫游的 three.js 场景",
   "description": "",
@@ -4539,6 +4756,7 @@
  {
   "id": 219,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A rap single and video, all code",
   "title_zh": "全用代码做的说唱单曲和 MV",
   "description": "",
@@ -4560,6 +4778,7 @@
  {
   "id": 220,
   "section": "video-only",
+  "sub": "video-game",
   "title": "A fishing game via Unity and Blender MCP",
   "title_zh": "用 Unity 和 Blender MCP 做的钓鱼小游戏",
   "description": "",
@@ -4581,6 +4800,7 @@
  {
   "id": 221,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A Houdini scene directed by voice",
   "title_zh": "用语音指挥 Houdini 做的场景",
   "description": "",
@@ -4602,6 +4822,7 @@
  {
   "id": 222,
   "section": "video-only",
+  "sub": "video-story",
   "title": "What it feels like to be Claude",
   "title_zh": "做你自己是什么感觉",
   "description": "",
@@ -4623,6 +4844,7 @@
  {
   "id": 223,
   "section": "video-only",
+  "sub": "video-game",
   "title": "Minecraft inside GTA 5",
   "title_zh": "把我的世界塞进 GTA 5",
   "description": "",
@@ -4644,6 +4866,7 @@
  {
   "id": 224,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A real-time coastline simulation",
   "title_zh": "实时海岸模拟",
   "description": "",
@@ -4665,6 +4888,7 @@
  {
   "id": 225,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A 3D world built in one 24-hour run",
   "title_zh": "一次运行 24 小时建出的 3D 世界",
   "description": "",
@@ -4686,6 +4910,7 @@
  {
   "id": 226,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A 7-minute explainer of the SQLite codebase",
   "title_zh": "7 分钟 SQLite 源码讲解片",
   "description": "",
@@ -4707,6 +4932,7 @@
  {
   "id": 227,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "An Earth simulator you can fly around",
   "title_zh": "可以飞遍全球的地球模拟器",
   "description": "",
@@ -4728,6 +4954,7 @@
  {
   "id": 228,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "Sound and motion visualized in Blender",
   "title_zh": "随声音和动作变化的 Blender 视觉",
   "description": "",
@@ -4749,6 +4976,7 @@
  {
   "id": 229,
   "section": "video-only",
+  "sub": "video-story",
   "title": "The story of a raindrop",
   "title_zh": "一滴雨的故事",
   "description": "",
@@ -4770,6 +4998,7 @@
  {
   "id": 230,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A Vox-style reel on Beethoven going deaf",
   "title_zh": "Vox 风格的贝多芬失聪纪录短片",
   "description": "",
@@ -4791,6 +5020,7 @@
  {
   "id": 231,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "A 280 KB demoscene intro",
   "title_zh": "280 KB 的 demoscene 开场",
   "description": "",
@@ -4812,6 +5042,7 @@
  {
   "id": 232,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A room rebuilt in three.js for tutorial videos",
   "title_zh": "用 three.js 重建房间做教程动画",
   "description": "",
@@ -4833,6 +5064,7 @@
  {
   "id": 233,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "A video rebuilt as one GLSL shader",
   "title_zh": "把一段视频还原成一个 GLSL 着色器",
   "description": "",
@@ -4854,6 +5086,7 @@
  {
   "id": 234,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "An explainer on stochastic differential equations",
   "title_zh": "随机微分方程讲解视频",
   "description": "",
@@ -4875,6 +5108,7 @@
  {
   "id": 235,
   "section": "video-only",
+  "sub": "video-story",
   "title": "\"What is the purpose of life?\"",
   "title_zh": "「人生的意义是什么」短片",
   "description": "",
@@ -4896,6 +5130,7 @@
  {
   "id": 236,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "\"What is a Transformer\", an explainer",
   "title_zh": "《什么是 Transformer》讲解视频",
   "description": "",
@@ -4917,6 +5152,7 @@
  {
   "id": 237,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A 3D world built in 12 hours after work",
   "title_zh": "下班后 12 小时做出的 3D 世界",
   "description": "",
@@ -4938,6 +5174,7 @@
  {
   "id": 238,
   "section": "video-only",
+  "sub": "video-story",
   "title": "An animated short film made entirely in code",
   "title_zh": "全用代码做的动画短片",
   "description": "",
@@ -4959,6 +5196,7 @@
  {
   "id": 239,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A whiteboard animation of the Leidenfrost effect",
   "title_zh": "手绘白板动画讲莱顿弗罗斯特效应",
   "description": "",
@@ -4980,6 +5218,7 @@
  {
   "id": 240,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "A film VFX shot through Blender, Houdini and Nuke",
   "title_zh": "电影级 VFX 流程做的特效镜头",
   "description": "",
@@ -5001,6 +5240,7 @@
  {
   "id": 241,
   "section": "video-only",
+  "sub": "video-explainer",
   "title": "A 5-minute explanation of UMAP",
   "title_zh": "5 分钟 UMAP 讲解片",
   "description": "",
@@ -5022,6 +5262,7 @@
  {
   "id": 242,
   "section": "video-only",
+  "sub": "video-3d",
   "title": "San Francisco's Market Street, 1906",
   "title_zh": "1906 年地震前的旧金山市场街",
   "description": "",
@@ -5043,6 +5284,7 @@
  {
   "id": 243,
   "section": "video-only",
+  "sub": "video-story",
   "title": "A \"Little Dark Age\" edit from archival footage",
   "title_zh": "用公有领域档案素材剪的「Little Dark Age」",
   "description": "",
@@ -5064,6 +5306,7 @@
  {
   "id": 244,
   "section": "video-only",
+  "sub": "video-motion",
   "title": "A cocktail recipe animation from one image",
   "title_zh": "一张图生成的鸡尾酒配方动画",
   "description": "",

@@ -346,6 +346,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 </table>
 
-Outras seções: [🌍 Mundos e cenas 3D](3d-worlds.pt-BR.md) · [🧰 Páginas e ferramentas](web-and-tools.pt-BR.md) · [🎬 Animação e filmes](animation.pt-BR.md) · [📺 Demos em vídeo](video-demos.pt-BR.md)
+Outras seções: [🌍 Mundos e cenas 3D](3d-worlds.pt-BR.md) · [🧰 Páginas e ferramentas](web-and-tools.pt-BR.md) · [🎬 Animação e filmes](animation.pt-BR.md) · [🎞 Motion graphics e promos](video-motion-graphics.pt-BR.md) · [📚 Explicações e educação](video-explainers.pt-BR.md) · [🧊 3D e simulações](video-3d.pt-BR.md) · [🕹 Gameplay em vídeo](video-gameplay.pt-BR.md) · [🎵 Música, clipes e curtas](video-music-and-film.pt-BR.md)
 
 [← Voltar à lista](../README.pt-BR.md)

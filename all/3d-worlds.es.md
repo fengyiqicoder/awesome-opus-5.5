@@ -225,6 +225,6 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 </tr>
 </table>
 
-Otras secciones: [🎮 Juegos](games.es.md) · [🧰 Páginas web y herramientas](web-and-tools.es.md) · [🎬 Animación y cine](animation.es.md) · [📺 Demos en video](video-demos.es.md)
+Otras secciones: [🎮 Juegos](games.es.md) · [🧰 Páginas web y herramientas](web-and-tools.es.md) · [🎬 Animación y cine](animation.es.md) · [🎞 Motion graphics y promos](video-motion-graphics.es.md) · [📚 Explicativos y educación](video-explainers.es.md) · [🧊 3D y simulaciones](video-3d.es.md) · [🕹 Gameplay en video](video-gameplay.es.md) · [🎵 Música, videoclips y cortos](video-music-and-film.es.md)
 
 [← Volver a la lista](../README.es.md)

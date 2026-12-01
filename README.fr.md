@@ -22,7 +22,7 @@
 
 ## 📑 Sommaire
 
-[⭐ Les plus aimés](#-les-plus-aimés) · [🎮 Jeux](#-jeux) 50 · [🌍 Mondes et scènes 3D](#-mondes-et-scènes-3d) 32 · [🧰 Pages web et outils](#-pages-web-et-outils) 33 · [🎬 Animation et films](#-animation-et-films) 8 · [📺 Démos vidéo](#-démos-vidéo) 120 · [🤝 Contribuer](#-contribuer)
+[⭐ Les plus aimés](#-les-plus-aimés) · [🎮 Jeux](#-jeux) 50 · [🌍 Mondes et scènes 3D](#-mondes-et-scènes-3d) 32 · [🧰 Pages web et outils](#-pages-web-et-outils) 33 · [🎬 Animation et films](#-animation-et-films) 8 · [🎞 Motion design et promos](#-motion-design-et-promos) 15 · [📚 Explications et pédagogie](#-explications-et-pédagogie) 21 · [🧊 3D et simulations](#-3d-et-simulations) 27 · [🕹 Jeux en vidéo](#-jeux-en-vidéo) 25 · [🎵 Musique, clips et courts métrages](#-musique-clips-et-courts-métrages) 32 · [🤝 Contribuer](#-contribuer)
 
 ## ⭐ Les plus aimés
 
@@ -651,6 +651,8 @@
 
 Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu pour voir la publication d'origine.
 
+### 🎞 Motion design et promos
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -660,29 +662,9 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/126.gif" width="100%" alt="Une vache qui court sur son pis"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">Une vache qui court sur son pis</a></b><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.7k · <a href="https://x.com/AIMind_Ai/status/2107435499686154557">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="assets/gifs/127.gif" width="100%" alt="Une bande démo de motion design de 15 secondes à partir d'un prompt"></a><br>
 <b><a href="https://x.com/stephanlivera/status/2103315922098470926">Une bande démo de motion design de 15 secondes à partir d'un prompt</a></b><br>
 <sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · ♥ 17.2k · <a href="https://x.com/stephanlivera/status/2103315922098470926">▶ Vidéo</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2103534482930491441"><img src="assets/gifs/128.gif" width="100%" alt="Un film fait en une nuit à partir d'un prompt et d'un moodboard"></a><br>
-<b><a href="https://x.com/anabology/status/2103534482930491441">Un film fait en une nuit à partir d'un prompt et d'un moodboard</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 16.5k · <a href="https://x.com/anabology/status/2103534482930491441">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2117776295534997818"><img src="assets/gifs/129.gif" width="100%" alt="Un jeu original complet en 24 heures"></a><br>
-<b><a href="https://x.com/xikhar/status/2117776295534997818">Un jeu original complet en 24 heures</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 15.8k · <a href="https://x.com/xikhar/status/2117776295534997818">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -694,11 +676,72 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="The Clodyssey"></a><br>
-<b><a href="https://x.com/anabology/status/2105325733312884869">The Clodyssey</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ Vidéo</a></sub><br>
+<a href="https://x.com/cambreedesigns/status/2104999693113766152"><img src="assets/gifs/138.gif" width="100%" alt="Un site portfolio en 3 prompts"></a><br>
+<b><a href="https://x.com/cambreedesigns/status/2104999693113766152">Un site portfolio en 3 prompts</a></b><br>
+<sub><a href="https://x.com/cambreedesigns">@cambreedesigns</a> · ♥ 6.6k · <a href="https://x.com/cambreedesigns/status/2104999693113766152">▶ Vidéo</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/VictorTaelin/status/2104568082169749982"><img src="assets/gifs/140.gif" width="100%" alt="Une vidéo de présentation d'un langage de programmation"></a><br>
+<b><a href="https://x.com/VictorTaelin/status/2104568082169749982">Une vidéo de présentation d'un langage de programmation</a></b><br>
+<sub><a href="https://x.com/VictorTaelin">@VictorTaelin</a> · ♥ 6.2k · <a href="https://x.com/VictorTaelin/status/2104568082169749982">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/uxmiles/status/2104618175803609305"><img src="assets/gifs/156.gif" width="100%" alt="Une vidéo de lancement en 3 prompts"></a><br>
+<b><a href="https://x.com/uxmiles/status/2104618175803609305">Une vidéo de lancement en 3 prompts</a></b><br>
+<sub><a href="https://x.com/uxmiles">@uxmiles</a> · ♥ 4.7k · <a href="https://x.com/uxmiles/status/2104618175803609305">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DilumSanjaya/status/2111864428010582082"><img src="assets/gifs/179.gif" width="100%" alt="Un concept de site cosy pour un café"></a><br>
+<b><a href="https://x.com/DilumSanjaya/status/2111864428010582082">Un concept de site cosy pour un café</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 3.5k · <a href="https://x.com/DilumSanjaya/status/2111864428010582082">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/deedydas/status/2102787937482252537"><img src="assets/gifs/185.gif" width="100%" alt="Une vidéo de lancement en une minute pour environ 2 $"></a><br>
+<b><a href="https://x.com/deedydas/status/2102787937482252537">Une vidéo de lancement en une minute pour environ 2 $</a></b><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 3.3k · <a href="https://x.com/deedydas/status/2102787937482252537">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2119353034165891308"><img src="assets/gifs/186.gif" width="100%" alt="Une série d'interrupteurs mode clair/sombre"></a><br>
+<b><a href="https://x.com/chetaslua/status/2119353034165891308">Une série d'interrupteurs mode clair/sombre</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.3k · <a href="https://x.com/chetaslua/status/2119353034165891308">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/8co28/status/2102572322016370781"><img src="assets/gifs/188.gif" width="100%" alt="JIZURA, un générateur de lyric videos"></a><br>
+<b><a href="https://x.com/8co28/status/2102572322016370781">JIZURA, un générateur de lyric videos</a></b><br>
+<sub><a href="https://x.com/8co28">@8co28</a> · ♥ 3.1k · <a href="https://x.com/8co28/status/2102572322016370781">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aiehon_aya/status/2103403361022419005"><img src="assets/gifs/201.gif" width="100%" alt="Du motion design calé sur le rythme"></a><br>
+<b><a href="https://x.com/aiehon_aya/status/2103403361022419005">Du motion design calé sur le rythme</a></b><br>
+<sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · ♥ 2.7k · <a href="https://x.com/aiehon_aya/status/2103403361022419005">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aicreataro/status/2108091976574988390"><img src="assets/gifs/228.gif" width="100%" alt="Le son et le mouvement visualisés dans Blender"></a><br>
+<b><a href="https://x.com/aicreataro/status/2108091976574988390">Le son et le mouvement visualisés dans Blender</a></b><br>
+<sub><a href="https://x.com/aicreataro">@aicreataro</a> · ♥ 1.6k · <a href="https://x.com/aicreataro/status/2108091976574988390">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-motion-graphics.fr.md">Voir les 15 →</a></b></p>
+
+### 📚 Explications et pédagogie
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DotCSV/status/2102737776219168939"><img src="assets/gifs/132.gif" width="100%" alt="Animation pixel art de l'entraînement d'un réseau de neurones"></a><br>
 <b><a href="https://x.com/DotCSV/status/2102737776219168939">Animation pixel art de l'entraînement d'un réseau de neurones</a></b><br>
@@ -706,12 +749,85 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2104001664793600012"><img src="assets/gifs/133.gif" width="100%" alt="Un jeu 3D pour navigateur, troisième version"></a><br>
-<b><a href="https://x.com/xikhar/status/2104001664793600012">Un jeu 3D pour navigateur, troisième version</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 8.9k · <a href="https://x.com/xikhar/status/2104001664793600012">▶ Vidéo</a></sub><br>
+<a href="https://x.com/enes_code/status/2110941423680061472"><img src="assets/gifs/135.gif" width="100%" alt="Comment le Tesla Roadster pourrait voler"></a><br>
+<b><a href="https://x.com/enes_code/status/2110941423680061472">Comment le Tesla Roadster pourrait voler</a></b><br>
+<sub><a href="https://x.com/enes_code">@enes_code</a> · ♥ 8.3k · <a href="https://x.com/enes_code/status/2110941423680061472">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/deedydas/status/2103141339651350646"><img src="assets/gifs/143.gif" width="100%" alt="Une vidéo façon 3Blue1Brown à partir d'un article de recherche"></a><br>
+<b><a href="https://x.com/deedydas/status/2103141339651350646">Une vidéo façon 3Blue1Brown à partir d'un article de recherche</a></b><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 5.5k · <a href="https://x.com/deedydas/status/2103141339651350646">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MatoToushi/status/2103643548163928183"><img src="assets/gifs/160.gif" width="100%" alt="Une carte des derniers trains de Tokyo"></a><br>
+<b><a href="https://x.com/MatoToushi/status/2103643548163928183">Une carte des derniers trains de Tokyo</a></b><br>
+<sub><a href="https://x.com/MatoToushi">@MatoToushi</a> · ♥ 4.3k · <a href="https://x.com/MatoToushi/status/2103643548163928183">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gavinpurcell/status/2103304514329854102"><img src="assets/gifs/162.gif" width="100%" alt="Un documentaire façon Netflix sur la superintelligence"></a><br>
+<b><a href="https://x.com/gavinpurcell/status/2103304514329854102">Un documentaire façon Netflix sur la superintelligence</a></b><br>
+<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 4.3k · <a href="https://x.com/gavinpurcell/status/2103304514329854102">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/devteamdrew/status/2105353836638744578"><img src="assets/gifs/167.gif" width="100%" alt="Une visualisation de tous les niveaux d'effort de Claude"></a><br>
+<b><a href="https://x.com/devteamdrew/status/2105353836638744578">Une visualisation de tous les niveaux d'effort de Claude</a></b><br>
+<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 4.0k · <a href="https://x.com/devteamdrew/status/2105353836638744578">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lucian__03/status/2103494418477260830"><img src="assets/gifs/182.gif" width="100%" alt="Une plongée 3D dans un GPU Nvidia Blackwell"></a><br>
+<b><a href="https://x.com/lucian__03/status/2103494418477260830">Une plongée 3D dans un GPU Nvidia Blackwell</a></b><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 3.4k · <a href="https://x.com/lucian__03/status/2103494418477260830">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AiBreakfast/status/2108532134696903162"><img src="assets/gifs/187.gif" width="100%" alt="Une vidéo sur la question de la conscience de Claude"></a><br>
+<b><a href="https://x.com/AiBreakfast/status/2108532134696903162">Une vidéo sur la question de la conscience de Claude</a></b><br>
+<sub><a href="https://x.com/AiBreakfast">@AiBreakfast</a> · ♥ 3.2k · <a href="https://x.com/AiBreakfast/status/2108532134696903162">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/techartist_/status/2114035463153742180"><img src="assets/gifs/194.gif" width="100%" alt="Un livre 3D sur l'énergie au programme du GCSE"></a><br>
+<b><a href="https://x.com/techartist_/status/2114035463153742180">Un livre 3D sur l'énergie au programme du GCSE</a></b><br>
+<sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2114035463153742180">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/techartist_/status/2117659337057517831"><img src="assets/gifs/195.gif" width="100%" alt="Un livre de physique 3D interactif sur l'électricité"></a><br>
+<b><a href="https://x.com/techartist_/status/2117659337057517831">Un livre de physique 3D interactif sur l'électricité</a></b><br>
+<sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2117659337057517831">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/thebuggeddev/status/2104402407358919124"><img src="assets/gifs/196.gif" width="100%" alt="Une visualisation de champ électromagnétique"></a><br>
+<b><a href="https://x.com/thebuggeddev/status/2104402407358919124">Une visualisation de champ électromagnétique</a></b><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 2.8k · <a href="https://x.com/thebuggeddev/status/2104402407358919124">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2102844654169575547"><img src="assets/gifs/197.gif" width="100%" alt="Une histoire de l'IA, entièrement en code"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2102844654169575547">Une histoire de l'IA, entièrement en code</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.7k · <a href="https://x.com/kimmonismus/status/2102844654169575547">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-explainers.fr.md">Voir les 21 →</a></b></p>
+
+### 🧊 3D et simulations
+
+<table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/victormustar/status/2103110908444631120"><img src="assets/gifs/134.gif" width="100%" alt="Un Microduck LEGO à construire"></a><br>
@@ -720,9 +836,96 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/enes_code/status/2110941423680061472"><img src="assets/gifs/135.gif" width="100%" alt="Comment le Tesla Roadster pourrait voler"></a><br>
-<b><a href="https://x.com/enes_code/status/2110941423680061472">Comment le Tesla Roadster pourrait voler</a></b><br>
-<sub><a href="https://x.com/enes_code">@enes_code</a> · ♥ 8.3k · <a href="https://x.com/enes_code/status/2110941423680061472">▶ Vidéo</a></sub><br>
+<a href="https://x.com/dangreenheck/status/2102878170089169235"><img src="assets/gifs/141.gif" width="100%" alt="Une ville côtière sur une île pour 1 874 $ de tokens"></a><br>
+<b><a href="https://x.com/dangreenheck/status/2102878170089169235">Une ville côtière sur une île pour 1 874 $ de tokens</a></b><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 5.8k · <a href="https://x.com/dangreenheck/status/2102878170089169235">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/arafune/status/2118582485412131107"><img src="assets/gifs/146.gif" width="100%" alt="Une scène Blender modélisée presque entièrement par Opus 5.5 lui-même"></a><br>
+<b><a href="https://x.com/arafune/status/2118582485412131107">Une scène Blender modélisée presque entièrement par Opus 5.5 lui-même</a></b><br>
+<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="Une laverie à l'ambiance sombre dans Blender, uniquement par prompts"></a><br>
+<b><a href="https://x.com/hayashimon1/status/2108913484805406859">Une laverie à l'ambiance sombre dans Blender, uniquement par prompts</a></b><br>
+<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2114567234857353617"><img src="assets/gifs/153.gif" width="100%" alt="Une ville entière dans Unreal Engine"></a><br>
+<b><a href="https://x.com/xikhar/status/2114567234857353617">Une ville entière dans Unreal Engine</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.1k · <a href="https://x.com/xikhar/status/2114567234857353617">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2126470165609222301"><img src="assets/gifs/158.gif" width="100%" alt="The Paper Rails, un monde en papier"></a><br>
+<b><a href="https://x.com/xikhar/status/2126470165609222301">The Paper Rails, un monde en papier</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 4.4k · <a href="https://x.com/xikhar/status/2126470165609222301">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/everestchris6/status/2110036224320884998"><img src="assets/gifs/161.gif" width="100%" alt="Un plan transformé en maison 3D où l'on se promène"></a><br>
+<b><a href="https://x.com/everestchris6/status/2110036224320884998">Un plan transformé en maison 3D où l'on se promène</a></b><br>
+<sub><a href="https://x.com/everestchris6">@everestchris6</a> · ♥ 4.3k · <a href="https://x.com/everestchris6/status/2110036224320884998">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DilumSanjaya/status/2104253761137127597"><img src="assets/gifs/163.gif" width="100%" alt="Un ver des sables de Dune en concept de robot"></a><br>
+<b><a href="https://x.com/DilumSanjaya/status/2104253761137127597">Un ver des sables de Dune en concept de robot</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 4.2k · <a href="https://x.com/DilumSanjaya/status/2104253761137127597">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/elvar_official/status/2116192984299344372"><img src="assets/gifs/168.gif" width="100%" alt="Un démontage mécanique complet à partir d'une image de référence"></a><br>
+<b><a href="https://x.com/elvar_official/status/2116192984299344372">Un démontage mécanique complet à partir d'une image de référence</a></b><br>
+<sub><a href="https://x.com/elvar_official">@elvar_official</a> · ♥ 4.0k · <a href="https://x.com/elvar_official/status/2116192984299344372">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/literallydenis/status/2103088660887318850"><img src="assets/gifs/176.gif" width="100%" alt="Une scène three.js en 40 minutes"></a><br>
+<b><a href="https://x.com/literallydenis/status/2103088660887318850">Une scène three.js en 40 minutes</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 3.6k · <a href="https://x.com/literallydenis/status/2103088660887318850">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2111582260818239777"><img src="assets/gifs/180.gif" width="100%" alt="Un monde de la Grèce antique fait uniquement de code"></a><br>
+<b><a href="https://x.com/LexnLin/status/2111582260818239777">Un monde de la Grèce antique fait uniquement de code</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.4k · <a href="https://x.com/LexnLin/status/2111582260818239777">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Solvaix/status/2122759994672120184"><img src="assets/gifs/181.gif" width="100%" alt="Tracer tous les réseaux techniques d'une maison à partir de zéro"></a><br>
+<b><a href="https://x.com/Solvaix/status/2122759994672120184">Tracer tous les réseaux techniques d'une maison à partir de zéro</a></b><br>
+<sub><a href="https://x.com/Solvaix">@Solvaix</a> · ♥ 3.4k · <a href="https://x.com/Solvaix/status/2122759994672120184">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-3d.fr.md">Voir les 27 →</a></b></p>
+
+### 🕹 Jeux en vidéo
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2117776295534997818"><img src="assets/gifs/129.gif" width="100%" alt="Un jeu original complet en 24 heures"></a><br>
+<b><a href="https://x.com/xikhar/status/2117776295534997818">Un jeu original complet en 24 heures</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 15.8k · <a href="https://x.com/xikhar/status/2117776295534997818">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2104001664793600012"><img src="assets/gifs/133.gif" width="100%" alt="Un jeu 3D pour navigateur, troisième version"></a><br>
+<b><a href="https://x.com/xikhar/status/2104001664793600012">Un jeu 3D pour navigateur, troisième version</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 8.9k · <a href="https://x.com/xikhar/status/2104001664793600012">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -740,49 +943,96 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cambreedesigns/status/2104999693113766152"><img src="assets/gifs/138.gif" width="100%" alt="Un site portfolio en 3 prompts"></a><br>
-<b><a href="https://x.com/cambreedesigns/status/2104999693113766152">Un site portfolio en 3 prompts</a></b><br>
-<sub><a href="https://x.com/cambreedesigns">@cambreedesigns</a> · ♥ 6.6k · <a href="https://x.com/cambreedesigns/status/2104999693113766152">▶ Vidéo</a></sub><br>
+<a href="https://x.com/karankendre/status/2103821040174698674"><img src="assets/gifs/144.gif" width="100%" alt="Un jeu de simulateur d'avion"></a><br>
+<b><a href="https://x.com/karankendre/status/2103821040174698674">Un jeu de simulateur d'avion</a></b><br>
+<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 5.4k · <a href="https://x.com/karankendre/status/2103821040174698674">▶ Vidéo</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="Minecraft dans Red Dead Redemption 2"></a><br>
+<b><a href="https://x.com/0xAidanAi/status/2108303873538683065">Minecraft dans Red Dead Redemption 2</a></b><br>
+<sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noahwachnik/status/2102470200415166699"><img src="assets/gifs/151.gif" width="100%" alt="Le test Minecraft, dans le navigateur"></a><br>
+<b><a href="https://x.com/noahwachnik/status/2102470200415166699">Le test Minecraft, dans le navigateur</a></b><br>
+<sub><a href="https://x.com/noahwachnik">@noahwachnik</a> · ♥ 5.2k · <a href="https://x.com/noahwachnik/status/2102470200415166699">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2103778468660162615"><img src="assets/gifs/154.gif" width="100%" alt="Un MMORPG à l'ancienne pour 2 175 $ de tokens"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">Un MMORPG à l'ancienne pour 2 175 $ de tokens</a></b><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 5.1k · <a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/soyukke_game/status/2102641525071155565"><img src="assets/gifs/155.gif" width="100%" alt="Un jeu : « Le dilemme du tramway n'est pas un dilemme »"></a><br>
+<b><a href="https://x.com/soyukke_game/status/2102641525071155565">Un jeu : « Le dilemme du tramway n'est pas un dilemme »</a></b><br>
+<sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · ♥ 5.1k · <a href="https://x.com/soyukke_game/status/2102641525071155565">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/prasenx/status/2107451914954911838"><img src="assets/gifs/165.gif" width="100%" alt="Un jeu qu'Opus 5.5 a corrigé grâce à 90 000 captures d'écran"></a><br>
+<b><a href="https://x.com/prasenx/status/2107451914954911838">Un jeu qu'Opus 5.5 a corrigé grâce à 90 000 captures d'écran</a></b><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 4.1k · <a href="https://x.com/prasenx/status/2107451914954911838">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Rubzem/status/2104253584737230926"><img src="assets/gifs/166.gif" width="100%" alt="Un jeu continu façon No Man's Sky à partir d'un prompt"></a><br>
+<b><a href="https://x.com/Rubzem/status/2104253584737230926">Un jeu continu façon No Man's Sky à partir d'un prompt</a></b><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 4.0k · <a href="https://x.com/Rubzem/status/2104253584737230926">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_MaxBlade/status/2102513817855094922"><img src="assets/gifs/169.gif" width="100%" alt="Un simulateur de tonte de pelouse multijoueur"></a><br>
+<b><a href="https://x.com/_MaxBlade/status/2102513817855094922">Un simulateur de tonte de pelouse multijoueur</a></b><br>
+<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 3.9k · <a href="https://x.com/_MaxBlade/status/2102513817855094922">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-gameplay.fr.md">Voir les 25 →</a></b></p>
+
+### 🎵 Musique, clips et courts métrages
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/126.gif" width="100%" alt="Une vache qui court sur son pis"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">Une vache qui court sur son pis</a></b><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.7k · <a href="https://x.com/AIMind_Ai/status/2107435499686154557">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anabology/status/2103534482930491441"><img src="assets/gifs/128.gif" width="100%" alt="Un film fait en une nuit à partir d'un prompt et d'un moodboard"></a><br>
+<b><a href="https://x.com/anabology/status/2103534482930491441">Un film fait en une nuit à partir d'un prompt et d'un moodboard</a></b><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 16.5k · <a href="https://x.com/anabology/status/2103534482930491441">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="The Clodyssey"></a><br>
+<b><a href="https://x.com/anabology/status/2105325733312884869">The Clodyssey</a></b><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="assets/gifs/139.gif" width="100%" alt="Une animation où une fille demande à Claude ce qu'il aime"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2102437977435893771">Une animation où une fille demande à Claude ce qu'il aime</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 6.2k · <a href="https://x.com/kevin_t_ngo/status/2102437977435893771">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/VictorTaelin/status/2104568082169749982"><img src="assets/gifs/140.gif" width="100%" alt="Une vidéo de présentation d'un langage de programmation"></a><br>
-<b><a href="https://x.com/VictorTaelin/status/2104568082169749982">Une vidéo de présentation d'un langage de programmation</a></b><br>
-<sub><a href="https://x.com/VictorTaelin">@VictorTaelin</a> · ♥ 6.2k · <a href="https://x.com/VictorTaelin/status/2104568082169749982">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/dangreenheck/status/2102878170089169235"><img src="assets/gifs/141.gif" width="100%" alt="Une ville côtière sur une île pour 1 874 $ de tokens"></a><br>
-<b><a href="https://x.com/dangreenheck/status/2102878170089169235">Une ville côtière sur une île pour 1 874 $ de tokens</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 5.8k · <a href="https://x.com/dangreenheck/status/2102878170089169235">▶ Vidéo</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/_brightmirror/status/2104078568137675107"><img src="assets/gifs/142.gif" width="100%" alt="Un court métrage pour votre ami pessimiste"></a><br>
 <b><a href="https://x.com/_brightmirror/status/2104078568137675107">Un court métrage pour votre ami pessimiste</a></b><br>
 <sub><a href="https://x.com/_brightmirror">@_brightmirror</a> · ♥ 5.8k · <a href="https://x.com/_brightmirror/status/2104078568137675107">▶ Vidéo</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/deedydas/status/2103141339651350646"><img src="assets/gifs/143.gif" width="100%" alt="Une vidéo façon 3Blue1Brown à partir d'un article de recherche"></a><br>
-<b><a href="https://x.com/deedydas/status/2103141339651350646">Une vidéo façon 3Blue1Brown à partir d'un article de recherche</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 5.5k · <a href="https://x.com/deedydas/status/2103141339651350646">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/karankendre/status/2103821040174698674"><img src="assets/gifs/144.gif" width="100%" alt="Un jeu de simulateur d'avion"></a><br>
-<b><a href="https://x.com/karankendre/status/2103821040174698674">Un jeu de simulateur d'avion</a></b><br>
-<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 5.4k · <a href="https://x.com/karankendre/status/2103821040174698674">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -794,27 +1044,49 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/arafune/status/2118582485412131107"><img src="assets/gifs/146.gif" width="100%" alt="Une scène Blender modélisée presque entièrement par Opus 5.5 lui-même"></a><br>
-<b><a href="https://x.com/arafune/status/2118582485412131107">Une scène Blender modélisée presque entièrement par Opus 5.5 lui-même</a></b><br>
-<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ Vidéo</a></sub><br>
+<a href="https://x.com/minchoi/status/2106027834217259394"><img src="assets/gifs/149.gif" width="100%" alt="Un prompt plus de la musique, 12 heures plus tard"></a><br>
+<b><a href="https://x.com/minchoi/status/2106027834217259394">Un prompt plus de la musique, 12 heures plus tard</a></b><br>
+<sub><a href="https://x.com/minchoi">@minchoi</a> · ♥ 5.2k · <a href="https://x.com/minchoi/status/2106027834217259394">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="Une laverie à l'ambiance sombre dans Blender, uniquement par prompts"></a><br>
-<b><a href="https://x.com/hayashimon1/status/2108913484805406859">Une laverie à l'ambiance sombre dans Blender, uniquement par prompts</a></b><br>
-<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ Vidéo</a></sub><br>
+<a href="https://x.com/trikcode/status/2106599643014414696"><img src="assets/gifs/150.gif" width="100%" alt="Claude montre l'intérieur de son propre esprit"></a><br>
+<b><a href="https://x.com/trikcode/status/2106599643014414696">Claude montre l'intérieur de son propre esprit</a></b><br>
+<sub><a href="https://x.com/trikcode">@trikcode</a> · ♥ 5.2k · <a href="https://x.com/trikcode/status/2106599643014414696">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="Minecraft dans Red Dead Redemption 2"></a><br>
-<b><a href="https://x.com/0xAidanAi/status/2108303873538683065">Minecraft dans Red Dead Redemption 2</a></b><br>
-<sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ Vidéo</a></sub><br>
+<a href="https://x.com/pleometric/status/2103082510607610023"><img src="assets/gifs/152.gif" width="100%" alt="Un film qui suit le travail de la nuit"></a><br>
+<b><a href="https://x.com/pleometric/status/2103082510607610023">Un film qui suit le travail de la nuit</a></b><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 5.1k · <a href="https://x.com/pleometric/status/2103082510607610023">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/aug5thmusic/status/2102758849619062796"><img src="assets/gifs/157.gif" width="100%" alt="Une fugue dans le style de Bach"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2102758849619062796">Une fugue dans le style de Bach</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 4.4k · <a href="https://x.com/aug5thmusic/status/2102758849619062796">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIWarper/status/2106466745661980904"><img src="assets/gifs/159.gif" width="100%" alt="Une séquence d'anime rétro"></a><br>
+<b><a href="https://x.com/AIWarper/status/2106466745661980904">Une séquence d'anime rétro</a></b><br>
+<sub><a href="https://x.com/AIWarper">@AIWarper</a> · ♥ 4.4k · <a href="https://x.com/AIWarper/status/2106466745661980904">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shfred0/status/2102495989194236158"><img src="assets/gifs/164.gif" width="100%" alt="Claude anime sa propre vie à coups de pinceau"></a><br>
+<b><a href="https://x.com/shfred0/status/2102495989194236158">Claude anime sa propre vie à coups de pinceau</a></b><br>
+<sub><a href="https://x.com/shfred0">@shfred0</a> · ♥ 4.2k · <a href="https://x.com/shfred0/status/2102495989194236158">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.fr.md">Voir les 120 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.fr.md">Voir les 32 →</a></b></p>
+
+<div align="right"><a href="#-sommaire">↑ Retour au sommaire</a></div>
 
 ## 🤝 Contribuer
 

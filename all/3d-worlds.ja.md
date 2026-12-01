@@ -225,6 +225,6 @@
 </tr>
 </table>
 
-ほかのカテゴリ：[🎮 ゲーム](games.ja.md) · [🧰 Web ページとツール](web-and-tools.ja.md) · [🎬 アニメーションと映像](animation.ja.md) · [📺 動画デモ](video-demos.ja.md)
+ほかのカテゴリ：[🎮 ゲーム](games.ja.md) · [🧰 Web ページとツール](web-and-tools.ja.md) · [🎬 アニメーションと映像](animation.ja.md) · [🎞 モーショングラフィックスと PV](video-motion-graphics.ja.md) · [📚 解説と教育](video-explainers.ja.md) · [🧊 3D とシミュレーション](video-3d.ja.md) · [🕹 ゲームプレイ動画](video-gameplay.ja.md) · [🎵 音楽・MV・短編](video-music-and-film.ja.md)
 
 [← メインリストに戻る](../README.ja.md)

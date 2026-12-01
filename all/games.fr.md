@@ -346,6 +346,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 </table>
 
-Autres sections : [🌍 Mondes et scènes 3D](3d-worlds.fr.md) · [🧰 Pages web et outils](web-and-tools.fr.md) · [🎬 Animation et films](animation.fr.md) · [📺 Démos vidéo](video-demos.fr.md)
+Autres sections : [🌍 Mondes et scènes 3D](3d-worlds.fr.md) · [🧰 Pages web et outils](web-and-tools.fr.md) · [🎬 Animation et films](animation.fr.md) · [🎞 Motion design et promos](video-motion-graphics.fr.md) · [📚 Explications et pédagogie](video-explainers.fr.md) · [🧊 3D et simulations](video-3d.fr.md) · [🕹 Jeux en vidéo](video-gameplay.fr.md) · [🎵 Musique, clips et courts métrages](video-music-and-film.fr.md)
 
 [← Retour à la liste](../README.fr.md)

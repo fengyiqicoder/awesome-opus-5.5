@@ -22,7 +22,7 @@
 
 ## 📑 Содержание
 
-[⭐ Самые любимые](#-самые-любимые) · [🎮 Игры](#-игры) 50 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 32 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 33 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 8 · [📺 Видеодемо](#-видеодемо) 120 · [🤝 Как помочь](#-как-помочь)
+[⭐ Самые любимые](#-самые-любимые) · [🎮 Игры](#-игры) 50 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 32 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 33 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 8 · [🎞 Моушн-дизайн и промо](#-моушн-дизайн-и-промо) 15 · [📚 Объяснения и обучение](#-объяснения-и-обучение) 21 · [🧊 3D и симуляции](#-3d-и-симуляции) 27 · [🕹 Геймплей](#-геймплей) 25 · [🎵 Музыка, клипы и короткие фильмы](#-музыка-клипы-и-короткие-фильмы) 32 · [🤝 Как помочь](#-как-помочь)
 
 ## ⭐ Самые любимые
 
@@ -651,6 +651,8 @@
 
 Авторы выложили только видео, без ссылки. Нажмите на превью, чтобы открыть исходный пост.
 
+### 🎞 Моушн-дизайн и промо
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -660,29 +662,9 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/126.gif" width="100%" alt="Корова, бегающая на вымени"></a><br>
-<b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">Корова, бегающая на вымени</a></b><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.7k · <a href="https://x.com/AIMind_Ai/status/2107435499686154557">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="assets/gifs/127.gif" width="100%" alt="15-секундный моушн-шоурил по одному промпту"></a><br>
 <b><a href="https://x.com/stephanlivera/status/2103315922098470926">15-секундный моушн-шоурил по одному промпту</a></b><br>
 <sub><a href="https://x.com/stephanlivera">@stephanlivera</a> · ♥ 17.2k · <a href="https://x.com/stephanlivera/status/2103315922098470926">▶ Видео</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2103534482930491441"><img src="assets/gifs/128.gif" width="100%" alt="Фильм за ночь по промпту и мудборду"></a><br>
-<b><a href="https://x.com/anabology/status/2103534482930491441">Фильм за ночь по промпту и мудборду</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 16.5k · <a href="https://x.com/anabology/status/2103534482930491441">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2117776295534997818"><img src="assets/gifs/129.gif" width="100%" alt="Полноценная оригинальная игра за 24 часа"></a><br>
-<b><a href="https://x.com/xikhar/status/2117776295534997818">Полноценная оригинальная игра за 24 часа</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 15.8k · <a href="https://x.com/xikhar/status/2117776295534997818">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -694,11 +676,72 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="The Clodyssey"></a><br>
-<b><a href="https://x.com/anabology/status/2105325733312884869">The Clodyssey</a></b><br>
-<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ Видео</a></sub><br>
+<a href="https://x.com/cambreedesigns/status/2104999693113766152"><img src="assets/gifs/138.gif" width="100%" alt="Сайт-портфолио по 3 промптам"></a><br>
+<b><a href="https://x.com/cambreedesigns/status/2104999693113766152">Сайт-портфолио по 3 промптам</a></b><br>
+<sub><a href="https://x.com/cambreedesigns">@cambreedesigns</a> · ♥ 6.6k · <a href="https://x.com/cambreedesigns/status/2104999693113766152">▶ Видео</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/VictorTaelin/status/2104568082169749982"><img src="assets/gifs/140.gif" width="100%" alt="Видео-заставка для языка программирования"></a><br>
+<b><a href="https://x.com/VictorTaelin/status/2104568082169749982">Видео-заставка для языка программирования</a></b><br>
+<sub><a href="https://x.com/VictorTaelin">@VictorTaelin</a> · ♥ 6.2k · <a href="https://x.com/VictorTaelin/status/2104568082169749982">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/uxmiles/status/2104618175803609305"><img src="assets/gifs/156.gif" width="100%" alt="Лонч-видео по 3 промптам"></a><br>
+<b><a href="https://x.com/uxmiles/status/2104618175803609305">Лонч-видео по 3 промптам</a></b><br>
+<sub><a href="https://x.com/uxmiles">@uxmiles</a> · ♥ 4.7k · <a href="https://x.com/uxmiles/status/2104618175803609305">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DilumSanjaya/status/2111864428010582082"><img src="assets/gifs/179.gif" width="100%" alt="Уютный концепт сайта для кофейни"></a><br>
+<b><a href="https://x.com/DilumSanjaya/status/2111864428010582082">Уютный концепт сайта для кофейни</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 3.5k · <a href="https://x.com/DilumSanjaya/status/2111864428010582082">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/deedydas/status/2102787937482252537"><img src="assets/gifs/185.gif" width="100%" alt="Лонч-видео за минуту примерно за $2"></a><br>
+<b><a href="https://x.com/deedydas/status/2102787937482252537">Лонч-видео за минуту примерно за $2</a></b><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 3.3k · <a href="https://x.com/deedydas/status/2102787937482252537">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2119353034165891308"><img src="assets/gifs/186.gif" width="100%" alt="Набор переключателей светлой и тёмной темы"></a><br>
+<b><a href="https://x.com/chetaslua/status/2119353034165891308">Набор переключателей светлой и тёмной темы</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.3k · <a href="https://x.com/chetaslua/status/2119353034165891308">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/8co28/status/2102572322016370781"><img src="assets/gifs/188.gif" width="100%" alt="JIZURA, генератор лирик-видео"></a><br>
+<b><a href="https://x.com/8co28/status/2102572322016370781">JIZURA, генератор лирик-видео</a></b><br>
+<sub><a href="https://x.com/8co28">@8co28</a> · ♥ 3.1k · <a href="https://x.com/8co28/status/2102572322016370781">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aiehon_aya/status/2103403361022419005"><img src="assets/gifs/201.gif" width="100%" alt="Моушн-графика в такт музыке"></a><br>
+<b><a href="https://x.com/aiehon_aya/status/2103403361022419005">Моушн-графика в такт музыке</a></b><br>
+<sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · ♥ 2.7k · <a href="https://x.com/aiehon_aya/status/2103403361022419005">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aicreataro/status/2108091976574988390"><img src="assets/gifs/228.gif" width="100%" alt="Звук и движение, визуализированные в Blender"></a><br>
+<b><a href="https://x.com/aicreataro/status/2108091976574988390">Звук и движение, визуализированные в Blender</a></b><br>
+<sub><a href="https://x.com/aicreataro">@aicreataro</a> · ♥ 1.6k · <a href="https://x.com/aicreataro/status/2108091976574988390">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-motion-graphics.ru.md">Смотреть все 15 →</a></b></p>
+
+### 📚 Объяснения и обучение
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DotCSV/status/2102737776219168939"><img src="assets/gifs/132.gif" width="100%" alt="Пиксельная анимация обучения нейросети"></a><br>
 <b><a href="https://x.com/DotCSV/status/2102737776219168939">Пиксельная анимация обучения нейросети</a></b><br>
@@ -706,12 +749,85 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2104001664793600012"><img src="assets/gifs/133.gif" width="100%" alt="Браузерная 3D-игра, третья итерация"></a><br>
-<b><a href="https://x.com/xikhar/status/2104001664793600012">Браузерная 3D-игра, третья итерация</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 8.9k · <a href="https://x.com/xikhar/status/2104001664793600012">▶ Видео</a></sub><br>
+<a href="https://x.com/enes_code/status/2110941423680061472"><img src="assets/gifs/135.gif" width="100%" alt="Как мог бы летать Tesla Roadster"></a><br>
+<b><a href="https://x.com/enes_code/status/2110941423680061472">Как мог бы летать Tesla Roadster</a></b><br>
+<sub><a href="https://x.com/enes_code">@enes_code</a> · ♥ 8.3k · <a href="https://x.com/enes_code/status/2110941423680061472">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/deedydas/status/2103141339651350646"><img src="assets/gifs/143.gif" width="100%" alt="Видео в стиле 3Blue1Brown по научной статье"></a><br>
+<b><a href="https://x.com/deedydas/status/2103141339651350646">Видео в стиле 3Blue1Brown по научной статье</a></b><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 5.5k · <a href="https://x.com/deedydas/status/2103141339651350646">▶ Видео</a></sub><br>
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MatoToushi/status/2103643548163928183"><img src="assets/gifs/160.gif" width="100%" alt="Карта последних поездов Токио"></a><br>
+<b><a href="https://x.com/MatoToushi/status/2103643548163928183">Карта последних поездов Токио</a></b><br>
+<sub><a href="https://x.com/MatoToushi">@MatoToushi</a> · ♥ 4.3k · <a href="https://x.com/MatoToushi/status/2103643548163928183">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gavinpurcell/status/2103304514329854102"><img src="assets/gifs/162.gif" width="100%" alt="Документалка в стиле Netflix о сверхинтеллекте"></a><br>
+<b><a href="https://x.com/gavinpurcell/status/2103304514329854102">Документалка в стиле Netflix о сверхинтеллекте</a></b><br>
+<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 4.3k · <a href="https://x.com/gavinpurcell/status/2103304514329854102">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/devteamdrew/status/2105353836638744578"><img src="assets/gifs/167.gif" width="100%" alt="Визуализация всех уровней effort у Claude"></a><br>
+<b><a href="https://x.com/devteamdrew/status/2105353836638744578">Визуализация всех уровней effort у Claude</a></b><br>
+<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 4.0k · <a href="https://x.com/devteamdrew/status/2105353836638744578">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lucian__03/status/2103494418477260830"><img src="assets/gifs/182.gif" width="100%" alt="3D-погружение внутрь GPU Nvidia Blackwell"></a><br>
+<b><a href="https://x.com/lucian__03/status/2103494418477260830">3D-погружение внутрь GPU Nvidia Blackwell</a></b><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 3.4k · <a href="https://x.com/lucian__03/status/2103494418477260830">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AiBreakfast/status/2108532134696903162"><img src="assets/gifs/187.gif" width="100%" alt="Видео о том, есть ли у Claude сознание"></a><br>
+<b><a href="https://x.com/AiBreakfast/status/2108532134696903162">Видео о том, есть ли у Claude сознание</a></b><br>
+<sub><a href="https://x.com/AiBreakfast">@AiBreakfast</a> · ♥ 3.2k · <a href="https://x.com/AiBreakfast/status/2108532134696903162">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/techartist_/status/2114035463153742180"><img src="assets/gifs/194.gif" width="100%" alt="3D-книга об энергии для GCSE"></a><br>
+<b><a href="https://x.com/techartist_/status/2114035463153742180">3D-книга об энергии для GCSE</a></b><br>
+<sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2114035463153742180">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/techartist_/status/2117659337057517831"><img src="assets/gifs/195.gif" width="100%" alt="Интерактивная 3D-книга по физике об электричестве"></a><br>
+<b><a href="https://x.com/techartist_/status/2117659337057517831">Интерактивная 3D-книга по физике об электричестве</a></b><br>
+<sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2117659337057517831">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/thebuggeddev/status/2104402407358919124"><img src="assets/gifs/196.gif" width="100%" alt="Визуализация электромагнитного поля"></a><br>
+<b><a href="https://x.com/thebuggeddev/status/2104402407358919124">Визуализация электромагнитного поля</a></b><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 2.8k · <a href="https://x.com/thebuggeddev/status/2104402407358919124">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2102844654169575547"><img src="assets/gifs/197.gif" width="100%" alt="История ИИ, целиком сделанная кодом"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2102844654169575547">История ИИ, целиком сделанная кодом</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.7k · <a href="https://x.com/kimmonismus/status/2102844654169575547">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-explainers.ru.md">Смотреть все 21 →</a></b></p>
+
+### 🧊 3D и симуляции
+
+<table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/victormustar/status/2103110908444631120"><img src="assets/gifs/134.gif" width="100%" alt="LEGO Microduck, который можно собрать"></a><br>
@@ -720,9 +836,96 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/enes_code/status/2110941423680061472"><img src="assets/gifs/135.gif" width="100%" alt="Как мог бы летать Tesla Roadster"></a><br>
-<b><a href="https://x.com/enes_code/status/2110941423680061472">Как мог бы летать Tesla Roadster</a></b><br>
-<sub><a href="https://x.com/enes_code">@enes_code</a> · ♥ 8.3k · <a href="https://x.com/enes_code/status/2110941423680061472">▶ Видео</a></sub><br>
+<a href="https://x.com/dangreenheck/status/2102878170089169235"><img src="assets/gifs/141.gif" width="100%" alt="Прибрежный островной городок на $1,874 токенов"></a><br>
+<b><a href="https://x.com/dangreenheck/status/2102878170089169235">Прибрежный островной городок на $1,874 токенов</a></b><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 5.8k · <a href="https://x.com/dangreenheck/status/2102878170089169235">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/arafune/status/2118582485412131107"><img src="assets/gifs/146.gif" width="100%" alt="Сцена в Blender, почти целиком смоделированная самим Opus 5.5"></a><br>
+<b><a href="https://x.com/arafune/status/2118582485412131107">Сцена в Blender, почти целиком смоделированная самим Opus 5.5</a></b><br>
+<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="Атмосферная прачечная в Blender, только промптами"></a><br>
+<b><a href="https://x.com/hayashimon1/status/2108913484805406859">Атмосферная прачечная в Blender, только промптами</a></b><br>
+<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2114567234857353617"><img src="assets/gifs/153.gif" width="100%" alt="Целый город в Unreal Engine"></a><br>
+<b><a href="https://x.com/xikhar/status/2114567234857353617">Целый город в Unreal Engine</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.1k · <a href="https://x.com/xikhar/status/2114567234857353617">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2126470165609222301"><img src="assets/gifs/158.gif" width="100%" alt="The Paper Rails, бумажный мир"></a><br>
+<b><a href="https://x.com/xikhar/status/2126470165609222301">The Paper Rails, бумажный мир</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 4.4k · <a href="https://x.com/xikhar/status/2126470165609222301">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/everestchris6/status/2110036224320884998"><img src="assets/gifs/161.gif" width="100%" alt="План этажа, превращённый в 3D-дом для прогулки"></a><br>
+<b><a href="https://x.com/everestchris6/status/2110036224320884998">План этажа, превращённый в 3D-дом для прогулки</a></b><br>
+<sub><a href="https://x.com/everestchris6">@everestchris6</a> · ♥ 4.3k · <a href="https://x.com/everestchris6/status/2110036224320884998">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DilumSanjaya/status/2104253761137127597"><img src="assets/gifs/163.gif" width="100%" alt="Песчаный червь из «Дюны» как концепт робота"></a><br>
+<b><a href="https://x.com/DilumSanjaya/status/2104253761137127597">Песчаный червь из «Дюны» как концепт робота</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 4.2k · <a href="https://x.com/DilumSanjaya/status/2104253761137127597">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/elvar_official/status/2116192984299344372"><img src="assets/gifs/168.gif" width="100%" alt="Полная механическая разборка по одному референсу"></a><br>
+<b><a href="https://x.com/elvar_official/status/2116192984299344372">Полная механическая разборка по одному референсу</a></b><br>
+<sub><a href="https://x.com/elvar_official">@elvar_official</a> · ♥ 4.0k · <a href="https://x.com/elvar_official/status/2116192984299344372">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/literallydenis/status/2103088660887318850"><img src="assets/gifs/176.gif" width="100%" alt="Сцена на three.js за 40 минут"></a><br>
+<b><a href="https://x.com/literallydenis/status/2103088660887318850">Сцена на three.js за 40 минут</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 3.6k · <a href="https://x.com/literallydenis/status/2103088660887318850">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2111582260818239777"><img src="assets/gifs/180.gif" width="100%" alt="Древнегреческий мир только из кода"></a><br>
+<b><a href="https://x.com/LexnLin/status/2111582260818239777">Древнегреческий мир только из кода</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.4k · <a href="https://x.com/LexnLin/status/2111582260818239777">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Solvaix/status/2122759994672120184"><img src="assets/gifs/181.gif" width="100%" alt="Прокладка всех инженерных систем дома с нуля"></a><br>
+<b><a href="https://x.com/Solvaix/status/2122759994672120184">Прокладка всех инженерных систем дома с нуля</a></b><br>
+<sub><a href="https://x.com/Solvaix">@Solvaix</a> · ♥ 3.4k · <a href="https://x.com/Solvaix/status/2122759994672120184">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-3d.ru.md">Смотреть все 27 →</a></b></p>
+
+### 🕹 Геймплей
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2117776295534997818"><img src="assets/gifs/129.gif" width="100%" alt="Полноценная оригинальная игра за 24 часа"></a><br>
+<b><a href="https://x.com/xikhar/status/2117776295534997818">Полноценная оригинальная игра за 24 часа</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 15.8k · <a href="https://x.com/xikhar/status/2117776295534997818">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xikhar/status/2104001664793600012"><img src="assets/gifs/133.gif" width="100%" alt="Браузерная 3D-игра, третья итерация"></a><br>
+<b><a href="https://x.com/xikhar/status/2104001664793600012">Браузерная 3D-игра, третья итерация</a></b><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 8.9k · <a href="https://x.com/xikhar/status/2104001664793600012">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -740,49 +943,96 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cambreedesigns/status/2104999693113766152"><img src="assets/gifs/138.gif" width="100%" alt="Сайт-портфолио по 3 промптам"></a><br>
-<b><a href="https://x.com/cambreedesigns/status/2104999693113766152">Сайт-портфолио по 3 промптам</a></b><br>
-<sub><a href="https://x.com/cambreedesigns">@cambreedesigns</a> · ♥ 6.6k · <a href="https://x.com/cambreedesigns/status/2104999693113766152">▶ Видео</a></sub><br>
+<a href="https://x.com/karankendre/status/2103821040174698674"><img src="assets/gifs/144.gif" width="100%" alt="Игра-авиасимулятор"></a><br>
+<b><a href="https://x.com/karankendre/status/2103821040174698674">Игра-авиасимулятор</a></b><br>
+<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 5.4k · <a href="https://x.com/karankendre/status/2103821040174698674">▶ Видео</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="Minecraft внутри Red Dead Redemption 2"></a><br>
+<b><a href="https://x.com/0xAidanAi/status/2108303873538683065">Minecraft внутри Red Dead Redemption 2</a></b><br>
+<sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noahwachnik/status/2102470200415166699"><img src="assets/gifs/151.gif" width="100%" alt="Тест Minecraft в браузере"></a><br>
+<b><a href="https://x.com/noahwachnik/status/2102470200415166699">Тест Minecraft в браузере</a></b><br>
+<sub><a href="https://x.com/noahwachnik">@noahwachnik</a> · ♥ 5.2k · <a href="https://x.com/noahwachnik/status/2102470200415166699">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2103778468660162615"><img src="assets/gifs/154.gif" width="100%" alt="Олдскульная MMO RPG за $2,175 токенов"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">Олдскульная MMO RPG за $2,175 токенов</a></b><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 5.1k · <a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/soyukke_game/status/2102641525071155565"><img src="assets/gifs/155.gif" width="100%" alt="Игра: «Проблема вагонетки — не проблема»"></a><br>
+<b><a href="https://x.com/soyukke_game/status/2102641525071155565">Игра: «Проблема вагонетки — не проблема»</a></b><br>
+<sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · ♥ 5.1k · <a href="https://x.com/soyukke_game/status/2102641525071155565">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/prasenx/status/2107451914954911838"><img src="assets/gifs/165.gif" width="100%" alt="Игра, которую Opus 5.5 исправил по 90 000 скриншотам"></a><br>
+<b><a href="https://x.com/prasenx/status/2107451914954911838">Игра, которую Opus 5.5 исправил по 90 000 скриншотам</a></b><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 4.1k · <a href="https://x.com/prasenx/status/2107451914954911838">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Rubzem/status/2104253584737230926"><img src="assets/gifs/166.gif" width="100%" alt="Бесшовная игра в стиле No Man's Sky по одному промпту"></a><br>
+<b><a href="https://x.com/Rubzem/status/2104253584737230926">Бесшовная игра в стиле No Man's Sky по одному промпту</a></b><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 4.0k · <a href="https://x.com/Rubzem/status/2104253584737230926">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_MaxBlade/status/2102513817855094922"><img src="assets/gifs/169.gif" width="100%" alt="Многопользовательский симулятор стрижки газона"></a><br>
+<b><a href="https://x.com/_MaxBlade/status/2102513817855094922">Многопользовательский симулятор стрижки газона</a></b><br>
+<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 3.9k · <a href="https://x.com/_MaxBlade/status/2102513817855094922">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><b><a href="all/video-gameplay.ru.md">Смотреть все 25 →</a></b></p>
+
+### 🎵 Музыка, клипы и короткие фильмы
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2107435499686154557"><img src="assets/gifs/126.gif" width="100%" alt="Корова, бегающая на вымени"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2107435499686154557">Корова, бегающая на вымени</a></b><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · ♥ 24.7k · <a href="https://x.com/AIMind_Ai/status/2107435499686154557">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anabology/status/2103534482930491441"><img src="assets/gifs/128.gif" width="100%" alt="Фильм за ночь по промпту и мудборду"></a><br>
+<b><a href="https://x.com/anabology/status/2103534482930491441">Фильм за ночь по промпту и мудборду</a></b><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 16.5k · <a href="https://x.com/anabology/status/2103534482930491441">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="The Clodyssey"></a><br>
+<b><a href="https://x.com/anabology/status/2105325733312884869">The Clodyssey</a></b><br>
+<sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="assets/gifs/139.gif" width="100%" alt="Анимация, где девочка спрашивает Claude, что он любит"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2102437977435893771">Анимация, где девочка спрашивает Claude, что он любит</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 6.2k · <a href="https://x.com/kevin_t_ngo/status/2102437977435893771">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/VictorTaelin/status/2104568082169749982"><img src="assets/gifs/140.gif" width="100%" alt="Видео-заставка для языка программирования"></a><br>
-<b><a href="https://x.com/VictorTaelin/status/2104568082169749982">Видео-заставка для языка программирования</a></b><br>
-<sub><a href="https://x.com/VictorTaelin">@VictorTaelin</a> · ♥ 6.2k · <a href="https://x.com/VictorTaelin/status/2104568082169749982">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/dangreenheck/status/2102878170089169235"><img src="assets/gifs/141.gif" width="100%" alt="Прибрежный островной городок на $1,874 токенов"></a><br>
-<b><a href="https://x.com/dangreenheck/status/2102878170089169235">Прибрежный островной городок на $1,874 токенов</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 5.8k · <a href="https://x.com/dangreenheck/status/2102878170089169235">▶ Видео</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/_brightmirror/status/2104078568137675107"><img src="assets/gifs/142.gif" width="100%" alt="Короткометражка для друга-думера"></a><br>
 <b><a href="https://x.com/_brightmirror/status/2104078568137675107">Короткометражка для друга-думера</a></b><br>
 <sub><a href="https://x.com/_brightmirror">@_brightmirror</a> · ♥ 5.8k · <a href="https://x.com/_brightmirror/status/2104078568137675107">▶ Видео</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/deedydas/status/2103141339651350646"><img src="assets/gifs/143.gif" width="100%" alt="Видео в стиле 3Blue1Brown по научной статье"></a><br>
-<b><a href="https://x.com/deedydas/status/2103141339651350646">Видео в стиле 3Blue1Brown по научной статье</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 5.5k · <a href="https://x.com/deedydas/status/2103141339651350646">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/karankendre/status/2103821040174698674"><img src="assets/gifs/144.gif" width="100%" alt="Игра-авиасимулятор"></a><br>
-<b><a href="https://x.com/karankendre/status/2103821040174698674">Игра-авиасимулятор</a></b><br>
-<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 5.4k · <a href="https://x.com/karankendre/status/2103821040174698674">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -794,27 +1044,49 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/arafune/status/2118582485412131107"><img src="assets/gifs/146.gif" width="100%" alt="Сцена в Blender, почти целиком смоделированная самим Opus 5.5"></a><br>
-<b><a href="https://x.com/arafune/status/2118582485412131107">Сцена в Blender, почти целиком смоделированная самим Opus 5.5</a></b><br>
-<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ Видео</a></sub><br>
+<a href="https://x.com/minchoi/status/2106027834217259394"><img src="assets/gifs/149.gif" width="100%" alt="Один промпт плюс музыка, 12 часов спустя"></a><br>
+<b><a href="https://x.com/minchoi/status/2106027834217259394">Один промпт плюс музыка, 12 часов спустя</a></b><br>
+<sub><a href="https://x.com/minchoi">@minchoi</a> · ♥ 5.2k · <a href="https://x.com/minchoi/status/2106027834217259394">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="Атмосферная прачечная в Blender, только промптами"></a><br>
-<b><a href="https://x.com/hayashimon1/status/2108913484805406859">Атмосферная прачечная в Blender, только промптами</a></b><br>
-<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ Видео</a></sub><br>
+<a href="https://x.com/trikcode/status/2106599643014414696"><img src="assets/gifs/150.gif" width="100%" alt="Claude показывает, что у него внутри"></a><br>
+<b><a href="https://x.com/trikcode/status/2106599643014414696">Claude показывает, что у него внутри</a></b><br>
+<sub><a href="https://x.com/trikcode">@trikcode</a> · ♥ 5.2k · <a href="https://x.com/trikcode/status/2106599643014414696">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="Minecraft внутри Red Dead Redemption 2"></a><br>
-<b><a href="https://x.com/0xAidanAi/status/2108303873538683065">Minecraft внутри Red Dead Redemption 2</a></b><br>
-<sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ Видео</a></sub><br>
+<a href="https://x.com/pleometric/status/2103082510607610023"><img src="assets/gifs/152.gif" width="100%" alt="Фильм о ночном рабочем процессе"></a><br>
+<b><a href="https://x.com/pleometric/status/2103082510607610023">Фильм о ночном рабочем процессе</a></b><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 5.1k · <a href="https://x.com/pleometric/status/2103082510607610023">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/aug5thmusic/status/2102758849619062796"><img src="assets/gifs/157.gif" width="100%" alt="Фуга в стиле Баха"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2102758849619062796">Фуга в стиле Баха</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 4.4k · <a href="https://x.com/aug5thmusic/status/2102758849619062796">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIWarper/status/2106466745661980904"><img src="assets/gifs/159.gif" width="100%" alt="Ретро-аниме-эпизод"></a><br>
+<b><a href="https://x.com/AIWarper/status/2106466745661980904">Ретро-аниме-эпизод</a></b><br>
+<sub><a href="https://x.com/AIWarper">@AIWarper</a> · ♥ 4.4k · <a href="https://x.com/AIWarper/status/2106466745661980904">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shfred0/status/2102495989194236158"><img src="assets/gifs/164.gif" width="100%" alt="Claude анимирует свою жизнь мазками кисти"></a><br>
+<b><a href="https://x.com/shfred0/status/2102495989194236158">Claude анимирует свою жизнь мазками кисти</a></b><br>
+<sub><a href="https://x.com/shfred0">@shfred0</a> · ♥ 4.2k · <a href="https://x.com/shfred0/status/2102495989194236158">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.ru.md">Смотреть все 120 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.ru.md">Смотреть все 32 →</a></b></p>
+
+<div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
 ## 🤝 Как помочь
 

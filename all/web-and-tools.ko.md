@@ -231,6 +231,6 @@
 </tr>
 </table>
 
-다른 섹션: [🎮 게임](games.ko.md) · [🌍 3D 월드와 장면](3d-worlds.ko.md) · [🎬 애니메이션과 영상](animation.ko.md) · [📺 영상 데모](video-demos.ko.md)
+다른 섹션: [🎮 게임](games.ko.md) · [🌍 3D 월드와 장면](3d-worlds.ko.md) · [🎬 애니메이션과 영상](animation.ko.md) · [🎞 모션 그래픽과 홍보 영상](video-motion-graphics.ko.md) · [📚 설명과 교육](video-explainers.ko.md) · [🧊 3D와 시뮬레이션](video-3d.ko.md) · [🕹 게임 플레이 영상](video-gameplay.ko.md) · [🎵 음악, 뮤직비디오와 단편](video-music-and-film.ko.md)
 
 [← 메인 목록으로](../README.ko.md)
