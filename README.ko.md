@@ -5,8 +5,8 @@
 <h3>Claude Opus 5.5로 만든, 바로 열어 즐길 수 있는 작품들</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/작품-123-6b4eff)](#-게임)
-[![Demos](https://img.shields.io/badge/영상_데모-120-ff7a59)](#-영상-데모)
+[![Works](https://img.shields.io/badge/작품-179-6b4eff)](#-게임)
+[![Demos](https://img.shields.io/badge/영상_데모-613-ff7a59)](#-영상-데모)
 [![Links checked](https://img.shields.io/badge/링크_확인-2026--12--01-2ea44f)](#-기여하기)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -16,13 +16,13 @@
 
 </div>
 
-Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-12-01에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.
+Claude Opus 5.5로 만든 작품 179개와 영상 데모 613개, 링크는 2026-12-01에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.
 
 
 
 ## 📑 목차
 
-[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🎮 게임](#-게임) 50 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 32 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 33 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 8 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 15 · [📚 설명과 교육](#-설명과-교육) 21 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 27 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 25 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 32 · [🤝 기여하기](#-기여하기)
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🎮 게임](#-게임) 97 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 38 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 36 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 8 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 221 · [📚 설명과 교육](#-설명과-교육) 86 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 80 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 76 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 150 · [🤝 기여하기](#-기여하기)
 
 ## ⭐ 가장 사랑받은 작품
 
@@ -238,7 +238,7 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ko.md">전체 50개 보기 →</a></b></p>
+<p align="center"><b><a href="all/games.ko.md">전체 97개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -410,7 +410,7 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ko.md">전체 32개 보기 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ko.md">전체 38개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -582,7 +582,7 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.ko.md">전체 33개 보기 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.ko.md">전체 36개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -688,13 +688,39 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/kevin_t_ngo/status/2110722582689546297"><img src="assets/gifs/305.gif" width="100%" alt="Apple HomeView 비공식 광고"></a><br>
+<b><a href="https://x.com/kevin_t_ngo/status/2110722582689546297">Apple HomeView 비공식 광고</a></b><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 4.9k · <a href="https://x.com/kevin_t_ngo/status/2110722582689546297">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/eta1ia/status/2103779108438077923"><img src="assets/gifs/306.gif" width="100%" alt="ToDopa, 일을 시작하게 만드는 할 일 앱"></a><br>
+<b><a href="https://x.com/eta1ia/status/2103779108438077923">ToDopa, 일을 시작하게 만드는 할 일 앱</a></b><br>
+<sub><a href="https://x.com/eta1ia">@eta1ia</a> · ♥ 4.8k · <a href="https://x.com/eta1ia/status/2103779108438077923">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/uxmiles/status/2104618175803609305"><img src="assets/gifs/156.gif" width="100%" alt="프롬프트 세 번으로 만든 런칭 영상"></a><br>
 <b><a href="https://x.com/uxmiles/status/2104618175803609305">프롬프트 세 번으로 만든 런칭 영상</a></b><br>
 <sub><a href="https://x.com/uxmiles">@uxmiles</a> · ♥ 4.7k · <a href="https://x.com/uxmiles/status/2104618175803609305">▶ 영상</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/kenn/status/2103337314021937232"><img src="assets/gifs/307.gif" width="100%" alt="프롬프트 하나로 만든 15초 모션 릴"></a><br>
+<b><a href="https://x.com/kenn/status/2103337314021937232">프롬프트 하나로 만든 15초 모션 릴</a></b><br>
+<sub><a href="https://x.com/kenn">@kenn</a> · ♥ 4.6k · <a href="https://x.com/kenn/status/2103337314021937232">▶ 영상</a></sub><br>
+
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ajith_io/status/2103449416325890146"><img src="assets/gifs/308.gif" width="100%" alt="프롬프트 하나로 만든 15초 모션 쇼릴"></a><br>
+<b><a href="https://x.com/ajith_io/status/2103449416325890146">프롬프트 하나로 만든 15초 모션 쇼릴</a></b><br>
+<sub><a href="https://x.com/ajith_io">@ajith_io</a> · ♥ 4.3k · <a href="https://x.com/ajith_io/status/2103449416325890146">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/DilumSanjaya/status/2111864428010582082"><img src="assets/gifs/179.gif" width="100%" alt="아늑한 커피숍 웹사이트 콘셉트"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2111864428010582082">아늑한 커피숍 웹사이트 콘셉트</a></b><br>
@@ -707,36 +733,10 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 <sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 3.3k · <a href="https://x.com/deedydas/status/2102787937482252537">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/chetaslua/status/2119353034165891308"><img src="assets/gifs/186.gif" width="100%" alt="라이트·다크 모드 토글 모음"></a><br>
-<b><a href="https://x.com/chetaslua/status/2119353034165891308">라이트·다크 모드 토글 모음</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.3k · <a href="https://x.com/chetaslua/status/2119353034165891308">▶ 영상</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/8co28/status/2102572322016370781"><img src="assets/gifs/188.gif" width="100%" alt="가사 영상 생성기 JIZURA"></a><br>
-<b><a href="https://x.com/8co28/status/2102572322016370781">가사 영상 생성기 JIZURA</a></b><br>
-<sub><a href="https://x.com/8co28">@8co28</a> · ♥ 3.1k · <a href="https://x.com/8co28/status/2102572322016370781">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/aiehon_aya/status/2103403361022419005"><img src="assets/gifs/201.gif" width="100%" alt="비트에 맞춘 모션 그래픽"></a><br>
-<b><a href="https://x.com/aiehon_aya/status/2103403361022419005">비트에 맞춘 모션 그래픽</a></b><br>
-<sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · ♥ 2.7k · <a href="https://x.com/aiehon_aya/status/2103403361022419005">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/aicreataro/status/2108091976574988390"><img src="assets/gifs/228.gif" width="100%" alt="Blender로 시각화한 소리와 움직임"></a><br>
-<b><a href="https://x.com/aicreataro/status/2108091976574988390">Blender로 시각화한 소리와 움직임</a></b><br>
-<sub><a href="https://x.com/aicreataro">@aicreataro</a> · ♥ 1.6k · <a href="https://x.com/aicreataro/status/2108091976574988390">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.ko.md">전체 15개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.ko.md">전체 221개 보기 →</a></b></p>
 
 ### 📚 설명과 교육
 
@@ -783,6 +783,12 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/treyscalez/status/2124805520263422440"><img src="assets/gifs/309.gif" width="100%" alt="Vox 스타일 지도 애니메이션"></a><br>
+<b><a href="https://x.com/treyscalez/status/2124805520263422440">Vox 스타일 지도 애니메이션</a></b><br>
+<sub><a href="https://x.com/treyscalez">@treyscalez</a> · ♥ 3.8k · <a href="https://x.com/treyscalez/status/2124805520263422440">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/lucian__03/status/2103494418477260830"><img src="assets/gifs/182.gif" width="100%" alt="Nvidia Blackwell GPU 속으로 들어가는 3D 탐험"></a><br>
 <b><a href="https://x.com/lucian__03/status/2103494418477260830">Nvidia Blackwell GPU 속으로 들어가는 3D 탐험</a></b><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 3.4k · <a href="https://x.com/lucian__03/status/2103494418477260830">▶ 영상</a></sub><br>
@@ -794,36 +800,30 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 <sub><a href="https://x.com/AiBreakfast">@AiBreakfast</a> · ♥ 3.2k · <a href="https://x.com/AiBreakfast/status/2108532134696903162">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/hanifproduktif/status/2109572982444265656"><img src="assets/gifs/311.gif" width="100%" alt="시간대별 시뮬레이션: 싱가포르의 바탐 점령"></a><br>
+<b><a href="https://x.com/hanifproduktif/status/2109572982444265656">시간대별 시뮬레이션: 싱가포르의 바탐 점령</a></b><br>
+<sub><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · ♥ 3.2k · <a href="https://x.com/hanifproduktif/status/2109572982444265656">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/techartist_/status/2114035463153742180"><img src="assets/gifs/194.gif" width="100%" alt="GCSE 에너지 단원 3D 교재"></a><br>
 <b><a href="https://x.com/techartist_/status/2114035463153742180">GCSE 에너지 단원 3D 교재</a></b><br>
 <sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2114035463153742180">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/techartist_/status/2117659337057517831"><img src="assets/gifs/195.gif" width="100%" alt="전기에 관한 인터랙티브 3D 물리 교재"></a><br>
 <b><a href="https://x.com/techartist_/status/2117659337057517831">전기에 관한 인터랙티브 3D 물리 교재</a></b><br>
 <sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2117659337057517831">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/thebuggeddev/status/2104402407358919124"><img src="assets/gifs/196.gif" width="100%" alt="전자기장 시각화"></a><br>
-<b><a href="https://x.com/thebuggeddev/status/2104402407358919124">전자기장 시각화</a></b><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 2.8k · <a href="https://x.com/thebuggeddev/status/2104402407358919124">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2102844654169575547"><img src="assets/gifs/197.gif" width="100%" alt="전부 코드로 만든 AI의 역사"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2102844654169575547">전부 코드로 만든 AI의 역사</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.7k · <a href="https://x.com/kimmonismus/status/2102844654169575547">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-explainers.ko.md">전체 21개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-explainers.ko.md">전체 86개 보기 →</a></b></p>
 
 ### 🧊 3D와 시뮬레이션
 
@@ -910,7 +910,7 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.ko.md">전체 27개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.ko.md">전체 80개 보기 →</a></b></p>
 
 ### 🕹 게임 플레이 영상
 
@@ -949,13 +949,19 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/JaydenDavisNC/status/2103357848961036304"><img src="assets/gifs/303.gif" width="100%" alt="Inkwave, 스플래툰 스타일 게임"></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2103357848961036304">Inkwave, 스플래툰 스타일 게임</a></b><br>
+<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 5.4k · <a href="https://x.com/JaydenDavisNC/status/2103357848961036304">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="레드 데드 리뎀션 2 속 마인크래프트"></a><br>
 <b><a href="https://x.com/0xAidanAi/status/2108303873538683065">레드 데드 리뎀션 2 속 마인크래프트</a></b><br>
 <sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/noahwachnik/status/2102470200415166699"><img src="assets/gifs/151.gif" width="100%" alt="브라우저에서 해 본 마인크래프트 테스트"></a><br>
 <b><a href="https://x.com/noahwachnik/status/2102470200415166699">브라우저에서 해 본 마인크래프트 테스트</a></b><br>
@@ -968,36 +974,30 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 <sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 5.1k · <a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/soyukke_game/status/2102641525071155565"><img src="assets/gifs/155.gif" width="100%" alt="게임: &quot;트롤리 문제는 문제가 아니다&quot;"></a><br>
 <b><a href="https://x.com/soyukke_game/status/2102641525071155565">게임: "트롤리 문제는 문제가 아니다"</a></b><br>
 <sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · ♥ 5.1k · <a href="https://x.com/soyukke_game/status/2102641525071155565">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/chrisfirst/status/2104644598626934858"><img src="assets/gifs/304.gif" width="100%" alt="브라우저 속 Fallout: New York"></a><br>
+<b><a href="https://x.com/chrisfirst/status/2104644598626934858">브라우저 속 Fallout: New York</a></b><br>
+<sub><a href="https://x.com/chrisfirst">@chrisfirst</a> · ♥ 5.0k · <a href="https://x.com/chrisfirst/status/2104644598626934858">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/prasenx/status/2107451914954911838"><img src="assets/gifs/165.gif" width="100%" alt="스크린샷 9만 장을 보며 Opus 5.5가 고친 게임"></a><br>
 <b><a href="https://x.com/prasenx/status/2107451914954911838">스크린샷 9만 장을 보며 Opus 5.5가 고친 게임</a></b><br>
 <sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 4.1k · <a href="https://x.com/prasenx/status/2107451914954911838">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Rubzem/status/2104253584737230926"><img src="assets/gifs/166.gif" width="100%" alt="프롬프트 하나로 만든 끊김 없는 노 맨즈 스카이풍 게임"></a><br>
-<b><a href="https://x.com/Rubzem/status/2104253584737230926">프롬프트 하나로 만든 끊김 없는 노 맨즈 스카이풍 게임</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 4.0k · <a href="https://x.com/Rubzem/status/2104253584737230926">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/_MaxBlade/status/2102513817855094922"><img src="assets/gifs/169.gif" width="100%" alt="멀티플레이 잔디 깎기 시뮬레이터"></a><br>
-<b><a href="https://x.com/_MaxBlade/status/2102513817855094922">멀티플레이 잔디 깎기 시뮬레이터</a></b><br>
-<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 3.9k · <a href="https://x.com/_MaxBlade/status/2102513817855094922">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-gameplay.ko.md">전체 25개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-gameplay.ko.md">전체 76개 보기 →</a></b></p>
 
 ### 🎵 음악, 뮤직비디오와 단편
 
@@ -1016,19 +1016,33 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/donaldjewkes/status/2102801274173587569"><img src="assets/gifs/301.gif" width="100%" alt="5분 동안 말하고 Claude가 12시간 작업한 뮤직비디오"></a><br>
+<b><a href="https://x.com/donaldjewkes/status/2102801274173587569">5분 동안 말하고 Claude가 12시간 작업한 뮤직비디오</a></b><br>
+<sub><a href="https://x.com/donaldjewkes">@donaldjewkes</a> · ♥ 11.3k · <a href="https://x.com/donaldjewkes/status/2102801274173587569">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/devteamdrew/status/2102436464323661880"><img src="assets/gifs/302.gif" width="100%" alt="궤도 위의 세계, 순수 JS"></a><br>
+<b><a href="https://x.com/devteamdrew/status/2102436464323661880">궤도 위의 세계, 순수 JS</a></b><br>
+<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 9.9k · <a href="https://x.com/devteamdrew/status/2102436464323661880">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="The Clodyssey"></a><br>
 <b><a href="https://x.com/anabology/status/2105325733312884869">The Clodyssey</a></b><br>
 <sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="assets/gifs/139.gif" width="100%" alt="소녀가 Claude에게 무엇을 사랑하냐고 묻는 애니메이션"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2102437977435893771">소녀가 Claude에게 무엇을 사랑하냐고 묻는 애니메이션</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 6.2k · <a href="https://x.com/kevin_t_ngo/status/2102437977435893771">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_brightmirror/status/2104078568137675107"><img src="assets/gifs/142.gif" width="100%" alt="비관론자 친구를 위한 단편 영화"></a><br>
 <b><a href="https://x.com/_brightmirror/status/2104078568137675107">비관론자 친구를 위한 단편 영화</a></b><br>
@@ -1041,14 +1055,14 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 <sub><a href="https://x.com/andrewjiang">@andrewjiang</a> · ♥ 5.4k · <a href="https://x.com/andrewjiang/status/2102987981695132140">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/minchoi/status/2106027834217259394"><img src="assets/gifs/149.gif" width="100%" alt="프롬프트 하나와 음악, 12시간 뒤"></a><br>
 <b><a href="https://x.com/minchoi/status/2106027834217259394">프롬프트 하나와 음악, 12시간 뒤</a></b><br>
 <sub><a href="https://x.com/minchoi">@minchoi</a> · ♥ 5.2k · <a href="https://x.com/minchoi/status/2106027834217259394">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/trikcode/status/2106599643014414696"><img src="assets/gifs/150.gif" width="100%" alt="Claude가 보여 주는 자기 마음속"></a><br>
 <b><a href="https://x.com/trikcode/status/2106599643014414696">Claude가 보여 주는 자기 마음속</a></b><br>
@@ -1061,30 +1075,16 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 <sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 5.1k · <a href="https://x.com/pleometric/status/2103082510607610023">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aug5thmusic/status/2102758849619062796"><img src="assets/gifs/157.gif" width="100%" alt="바흐 스타일의 푸가"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2102758849619062796">바흐 스타일의 푸가</a></b><br>
 <sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 4.4k · <a href="https://x.com/aug5thmusic/status/2102758849619062796">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AIWarper/status/2106466745661980904"><img src="assets/gifs/159.gif" width="100%" alt="레트로 애니메이션 시퀀스"></a><br>
-<b><a href="https://x.com/AIWarper/status/2106466745661980904">레트로 애니메이션 시퀀스</a></b><br>
-<sub><a href="https://x.com/AIWarper">@AIWarper</a> · ♥ 4.4k · <a href="https://x.com/AIWarper/status/2106466745661980904">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shfred0/status/2102495989194236158"><img src="assets/gifs/164.gif" width="100%" alt="붓 터치로 자기 삶을 그리는 Claude"></a><br>
-<b><a href="https://x.com/shfred0/status/2102495989194236158">붓 터치로 자기 삶을 그리는 Claude</a></b><br>
-<sub><a href="https://x.com/shfred0">@shfred0</a> · ♥ 4.2k · <a href="https://x.com/shfred0/status/2102495989194236158">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.ko.md">전체 32개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.ko.md">전체 150개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -1106,5 +1106,5 @@ Claude Opus 5.5로 만든 작품 123개와 영상 데모 120개, 링크는 2026-
 
 ## 📰 소식
 
-- **2026-12-01**: 작품 +123, 영상 데모 +120.
+- **2026-12-01**: 작품 +179, 영상 데모 +613.
 - **2026-12-01**: 첫 공개 — 작품 57개 + 영상 데모 61개, 모두 GIF 미리보기 포함.

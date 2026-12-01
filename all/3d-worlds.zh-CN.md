@@ -1,4 +1,4 @@
-# 🌍 3D 世界与场景 · 全部 32 个
+# 🌍 3D 世界与场景 · 全部 38 个
 
 [← 回到首页](../README.zh-CN.md) · [English](3d-worlds.md) · **简体中文** · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -221,6 +221,47 @@
 <b><a href="https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd">宵川花火大会 浏览器里的烟花大会</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 101 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ 视频</a></sub><br>
 <sub>作者今年没抢到烟花大会的票，就用 Opus 5.5 和 Three.js 在浏览器里做了一整场，声音和烟雾残留都下了功夫</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://play-de-claude.vercel.app/"><img src="../assets/gifs/246.gif" width="100%" alt="Play De Claude 90 年代唱片店复刻"></a><br>
+<b><a href="https://play-de-claude.vercel.app/">Play De Claude 90 年代唱片店复刻</a></b><br>
+<sub><a href="https://x.com/illscience">@illscience</a> · ♥ 66 · <a href="https://x.com/illscience/status/2102913284190220421">▶ 视频</a></sub><br>
+<sub>一句提示词复刻多伦多 Queen West 一家真实的 90 年代唱片店「play de record」，可以在店里走动；作者说 Opus 5.5 用了 Blender，连店里的音乐都是它找的。建议用电脑打开。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.roblox.com/games/115404945679619/Effects-Showcase"><img src="../assets/gifs/250.gif" width="100%" alt="Effects Showcase Roblox 特效展示场"></a><br>
+<b><a href="https://www.roblox.com/games/115404945679619/Effects-Showcase">Effects Showcase Roblox 特效展示场</a></b><br>
+<sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · ♥ 43 · <a href="https://x.com/JohnKlerAI/status/2107864520781926680">▶ 视频</a></sub><br>
+<sub>Opus 5.5 全自动 30 分钟做的 Roblox 特效，整个特效展示场在 Roblox 里能直接进去看。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.nickconn.com/deep/ps550"><img src="../assets/gifs/252.gif" width="100%" alt="Braun PS550 产品片"></a><br>
+<b><a href="https://www.nickconn.com/deep/ps550">Braun PS550 产品片</a></b><br>
+<sub><a href="https://x.com/nicceasy">@nicceasy</a> · ♥ 32 · <a href="https://x.com/nicceasy/status/2108018789468250448">▶ 视频</a></sub><br>
+<sub>不打开 Blender，Opus 5.5 从 CAD 到声音全程做的 Braun PS550 唱机产品片。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu"><img src="../assets/gifs/255.gif" width="100%" alt="Strawberry Cake 能按能切的草莓蛋糕"></a><br>
+<b><a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu">Strawberry Cake 能按能切的草莓蛋糕</a></b><br>
+<sub><a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a> · ♥ 23 · <a href="https://x.com/ImaStudio_ai/status/2104514806443303238">▶ 视频</a></sub><br>
+<sub>一个 HTML 文件里的草莓蛋糕，WebGPU 加实时软体物理：能按、能扔、能切，每块都会晃。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://particle-beach.vercel.app/"><img src="../assets/gifs/258.gif" width="100%" alt="Particle Beach 粒子版圣莫尼卡海滩"></a><br>
+<b><a href="https://particle-beach.vercel.app/">Particle Beach 粒子版圣莫尼卡海滩</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ 视频</a></sub><br>
+<sub>Opus 5.5 用发光粒子和丝带笔触重绘的圣莫尼卡海滩，还给它做了宣传片。</sub><br>
+<sub><a href="https://github.com/ishuagrawal/particle-beach">源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 苏赫纳湖晨跑"></a><br>
+<b><a href="https://sukhna-lake.trymurmur.studio/">Sukhna Lake 苏赫纳湖晨跑</a></b><br>
+<sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 3 · <a href="https://x.com/AsumaCodes/status/2104459374907584946">原帖</a></sub><br>
+<sub>Opus 5.5 做的昌迪加尔苏赫纳湖：按真实尺寸沿大坝晨跑，有冬日日出、划船、雨和雾。</sub>
 </td>
 </tr>
 </table>

@@ -1,4 +1,4 @@
-# 🌍 3D 월드와 장면 · 전체 32개
+# 🌍 3D 월드와 장면 · 전체 38개
 
 [← 메인 목록으로](../README.ko.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · **한국어** · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -221,6 +221,47 @@
 <b><a href="https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd">Yoikawa Fireworks Festival</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 101 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ 영상</a></sub><br>
 <sub>올해 불꽃놀이 티켓을 못 구한 제작자가 Opus 5.5와 Three.js로 브라우저 속에 축제 전체를 만들었습니다. 소리와 남는 연기까지 공을 들였습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://play-de-claude.vercel.app/"><img src="../assets/gifs/246.gif" width="100%" alt="Play De Claude: 1990년대 레코드 가게 재현"></a><br>
+<b><a href="https://play-de-claude.vercel.app/">Play De Claude: 1990년대 레코드 가게 재현</a></b><br>
+<sub><a href="https://x.com/illscience">@illscience</a> · ♥ 66 · <a href="https://x.com/illscience/status/2102913284190220421">▶ 영상</a></sub><br>
+<sub>1990년대 토론토의 실제 레코드 가게 "play de record"를 걸어 다닐 수 있게 한 번에 재현했습니다. 제작자에 따르면 Opus 5.5가 Blender를 쓰고 음악까지 직접 찾았습니다. 데스크톱 권장.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.roblox.com/games/115404945679619/Effects-Showcase"><img src="../assets/gifs/250.gif" width="100%" alt="Roblox 이펙트 쇼케이스"></a><br>
+<b><a href="https://www.roblox.com/games/115404945679619/Effects-Showcase">Roblox 이펙트 쇼케이스</a></b><br>
+<sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · ♥ 43 · <a href="https://x.com/JohnKlerAI/status/2107864520781926680">▶ 영상</a></sub><br>
+<sub>Opus 5.5가 30분 동안 완전히 자율적으로 만든 Roblox 이펙트들. 쇼케이스 전체를 Roblox에서 플레이할 수 있습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.nickconn.com/deep/ps550"><img src="../assets/gifs/252.gif" width="100%" alt="Braun PS550: 제품 영상"></a><br>
+<b><a href="https://www.nickconn.com/deep/ps550">Braun PS550: 제품 영상</a></b><br>
+<sub><a href="https://x.com/nicceasy">@nicceasy</a> · ♥ 32 · <a href="https://x.com/nicceasy/status/2108018789468250448">▶ 영상</a></sub><br>
+<sub>Opus 5.5가 Blender를 열지 않고 CAD부터 사운드까지 처음부터 끝까지 만든 Braun PS550 제품 영상.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu"><img src="../assets/gifs/255.gif" width="100%" alt="Strawberry Cake (WebGPU)"></a><br>
+<b><a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu">Strawberry Cake (WebGPU)</a></b><br>
+<sub><a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a> · ♥ 23 · <a href="https://x.com/ImaStudio_ai/status/2104514806443303238">▶ 영상</a></sub><br>
+<sub>WebGPU와 실시간 소프트바디 물리를 쓴 HTML 파일 하나짜리 딸기 케이크. 누르고 던지고 자를 수 있고 조각마다 출렁입니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://particle-beach.vercel.app/"><img src="../assets/gifs/258.gif" width="100%" alt="Particle Beach"></a><br>
+<b><a href="https://particle-beach.vercel.app/">Particle Beach</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ 영상</a></sub><br>
+<sub>Opus 5.5가 빛나는 파티클과 리본 스트로크로 다시 그린 산타모니카 해변. 홍보 영상도 직접 만들었습니다.</sub><br>
+<sub><a href="https://github.com/ishuagrawal/particle-beach">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D, 아침 조깅"></a><br>
+<b><a href="https://sukhna-lake.trymurmur.studio/">Sukhna Lake 3D, 아침 조깅</a></b><br>
+<sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 3 · <a href="https://x.com/AsumaCodes/status/2104459374907584946">게시물</a></sub><br>
+<sub>찬디가르 수크나 호수 둑을 실제 축척으로 달립니다. 겨울 일출, 보트, 비와 안개까지. Opus 5.5로 제작.</sub>
 </td>
 </tr>
 </table>

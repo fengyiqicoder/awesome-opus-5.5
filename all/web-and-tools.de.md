@@ -1,4 +1,4 @@
-# 🧰 Webseiten & Tools · alle 33
+# 🧰 Webseiten & Tools · alle 36
 
 [← Zurück zur Liste](../README.de.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · **Deutsch** · [Русский](web-and-tools.ru.md)
 
@@ -227,6 +227,26 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <b><a href="https://airsup.ai/lab/ai-data-center">KI-Rechenzentrum zum Zerlegen</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ Video</a></sub><br>
 <sub>Ein KI-Rechenzentrum, das man im Browser zerlegen kann: ein 72-GPU-Rack öffnen, dem Kühlwasser folgen, ein Tray herausziehen, dann die Pumpen abschalten und zusehen, wie die Chips 100 °C erreichen.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now: Live-Besucher auf einem Globus"></a><br>
+<b><a href="https://sael.net/here">Here now: Live-Besucher auf einem Globus</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ Video</a></sub><br>
+<sub>Opus 5.5 hat die Live-Besucherzahl der Website in einen sehenswerten Globus verwandelt.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="Ein Spielzeug für Regentage, zum Spielen oder Zuschauen"></a><br>
+<b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">Ein Spielzeug für Regentage, zum Spielen oder Zuschauen</a></b><br>
+<sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ Video</a></sub><br>
+<sub>Der Urheber bat Opus 5.5 um etwas zum Spielen oder einfach Zuschauen, während man dem Regen lauscht, und bekam dieses Artifact.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend, ein Schwarzes Loch"></a><br>
+<b><a href="https://amirhjalali.com/mrai/art/bend">Bend, ein Schwarzes Loch</a></b><br>
+<sub><a href="https://x.com/The_MrAI">@The_MrAI</a> · ♥ 3 · <a href="https://x.com/The_MrAI/status/2104068960035713523">▶ Video</a></sub><br>
+<sub>Ein Schwarzes Loch mit dünner Scheibe, wie Luminet es 1979 zeichnete; jeder Pixel ist ein berechneter Lichtweg. Ohne Aufsicht von Claude Opus 5.5 gemacht.</sub>
 </td>
 </tr>
 </table>

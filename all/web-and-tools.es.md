@@ -1,4 +1,4 @@
-# 🧰 Páginas web y herramientas · los 33
+# 🧰 Páginas web y herramientas · los 36
 
 [← Volver a la lista](../README.es.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · **Español** · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -227,6 +227,26 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <b><a href="https://airsup.ai/lab/ai-data-center">Centro de datos de IA que puedes desmontar</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ Video</a></sub><br>
 <sub>Un centro de datos de IA que puedes desmontar en el navegador: abre un rack de 72 GPU, sigue el agua de refrigeración, saca una bandeja y luego apaga las bombas para ver los chips llegar a 100 °C.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now: visitantes en vivo sobre un globo"></a><br>
+<b><a href="https://sael.net/here">Here now: visitantes en vivo sobre un globo</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ Video</a></sub><br>
+<sub>Opus 5.5 convirtió el contador de visitantes en vivo del sitio en un globo que da gusto mirar.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="Un juguete para un día de lluvia, para jugar o solo mirar"></a><br>
+<b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">Un juguete para un día de lluvia, para jugar o solo mirar</a></b><br>
+<sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ Video</a></sub><br>
+<sub>El autor pidió a Opus 5.5 algo para jugar o simplemente mirar mientras escuchaba la lluvia, y recibió este Artifact.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend, un agujero negro"></a><br>
+<b><a href="https://amirhjalali.com/mrai/art/bend">Bend, un agujero negro</a></b><br>
+<sub><a href="https://x.com/The_MrAI">@The_MrAI</a> · ♥ 3 · <a href="https://x.com/The_MrAI/status/2104068960035713523">▶ Video</a></sub><br>
+<sub>Un agujero negro con un disco fino tal como lo dibujó Luminet en 1979; cada píxel es una trayectoria de luz resuelta. Hecho sin supervisión por Claude Opus 5.5.</sub>
 </td>
 </tr>
 </table>

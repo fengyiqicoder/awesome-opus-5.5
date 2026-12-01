@@ -1,4 +1,4 @@
-# 🧰 Сайты и инструменты · все 33
+# 🧰 Сайты и инструменты · все 36
 
 [← Назад к списку](../README.ru.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · **Русский**
 
@@ -227,6 +227,26 @@
 <b><a href="https://airsup.ai/lab/ai-data-center">ИИ-дата-центр, который можно разобрать</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ Видео</a></sub><br>
 <sub>ИИ-дата-центр, который можно разобрать в браузере: откройте стойку на 72 GPU, проследите путь охлаждающей воды, вытащите лоток, затем отключите насосы и смотрите, как чипы нагреваются до 100 °C.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now: посетители сайта на глобусе"></a><br>
+<b><a href="https://sael.net/here">Here now: посетители сайта на глобусе</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ Видео</a></sub><br>
+<sub>Opus 5.5 превратил счётчик посетителей сайта в реальном времени в глобус, на который приятно смотреть.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="Игрушка для дождливого дня: поиграть или просто смотреть"></a><br>
+<b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">Игрушка для дождливого дня: поиграть или просто смотреть</a></b><br>
+<sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ Видео</a></sub><br>
+<sub>Автор попросил у Opus 5.5 что-нибудь, во что можно поиграть или просто смотреть под шум дождя, и получил этот Artifact.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend, чёрная дыра"></a><br>
+<b><a href="https://amirhjalali.com/mrai/art/bend">Bend, чёрная дыра</a></b><br>
+<sub><a href="https://x.com/The_MrAI">@The_MrAI</a> · ♥ 3 · <a href="https://x.com/The_MrAI/status/2104068960035713523">▶ Видео</a></sub><br>
+<sub>Чёрная дыра с тонким диском, как её нарисовал Люмине в 1979 году; каждый пиксель — рассчитанный путь света. Сделано Claude Opus 5.5 без участия человека.</sub>
 </td>
 </tr>
 </table>

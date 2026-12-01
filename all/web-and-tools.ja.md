@@ -1,4 +1,4 @@
-# 🧰 Web ページとツール · 全 33 件
+# 🧰 Web ページとツール · 全 36 件
 
 [← メインリストに戻る](../README.ja.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · **日本語** · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -227,6 +227,26 @@
 <b><a href="https://airsup.ai/lab/ai-data-center">分解できる AI データセンター</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ 動画</a></sub><br>
 <sub>ブラウザで AI データセンターを分解：72 GPU のラックを開け、冷却水を追い、トレイを引き抜き、ポンプを止めるとチップが 100 °C に達する。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now：地球儀に映るリアルタイム訪問者"></a><br>
+<b><a href="https://sael.net/here">Here now：地球儀に映るリアルタイム訪問者</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ 動画</a></sub><br>
+<sub>Opus 5.5 がサイトのリアルタイム訪問者数を、眺めていたくなる地球儀に仕立てた。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="雨の日に遊んでも眺めてもいいおもちゃ"></a><br>
+<b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">雨の日に遊んでも眺めてもいいおもちゃ</a></b><br>
+<sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ 動画</a></sub><br>
+<sub>作者が雨音を聞きながら遊べる、あるいは眺めるだけのものを Opus 5.5 に頼んだら、この Artifact ができた。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend、ブラックホール"></a><br>
+<b><a href="https://amirhjalali.com/mrai/art/bend">Bend、ブラックホール</a></b><br>
+<sub><a href="https://x.com/The_MrAI">@The_MrAI</a> · ♥ 3 · <a href="https://x.com/The_MrAI/status/2104068960035713523">▶ 動画</a></sub><br>
+<sub>1979 年に Luminet が描いた、薄い降着円盤を持つブラックホール。すべてのピクセルが解かれた光の経路。Claude Opus 5.5 が無人で作った。</sub>
 </td>
 </tr>
 </table>

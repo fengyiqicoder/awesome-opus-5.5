@@ -1,4 +1,4 @@
-# 🧰 Web Pages & Tools · all 33
+# 🧰 Web Pages & Tools · all 36
 
 [← Back to the main list](../README.md) · **English** · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -227,6 +227,26 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <b><a href="https://airsup.ai/lab/ai-data-center">AI data center you can take apart</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ Video</a></sub><br>
 <sub>An AI data center you can take apart in the browser: open a 72-GPU rack, follow the cooling water, pull a tray, then kill the pumps and watch the chips hit 100 °C.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now: live visitors on a globe"></a><br>
+<b><a href="https://sael.net/here">Here now: live visitors on a globe</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ Video</a></sub><br>
+<sub>Opus 5.5 turned the site's live visitor count into a globe worth looking at.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="A rainy-day toy to play with or just watch"></a><br>
+<b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">A rainy-day toy to play with or just watch</a></b><br>
+<sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ Video</a></sub><br>
+<sub>The creator asked Opus 5.5 for something to play with or simply watch while listening to the rain, and got this Artifact.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend, a black hole"></a><br>
+<b><a href="https://amirhjalali.com/mrai/art/bend">Bend, a black hole</a></b><br>
+<sub><a href="https://x.com/The_MrAI">@The_MrAI</a> · ♥ 3 · <a href="https://x.com/The_MrAI/status/2104068960035713523">▶ Video</a></sub><br>
+<sub>A black hole with a thin disk as Luminet drew it in 1979; every pixel is a solved light path. Made unattended by Claude Opus 5.5.</sub>
 </td>
 </tr>
 </table>

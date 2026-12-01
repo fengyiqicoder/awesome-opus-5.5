@@ -1,4 +1,4 @@
-# 🌍 3D-миры и сцены · все 32
+# 🌍 3D-миры и сцены · все 38
 
 [← Назад к списку](../README.ru.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · **Русский**
 
@@ -221,6 +221,47 @@
 <b><a href="https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd">Фестиваль фейерверков Ёикава</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 101 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ Видео</a></sub><br>
 <sub>Автор не смог достать билеты на фестиваль фейерверков в этом году и с Opus 5.5 и Three.js построил целый фестиваль в браузере, с тщательно проработанным звуком и тающим дымом.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://play-de-claude.vercel.app/"><img src="../assets/gifs/246.gif" width="100%" alt="Play De Claude: копия музыкального магазина 1990-х"></a><br>
+<b><a href="https://play-de-claude.vercel.app/">Play De Claude: копия музыкального магазина 1990-х</a></b><br>
+<sub><a href="https://x.com/illscience">@illscience</a> · ♥ 66 · <a href="https://x.com/illscience/status/2102913284190220421">▶ Видео</a></sub><br>
+<sub>Копия настоящего музыкального магазина в Торонто 1990-х, «play de record», сделанная с одного раза, по которой можно ходить. По словам автора, Opus 5.5 использовал Blender и даже сам нашёл музыку. Лучше смотреть на компьютере.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.roblox.com/games/115404945679619/Effects-Showcase"><img src="../assets/gifs/250.gif" width="100%" alt="Effects Showcase в Roblox"></a><br>
+<b><a href="https://www.roblox.com/games/115404945679619/Effects-Showcase">Effects Showcase в Roblox</a></b><br>
+<sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · ♥ 43 · <a href="https://x.com/JohnKlerAI/status/2107864520781926680">▶ Видео</a></sub><br>
+<sub>Эффекты для Roblox, которые Opus 5.5 полностью самостоятельно сделал за 30 минут; весь показ можно пройти в Roblox.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.nickconn.com/deep/ps550"><img src="../assets/gifs/252.gif" width="100%" alt="Braun PS550: продуктовый ролик"></a><br>
+<b><a href="https://www.nickconn.com/deep/ps550">Braun PS550: продуктовый ролик</a></b><br>
+<sub><a href="https://x.com/nicceasy">@nicceasy</a> · ♥ 32 · <a href="https://x.com/nicceasy/status/2108018789468250448">▶ Видео</a></sub><br>
+<sub>Продуктовый ролик для Braun PS550, который Opus 5.5 сделал целиком, от CAD до звука, ни разу не открыв Blender.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu"><img src="../assets/gifs/255.gif" width="100%" alt="Strawberry Cake (WebGPU)"></a><br>
+<b><a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu">Strawberry Cake (WebGPU)</a></b><br>
+<sub><a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a> · ♥ 23 · <a href="https://x.com/ImaStudio_ai/status/2104514806443303238">▶ Видео</a></sub><br>
+<sub>Клубничный торт в одном HTML-файле на WebGPU с физикой мягких тел в реальном времени: нажмите, бросьте, разрежьте — и каждый кусок колышется.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://particle-beach.vercel.app/"><img src="../assets/gifs/258.gif" width="100%" alt="Particle Beach"></a><br>
+<b><a href="https://particle-beach.vercel.app/">Particle Beach</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ Видео</a></sub><br>
+<sub>Пляж Санта-Моники, который Opus 5.5 переосмыслил в светящихся частицах и ленточных штрихах, плюс промо-ролик, который он тоже сделал.</sub><br>
+<sub><a href="https://github.com/ishuagrawal/particle-beach">Исходный код</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D, утренняя пробежка"></a><br>
+<b><a href="https://sukhna-lake.trymurmur.studio/">Sukhna Lake 3D, утренняя пробежка</a></b><br>
+<sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 3 · <a href="https://x.com/AsumaCodes/status/2104459374907584946">Пост</a></sub><br>
+<sub>Пробежка в реальном масштабе по дамбе озера Сукхна в Чандигархе: зимний рассвет, лодки, дождь и туман, сделано с Opus 5.5.</sub>
 </td>
 </tr>
 </table>

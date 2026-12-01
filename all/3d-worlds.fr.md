@@ -1,4 +1,4 @@
-# 🌍 Mondes et scènes 3D · les 32
+# 🌍 Mondes et scènes 3D · les 38
 
 [← Retour à la liste](../README.fr.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · **Français** · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -221,6 +221,47 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <b><a href="https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd">Festival de feux d'artifice de Yoikawa</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 101 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ Vidéo</a></sub><br>
 <sub>Faute de billets pour le festival de feux d'artifice cette année, le créateur a construit un festival entier dans le navigateur avec Opus 5.5 et Three.js, avec un son soigné et une fumée qui persiste.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://play-de-claude.vercel.app/"><img src="../assets/gifs/246.gif" width="100%" alt="Play De Claude : la réplique d'un disquaire des années 1990"></a><br>
+<b><a href="https://play-de-claude.vercel.app/">Play De Claude : la réplique d'un disquaire des années 1990</a></b><br>
+<sub><a href="https://x.com/illscience">@illscience</a> · ♥ 66 · <a href="https://x.com/illscience/status/2102913284190220421">▶ Vidéo</a></sub><br>
+<sub>Une réplique explorable, faite en une fois, d'un vrai disquaire de Toronto des années 1990, « play de record ». Le créateur dit qu'Opus 5.5 a utilisé Blender et a même trouvé la musique. À voir sur ordinateur.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.roblox.com/games/115404945679619/Effects-Showcase"><img src="../assets/gifs/250.gif" width="100%" alt="Vitrine d'effets sur Roblox"></a><br>
+<b><a href="https://www.roblox.com/games/115404945679619/Effects-Showcase">Vitrine d'effets sur Roblox</a></b><br>
+<sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · ♥ 43 · <a href="https://x.com/JohnKlerAI/status/2107864520781926680">▶ Vidéo</a></sub><br>
+<sub>Des effets Roblox créés en toute autonomie par Opus 5.5 en 30 minutes ; toute la vitrine est jouable sur Roblox.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.nickconn.com/deep/ps550"><img src="../assets/gifs/252.gif" width="100%" alt="Braun PS550 : un film produit"></a><br>
+<b><a href="https://www.nickconn.com/deep/ps550">Braun PS550 : un film produit</a></b><br>
+<sub><a href="https://x.com/nicceasy">@nicceasy</a> · ♥ 32 · <a href="https://x.com/nicceasy/status/2108018789468250448">▶ Vidéo</a></sub><br>
+<sub>Un film produit pour le Braun PS550 qu'Opus 5.5 a réalisé de bout en bout, du CAO au son, sans ouvrir Blender.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu"><img src="../assets/gifs/255.gif" width="100%" alt="Strawberry Cake (WebGPU)"></a><br>
+<b><a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu">Strawberry Cake (WebGPU)</a></b><br>
+<sub><a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a> · ♥ 23 · <a href="https://x.com/ImaStudio_ai/status/2104514806443303238">▶ Vidéo</a></sub><br>
+<sub>Un fraisier dans un seul fichier HTML, avec WebGPU et une physique de corps mous en temps réel : appuyez, lancez, tranchez, et chaque morceau tremble.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://particle-beach.vercel.app/"><img src="../assets/gifs/258.gif" width="100%" alt="Particle Beach"></a><br>
+<b><a href="https://particle-beach.vercel.app/">Particle Beach</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ Vidéo</a></sub><br>
+<sub>La plage de Santa Monica réinventée en particules lumineuses et traits de ruban par Opus 5.5, avec une vidéo promo qu'il a aussi réalisée.</sub><br>
+<sub><a href="https://github.com/ishuagrawal/particle-beach">Code source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D, un jogging matinal"></a><br>
+<b><a href="https://sukhna-lake.trymurmur.studio/">Sukhna Lake 3D, un jogging matinal</a></b><br>
+<sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 3 · <a href="https://x.com/AsumaCodes/status/2104459374907584946">Publication</a></sub><br>
+<sub>Un jogging à l'échelle réelle le long de la digue du lac Sukhna à Chandigarh, avec lever de soleil d'hiver, barques, pluie et brouillard, fait avec Opus 5.5.</sub>
 </td>
 </tr>
 </table>

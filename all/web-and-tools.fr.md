@@ -1,4 +1,4 @@
-# 🧰 Pages web et outils · les 33
+# 🧰 Pages web et outils · les 36
 
 [← Retour à la liste](../README.fr.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · **Français** · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -227,6 +227,26 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <b><a href="https://airsup.ai/lab/ai-data-center">Un data center IA à démonter</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ Vidéo</a></sub><br>
 <sub>Un data center IA à démonter dans le navigateur : ouvrez une baie de 72 GPU, suivez l'eau de refroidissement, sortez un tiroir, puis coupez les pompes et regardez les puces atteindre 100 °C.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now : les visiteurs en direct sur un globe"></a><br>
+<b><a href="https://sael.net/here">Here now : les visiteurs en direct sur un globe</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ Vidéo</a></sub><br>
+<sub>Opus 5.5 a transformé le compteur de visiteurs en direct du site en un globe qui vaut le coup d'œil.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="Un jouet de jour de pluie, à manipuler ou juste à regarder"></a><br>
+<b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">Un jouet de jour de pluie, à manipuler ou juste à regarder</a></b><br>
+<sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ Vidéo</a></sub><br>
+<sub>Le créateur a demandé à Opus 5.5 quelque chose avec quoi jouer, ou simplement à regarder en écoutant la pluie, et a obtenu cet Artifact.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend, un trou noir"></a><br>
+<b><a href="https://amirhjalali.com/mrai/art/bend">Bend, un trou noir</a></b><br>
+<sub><a href="https://x.com/The_MrAI">@The_MrAI</a> · ♥ 3 · <a href="https://x.com/The_MrAI/status/2104068960035713523">▶ Vidéo</a></sub><br>
+<sub>Un trou noir avec un disque fin tel que Luminet l'a dessiné en 1979 ; chaque pixel est un trajet lumineux calculé. Fait sans surveillance par Claude Opus 5.5.</sub>
 </td>
 </tr>
 </table>

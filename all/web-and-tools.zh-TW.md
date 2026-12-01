@@ -1,4 +1,4 @@
-# 🧰 網頁與工具 · 全部 33 個
+# 🧰 網頁與工具 · 全部 36 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · **繁體中文** · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -227,6 +227,26 @@
 <b><a href="https://airsup.ai/lab/ai-data-center">可以拆開來看的 AI 資料中心</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ 影片</a></sub><br>
 <sub>在瀏覽器裡拆開 AI 資料中心：打開 72 顆 GPU 的機櫃，跟著冷卻水走，抽出托盤，再關掉泵浦看晶片衝到 100 °C。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now：地球上的即時訪客"></a><br>
+<b><a href="https://sael.net/here">Here now：地球上的即時訪客</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ 影片</a></sub><br>
+<sub>Opus 5.5 把網站的即時訪客數做成了一顆值得一看的地球。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="雨天可以玩、也可以只是看的小玩具"></a><br>
+<b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">雨天可以玩、也可以只是看的小玩具</a></b><br>
+<sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ 影片</a></sub><br>
+<sub>作者請 Opus 5.5 做個邊聽雨聲邊玩、或只是看著也好的東西，得到了這個 Artifact。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend，一個黑洞"></a><br>
+<b><a href="https://amirhjalali.com/mrai/art/bend">Bend，一個黑洞</a></b><br>
+<sub><a href="https://x.com/The_MrAI">@The_MrAI</a> · ♥ 3 · <a href="https://x.com/The_MrAI/status/2104068960035713523">▶ 影片</a></sub><br>
+<sub>照 Luminet 在 1979 年畫的樣子做的薄吸積盤黑洞，每個像素都是一條解出來的光路。由 Claude Opus 5.5 無人看管完成。</sub>
 </td>
 </tr>
 </table>

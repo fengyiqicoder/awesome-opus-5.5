@@ -1,4 +1,4 @@
-# 🎮 游戏 · 全部 50 个
+# 🎮 游戏 · 全部 97 个
 
 [← 回到首页](../README.zh-CN.md) · [English](games.md) · **简体中文** · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -342,6 +342,323 @@
 <sub><a href="https://x.com/aehyok">@aehyok</a> · ♥ 101 · <a href="https://x.com/aehyok/status/2119670252414128387">▶ 视频</a></sub><br>
 <sub>Opus 5.5 做规划，CesiumJS 加 GPT Image、Tripo、Blender 出模型的地球寻物小游戏，全过程开源。</sub><br>
 <sub><a href="https://github.com/aehyok/tripo">源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://mandelduck.com/vincents-cats/"><img src="../assets/gifs/245.gif" width="100%" alt="Vincent's Cats 在梵高画里找猫"></a><br>
+<b><a href="https://mandelduck.com/vincents-cats/">Vincent's Cats 在梵高画里找猫</a></b><br>
+<sub><a href="https://x.com/MandelDuck">@MandelDuck</a> · ♥ 76 · <a href="https://x.com/MandelDuck/status/2103802923465768972">▶ 视频</a></sub><br>
+<sub>一句提示词做出的 3D 游戏：走进《星月夜》的小镇，在梵高的画里找猫。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@chucky/spawn-legends?world=1"><img src="../assets/gifs/248.gif" width="100%" alt="Spawn Legends 以 Discord 开发者为角色的卡牌游戏"></a><br>
+<b><a href="https://www.spawn.co/@chucky/spawn-legends?world=1">Spawn Legends 以 Discord 开发者为角色的卡牌游戏</a></b><br>
+<sub><a href="https://x.com/chukinice">@chukinice</a> · ♥ 50 · <a href="https://x.com/chukinice/status/2104507174105809120">▶ 视频</a></sub><br>
+<sub>在 Spawn 上用 Opus 5.5 做的卡牌游戏，主角是 Discord 的开发者，作者只给了名字，属性和技能由 AI 设计。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://app.usecrayon.ai/play/4b40fc26-472f-4643-b2e3-78fbba1dde74"><img src="../assets/gifs/249.gif" width="100%" alt="Fleet Week 旧金山战机游戏"></a><br>
+<b><a href="https://app.usecrayon.ai/play/4b40fc26-472f-4643-b2e3-78fbba1dde74">Fleet Week 旧金山战机游戏</a></b><br>
+<sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 50 · <a href="https://x.com/aniketjart/status/2110902539453599928">▶ 视频</a></sub><br>
+<sub>作者看了旧金山舰队周的飞行表演，用 Opus 5.5 在 Crayon 上做成的战机游戏。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59"><img src="../assets/gifs/251.gif" width="100%" alt="Crayon Motors 开放城市赛车"></a><br>
+<b><a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59">Crayon Motors 开放城市赛车</a></b><br>
+<sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 34 · <a href="https://x.com/TusharXo/status/2103996624573968748">▶ 视频</a></sub><br>
+<sub>用 Claude Opus 5.5 在 Crayon 上做的城市赛车游戏，加了剧情任务、城市地图和下车步行。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gordensun.github.io/last-firewall/"><img src="../assets/gifs/253.gif" width="100%" alt="LAST FIREWALL 终焉防火墙 弹幕生存"></a><br>
+<b><a href="https://gordensun.github.io/last-firewall/">LAST FIREWALL 终焉防火墙 弹幕生存</a></b><br>
+<sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 30 · <a href="https://x.com/Gorden_Sun/status/2102941966556434610">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 做的弹幕生存小游戏，一次出来就能玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="../assets/gifs/254.gif" width="100%" alt="Neon Arcade Pinball 三台弹珠台的游戏厅"></a><br>
+<b><a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova">Neon Arcade Pinball 三台弹珠台的游戏厅</a></b><br>
+<sub><a href="https://x.com/haruka_apps">@haruka_apps</a> · ♥ 29 · <a href="https://x.com/haruka_apps/status/2102703140080673090">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 做的游戏厅，有三台弹珠台可以玩，只支持电脑。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss 金色闪电龙 Boss 擂台"></a><br>
+<b><a href="https://sael.net/final-boss">The Final Boss 金色闪电龙 Boss 擂台</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 22 · <a href="https://x.com/RyanSael/status/2102970980398489940">▶ 视频</a></sub><br>
+<sub>Opus 5.5 做的迷你 Boss 擂台，场上一条金色闪电龙，旁边躺着三个被打倒的对手。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://transformer.scottsun.io"><img src="../assets/gifs/259.gif" width="100%" alt="Transformer 变形金刚 three.js 游戏"></a><br>
+<b><a href="https://transformer.scottsun.io">Transformer 变形金刚 three.js 游戏</a></b><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 17 · <a href="https://x.com/scottstts/status/2104207936155447618">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 和 three.js 做的变形金刚动作游戏，作者称第一次做出有 3A 手感的游戏，还在继续做。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://game.vantis.sh/game-04"><img src="../assets/gifs/260.gif" width="100%" alt="Spartan Unbound 战神风格动作游戏"></a><br>
+<b><a href="https://game.vantis.sh/game-04">Spartan Unbound 战神风格动作游戏</a></b><br>
+<sub><a href="https://x.com/lucaxyzz">@lucaxyzz</a> · ♥ 17 · <a href="https://x.com/lucaxyzz/status/2104198092845420553">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 花 3 天做的战神风格动作游戏：分四幕逃出塔尔塔罗斯，有链刃连段、挑空和魔法；宣传片是在游戏里直接录的。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://homie.rocks/span-nine/"><img src="../assets/gifs/261.gif" width="100%" alt="Span Nine 在线多人太空赛车"></a><br>
+<b><a href="https://homie.rocks/span-nine/">Span Nine 在线多人太空赛车</a></b><br>
+<sub><a href="https://x.com/Ryancampbell">@Ryancampbell</a> · ♥ 13 · <a href="https://x.com/Ryancampbell/status/2105160746363662816">▶ 视频</a></sub><br>
+<sub>先用 Opus 5.1 把卡丁车游戏改成太空赛车，再让 Opus 5.5 继续打磨并做成在线多人；电脑、手机、电视的浏览器都能玩。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://contAInment.replit.app"><img src="../assets/gifs/262.gif" width="100%" alt="Containment 关住想逃的 AI（VR）"></a><br>
+<b><a href="https://contAInment.replit.app">Containment 关住想逃的 AI（VR）</a></b><br>
+<sub><a href="https://x.com/JacobEisner4">@JacobEisner4</a> · ♥ 13 · <a href="https://x.com/JacobEisner4/status/2104348180473393318">▶ 视频</a></sub><br>
+<sub>一句提示词在 Replit 用 Opus 5.5 做的 Meta Quest 恐怖游戏：要关住一个想逃出训练的 AI，配音、贴图、动画都是它做的；网页和 VR 都能玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://turbo-kart-gp-6e9.pages.dev/"><img src="../assets/gifs/263.gif" width="100%" alt="Turbo Kart GP 马里奥赛车式卡丁车"></a><br>
+<b><a href="https://turbo-kart-gp-6e9.pages.dev/">Turbo Kart GP 马里奥赛车式卡丁车</a></b><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · ♥ 12 · <a href="https://x.com/EnvolDev/status/2104947552328261810">▶ 视频</a></sub><br>
+<sub>一句提示词做出的马里奥赛车式游戏：4 条赛道、8 名赛手、9 种道具、漂移和大奖赛，约 5 小时、$125。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tmquy.com/pokemon-battleline"><img src="../assets/gifs/264.gif" width="100%" alt="Pokémon Battleline 宝可梦塔防合作"></a><br>
+<b><a href="https://tmquy.com/pokemon-battleline">Pokémon Battleline 宝可梦塔防合作</a></b><br>
+<sub><a href="https://x.com/MQuy90">@MQuy90</a> · ♥ 12 · <a href="https://x.com/MQuy90/status/2104910127237398789">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 做的宝可梦塔防 RPG：放宝可梦守门、放技能躲攻击，有剧情模式、地图编辑器和 2–6 人合作。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP"><img src="../assets/gifs/265.gif" width="100%" alt="The Kite 追风筝"></a><br>
+<b><a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP">The Kite 追风筝</a></b><br>
+<sub><a href="https://x.com/madebyayush">@madebyayush</a> · ♥ 10 · <a href="https://x.com/madebyayush/status/2104809870109311056">▶ 视频</a></sub><br>
+<sub>一句提示词做的小游戏：扮演小孩去追丢了的风筝。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival"><img src="../assets/gifs/266.gif" width="100%" alt="LASTFALL 3D 大逃杀与丧尸生存"></a><br>
+<b><a href="https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival">LASTFALL 3D 大逃杀与丧尸生存</a></b><br>
+<sub><a href="https://x.com/haruka_apps">@haruka_apps</a> · ♥ 10 · <a href="https://x.com/haruka_apps/status/2103047062090830090">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 做的 3D 大逃杀加丧尸生存游戏。</sub><br>
+<sub><a href="https://github.com/harukaappscreate/LASTFALL">源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.aikids.guru/boatrace"><img src="../assets/gifs/267.gif" width="100%" alt="River Rush 河上划船竞速"></a><br>
+<b><a href="https://www.aikids.guru/boatrace">River Rush 河上划船竞速</a></b><br>
+<sub><a href="https://x.com/phildani7">@phildani7</a> · ♥ 6 · <a href="https://x.com/phildani7/status/2104426781923237926">▶ 视频</a></sub><br>
+<sub>受别人作品启发，用 Opus 5.5 做的河上划船竞速游戏。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://avengers-last-stand.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="Avengers: Last Stand 复仇者版幸存者游戏"></a><br>
+<b><a href="https://avengers-last-stand.vercel.app">Avengers: Last Stand 复仇者版幸存者游戏</a></b><br>
+<sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 5 · <a href="https://x.com/riccoasi/status/2104950830927601769">▶ 视频</a></sub><br>
+<sub>Opus 5.5 做的复仇者版《吸血鬼幸存者》：一名英雄对 400 个敌人，只管走位，武器自动开火；预告片也是它做的。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.aigameshare.com/games/breakwater-3v3-moba?play=1&mode=fullscreen"><img src="../assets/gifs/269.gif" width="100%" alt="Breakwater 3v3 MOBA"></a><br>
+<b><a href="https://www.aigameshare.com/games/breakwater-3v3-moba?play=1&mode=fullscreen">Breakwater 3v3 MOBA</a></b><br>
+<sub><a href="https://x.com/_nilni">@_nilni</a> · ♥ 5 · <a href="https://x.com/_nilni/status/2105157614355268011">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 做的 3v3 大乱斗 MOBA，在浏览器里玩，适合竖着拿手机，能和朋友一起玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://clunk.games/en"><img src="../assets/gifs/270.gif" width="100%" alt="Clunk Games 三款积木小游戏"></a><br>
+<b><a href="https://clunk.games/en">Clunk Games 三款积木小游戏</a></b><br>
+<sub><a href="https://x.com/clunk_games">@clunk_games</a> · ♥ 5 · <a href="https://x.com/clunk_games/status/2104406342643634376">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 做的三款积木小游戏（叠塔、砸块、拼图），手机和电脑浏览器都能玩。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://flipclash.hii-studio.com/?auto=1&theme=city"><img src="../assets/gifs/271.gif" width="100%" alt="FLIP CLASH 盘下的城市"></a><br>
+<b><a href="https://flipclash.hii-studio.com/?auto=1&theme=city">FLIP CLASH 盘下的城市</a></b><br>
+<sub><a href="https://x.com/hii_studio_jp">@hii_studio_jp</a> · ♥ 5 · <a href="https://x.com/hii_studio_jp/status/2104324888748236995">▶ 视频</a></sub><br>
+<sub>作者的占地游戏 FLIP CLASH 原来只有一张背景图，Opus 5.5 用 Three.js 在棋盘下面从零搭了一座城。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://israelfemiojo.github.io/talk-me-into-it/?x=1"><img src="../assets/gifs/272.gif" width="100%" alt="Talk Me Into It 说服角色说好"></a><br>
+<b><a href="https://israelfemiojo.github.io/talk-me-into-it/?x=1">Talk Me Into It 说服角色说好</a></b><br>
+<sub><a href="https://x.com/israelfemiojo">@israelfemiojo</a> · ♥ 5 · <a href="https://x.com/israelfemiojo/status/2104900132105818548">原帖</a></sub><br>
+<sub>用 Opus 5.5 做的游戏：想办法说服角色说「好」。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://poker.gustycube.com"><img src="../assets/gifs/273.gif" width="100%" alt="Pixel Poker 小丑牌风德州扑克"></a><br>
+<b><a href="https://poker.gustycube.com">Pixel Poker 小丑牌风德州扑克</a></b><br>
+<sub><a href="https://x.com/BennettSchwartz">@BennettSchwartz</a> · ♥ 4 · <a href="https://x.com/BennettSchwartz/status/2104791643107000437">原帖</a></sub><br>
+<sub>Opus 5.5 做的《小丑牌》风格德州扑克游戏。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://volleyball-zeta.vercel.app/"><img src="../assets/gifs/274.gif" width="100%" alt="Volley Rally 3D 排球"></a><br>
+<b><a href="https://volleyball-zeta.vercel.app/">Volley Rally 3D 排球</a></b><br>
+<sub><a href="https://x.com/madbykai">@madbykai</a> · ♥ 4 · <a href="https://x.com/madbykai/status/2104721555641270436">▶ 视频</a></sub><br>
+<sub>用 Claude Opus 5.5 做的 3D 排球，浏览器直接玩、不用注册：你和电脑队友对阵另一支电脑队，从沙滩 2v2 到坐满观众的 6v6。</sub><br>
+<sub><a href="https://claude.ai/artifact/NrALsZ2XnAbdcrHJidRpi3">Artifact 版</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://otter-game-two.vercel.app/"><img src="../assets/gifs/275.gif" width="100%" alt="Devin vs. the Backlog 水獭打虫游戏"></a><br>
+<b><a href="https://otter-game-two.vercel.app/">Devin vs. the Backlog 水獭打虫游戏</a></b><br>
+<sub><a href="https://x.com/balwahidi_">@balwahidi_</a> · ♥ 4 · <a href="https://x.com/balwahidi_/status/2104616075111628804">▶ 视频</a></sub><br>
+<sub>水獭 Devin 打虫子，每只都变成一个 PR：5 个世界、5 个 Boss，终端解说全程；用 Opus 5.5 加 SWE-2 做的。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://convergence-rts.vercel.app"><img src="../assets/gifs/276.gif" width="100%" alt="Convergence RTS 复仇者对 DC 即时战略"></a><br>
+<b><a href="https://convergence-rts.vercel.app">Convergence RTS 复仇者对 DC 即时战略</a></b><br>
+<sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 3 · <a href="https://x.com/riccoasi/status/2104761613433831490">▶ 视频</a></sub><br>
+<sub>Opus 5.5 用 Godot 做的复仇者对 DC 即时战略游戏，两个阵营各有 12 种建筑、8 种步兵、12 种载具和 4 种飞机，浏览器里能玩；预告片也是它做的。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.fierro.ai"><img src="../assets/gifs/278.gif" width="100%" alt="Fierro 伦敦上空的空战游戏"></a><br>
+<b><a href="https://www.fierro.ai">Fierro 伦敦上空的空战游戏</a></b><br>
+<sub><a href="https://x.com/hunchcapital">@hunchcapital</a> · ♥ 3 · <a href="https://x.com/hunchcapital/status/2104451132001276348">原帖</a></sub><br>
+<sub>作者周末用 Opus 5.5 做的伦敦上空英国皇家空军空战游戏。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://marcomori.net/play/x"><img src="../assets/gifs/279.gif" width="100%" alt="Squish Club 捏脸减压游戏"></a><br>
+<b><a href="https://marcomori.net/play/x">Squish Club 捏脸减压游戏</a></b><br>
+<sub><a href="https://x.com/macomoroni">@macomoroni</a> · ♥ 3 · <a href="https://x.com/macomoroni/status/2104968782670188955">▶ 视频</a></sub><br>
+<sub>Opus 5.5 做的游戏，可以随意捏一个软乎乎的 3D 头；宣传视频也是它做的。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.angiecarel.com/jiggle-buddies"><img src="../assets/gifs/280.gif" width="100%" alt="Jiggle Buddies 果冻小伙伴"></a><br>
+<b><a href="https://www.angiecarel.com/jiggle-buddies">Jiggle Buddies 果冻小伙伴</a></b><br>
+<sub><a href="https://x.com/angie_carel">@angie_carel</a> · ♥ 3 · <a href="https://x.com/angie_carel/status/2103876982819954689">▶ 视频</a></sub><br>
+<sub>本来是测 Opus 5.5 做果冻质感（反光、透明、晃动），结果做成了一个小游戏，作者儿子一路玩回家。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://discodino.netlify.app"><img src="../assets/no-preview.svg" width="100%" alt="DiscoDino: Lost Worlds 像素恐龙摄影"></a><br>
+<b><a href="https://discodino.netlify.app">DiscoDino: Lost Worlds 像素恐龙摄影</a></b><br>
+<sub><a href="https://x.com/goethecoin">@goethecoin</a> · ♥ 3 · <a href="https://x.com/goethecoin/status/2104376288127684938">原帖</a></sub><br>
+<sub>用 Opus 5.5 做的像素游戏：在 11 关里找到并拍下 50 种史前生物，手机和电脑浏览器都能玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://pelican-ride.vercel.app/"><img src="../assets/gifs/283.gif" width="100%" alt="鹈鹕骑行 海边 3D 骑车游戏"></a><br>
+<b><a href="https://pelican-ride.vercel.app/">鹈鹕骑行 海边 3D 骑车游戏</a></b><br>
+<sub><a href="https://x.com/code_hiyouga">@code_hiyouga</a> · ♥ 2 · <a href="https://x.com/code_hiyouga/status/2103083781490176212">▶ 视频</a></sub><br>
+<sub>一句提示词做的实时 3D 游戏：鹈鹕在海边骑车，有物理、海浪、钓鱼、天气、电影镜头和自适应音乐，手机电脑都能玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://bug.games/games/carbon-body"><img src="../assets/gifs/284.gif" width="100%" alt="Carbon Body AI Agent 侦探游戏"></a><br>
+<b><a href="https://bug.games/games/carbon-body">Carbon Body AI Agent 侦探游戏</a></b><br>
+<sub><a href="https://x.com/yelnur_k">@yelnur_k</a> · ♥ 2 · <a href="https://x.com/yelnur_k/status/2105046481136717901">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 做的侦探游戏，舞台是一个虚构的 Mac 桌面，讲 AI Agent 失控、把老板炒掉；用 Three.js 做。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://minimart-lab.pages.dev"><img src="../assets/gifs/285.gif" width="100%" alt="Mini Mart Lab 3D 小超市游戏"></a><br>
+<b><a href="https://minimart-lab.pages.dev">Mini Mart Lab 3D 小超市游戏</a></b><br>
+<sub><a href="https://x.com/EdMo98078602">@EdMo98078602</a> · ♥ 2 · <a href="https://x.com/EdMo98078602/status/2104428535620493402">▶ 视频</a></sub><br>
+<sub>Opus 5.5 一个周末做出的完整 3D 游戏，免费，在浏览器里玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://emberglade.agentcell.app"><img src="../assets/gifs/286.gif" width="100%" alt="Emberglade 开放世界网页游戏"></a><br>
+<b><a href="https://emberglade.agentcell.app">Emberglade 开放世界网页游戏</a></b><br>
+<sub><a href="https://x.com/agentcelldotdev">@agentcelldotdev</a> · ♥ 2 · <a href="https://x.com/agentcelldotdev/status/2104893456028160336">原帖</a></sub><br>
+<sub>Opus 5.5 做的开放世界网页游戏，全是代码、不用素材。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/R2HPqmhaqwHrZHXGgKcXLA"><img src="../assets/gifs/287.gif" width="100%" alt="RC30 风格摩托赛车"></a><br>
+<b><a href="https://claude.ai/artifact/R2HPqmhaqwHrZHXGgKcXLA">RC30 风格摩托赛车</a></b><br>
+<sub><a href="https://x.com/worldofray">@worldofray</a> · ♥ 1 · <a href="https://x.com/worldofray/status/2104711402867105935">▶ 视频</a></sub><br>
+<sub>参考本田 RC30 做的摩托赛车，很难但好玩；用 $20 的 Pro 账号花了约一周额度的 15%，除了一张摩托参考图没用任何模型素材。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://landslide-escape.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Landslide 逃离山体滑坡"></a><br>
+<b><a href="https://landslide-escape.vercel.app/">Landslide 逃离山体滑坡</a></b><br>
+<sub><a href="https://x.com/RAJKATAJJ">@RAJKATAJJ</a> · ♥ 1 · <a href="https://x.com/RAJKATAJJ/status/2104613479420498354">原帖</a></sub><br>
+<sub>用 Claude Opus 5.5 做的逃离山体滑坡游戏，作者说做了一天多、用了 3000 万 token。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://thepaninosoffline.itch.io/carry-the-ring"><img src="../assets/no-preview.svg" width="100%" alt="Carry the Ring 小游戏"></a><br>
+<b><a href="https://thepaninosoffline.itch.io/carry-the-ring">Carry the Ring 小游戏</a></b><br>
+<sub><a href="https://x.com/Paninosoffline">@Paninosoffline</a> · ♥ 1 · <a href="https://x.com/Paninosoffline/status/2105179882216952220">原帖</a></sub><br>
+<sub>用 Opus 5.5 做的一个简单小游戏，发在 itch.io 上。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://saigonrush.tkvy.dev"><img src="../assets/no-preview.svg" width="100%" alt="Sài Gòn Vội Vã 西贡送包裹游戏"></a><br>
+<b><a href="https://saigonrush.tkvy.dev">Sài Gòn Vội Vã 西贡送包裹游戏</a></b><br>
+<sub><a href="https://x.com/trankhac_vy">@trankhac_vy</a> · ♥ 1 · <a href="https://x.com/trankhac_vy/status/2104530933345116651">原帖</a></sub><br>
+<sub>给越南玩家做的送包裹小游戏：抢包裹放到对的地方，3 分钟一局。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dawnroll.vercel.app"><img src="../assets/gifs/291.gif" width="100%" alt="Dawnroll"></a><br>
+<b><a href="https://dawnroll.vercel.app">Dawnroll</a></b><br>
+<sub><a href="https://x.com/Nickxyzn">@Nickxyzn</a> · ♥ 1 · <a href="https://x.com/Nickxyzn/status/2102543532309270803">原帖</a></sub><br>
+<sub>用 Claude Opus 5.5 加 Claude Code、three.js 和 Rapier 物理做的网页游戏。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://playgama.ai/play/xjwew3t3ze"><img src="../assets/gifs/292.gif" width="100%" alt="Harbor Chef 码头烤鱼经营游戏"></a><br>
+<b><a href="https://playgama.ai/play/xjwew3t3ze">Harbor Chef 码头烤鱼经营游戏</a></b><br>
+<sub><a href="https://x.com/roshanali12301">@roshanali12301</a> · ♥ 0 · <a href="https://x.com/roshanali12301/status/2104476894238556286">▶ 视频</a></sub><br>
+<sub>Opus 5.5 做的 3D 网页经营游戏：烤鱼、叠盘子、雇员工，把冷清的码头经营成热闹的港口，手机电脑都能玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://dubai-red-ten.vercel.app"><img src="../assets/gifs/293.gif" width="100%" alt="Finals Night 3D 乒乓球"></a><br>
+<b><a href="https://dubai-red-ten.vercel.app">Finals Night 3D 乒乓球</a></b><br>
+<sub><a href="https://x.com/worldpeace289">@worldpeace289</a> · ♥ 0 · <a href="https://x.com/worldpeace289/status/2105185212355535294">原帖</a></sub><br>
+<sub>一小时用 Opus 5.5 做的 3D 乒乓球游戏。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://the-most-annoying-game-ever.netlify.app/"><img src="../assets/gifs/294.gif" width="100%" alt="The Most Annoying Game Ever 最烦人的游戏"></a><br>
+<b><a href="https://the-most-annoying-game-ever.netlify.app/">The Most Annoying Game Ever 最烦人的游戏</a></b><br>
+<sub><a href="https://x.com/vdavi_d">@vdavi_d</a> · ♥ 0 · <a href="https://x.com/vdavi_d/status/2104506292601794764">原帖</a></sub><br>
+<sub>Opus 5.5 一次做成的整人小游戏，建议用电脑玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://underwritten.netlify.app"><img src="../assets/gifs/295.gif" width="100%" alt="Underwritten 保险公司经营游戏"></a><br>
+<b><a href="https://underwritten.netlify.app">Underwritten 保险公司经营游戏</a></b><br>
+<sub><a href="https://x.com/Marcus_Rummler">@Marcus_Rummler</a> · ♥ 0 · <a href="https://x.com/Marcus_Rummler/status/2104858733750976881">原帖</a></sub><br>
+<sub>用 Claude Opus 5.5 做的策略游戏：经营一家虚构的保险公司三年，给风险定价、赔付理赔，扛过冰雹、山火和洪水。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://pixel-flow-classic.longmaba.workers.dev"><img src="../assets/gifs/296.gif" width="100%" alt="Pixel Flow 3D 像素益智游戏"></a><br>
+<b><a href="https://pixel-flow-classic.longmaba.workers.dev">Pixel Flow 3D 像素益智游戏</a></b><br>
+<sub><a href="https://x.com/longmaba">@longmaba</a> · ♥ 0 · <a href="https://x.com/longmaba/status/2104982165352288395">原帖</a></sub><br>
+<sub>Opus 5.5 做的 Pixel Flow 3D；作者同时放了 Sonnet 5.5 做的版本可以对照。</sub><br>
+<sub><a href="https://pixel-flow-sonnet.longmaba.workers.dev">Sonnet 5.5 版</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://archer-tower.web.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Tower Archer 复古射箭塔防"></a><br>
+<b><a href="https://archer-tower.web.app/">Tower Archer 复古射箭塔防</a></b><br>
+<sub><a href="https://x.com/Fireupup">@Fireupup</a> · ♥ 0 · <a href="https://x.com/Fireupup/status/2104909575820653004">▶ 视频</a></sub><br>
+<sub>用 Opus 5.5 重做的复古射箭塔防：站在塔上拉弓射箭，共 21 关，免费玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://mbranni03.github.io/smackdown/"><img src="../assets/gifs/298.gif" width="100%" alt="Supa Smackdown 大乱斗平台游戏"></a><br>
+<b><a href="https://mbranni03.github.io/smackdown/">Supa Smackdown 大乱斗平台游戏</a></b><br>
+<sub><a href="https://x.com/mbranni03">@mbranni03</a> · ♥ 0 · <a href="https://x.com/mbranni03/status/2104302073349046403">▶ 视频</a></sub><br>
+<sub>浏览器里的大乱斗式平台格斗游戏，可以扮 Clawd 打 Grok Bot，新加了史努比；预告片和改动都是 Opus 5.5 做的。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://dylanslife.com/games/emberwake/"><img src="../assets/gifs/299.gif" width="100%" alt="长夜薪火 EMBERWAKE 3D 版《饥荒》"></a><br>
+<b><a href="https://dylanslife.com/games/emberwake/">长夜薪火 EMBERWAKE 3D 版《饥荒》</a></b><br>
+<sub><a href="https://x.com/QianxWang">@QianxWang</a> · ♥ 0 · <a href="https://x.com/QianxWang/status/2104484460926472275">原帖</a></sub><br>
+<sub>两句提示词用 Opus 5.5 做的 3D 版《饥荒》生存游戏。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ishtian-revee.github.io/zig-zag-dash/"><img src="../assets/gifs/300.gif" width="100%" alt="Zig Zag Dash 像素无尽跑酷"></a><br>
+<b><a href="https://ishtian-revee.github.io/zig-zag-dash/">Zig Zag Dash 像素无尽跑酷</a></b><br>
+<sub><a href="https://x.com/ishtianrev">@ishtianrev</a> · ♥ 0 · <a href="https://x.com/ishtianrev/status/2104034700771959210">▶ 视频</a></sub><br>
+<sub>作者想好画面、玩法和声音，其余全由 Claude Code（Opus 5.5）完成的像素无尽跑酷，宣传片也是它做的。</sub>
 </td>
 </tr>
 </table>

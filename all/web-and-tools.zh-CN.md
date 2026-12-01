@@ -1,4 +1,4 @@
-# 🧰 网页与工具 · 全部 33 个
+# 🧰 网页与工具 · 全部 36 个
 
 [← 回到首页](../README.zh-CN.md) · [English](web-and-tools.md) · **简体中文** · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -227,6 +227,26 @@
 <b><a href="https://airsup.ai/lab/ai-data-center">AI Data Center 可拆的 AI 数据中心</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ 视频</a></sub><br>
 <sub>让 Opus 5.5 做一个能在浏览器里拆开的 AI 数据中心：打开 72 块 GPU 的机柜、顺着冷却水走、抽出托盘，再关掉水泵看芯片升到 100 °C</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now 实时访客地球"></a><br>
+<b><a href="https://sael.net/here">Here now 实时访客地球</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ 视频</a></sub><br>
+<sub>让 Opus 5.5 把网站的实时访客数做成一个好看的地球页面。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="雨声小玩具 边听雨边玩的 Artifact"></a><br>
+<b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">雨声小玩具 边听雨边玩的 Artifact</a></b><br>
+<sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ 视频</a></sub><br>
+<sub>作者累了，请 Opus 5.5「做个能边听雨声边玩、也能光看着的东西」，得到这个 Artifact。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend 黑洞吸积盘"></a><br>
+<b><a href="https://amirhjalali.com/mrai/art/bend">Bend 黑洞吸积盘</a></b><br>
+<sub><a href="https://x.com/The_MrAI">@The_MrAI</a> · ♥ 3 · <a href="https://x.com/The_MrAI/status/2104068960035713523">▶ 视频</a></sub><br>
+<sub>按 Luminet 1979 年画法做的黑洞薄吸积盘，每个像素都是解出来的光线路径；凌晨 5 点由 Claude Opus 5.5 自动完成。</sub>
 </td>
 </tr>
 </table>

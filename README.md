@@ -5,8 +5,8 @@
 <h3>Things people built with Claude Opus 5.5 that you can actually open and play</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/live_works-123-6b4eff)](#-games)
-[![Demos](https://img.shields.io/badge/video_demos-120-ff7a59)](#-video-demos)
+[![Works](https://img.shields.io/badge/live_works-179-6b4eff)](#-games)
+[![Demos](https://img.shields.io/badge/video_demos-613-ff7a59)](#-video-demos)
 [![Links checked](https://img.shields.io/badge/links_checked-2026--12--01-2ea44f)](#-contributing)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -16,13 +16,13 @@
 
 </div>
 
-123 live works and 120 video demos built with Claude Opus 5.5, every link checked 2026-12-01. Updated daily; a ⭐ keeps it coming.
+179 live works and 613 video demos built with Claude Opus 5.5, every link checked 2026-12-01. Updated daily; a ⭐ keeps it coming.
 
 
 
 ## 📑 Contents
 
-[⭐ Most Loved](#-most-loved) · [🎮 Games](#-games) 50 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 32 · [🧰 Web Pages & Tools](#-web-pages--tools) 33 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 8 · [🎞 Motion Graphics & Promos](#-motion-graphics--promos) 15 · [📚 Explainers & Education](#-explainers--education) 21 · [🧊 3D & Simulations](#-3d--simulations) 27 · [🕹 Gameplay Videos](#-gameplay-videos) 25 · [🎵 Music, MVs & Short Films](#-music-mvs--short-films) 32 · [🤝 Contributing](#-contributing)
+[⭐ Most Loved](#-most-loved) · [🎮 Games](#-games) 97 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 38 · [🧰 Web Pages & Tools](#-web-pages--tools) 36 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 8 · [🎞 Motion Graphics & Promos](#-motion-graphics--promos) 221 · [📚 Explainers & Education](#-explainers--education) 86 · [🧊 3D & Simulations](#-3d--simulations) 80 · [🕹 Gameplay Videos](#-gameplay-videos) 76 · [🎵 Music, MVs & Short Films](#-music-mvs--short-films) 150 · [🤝 Contributing](#-contributing)
 
 ## ⭐ Most Loved
 
@@ -238,7 +238,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.md">See all 50 →</a></b></p>
+<p align="center"><b><a href="all/games.md">See all 97 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -410,7 +410,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.md">See all 32 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.md">See all 38 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -582,7 +582,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.md">See all 33 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.md">See all 36 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -688,13 +688,39 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/kevin_t_ngo/status/2110722582689546297"><img src="assets/gifs/305.gif" width="100%" alt="An unofficial commercial for Apple HomeView"></a><br>
+<b><a href="https://x.com/kevin_t_ngo/status/2110722582689546297">An unofficial commercial for Apple HomeView</a></b><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 4.9k · <a href="https://x.com/kevin_t_ngo/status/2110722582689546297">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/eta1ia/status/2103779108438077923"><img src="assets/gifs/306.gif" width="100%" alt="ToDopa, a to-do app that makes you start"></a><br>
+<b><a href="https://x.com/eta1ia/status/2103779108438077923">ToDopa, a to-do app that makes you start</a></b><br>
+<sub><a href="https://x.com/eta1ia">@eta1ia</a> · ♥ 4.8k · <a href="https://x.com/eta1ia/status/2103779108438077923">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/uxmiles/status/2104618175803609305"><img src="assets/gifs/156.gif" width="100%" alt="A launch video from 3 prompts"></a><br>
 <b><a href="https://x.com/uxmiles/status/2104618175803609305">A launch video from 3 prompts</a></b><br>
 <sub><a href="https://x.com/uxmiles">@uxmiles</a> · ♥ 4.7k · <a href="https://x.com/uxmiles/status/2104618175803609305">▶ Video</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/kenn/status/2103337314021937232"><img src="assets/gifs/307.gif" width="100%" alt="A 15-second motion reel from a single prompt"></a><br>
+<b><a href="https://x.com/kenn/status/2103337314021937232">A 15-second motion reel from a single prompt</a></b><br>
+<sub><a href="https://x.com/kenn">@kenn</a> · ♥ 4.6k · <a href="https://x.com/kenn/status/2103337314021937232">▶ Video</a></sub><br>
+
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ajith_io/status/2103449416325890146"><img src="assets/gifs/308.gif" width="100%" alt="A 15-second motion showreel from one prompt"></a><br>
+<b><a href="https://x.com/ajith_io/status/2103449416325890146">A 15-second motion showreel from one prompt</a></b><br>
+<sub><a href="https://x.com/ajith_io">@ajith_io</a> · ♥ 4.3k · <a href="https://x.com/ajith_io/status/2103449416325890146">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/DilumSanjaya/status/2111864428010582082"><img src="assets/gifs/179.gif" width="100%" alt="A cozy website concept for a coffee shop"></a><br>
 <b><a href="https://x.com/DilumSanjaya/status/2111864428010582082">A cozy website concept for a coffee shop</a></b><br>
@@ -707,36 +733,10 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 3.3k · <a href="https://x.com/deedydas/status/2102787937482252537">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/chetaslua/status/2119353034165891308"><img src="assets/gifs/186.gif" width="100%" alt="A set of light/dark mode toggles"></a><br>
-<b><a href="https://x.com/chetaslua/status/2119353034165891308">A set of light/dark mode toggles</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.3k · <a href="https://x.com/chetaslua/status/2119353034165891308">▶ Video</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/8co28/status/2102572322016370781"><img src="assets/gifs/188.gif" width="100%" alt="JIZURA, a lyric-video generator"></a><br>
-<b><a href="https://x.com/8co28/status/2102572322016370781">JIZURA, a lyric-video generator</a></b><br>
-<sub><a href="https://x.com/8co28">@8co28</a> · ♥ 3.1k · <a href="https://x.com/8co28/status/2102572322016370781">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/aiehon_aya/status/2103403361022419005"><img src="assets/gifs/201.gif" width="100%" alt="Beat-synced motion graphics"></a><br>
-<b><a href="https://x.com/aiehon_aya/status/2103403361022419005">Beat-synced motion graphics</a></b><br>
-<sub><a href="https://x.com/aiehon_aya">@aiehon_aya</a> · ♥ 2.7k · <a href="https://x.com/aiehon_aya/status/2103403361022419005">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/aicreataro/status/2108091976574988390"><img src="assets/gifs/228.gif" width="100%" alt="Sound and motion visualized in Blender"></a><br>
-<b><a href="https://x.com/aicreataro/status/2108091976574988390">Sound and motion visualized in Blender</a></b><br>
-<sub><a href="https://x.com/aicreataro">@aicreataro</a> · ♥ 1.6k · <a href="https://x.com/aicreataro/status/2108091976574988390">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.md">See all 15 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.md">See all 221 →</a></b></p>
 
 ### 📚 Explainers & Education
 
@@ -783,6 +783,12 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/treyscalez/status/2124805520263422440"><img src="assets/gifs/309.gif" width="100%" alt="A Vox-style map animation"></a><br>
+<b><a href="https://x.com/treyscalez/status/2124805520263422440">A Vox-style map animation</a></b><br>
+<sub><a href="https://x.com/treyscalez">@treyscalez</a> · ♥ 3.8k · <a href="https://x.com/treyscalez/status/2124805520263422440">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/lucian__03/status/2103494418477260830"><img src="assets/gifs/182.gif" width="100%" alt="A 3D dive into an Nvidia Blackwell GPU"></a><br>
 <b><a href="https://x.com/lucian__03/status/2103494418477260830">A 3D dive into an Nvidia Blackwell GPU</a></b><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 3.4k · <a href="https://x.com/lucian__03/status/2103494418477260830">▶ Video</a></sub><br>
@@ -794,36 +800,30 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/AiBreakfast">@AiBreakfast</a> · ♥ 3.2k · <a href="https://x.com/AiBreakfast/status/2108532134696903162">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/hanifproduktif/status/2109572982444265656"><img src="assets/gifs/311.gif" width="100%" alt="Hour-by-hour simulation: Singapore occupies Batam"></a><br>
+<b><a href="https://x.com/hanifproduktif/status/2109572982444265656">Hour-by-hour simulation: Singapore occupies Batam</a></b><br>
+<sub><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · ♥ 3.2k · <a href="https://x.com/hanifproduktif/status/2109572982444265656">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/techartist_/status/2114035463153742180"><img src="assets/gifs/194.gif" width="100%" alt="A 3D book on GCSE energy"></a><br>
 <b><a href="https://x.com/techartist_/status/2114035463153742180">A 3D book on GCSE energy</a></b><br>
 <sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2114035463153742180">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/techartist_/status/2117659337057517831"><img src="assets/gifs/195.gif" width="100%" alt="An interactive 3D physics book on electricity"></a><br>
 <b><a href="https://x.com/techartist_/status/2117659337057517831">An interactive 3D physics book on electricity</a></b><br>
 <sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 2.8k · <a href="https://x.com/techartist_/status/2117659337057517831">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/thebuggeddev/status/2104402407358919124"><img src="assets/gifs/196.gif" width="100%" alt="An electromagnetic field visualization"></a><br>
-<b><a href="https://x.com/thebuggeddev/status/2104402407358919124">An electromagnetic field visualization</a></b><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 2.8k · <a href="https://x.com/thebuggeddev/status/2104402407358919124">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2102844654169575547"><img src="assets/gifs/197.gif" width="100%" alt="A history of AI, made entirely in code"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2102844654169575547">A history of AI, made entirely in code</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.7k · <a href="https://x.com/kimmonismus/status/2102844654169575547">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-explainers.md">See all 21 →</a></b></p>
+<p align="center"><b><a href="all/video-explainers.md">See all 86 →</a></b></p>
 
 ### 🧊 3D & Simulations
 
@@ -910,7 +910,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.md">See all 27 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.md">See all 80 →</a></b></p>
 
 ### 🕹 Gameplay Videos
 
@@ -949,13 +949,19 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/JaydenDavisNC/status/2103357848961036304"><img src="assets/gifs/303.gif" width="100%" alt="Inkwave, a Splatoon-style game"></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2103357848961036304">Inkwave, a Splatoon-style game</a></b><br>
+<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 5.4k · <a href="https://x.com/JaydenDavisNC/status/2103357848961036304">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/0xAidanAi/status/2108303873538683065"><img src="assets/gifs/148.gif" width="100%" alt="Minecraft inside Red Dead Redemption 2"></a><br>
 <b><a href="https://x.com/0xAidanAi/status/2108303873538683065">Minecraft inside Red Dead Redemption 2</a></b><br>
 <sub><a href="https://x.com/0xAidanAi">@0xAidanAi</a> · ♥ 5.2k · <a href="https://x.com/0xAidanAi/status/2108303873538683065">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/noahwachnik/status/2102470200415166699"><img src="assets/gifs/151.gif" width="100%" alt="The Minecraft test, in the browser"></a><br>
 <b><a href="https://x.com/noahwachnik/status/2102470200415166699">The Minecraft test, in the browser</a></b><br>
@@ -968,36 +974,30 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 5.1k · <a href="https://x.com/Stefan_3D_AI/status/2103778468660162615">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/soyukke_game/status/2102641525071155565"><img src="assets/gifs/155.gif" width="100%" alt="A game: "The trolley problem is not a problem""></a><br>
 <b><a href="https://x.com/soyukke_game/status/2102641525071155565">A game: "The trolley problem is not a problem"</a></b><br>
 <sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · ♥ 5.1k · <a href="https://x.com/soyukke_game/status/2102641525071155565">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/chrisfirst/status/2104644598626934858"><img src="assets/gifs/304.gif" width="100%" alt="Fallout: New York, in the browser"></a><br>
+<b><a href="https://x.com/chrisfirst/status/2104644598626934858">Fallout: New York, in the browser</a></b><br>
+<sub><a href="https://x.com/chrisfirst">@chrisfirst</a> · ♥ 5.0k · <a href="https://x.com/chrisfirst/status/2104644598626934858">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/prasenx/status/2107451914954911838"><img src="assets/gifs/165.gif" width="100%" alt="A game Opus 5.5 fixed through 90,000 screenshots"></a><br>
 <b><a href="https://x.com/prasenx/status/2107451914954911838">A game Opus 5.5 fixed through 90,000 screenshots</a></b><br>
 <sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 4.1k · <a href="https://x.com/prasenx/status/2107451914954911838">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Rubzem/status/2104253584737230926"><img src="assets/gifs/166.gif" width="100%" alt="A seamless No Man's Sky-style game from one prompt"></a><br>
-<b><a href="https://x.com/Rubzem/status/2104253584737230926">A seamless No Man's Sky-style game from one prompt</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 4.0k · <a href="https://x.com/Rubzem/status/2104253584737230926">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/_MaxBlade/status/2102513817855094922"><img src="assets/gifs/169.gif" width="100%" alt="A multiplayer lawn-mowing simulator"></a><br>
-<b><a href="https://x.com/_MaxBlade/status/2102513817855094922">A multiplayer lawn-mowing simulator</a></b><br>
-<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 3.9k · <a href="https://x.com/_MaxBlade/status/2102513817855094922">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-gameplay.md">See all 25 →</a></b></p>
+<p align="center"><b><a href="all/video-gameplay.md">See all 76 →</a></b></p>
 
 ### 🎵 Music, MVs & Short Films
 
@@ -1016,19 +1016,33 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/donaldjewkes/status/2102801274173587569"><img src="assets/gifs/301.gif" width="100%" alt="A music video from 5 minutes of talking and 12 hours of Claude"></a><br>
+<b><a href="https://x.com/donaldjewkes/status/2102801274173587569">A music video from 5 minutes of talking and 12 hours of Claude</a></b><br>
+<sub><a href="https://x.com/donaldjewkes">@donaldjewkes</a> · ♥ 11.3k · <a href="https://x.com/donaldjewkes/status/2102801274173587569">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/devteamdrew/status/2102436464323661880"><img src="assets/gifs/302.gif" width="100%" alt="A world in orbit, pure JS"></a><br>
+<b><a href="https://x.com/devteamdrew/status/2102436464323661880">A world in orbit, pure JS</a></b><br>
+<sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 9.9k · <a href="https://x.com/devteamdrew/status/2102436464323661880">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/anabology/status/2105325733312884869"><img src="assets/gifs/131.gif" width="100%" alt="The Clodyssey"></a><br>
 <b><a href="https://x.com/anabology/status/2105325733312884869">The Clodyssey</a></b><br>
 <sub><a href="https://x.com/anabology">@anabology</a> · ♥ 9.7k · <a href="https://x.com/anabology/status/2105325733312884869">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="assets/gifs/139.gif" width="100%" alt="An animation where a girl asks Claude what it loves"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2102437977435893771">An animation where a girl asks Claude what it loves</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 6.2k · <a href="https://x.com/kevin_t_ngo/status/2102437977435893771">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_brightmirror/status/2104078568137675107"><img src="assets/gifs/142.gif" width="100%" alt="A short film for your doomer friend"></a><br>
 <b><a href="https://x.com/_brightmirror/status/2104078568137675107">A short film for your doomer friend</a></b><br>
@@ -1041,14 +1055,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/andrewjiang">@andrewjiang</a> · ♥ 5.4k · <a href="https://x.com/andrewjiang/status/2102987981695132140">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/minchoi/status/2106027834217259394"><img src="assets/gifs/149.gif" width="100%" alt="One prompt plus music, 12 hours later"></a><br>
 <b><a href="https://x.com/minchoi/status/2106027834217259394">One prompt plus music, 12 hours later</a></b><br>
 <sub><a href="https://x.com/minchoi">@minchoi</a> · ♥ 5.2k · <a href="https://x.com/minchoi/status/2106027834217259394">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/trikcode/status/2106599643014414696"><img src="assets/gifs/150.gif" width="100%" alt="Claude shows the inside of its own mind"></a><br>
 <b><a href="https://x.com/trikcode/status/2106599643014414696">Claude shows the inside of its own mind</a></b><br>
@@ -1061,30 +1075,16 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 5.1k · <a href="https://x.com/pleometric/status/2103082510607610023">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aug5thmusic/status/2102758849619062796"><img src="assets/gifs/157.gif" width="100%" alt="A fugue in the style of Bach"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2102758849619062796">A fugue in the style of Bach</a></b><br>
 <sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 4.4k · <a href="https://x.com/aug5thmusic/status/2102758849619062796">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/AIWarper/status/2106466745661980904"><img src="assets/gifs/159.gif" width="100%" alt="A retro anime sequence"></a><br>
-<b><a href="https://x.com/AIWarper/status/2106466745661980904">A retro anime sequence</a></b><br>
-<sub><a href="https://x.com/AIWarper">@AIWarper</a> · ♥ 4.4k · <a href="https://x.com/AIWarper/status/2106466745661980904">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shfred0/status/2102495989194236158"><img src="assets/gifs/164.gif" width="100%" alt="Claude animates its own life in brush strokes"></a><br>
-<b><a href="https://x.com/shfred0/status/2102495989194236158">Claude animates its own life in brush strokes</a></b><br>
-<sub><a href="https://x.com/shfred0">@shfred0</a> · ♥ 4.2k · <a href="https://x.com/shfred0/status/2102495989194236158">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.md">See all 32 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.md">See all 150 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -1106,6 +1106,6 @@ All works belong to their creators. This repository only indexes them, keeping s
 
 ## 📰 News
 
-- **2026-12-01**: +123 live works and +120 video demos. 
+- **2026-12-01**: +179 live works and +613 video demos. 
 - **2026-12-01**: Every entry now has a GIF preview.
 - **2026-12-01**: First release — 57 live works + 61 video demos.

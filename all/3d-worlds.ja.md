@@ -1,4 +1,4 @@
-# 🌍 3D ワールドとシーン · 全 32 件
+# 🌍 3D ワールドとシーン · 全 38 件
 
 [← メインリストに戻る](../README.ja.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · **日本語** · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -221,6 +221,47 @@
 <b><a href="https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd">宵川花火大会</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 101 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ 動画</a></sub><br>
 <sub>今年は花火大会のチケットが取れなかった作者が、Opus 5.5 と Three.js でブラウザに花火大会を丸ごと作った。音と残る煙にこだわっている。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://play-de-claude.vercel.app/"><img src="../assets/gifs/246.gif" width="100%" alt="Play De Claude：1990 年代のレコード店を再現"></a><br>
+<b><a href="https://play-de-claude.vercel.app/">Play De Claude：1990 年代のレコード店を再現</a></b><br>
+<sub><a href="https://x.com/illscience">@illscience</a> · ♥ 66 · <a href="https://x.com/illscience/status/2102913284190220421">▶ 動画</a></sub><br>
+<sub>1990 年代トロントに実在したレコード店「play de record」を一発で再現した、歩き回れる作品。作者によると Opus 5.5 は Blender を使い、音楽まで自分で見つけてきた。PC 推奨。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.roblox.com/games/115404945679619/Effects-Showcase"><img src="../assets/gifs/250.gif" width="100%" alt="Roblox のエフェクトショーケース"></a><br>
+<b><a href="https://www.roblox.com/games/115404945679619/Effects-Showcase">Roblox のエフェクトショーケース</a></b><br>
+<sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · ♥ 43 · <a href="https://x.com/JohnKlerAI/status/2107864520781926680">▶ 動画</a></sub><br>
+<sub>Opus 5.5 が 30 分で完全自律的に作った Roblox のエフェクト。ショーケース全体を Roblox で遊べる。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.nickconn.com/deep/ps550"><img src="../assets/gifs/252.gif" width="100%" alt="Braun PS550 のプロダクトフィルム"></a><br>
+<b><a href="https://www.nickconn.com/deep/ps550">Braun PS550 のプロダクトフィルム</a></b><br>
+<sub><a href="https://x.com/nicceasy">@nicceasy</a> · ♥ 32 · <a href="https://x.com/nicceasy/status/2108018789468250448">▶ 動画</a></sub><br>
+<sub>Opus 5.5 が CAD からサウンドまで一貫して作った Braun PS550 のプロダクトフィルム。Blender は一度も開いていない。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu"><img src="../assets/gifs/255.gif" width="100%" alt="ストロベリーケーキ（WebGPU）"></a><br>
+<b><a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu">ストロベリーケーキ（WebGPU）</a></b><br>
+<sub><a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a> · ♥ 23 · <a href="https://x.com/ImaStudio_ai/status/2104514806443303238">▶ 動画</a></sub><br>
+<sub>WebGPU とリアルタイムの軟体物理で作った、HTML ファイル 1 つのイチゴケーキ。押す、投げる、切るができ、どのかけらもぷるぷる揺れる。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://particle-beach.vercel.app/"><img src="../assets/gifs/258.gif" width="100%" alt="Particle Beach"></a><br>
+<b><a href="https://particle-beach.vercel.app/">Particle Beach</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ 動画</a></sub><br>
+<sub>Opus 5.5 が光る粒子とリボン状のストロークで描き直したサンタモニカのビーチ。プロモ動画も Opus 5.5 製。</sub><br>
+<sub><a href="https://github.com/ishuagrawal/particle-beach">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D、朝のジョギング"></a><br>
+<b><a href="https://sukhna-lake.trymurmur.studio/">Sukhna Lake 3D、朝のジョギング</a></b><br>
+<sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 3 · <a href="https://x.com/AsumaCodes/status/2104459374907584946">投稿</a></sub><br>
+<sub>Opus 5.5 で作った、チャンディーガルのスクナ湖の堤防を実寸で走るジョギング。冬の日の出、ボート、雨と霧付き。</sub>
 </td>
 </tr>
 </table>

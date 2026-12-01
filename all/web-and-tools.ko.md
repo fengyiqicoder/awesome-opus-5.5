@@ -1,4 +1,4 @@
-# 🧰 웹 페이지와 도구 · 전체 33개
+# 🧰 웹 페이지와 도구 · 전체 36개
 
 [← 메인 목록으로](../README.ko.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · **한국어** · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -227,6 +227,26 @@
 <b><a href="https://airsup.ai/lab/ai-data-center">분해해 볼 수 있는 AI 데이터센터</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ 영상</a></sub><br>
 <sub>브라우저에서 분해해 보는 AI 데이터센터. 72-GPU 랙을 열고, 냉각수를 따라가고, 트레이를 뽑은 뒤 펌프를 끄면 칩이 100 °C에 이릅니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now: 지구본 위의 실시간 방문자"></a><br>
+<b><a href="https://sael.net/here">Here now: 지구본 위의 실시간 방문자</a></b><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ 영상</a></sub><br>
+<sub>Opus 5.5가 사이트의 실시간 방문자 수를 볼만한 지구본으로 바꿨습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="비 오는 날 갖고 놀거나 그냥 바라보는 장난감"></a><br>
+<b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">비 오는 날 갖고 놀거나 그냥 바라보는 장난감</a></b><br>
+<sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ 영상</a></sub><br>
+<sub>제작자가 빗소리를 들으며 갖고 놀거나 그냥 바라볼 것을 Opus 5.5에 부탁했고, 이 Artifact를 받았습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend, 블랙홀"></a><br>
+<b><a href="https://amirhjalali.com/mrai/art/bend">Bend, 블랙홀</a></b><br>
+<sub><a href="https://x.com/The_MrAI">@The_MrAI</a> · ♥ 3 · <a href="https://x.com/The_MrAI/status/2104068960035713523">▶ 영상</a></sub><br>
+<sub>1979년 Luminet이 그린 대로 얇은 원반을 두른 블랙홀. 모든 픽셀이 풀어낸 빛의 경로입니다. Claude Opus 5.5가 무인으로 만들었습니다.</sub>
 </td>
 </tr>
 </table>
