@@ -22,7 +22,7 @@
 
 ## 📑 Sommaire
 
-[⭐ Les plus aimés](#-les-plus-aimés) · [🎮 Jeux](#-jeux) 97 · [🌍 Mondes et scènes 3D](#-mondes-et-scènes-3d) 38 · [🧰 Pages web et outils](#-pages-web-et-outils) 36 · [🎬 Animation et films](#-animation-et-films) 8 · [🎞 Motion design et promos](#-motion-design-et-promos) 221 · [📚 Explications et pédagogie](#-explications-et-pédagogie) 86 · [🧊 3D et simulations](#-3d-et-simulations) 80 · [🕹 Jeux en vidéo](#-jeux-en-vidéo) 76 · [🎵 Musique, clips et courts métrages](#-musique-clips-et-courts-métrages) 150 · [🤝 Contribuer](#-contribuer)
+[⭐ Les plus aimés](#-les-plus-aimés) · [🆕 Récents](#-récents) · [🎮 Jeux](#-jeux) 97 · [🌍 Mondes et scènes 3D](#-mondes-et-scènes-3d) 38 · [🧰 Pages web et outils](#-pages-web-et-outils) 36 · [🎬 Animation et films](#-animation-et-films) 8 · [🎞 Motion design et promos](#-motion-design-et-promos) 221 · [📚 Explications et pédagogie](#-explications-et-pédagogie) 86 · [🧊 3D et simulations](#-3d-et-simulations) 80 · [🕹 Jeux en vidéo](#-jeux-en-vidéo) 76 · [🎵 Musique, clips et courts métrages](#-musique-clips-et-courts-métrages) 150 · [🤝 Contribuer](#-contribuer)
 
 ## ⭐ Les plus aimés
 
@@ -65,6 +65,33 @@
 <b><a href="https://sael.net/gigacity">Gigacity</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 11.3k · <a href="https://x.com/RyanSael/status/2108203997480063196">▶ Vidéo</a></sub><br>
 <sub>Une ville infinie et entièrement procédurale qui tourne dans le navigateur en WebGPU. Le créateur dit que 100 % du code a été écrit par Opus 5.5.</sub>
+</td>
+</tr>
+</table>
+
+## 🆕 Récents
+
+Publiés ces 14 derniers jours, triés par j'aime.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv : les États-Unis en jeu de stratégie"></a><br>
+<b><a href="https://karpathy.ai/usaciv/">usaciv : les États-Unis en jeu de stratégie</a></b><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Vidéo</a></sub><br>
+<sub>Une carte des États-Unis façon Civilization remplie de données réelles. Opus 5.5 a récupéré et réconcilié 31 sources publiques (Census, BEA, BLS, NOAA, FAA et d'autres) sur une seule grille hexagonale de 25 km, en 7 heures et 45 000 lignes de code.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide : une barre latérale en verre liquide pour Windows"></a><br>
+<b><a href="https://github.com/Leonxlnx/glide">Glide : une barre latérale en verre liquide pour Windows</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vidéo</a></sub><br>
+<sub>Une petite pastille au bord de l'écran avec historique du presse-papiers, boutons de capture et d'enregistrement, captures récentes, une étagère à fichiers, une liste de tâches et le morceau en cours. Open source, réalisé avec Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vangok-opus.vercel.app/"><img src="assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>
+<b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky</a></b><br>
+<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ Vidéo</a></sub><br>
+<sub>Un champ de blé en gaussian splats inspiré de Van Gogh. Opus 5.5 a mis 53 minutes pour environ 12,14 $.</sub>
 </td>
 </tr>
 </table>

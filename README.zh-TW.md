@@ -22,7 +22,7 @@
 
 ## 📑 目錄
 
-[⭐ 最受歡迎](#-最受歡迎) · [🎮 遊戲](#-遊戲) 97 · [🌍 3D 世界與場景](#-3d-世界與場景) 38 · [🧰 網頁與工具](#-網頁與工具) 36 · [🎬 動畫與短片](#-動畫與短片) 8 · [🎞 動態設計與宣傳片](#-動態設計與宣傳片) 221 · [📚 講解與科普](#-講解與科普) 86 · [🧊 3D 與模擬](#-3d-與模擬) 80 · [🕹 遊戲實機](#-遊戲實機) 76 · [🎵 音樂、MV 與短片](#-音樂mv-與短片) 150 · [🤝 投稿](#-投稿)
+[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 97 · [🌍 3D 世界與場景](#-3d-世界與場景) 38 · [🧰 網頁與工具](#-網頁與工具) 36 · [🎬 動畫與短片](#-動畫與短片) 8 · [🎞 動態設計與宣傳片](#-動態設計與宣傳片) 221 · [📚 講解與科普](#-講解與科普) 86 · [🧊 3D 與模擬](#-3d-與模擬) 80 · [🕹 遊戲實機](#-遊戲實機) 76 · [🎵 音樂、MV 與短片](#-音樂mv-與短片) 150 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受歡迎
 
@@ -65,6 +65,33 @@
 <b><a href="https://sael.net/gigacity">Gigacity</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 11.3k · <a href="https://x.com/RyanSael/status/2108203997480063196">▶ 影片</a></sub><br>
 <sub>在瀏覽器裡用 WebGPU 跑的無限、完全程序化生成的城市。作者說程式碼 100% 由 Opus 5.5 寫成。</sub>
+</td>
+</tr>
+</table>
+
+## 🆕 最新
+
+過去 14 天內新發出來的作品，按讚數排序。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv：把美國做成策略遊戲"></a><br>
+<b><a href="https://karpathy.ai/usaciv/">usaciv：把美國做成策略遊戲</a></b><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 影片</a></sub><br>
+<sub>用真實資料填滿的《文明》風格美國地圖。Opus 5.5 花了 7 小時、寫了 4.5 萬行程式碼，把 31 個公開資料來源（Census、BEA、BLS、NOAA、FAA 等）拉進來並對齊到同一張 25 km 六角格地圖上。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide：Windows 的液態玻璃側邊欄"></a><br>
+<b><a href="https://github.com/Leonxlnx/glide">Glide：Windows 的液態玻璃側邊欄</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 影片</a></sub><br>
+<sub>螢幕邊緣的一顆小膠囊，有剪貼簿紀錄、截圖和錄影按鈕、最近擷取、檔案架、待辦和正在播放。開源，用 Opus 5.5 做的。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vangok-opus.vercel.app/"><img src="assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>
+<b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky</a></b><br>
+<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ 影片</a></sub><br>
+<sub>梵谷風格的高斯潑濺麥田。Opus 5.5 花了 53 分鐘、約 $12.14。</sub>
 </td>
 </tr>
 </table>

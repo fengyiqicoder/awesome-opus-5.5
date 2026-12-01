@@ -22,7 +22,7 @@ Claude Opus 5.5 で作られた公開作品 179 件と動画デモ 613 件。リ
 
 ## 📑 目次
 
-[⭐ 人気の作品](#-人気の作品) · [🎮 ゲーム](#-ゲーム) 97 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 38 · [🧰 Web ページとツール](#-web-ページとツール) 36 · [🎬 アニメーションと映像](#-アニメーションと映像) 8 · [🎞 モーショングラフィックスと PV](#-モーショングラフィックスと-pv) 221 · [📚 解説と教育](#-解説と教育) 86 · [🧊 3D とシミュレーション](#-3d-とシミュレーション) 80 · [🕹 ゲームプレイ動画](#-ゲームプレイ動画) 76 · [🎵 音楽・MV・短編](#-音楽mv短編) 150 · [🤝 投稿・貢献](#-投稿貢献)
+[⭐ 人気の作品](#-人気の作品) · [🆕 新着](#-新着) · [🎮 ゲーム](#-ゲーム) 97 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 38 · [🧰 Web ページとツール](#-web-ページとツール) 36 · [🎬 アニメーションと映像](#-アニメーションと映像) 8 · [🎞 モーショングラフィックスと PV](#-モーショングラフィックスと-pv) 221 · [📚 解説と教育](#-解説と教育) 86 · [🧊 3D とシミュレーション](#-3d-とシミュレーション) 80 · [🕹 ゲームプレイ動画](#-ゲームプレイ動画) 76 · [🎵 音楽・MV・短編](#-音楽mv短編) 150 · [🤝 投稿・貢献](#-投稿貢献)
 
 ## ⭐ 人気の作品
 
@@ -65,6 +65,33 @@ Claude Opus 5.5 で作られた公開作品 179 件と動画デモ 613 件。リ
 <b><a href="https://sael.net/gigacity">Gigacity</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 11.3k · <a href="https://x.com/RyanSael/status/2108203997480063196">▶ 動画</a></sub><br>
 <sub>ブラウザの WebGPU で動く、終わりのない完全プロシージャルな都市。作者いわくコードは 100% Opus 5.5 が書いた。</sub>
+</td>
+</tr>
+</table>
+
+## 🆕 新着
+
+過去 14 日以内に投稿された作品（いいね順）。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv：アメリカをストラテジーゲームに"></a><br>
+<b><a href="https://karpathy.ai/usaciv/">usaciv：アメリカをストラテジーゲームに</a></b><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 動画</a></sub><br>
+<sub>実データで埋めた『シヴィライゼーション』風のアメリカ地図。Opus 5.5 が 7 時間・4.5 万行のコードで、31 の公開データ（Census、BEA、BLS、NOAA、FAA など）を取り込み、1 枚の 25 km 六角グリッドにそろえた。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide：Windows のリキッドグラス風サイドバー"></a><br>
+<b><a href="https://github.com/Leonxlnx/glide">Glide：Windows のリキッドグラス風サイドバー</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 動画</a></sub><br>
+<sub>画面の端の小さなピル型 UI。クリップボード履歴、スクショと録画のボタン、最近のキャプチャ、ファイル置き場、ToDo、再生中の曲。オープンソース、Opus 5.5 製。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vangok-opus.vercel.app/"><img src="assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>
+<b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky</a></b><br>
+<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ 動画</a></sub><br>
+<sub>ゴッホ風のガウシアンスプラットの麦畑。Opus 5.5 で 53 分、約 $12.14。</sub>
 </td>
 </tr>
 </table>

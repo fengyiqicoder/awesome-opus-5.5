@@ -22,7 +22,7 @@ Claude Opus 5.5로 만든 작품 179개와 영상 데모 613개, 링크는 2026-
 
 ## 📑 목차
 
-[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🎮 게임](#-게임) 97 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 38 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 36 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 8 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 221 · [📚 설명과 교육](#-설명과-교육) 86 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 80 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 76 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 150 · [🤝 기여하기](#-기여하기)
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 97 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 38 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 36 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 8 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 221 · [📚 설명과 교육](#-설명과-교육) 86 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 80 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 76 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 150 · [🤝 기여하기](#-기여하기)
 
 ## ⭐ 가장 사랑받은 작품
 
@@ -65,6 +65,33 @@ Claude Opus 5.5로 만든 작품 179개와 영상 데모 613개, 링크는 2026-
 <b><a href="https://sael.net/gigacity">Gigacity</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 11.3k · <a href="https://x.com/RyanSael/status/2108203997480063196">▶ 영상</a></sub><br>
 <sub>브라우저에서 WebGPU로 돌아가는 끝없는 절차적 생성 도시. 제작자는 코드 100%를 Opus 5.5가 썼다고 합니다.</sub>
+</td>
+</tr>
+</table>
+
+## 🆕 최신
+
+지난 14일 안에 올라온 작품, 좋아요 순.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: 전략 게임이 된 미국"></a><br>
+<b><a href="https://karpathy.ai/usaciv/">usaciv: 전략 게임이 된 미국</a></b><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 영상</a></sub><br>
+<sub>실제 데이터로 채운 문명 스타일의 미국 지도. Opus 5.5가 31개 공개 데이터(Census, BEA, BLS, NOAA, FAA 등)를 모아 25km 육각 격자 하나에 맞췄습니다. 7시간, 코드 4만 5천 줄.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide: Windows용 리퀴드 글래스 사이드바"></a><br>
+<b><a href="https://github.com/Leonxlnx/glide">Glide: Windows용 리퀴드 글래스 사이드바</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 영상</a></sub><br>
+<sub>화면 가장자리에 붙는 작은 알약 모양 바. 클립보드 기록, 스크린샷·녹화 버튼, 최근 캡처, 파일 선반, 할 일, 재생 중인 곡을 보여 줍니다. 오픈소스, Opus 5.5로 만들었습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vangok-opus.vercel.app/"><img src="assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>
+<b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky</a></b><br>
+<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ 영상</a></sub><br>
+<sub>반 고흐에서 영감을 받은 가우시안 스플랫 밀밭. Opus 5.5로 53분, 약 $12.14.</sub>
 </td>
 </tr>
 </table>
