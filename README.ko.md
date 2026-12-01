@@ -14,6 +14,8 @@
 
 **🌐 웹 버전: [opuslist.000ooo.ooo](https://opuslist.000ooo.ooo/ko/)** (검색 가능, 작품별 상세 페이지)
 
+**🔗 자매 리스트: [Awesome Fable 5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) · [fablelist.000ooo.ooo](https://fablelist.000ooo.ooo/ko/)** — Claude Fable 5.2로 만든 작품
+
 </div>
 
 Claude Opus 5.5로 만든 작품 179개와 영상 데모 613개, 링크는 2026-12-01에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.

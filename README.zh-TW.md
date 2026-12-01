@@ -14,6 +14,8 @@
 
 **🌐 網頁版：[opuslist.000ooo.ooo](https://opuslist.000ooo.ooo/zh-tw/)**（可搜尋，每個作品都有詳情頁）
 
+**🔗 姊妹清單: [Awesome Fable 5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) · [fablelist.000ooo.ooo](https://fablelist.000ooo.ooo/zh-tw/)** — 用 Claude Fable 5.2 做的作品
+
 </div>
 
 179 個能直接打開的作品 + 613 個影片展示，都是用 Claude Opus 5.5 做的，連結 2026-12-01 實測過。每天更新，覺得有用就按個 ⭐。
