@@ -329,6 +329,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 972 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Voxyz_ai/status/2102531681450119426"><img src="../assets/gifs/365.gif" width="100%" alt="Small Print"></a><br>
 <b><a href="https://x.com/Voxyz_ai/status/2102531681450119426">Small Print</a></b><br>
 <sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 953 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ 영상</a></sub><br>
@@ -337,17 +343,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Hesamation/status/2103457566978162901"><img src="../assets/gifs/368.gif" width="100%" alt="2076년 이야기"></a><br>
 <b><a href="https://x.com/Hesamation/status/2103457566978162901">2076년 이야기</a></b><br>
-<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 936 · <a href="https://x.com/Hesamation/status/2103457566978162901">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 935 · <a href="https://x.com/Hesamation/status/2103457566978162901">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RileyRalmuto/status/2102679018206052828"><img src="../assets/gifs/369.gif" width="100%" alt="수학과 코드로 만든 테스트 클립"></a><br>
 <b><a href="https://x.com/RileyRalmuto/status/2102679018206052828">수학과 코드로 만든 테스트 클립</a></b><br>
 <sub><a href="https://x.com/RileyRalmuto">@RileyRalmuto</a> · ♥ 905 · <a href="https://x.com/RileyRalmuto/status/2102679018206052828">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102493303388475855"><img src="../assets/gifs/371.gif" width="100%" alt="「Oktoberfest」, 14분 만에 한 번에"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102493303388475855">「Oktoberfest」, 14분 만에 한 번에</a></b><br>
@@ -360,30 +366,24 @@
 <sub><a href="https://x.com/dashiAIxz">@dashiAIxz</a> · ♥ 869 · <a href="https://x.com/dashiAIxz/status/2103344448696648058">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nickwalton00/status/2102774951434695083"><img src="../assets/gifs/374.gif" width="100%" alt="애니메이션으로 만든 AI Dungeon 이야기"></a><br>
 <b><a href="https://x.com/nickwalton00/status/2102774951434695083">애니메이션으로 만든 AI Dungeon 이야기</a></b><br>
 <sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 867 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102482039522107417"><img src="../assets/gifs/379.gif" width="100%" alt="음악과 그림이 모두 JavaScript인 단편"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102482039522107417">음악과 그림이 모두 JavaScript인 단편</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 840 · <a href="https://x.com/chetaslua/status/2102482039522107417">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 839 · <a href="https://x.com/chetaslua/status/2102482039522107417">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="모든 게 이상한 방탈출 게임 홍보 영상"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">모든 게 이상한 방탈출 게임 홍보 영상</a></b><br>
 <sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 825 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이"></a><br>
-<b><a href="https://x.com/nakazakifam/status/2127657602318270867">작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 796 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -417,13 +417,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ring_hyacinth/status/2102986085328716066"><img src="../assets/gifs/391.gif" width="100%" alt="추석 콜라주 스타일 애니메이션"></a><br>
 <b><a href="https://x.com/ring_hyacinth/status/2102986085328716066">추석 콜라주 스타일 애니메이션</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 716 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/koldo2k/status/2103129343253778767"><img src="../assets/gifs/393.gif" width="100%" alt="애니메이션, 프롬프트 포함"></a><br>
 <b><a href="https://x.com/koldo2k/status/2103129343253778767">애니메이션, 프롬프트 포함</a></b><br>
-<sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 709 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 707 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -431,7 +431,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2103099194693271874"><img src="../assets/gifs/396.gif" width="100%" alt="AI가 만든 세계에 갇혔다는 걸 깨닫는 로봇"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2103099194693271874">AI가 만든 세계에 갇혔다는 걸 깨닫는 로봇</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 693 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 692 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -463,7 +463,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="8시간 만에 만든 90년대 만화풍 애니메이션"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">8시간 만에 만든 90년대 만화풍 애니메이션</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 491 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -477,7 +477,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="실사 산책 vlog에 합성한 애니메이션 리포터, 영상 생성 AI 없이"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">실사 산책 vlog에 합성한 애니메이션 리포터, 영상 생성 AI 없이</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 456 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 460 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -581,17 +581,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Shoalst0ne/status/2102640820776046818"><img src="../assets/gifs/475.gif" width="100%" alt="You are Gaspode"></a><br>
-<b><a href="https://x.com/Shoalst0ne/status/2102640820776046818">You are Gaspode</a></b><br>
-<sub><a href="https://x.com/Shoalst0ne">@Shoalst0ne</a> · ♥ 182 · <a href="https://x.com/Shoalst0ne/status/2102640820776046818">▶ 영상</a></sub><br>
+<a href="https://x.com/mablesjoseph/status/2103465246014746943"><img src="../assets/gifs/476.gif" width="100%" alt="45초 손그림 단편"></a><br>
+<b><a href="https://x.com/mablesjoseph/status/2103465246014746943">45초 손그림 단편</a></b><br>
+<sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · ♥ 182 · <a href="https://x.com/mablesjoseph/status/2103465246014746943">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/mablesjoseph/status/2103465246014746943"><img src="../assets/gifs/476.gif" width="100%" alt="45초 손그림 단편"></a><br>
-<b><a href="https://x.com/mablesjoseph/status/2103465246014746943">45초 손그림 단편</a></b><br>
-<sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · ♥ 182 · <a href="https://x.com/mablesjoseph/status/2103465246014746943">▶ 영상</a></sub><br>
+<a href="https://x.com/Shoalst0ne/status/2102640820776046818"><img src="../assets/gifs/475.gif" width="100%" alt="You are Gaspode"></a><br>
+<b><a href="https://x.com/Shoalst0ne/status/2102640820776046818">You are Gaspode</a></b><br>
+<sub><a href="https://x.com/Shoalst0ne">@Shoalst0ne</a> · ♥ 181 · <a href="https://x.com/Shoalst0ne/status/2102640820776046818">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -603,7 +603,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gandamu_ml/status/2103116003689550013"><img src="../assets/gifs/483.gif" width="100%" alt="Nightcall 픽셀 아트 데모"></a><br>
 <b><a href="https://x.com/gandamu_ml/status/2103116003689550013">Nightcall 픽셀 아트 데모</a></b><br>
-<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 164 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 165 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -663,7 +663,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Jeremybtc/status/2103153744523489659"><img src="../assets/gifs/505.gif" width="100%" alt="Clawd의 우주 대 Grok Bot의 우주"></a><br>
 <b><a href="https://x.com/Jeremybtc/status/2103153744523489659">Clawd의 우주 대 Grok Bot의 우주</a></b><br>
-<sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 110 · <a href="https://x.com/Jeremybtc/status/2103153744523489659">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 109 · <a href="https://x.com/Jeremybtc/status/2103153744523489659">▶ 영상</a></sub><br>
 
 </td>
 </tr>

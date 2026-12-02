@@ -1,4 +1,4 @@
-# 🎮 게임 · 전체 98개
+# 🎮 게임 · 전체 100개
 
 [← 메인 목록으로](../README.ko.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · **한국어** · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="../assets/gifs/002.gif" width="100%" alt="usaciv: 전략 게임이 된 미국"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: 전략 게임이 된 미국</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 영상</a></sub><br>
 <sub>실제 데이터로 채운 문명 스타일의 미국 지도. Opus 5.5가 31개 공개 데이터(Census, BEA, BLS, NOAA, FAA 등)를 모아 25km 육각 격자 하나에 맞췄습니다. 7시간, 코드 4만 5천 줄.</sub>
 </td>
 <td width="33%" valign="top">
@@ -103,7 +103,7 @@
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="../assets/gifs/040.gif" width="100%" alt="Tidewater"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 891 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 893 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 영상</a></sub><br>
 <sub>해안 마을 데모에서 자라난 아늑한 낚시 게임. 물고기를 잡아 팔고 낚시 도구와 배 부품을 삽니다. 이제 네이티브 WebGPU를 쓰며, 최적화로 60 FPS에서 100 FPS가 됐습니다.</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">소스 코드</a></sub>
 </td>
@@ -118,7 +118,7 @@
 <td width="33%" valign="top">
 <a href="https://wavedash.com/games/pressure-wash-panic"><img src="../assets/gifs/045.gif" width="100%" alt="Pressure Wash Panic"></a><br>
 <b><a href="https://wavedash.com/games/pressure-wash-panic">Pressure Wash Panic</a></b><br>
-<sub><a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 812 · <a href="https://x.com/chongdashu/status/2102674509593796808">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 813 · <a href="https://x.com/chongdashu/status/2102674509593796808">▶ 영상</a></sub><br>
 <sub>고압 세척기가 되어 모든 걸 닦되 식물, 자동차, 고양이는 피해야 하는 캐주얼 게임. 에셋은 Blender와 Tripo, 엔진은 Rust + Wasm + WebGPU. 모바일에서도 됩니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -132,7 +132,7 @@
 <td width="33%" valign="top">
 <a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/"><img src="../assets/gifs/048.gif" width="100%" alt="Pixel Shanghai: Lane Radio"></a><br>
 <b><a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/">Pixel Shanghai: Lane Radio</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 753 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 754 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ 영상</a></sub><br>
 <sub>제작자가 오래된 픽셀 아트 단편을 Opus 5.5에 주자 게임으로 만들었습니다. 도시를 돌며 상하이의 기억 42개를 모읍니다. 캐릭터와 지도는 Nano Banana Pro, 음악과 효과음은 페이지에서 실시간 합성. 원샷.</sub>
 </td>
 <td width="33%" valign="top">
@@ -185,7 +185,7 @@
 <td width="33%" valign="top">
 <a href="http://Karts.com"><img src="../assets/gifs/071.gif" width="100%" alt="KARTS.COM World Tour Grand Prix"></a><br>
 <b><a href="http://Karts.com">KARTS.COM World Tour Grand Prix</a></b><br>
-<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 528 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 529 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ 영상</a></sub><br>
 <sub>도시 트랙 20개를 달리는 3D 카트 레이서. 트랙은 Opus 5.5와 Blender로 만들고, 캐릭터는 Nano Banana와 ChatGPT로 그려 Tripo3D로 3D화한 뒤 모두 Three.js에서 합쳤습니다.</sub>
 </td>
 </tr>
@@ -225,7 +225,7 @@
 <td width="33%" valign="top">
 <a href="https://brant-airster.wasmer.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Brant Airster"></a><br>
 <b><a href="https://brant-airster.wasmer.app/">Brant Airster</a></b><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 321 · <a href="https://x.com/thebuggeddev/status/2114377433369739331">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 319 · <a href="https://x.com/thebuggeddev/status/2114377433369739331">▶ 영상</a></sub><br>
 <sub>테슬라 로드스터에서 영감을 받은, 도로를 달리다 하늘로 날아오르는 바이크. 전부 코드이며 주행과 비행 전환이 매끄럽습니다.</sub>
 </td>
 </tr>
@@ -279,7 +279,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Vos8wdB8Jenz9FopZWeRMb"><img src="../assets/gifs/104.gif" width="100%" alt="DOUBLE FEATURE"></a><br>
 <b><a href="https://claude.ai/artifact/Vos8wdB8Jenz9FopZWeRMb">DOUBLE FEATURE</a></b><br>
-<sub><a href="https://x.com/SestinaTW">@SestinaTW</a> · ♥ 186 · <a href="https://x.com/SestinaTW/status/2104045641706189192">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SestinaTW">@SestinaTW</a> · ♥ 187 · <a href="https://x.com/SestinaTW/status/2104045641706189192">▶ 영상</a></sub><br>
 <sub>Claude Opus 5.5로 만든 컵헤드풍 미니 게임. 카툰 형태와 소리를 살렸습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -364,13 +364,19 @@
 <sub>제작자가 샌프란시스코 Fleet Week를 보고 Crayon에서 Opus 5.5로 만든 제트기 게임.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://world-domination.lol"><img src="../assets/gifs/809.gif" width="100%" alt="World Domination — 멀티플레이 정복 전략 게임"></a><br>
+<b><a href="https://world-domination.lol">World Domination — 멀티플레이 정복 전략 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/oak_investor">@oak_investor</a> · ♥ 42 · <a href="https://x.com/oak_investor/status/2127840879415038002">▶ 영상</a></sub><br>
+<sub>브라우저에서 하는 멀티플레이 정복 전략 게임으로, 싱글 모드, 친구용 비공개 월드, 음성 채팅이 있으며 활성 플레이어는 약 2,200명입니다. Claude Opus 5.5로 만들고 Fable 5.2로 검토했습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59"><img src="../assets/gifs/251.gif" width="100%" alt="Crayon Motors"></a><br>
 <b><a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59">Crayon Motors</a></b><br>
 <sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 34 · <a href="https://x.com/TusharXo/status/2103996624573968748">▶ 영상</a></sub><br>
 <sub>Crayon에서 Claude Opus 5.5로 출시한 도시 드라이빙 게임. 스토리 미션, 도시 지도, 도보 탐험이 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gordensun.github.io/last-firewall/"><img src="../assets/gifs/253.gif" width="100%" alt="LAST FIREWALL"></a><br>
 <b><a href="https://gordensun.github.io/last-firewall/">LAST FIREWALL</a></b><br>
@@ -383,20 +389,28 @@
 <sub><a href="https://x.com/haruka_apps">@haruka_apps</a> · ♥ 29 · <a href="https://x.com/haruka_apps/status/2102703140080673090">▶ 영상</a></sub><br>
 <sub>Opus 5.5로 만든 핀볼 테이블 3개짜리 게임 센터. 데스크톱 전용.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ainthropos.itch.io/nacre"><img src="../assets/gifs/795.gif" width="100%" alt="NACRE — 700 KB HTML 파일 하나로 된 어드벤처 게임"></a><br>
 <b><a href="https://ainthropos.itch.io/nacre">NACRE — 700 KB HTML 파일 하나로 된 어드벤처 게임</a></b><br>
 <sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ 영상</a></sub><br>
 <sub>1장을 플레이할 수 있는 어드벤처 게임으로, 게임 전체가 700 KB HTML 파일 하나이며 8시간 만에 처음부터 바이브 코딩했습니다. three.js 없이 Opus 5.5가 자체 WebGL2 엔진을 만들었고, 사운드에만 Magnific MCP를 썼습니다.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — 그림자극 스타일 액션 게임"></a><br>
+<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — 그림자극 스타일 액션 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 27 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ 영상</a></sub><br>
+<sub>중국 전지·그림자극 스타일의 3D 액션 게임으로, 수묵 칠기 반사, 충격파 물결, 화살 패링, 방패를 깨는 강베기가 있습니다. Fable 5.2가 총괄하고 Opus 5.5가 실행했으며 모델은 Tripo로 만들었습니다. 브라우저에서 플레이할 수 있습니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss"></a><br>
 <b><a href="https://sael.net/final-boss">The Final Boss</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 22 · <a href="https://x.com/RyanSael/status/2102970980398489940">▶ 영상</a></sub><br>
 <sub>Opus 5.5로 만든 미니 보스 아레나: 황금 번개 드래곤 한 마리와 쓰러진 라이벌 셋.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://transformer.scottsun.io"><img src="../assets/gifs/259.gif" width="100%" alt="Transformer"></a><br>
 <b><a href="https://transformer.scottsun.io">Transformer</a></b><br>
@@ -409,14 +423,14 @@
 <sub><a href="https://x.com/lucaxyzz">@lucaxyzz</a> · ♥ 17 · <a href="https://x.com/lucaxyzz/status/2104198092845420553">▶ 영상</a></sub><br>
 <sub>Opus 5.5로 사흘 동안 만든 갓 오브 워 스타일 액션 게임: 체인 블레이드 콤보, 띄우기, 마법으로 4막에 걸쳐 타르타로스를 탈출합니다. 티저는 게임 안에서 녹화했습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://homie.rocks/span-nine/"><img src="../assets/gifs/261.gif" width="100%" alt="Span Nine, 온라인 멀티플레이 우주 레이서"></a><br>
 <b><a href="https://homie.rocks/span-nine/">Span Nine, 온라인 멀티플레이 우주 레이서</a></b><br>
 <sub><a href="https://x.com/Ryancampbell">@Ryancampbell</a> · ♥ 13 · <a href="https://x.com/Ryancampbell/status/2105160746363662816">▶ 영상</a></sub><br>
 <sub>Opus 5.1이 먼저 우주 레이서로 바꾼 카트 게임을 Opus 5.5가 다듬고 온라인 멀티플레이로 만들었습니다. 데스크톱, 휴대폰, TV 브라우저에서 플레이.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://contAInment.replit.app"><img src="../assets/gifs/262.gif" width="100%" alt="Containment"></a><br>
 <b><a href="https://contAInment.replit.app">Containment</a></b><br>
@@ -429,14 +443,14 @@
 <sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · ♥ 12 · <a href="https://x.com/EnvolDev/status/2104947552328261810">▶ 영상</a></sub><br>
 <sub>프롬프트 하나로 만든 마리오 카트 스타일 레이서: 트랙 4개, 레이서 8명, 아이템 9개, 드리프트와 그랑프리. 약 5시간, $125.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tmquy.com/pokemon-battleline"><img src="../assets/gifs/264.gif" width="100%" alt="Pokémon Battleline"></a><br>
 <b><a href="https://tmquy.com/pokemon-battleline">Pokémon Battleline</a></b><br>
 <sub><a href="https://x.com/MQuy90">@MQuy90</a> · ♥ 12 · <a href="https://x.com/MQuy90/status/2104910127237398789">▶ 영상</a></sub><br>
 <sub>Opus 5.5로 만든 포켓몬 타워 디펜스 RPG: 스토리 모드, 맵 빌더, 2~6인 협동.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP"><img src="../assets/gifs/265.gif" width="100%" alt="The Kite"></a><br>
 <b><a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP">The Kite</a></b><br>
@@ -450,14 +464,14 @@
 <sub>Opus 5.5로 만든 3D 배틀로얄 겸 좀비 서바이벌 게임.</sub><br>
 <sub><a href="https://github.com/harukaappscreate/LASTFALL">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aikids.guru/boatrace"><img src="../assets/gifs/267.gif" width="100%" alt="River Rush"></a><br>
 <b><a href="https://www.aikids.guru/boatrace">River Rush</a></b><br>
 <sub><a href="https://x.com/phildani7">@phildani7</a> · ♥ 6 · <a href="https://x.com/phildani7/status/2104426781923237926">▶ 영상</a></sub><br>
 <sub>다른 제작자의 장면에서 영감을 받아 Opus 5.5로 만든 강 보트 레이스 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://avengers-last-stand.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="Avengers: Last Stand"></a><br>
 <b><a href="https://avengers-last-stand.vercel.app">Avengers: Last Stand</a></b><br>
@@ -470,14 +484,14 @@
 <sub><a href="https://x.com/_nilni">@_nilni</a> · ♥ 5 · <a href="https://x.com/_nilni/status/2105157614355268011">▶ 영상</a></sub><br>
 <sub>Opus 5.5로 만든 브라우저용 3대3 칼바람식 MOBA로, 휴대폰을 세로로 들고 하도록 만들었고 친구와 함께 할 수 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://clunk.games/en"><img src="../assets/gifs/270.gif" width="100%" alt="Clunk Games"></a><br>
 <b><a href="https://clunk.games/en">Clunk Games</a></b><br>
 <sub><a href="https://x.com/clunk_games">@clunk_games</a> · ♥ 5 · <a href="https://x.com/clunk_games/status/2104406342643634376">▶ 영상</a></sub><br>
 <sub>Opus 5.5로 만든 블록 게임 3종(타워, 부수기, 퍼즐). 휴대폰이나 PC 브라우저에서 플레이.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://flipclash.hii-studio.com/?auto=1&theme=city"><img src="../assets/gifs/271.gif" width="100%" alt="FLIP CLASH 도시"></a><br>
 <b><a href="https://flipclash.hii-studio.com/?auto=1&theme=city">FLIP CLASH 도시</a></b><br>
@@ -490,14 +504,14 @@
 <sub><a href="https://x.com/israelfemiojo">@israelfemiojo</a> · ♥ 5 · <a href="https://x.com/israelfemiojo/status/2104900132105818548">게시물</a></sub><br>
 <sub>캐릭터를 설득해 '예'라고 말하게 만드는, Opus 5.5로 만든 게임.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://poker.gustycube.com"><img src="../assets/gifs/273.gif" width="100%" alt="Pixel Poker"></a><br>
 <b><a href="https://poker.gustycube.com">Pixel Poker</a></b><br>
 <sub><a href="https://x.com/BennettSchwartz">@BennettSchwartz</a> · ♥ 4 · <a href="https://x.com/BennettSchwartz/status/2104791643107000437">게시물</a></sub><br>
 <sub>Opus 5.5로 만든 발라트로 스타일 홀덤 포커 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://volleyball-zeta.vercel.app/"><img src="../assets/gifs/274.gif" width="100%" alt="Volley Rally, 3D 배구"></a><br>
 <b><a href="https://volleyball-zeta.vercel.app/">Volley Rally, 3D 배구</a></b><br>
@@ -511,14 +525,14 @@
 <sub><a href="https://x.com/balwahidi_">@balwahidi_</a> · ♥ 4 · <a href="https://x.com/balwahidi_/status/2104616075111628804">▶ 영상</a></sub><br>
 <sub>수달 Devin이 PR로 바뀌는 버그를 쏩니다: 월드 5개, 보스 5명, 내레이션하는 터미널. Opus 5.5와 SWE-2로 제작.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://convergence-rts.vercel.app"><img src="../assets/gifs/276.gif" width="100%" alt="Convergence RTS"></a><br>
 <b><a href="https://convergence-rts.vercel.app">Convergence RTS</a></b><br>
 <sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 3 · <a href="https://x.com/riccoasi/status/2104761613433831490">▶ 영상</a></sub><br>
 <sub>Opus 5.5가 Godot로 만든 어벤져스 대 DC 실시간 전략 게임으로, 브라우저에서 플레이합니다. 진영 두 개에 각각 건물 12, 보병 8, 차량 12, 항공기 4. 트레일러도 만들었습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.fierro.ai"><img src="../assets/gifs/278.gif" width="100%" alt="Fierro: 런던 상공의 RAF 공중전"></a><br>
 <b><a href="https://www.fierro.ai">Fierro: 런던 상공의 RAF 공중전</a></b><br>
@@ -531,14 +545,14 @@
 <sub><a href="https://x.com/macomoroni">@macomoroni</a> · ♥ 3 · <a href="https://x.com/macomoroni/status/2104968782670188955">▶ 영상</a></sub><br>
 <sub>말랑한 3D 머리를 주무르는 스트레스 해소 게임. 게임과 영상 모두 Opus 5.5가 만들었습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.angiecarel.com/jiggle-buddies"><img src="../assets/gifs/280.gif" width="100%" alt="Jiggle Buddies"></a><br>
 <b><a href="https://www.angiecarel.com/jiggle-buddies">Jiggle Buddies</a></b><br>
 <sub><a href="https://x.com/angie_carel">@angie_carel</a> · ♥ 3 · <a href="https://x.com/angie_carel/status/2103876982819954689">▶ 영상</a></sub><br>
 <sub>Opus 5.5의 젤리 질감(반사, 투명도, 출렁임) 테스트로 시작했는데, 제작자의 아들이 집에 가는 내내 한 게임이 됐습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://discodino.netlify.app"><img src="../assets/gifs/281.gif" width="100%" alt="DiscoDino: Lost Worlds"></a><br>
 <b><a href="https://discodino.netlify.app">DiscoDino: Lost Worlds</a></b><br>
@@ -551,14 +565,14 @@
 <sub><a href="https://x.com/code_hiyouga">@code_hiyouga</a> · ♥ 2 · <a href="https://x.com/code_hiyouga/status/2103083781490176212">▶ 영상</a></sub><br>
 <sub>프롬프트 하나로 만든 실시간 3D 게임: 펠리컨이 자전거로 바닷가 세상을 달립니다. 물리, 파도, 낚시, 날씨, 시네마틱 카메라, 적응형 음악. 휴대폰과 데스크톱 지원.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bug.games/games/carbon-body"><img src="../assets/gifs/284.gif" width="100%" alt="Carbon Body, 탐정 게임"></a><br>
 <b><a href="https://bug.games/games/carbon-body">Carbon Body, 탐정 게임</a></b><br>
 <sub><a href="https://x.com/yelnur_k">@yelnur_k</a> · ♥ 2 · <a href="https://x.com/yelnur_k/status/2105046481136717901">▶ 영상</a></sub><br>
 <sub>폭주해 상사를 해고하는 AI Agent에 관한 탐정 게임. 가상의 Mac 데스크톱이 무대이며 Opus 5.5와 Three.js로 만들었습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://minimart-lab.pages.dev"><img src="../assets/gifs/285.gif" width="100%" alt="Mini Mart Lab"></a><br>
 <b><a href="https://minimart-lab.pages.dev">Mini Mart Lab</a></b><br>
@@ -571,14 +585,14 @@
 <sub><a href="https://x.com/agentcelldotdev">@agentcelldotdev</a> · ♥ 2 · <a href="https://x.com/agentcelldotdev/status/2104893456028160336">게시물</a></sub><br>
 <sub>Claude Opus 5.5로 만든 오픈월드 브라우저 게임. 100% 코드, 에셋 0개.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/R2HPqmhaqwHrZHXGgKcXLA"><img src="../assets/gifs/287.gif" width="100%" alt="Honda RC30에서 영감받은 오토바이 레이서"></a><br>
 <b><a href="https://claude.ai/artifact/R2HPqmhaqwHrZHXGgKcXLA">Honda RC30에서 영감받은 오토바이 레이서</a></b><br>
 <sub><a href="https://x.com/worldofray">@worldofray</a> · ♥ 1 · <a href="https://x.com/worldofray/status/2104711402867105935">▶ 영상</a></sub><br>
 <sub>Honda RC30에서 영감받은, 어렵지만 재미있는 오토바이 레이싱 게임. $20 Pro 요금제로 주간 사용량의 약 15%와 바이크 참고 이미지 한 장만 썼습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://landslide-escape.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Landslide, 탈출 게임"></a><br>
 <b><a href="https://landslide-escape.vercel.app/">Landslide, 탈출 게임</a></b><br>
@@ -591,14 +605,14 @@
 <sub><a href="https://x.com/Paninosoffline">@Paninosoffline</a> · ♥ 1 · <a href="https://x.com/Paninosoffline/status/2105179882216952220">게시물</a></sub><br>
 <sub>Opus 5.5로 만든 작고 단순한 게임으로, itch.io에 올라와 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://saigonrush.tkvy.dev"><img src="../assets/no-preview.svg" width="100%" alt="Sài Gòn Vội Vã"></a><br>
+<a href="https://saigonrush.tkvy.dev"><img src="../assets/gifs/290.gif" width="100%" alt="Sài Gòn Vội Vã"></a><br>
 <b><a href="https://saigonrush.tkvy.dev">Sài Gòn Vội Vã</a></b><br>
 <sub><a href="https://x.com/trankhac_vy">@trankhac_vy</a> · ♥ 1 · <a href="https://x.com/trankhac_vy/status/2104530933345116651">게시물</a></sub><br>
 <sub>남은 Opus 5.5 사용량으로 만든, 베트남 플레이어를 위한 3분짜리 택배 배달 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dawnroll.vercel.app"><img src="../assets/gifs/291.gif" width="100%" alt="Dawnroll"></a><br>
 <b><a href="https://dawnroll.vercel.app">Dawnroll</a></b><br>
@@ -611,14 +625,14 @@
 <sub><a href="https://x.com/roshanali12301">@roshanali12301</a> · ♥ 0 · <a href="https://x.com/roshanali12301/status/2104476894238556286">▶ 영상</a></sub><br>
 <sub>Opus 5.5로 만든 3D 브라우저 경영 게임: 생선을 굽고 접시를 쌓고 직원을 고용해 한적한 부두를 북적이는 항구로 키웁니다. 휴대폰이나 PC에서 실행.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dubai-red-ten.vercel.app"><img src="../assets/gifs/293.gif" width="100%" alt="Finals Night: 3D 탁구"></a><br>
 <b><a href="https://dubai-red-ten.vercel.app">Finals Night: 3D 탁구</a></b><br>
 <sub><a href="https://x.com/worldpeace289">@worldpeace289</a> · ♥ 0 · <a href="https://x.com/worldpeace289/status/2105185212355535294">게시물</a></sub><br>
 <sub>Opus 5.5로 한 시간 만에 만든 3D 탁구 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://the-most-annoying-game-ever.netlify.app/"><img src="../assets/gifs/294.gif" width="100%" alt="The Most Annoying Game Ever"></a><br>
 <b><a href="https://the-most-annoying-game-ever.netlify.app/">The Most Annoying Game Ever</a></b><br>
@@ -631,8 +645,6 @@
 <sub><a href="https://x.com/Marcus_Rummler">@Marcus_Rummler</a> · ♥ 0 · <a href="https://x.com/Marcus_Rummler/status/2104858733750976881">게시물</a></sub><br>
 <sub>Claude Opus 5.5로 만든 전략 게임: 가상의 보험사를 3년간 운영하며 위험을 가격에 매기고 보험금을 지급하고 우박, 산불, 홍수를 버텨냅니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pixel-flow-classic.longmaba.workers.dev"><img src="../assets/gifs/296.gif" width="100%" alt="Pixel Flow 3D"></a><br>
 <b><a href="https://pixel-flow-classic.longmaba.workers.dev">Pixel Flow 3D</a></b><br>
@@ -640,6 +652,8 @@
 <sub>Pixel Flow 3D의 Opus 5.5 버전. 제작자는 비교용으로 Sonnet 5.5 버전도 올렸습니다.</sub><br>
 <sub><a href="https://pixel-flow-sonnet.longmaba.workers.dev">Sonnet 5.5 version</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://archer-tower.web.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Tower Archer, 레트로 활쏘기 게임"></a><br>
 <b><a href="https://archer-tower.web.app/">Tower Archer, 레트로 활쏘기 게임</a></b><br>
@@ -652,14 +666,14 @@
 <sub><a href="https://x.com/mbranni03">@mbranni03</a> · ♥ 0 · <a href="https://x.com/mbranni03/status/2104302073349046403">▶ 영상</a></sub><br>
 <sub>브라우저에서 하는 스매시 스타일 플랫폼 격투 게임: Clawd로 Grok Bot과 싸우며, 이제 스누피도 나옵니다. 트레일러와 수정은 Opus 5.5가 했습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dylanslife.com/games/emberwake/"><img src="../assets/gifs/299.gif" width="100%" alt="Emberwake"></a><br>
 <b><a href="https://dylanslife.com/games/emberwake/">Emberwake</a></b><br>
 <sub><a href="https://x.com/QianxWang">@QianxWang</a> · ♥ 0 · <a href="https://x.com/QianxWang/status/2104484460926472275">게시물</a></sub><br>
 <sub>Opus 5.5에 프롬프트 두 번으로 만든 3D판 『돈 스타브』.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ishtian-revee.github.io/zig-zag-dash/"><img src="../assets/gifs/300.gif" width="100%" alt="Zig Zag Dash"></a><br>
 <b><a href="https://ishtian-revee.github.io/zig-zag-dash/">Zig Zag Dash</a></b><br>

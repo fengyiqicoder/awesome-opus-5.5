@@ -23,7 +23,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/arafune/status/2118582485412131107"><img src="../assets/gifs/146.gif" width="100%" alt="Une scène Blender modélisée presque entièrement par Opus 5.5 lui-même"></a><br>
 <b><a href="https://x.com/arafune/status/2118582485412131107">Une scène Blender modélisée presque entièrement par Opus 5.5 lui-même</a></b><br>
-<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.5k · <a href="https://x.com/arafune/status/2118582485412131107">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -117,7 +117,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/poolio/status/2102445641205248145"><img src="../assets/gifs/314.gif" width="100%" alt="Du croquis à la simulation"></a><br>
 <b><a href="https://x.com/poolio/status/2102445641205248145">Du croquis à la simulation</a></b><br>
-<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.3k · <a href="https://x.com/poolio/status/2102445641205248145">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.4k · <a href="https://x.com/poolio/status/2102445641205248145">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -209,6 +209,12 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.5k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/superalesha/status/2102487989381156991"><img src="../assets/gifs/335.gif" width="100%" alt="Une animation d'une minute, Opus aux commandes de Blender"></a><br>
 <b><a href="https://x.com/superalesha/status/2102487989381156991">Une animation d'une minute, Opus aux commandes de Blender</a></b><br>
 <sub><a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.4k · <a href="https://x.com/superalesha/status/2102487989381156991">▶ Vidéo</a></sub><br>
@@ -220,14 +226,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · ♥ 1.3k · <a href="https://x.com/maxt3chno/status/2105216139647127750">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AlexPi194641/status/2120248196584648758"><img src="../assets/gifs/240.gif" width="100%" alt="Un plan d'effets visuels de cinéma passé par Blender, Houdini et Nuke"></a><br>
 <b><a href="https://x.com/AlexPi194641/status/2120248196584648758">Un plan d'effets visuels de cinéma passé par Blender, Houdini et Nuke</a></b><br>
 <sub><a href="https://x.com/AlexPi194641">@AlexPi194641</a> · ♥ 1.3k · <a href="https://x.com/AlexPi194641/status/2120248196584648758">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetanankola/status/2103393323520299428"><img src="../assets/gifs/349.gif" width="100%" alt="Une ville portuaire née d'une seule illustration"></a><br>
 <b><a href="https://x.com/chetanankola/status/2103393323520299428">Une ville portuaire née d'une seule illustration</a></b><br>
@@ -240,14 +246,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 1.2k · <a href="https://x.com/alexalbert__/status/2102466523164274839">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="Un plan de location transformé en CAO puis en rendus Blender"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">Un plan de location transformé en CAO puis en rendus Blender</a></b><br>
 <sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 878 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ayu_AI_0912/status/2103737014508216515"><img src="../assets/gifs/372.gif" width="100%" alt="Le sanctuaire d'Itsukushima dans Blender"></a><br>
 <b><a href="https://x.com/Ayu_AI_0912/status/2103737014508216515">Le sanctuaire d'Itsukushima dans Blender</a></b><br>
@@ -257,27 +263,21 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/shion_takk/status/2110896887096369573"><img src="../assets/gifs/376.gif" width="100%" alt="Un bureau imaginaire construit dans Blender"></a><br>
 <b><a href="https://x.com/shion_takk/status/2110896887096369573">Un bureau imaginaire construit dans Blender</a></b><br>
-<sub><a href="https://x.com/shion_takk">@shion_takk</a> · ♥ 855 · <a href="https://x.com/shion_takk/status/2110896887096369573">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/shion_takk">@shion_takk</a> · ♥ 854 · <a href="https://x.com/shion_takk/status/2110896887096369573">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/manaimovie/status/2103138089790996843"><img src="../assets/gifs/390.gif" width="100%" alt="Un personnage Blender avec seulement Tripo et Opus 5.5"></a><br>
 <b><a href="https://x.com/manaimovie/status/2103138089790996843">Un personnage Blender avec seulement Tripo et Opus 5.5</a></b><br>
 <sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 723 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ALSK_ai/status/2103135536634630632"><img src="../assets/gifs/395.gif" width="100%" alt="Une animation à partir d'une image, avec ray tracing"></a><br>
 <b><a href="https://x.com/ALSK_ai/status/2103135536634630632">Une animation à partir d'une image, avec ray tracing</a></b><br>
 <sub><a href="https://x.com/ALSK_ai">@ALSK_ai</a> · ♥ 702 · <a href="https://x.com/ALSK_ai/status/2103135536634630632">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 681 · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -317,13 +317,13 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2102641562824135022"><img src="../assets/gifs/416.gif" width="100%" alt="Rigging et animation d'une créature 3D"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2102641562824135022">Rigging et animation d'une créature 3D</a></b><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 552 · <a href="https://x.com/Stefan_3D_AI/status/2102641562824135022">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 553 · <a href="https://x.com/Stefan_3D_AI/status/2102641562824135022">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/xiaohua_888/status/2103037354101629157"><img src="../assets/gifs/418.gif" width="100%" alt="Un simulateur 3D de Tokyo, 20 000 lignes en 3 heures"></a><br>
 <b><a href="https://x.com/xiaohua_888/status/2103037354101629157">Un simulateur 3D de Tokyo, 20 000 lignes en 3 heures</a></b><br>
-<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 532 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 534 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -351,7 +351,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/luta_ai/status/2126682536508367164"><img src="../assets/gifs/806.gif" width="100%" alt="Un corps et une tenue de personnage modifiables et animables avec Claude Code + Blender en deux jours"></a><br>
 <b><a href="https://x.com/luta_ai/status/2126682536508367164">Un corps et une tenue de personnage modifiables et animables avec Claude Code + Blender en deux jours</a></b><br>
-<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 390 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 391 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

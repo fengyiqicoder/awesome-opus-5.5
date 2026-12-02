@@ -329,6 +329,12 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="Anime cómico de tres personajes sobre un presupuesto de animación que se encoge, sin IA de generación de video"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">Anime cómico de tres personajes sobre un presupuesto de animación que se encoge, sin IA de generación de video</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 972 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Voxyz_ai/status/2102531681450119426"><img src="../assets/gifs/365.gif" width="100%" alt="Small Print"></a><br>
 <b><a href="https://x.com/Voxyz_ai/status/2102531681450119426">Small Print</a></b><br>
 <sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 953 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ Video</a></sub><br>
@@ -337,17 +343,17 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/Hesamation/status/2103457566978162901"><img src="../assets/gifs/368.gif" width="100%" alt="Una historia de 2076"></a><br>
 <b><a href="https://x.com/Hesamation/status/2103457566978162901">Una historia de 2076</a></b><br>
-<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 936 · <a href="https://x.com/Hesamation/status/2103457566978162901">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 935 · <a href="https://x.com/Hesamation/status/2103457566978162901">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RileyRalmuto/status/2102679018206052828"><img src="../assets/gifs/369.gif" width="100%" alt="Un clip de prueba hecho de matemáticas y código"></a><br>
 <b><a href="https://x.com/RileyRalmuto/status/2102679018206052828">Un clip de prueba hecho de matemáticas y código</a></b><br>
 <sub><a href="https://x.com/RileyRalmuto">@RileyRalmuto</a> · ♥ 905 · <a href="https://x.com/RileyRalmuto/status/2102679018206052828">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102493303388475855"><img src="../assets/gifs/371.gif" width="100%" alt="&quot;Oktoberfest&quot;, de una vez en 14 minutos"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102493303388475855">"Oktoberfest", de una vez en 14 minutos</a></b><br>
@@ -360,30 +366,24 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <sub><a href="https://x.com/dashiAIxz">@dashiAIxz</a> · ♥ 869 · <a href="https://x.com/dashiAIxz/status/2103344448696648058">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nickwalton00/status/2102774951434695083"><img src="../assets/gifs/374.gif" width="100%" alt="Una historia de AI Dungeon, animada"></a><br>
 <b><a href="https://x.com/nickwalton00/status/2102774951434695083">Una historia de AI Dungeon, animada</a></b><br>
 <sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 867 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102482039522107417"><img src="../assets/gifs/379.gif" width="100%" alt="Un corto donde la música y el arte son todo JavaScript"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102482039522107417">Un corto donde la música y el arte son todo JavaScript</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 840 · <a href="https://x.com/chetaslua/status/2102482039522107417">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 839 · <a href="https://x.com/chetaslua/status/2102482039522107417">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="Promo de un escape room donde todo está mal"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">Promo de un escape room donde todo está mal</a></b><br>
 <sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 825 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="Anime cómico de tres personajes sobre un presupuesto de animación que se encoge, sin IA de generación de video"></a><br>
-<b><a href="https://x.com/nakazakifam/status/2127657602318270867">Anime cómico de tres personajes sobre un presupuesto de animación que se encoge, sin IA de generación de video</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 796 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -417,13 +417,13 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/ring_hyacinth/status/2102986085328716066"><img src="../assets/gifs/391.gif" width="100%" alt="Una animación estilo collage del Festival del Medio Otoño"></a><br>
 <b><a href="https://x.com/ring_hyacinth/status/2102986085328716066">Una animación estilo collage del Festival del Medio Otoño</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 716 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/koldo2k/status/2103129343253778767"><img src="../assets/gifs/393.gif" width="100%" alt="Una animación, prompt incluido"></a><br>
 <b><a href="https://x.com/koldo2k/status/2103129343253778767">Una animación, prompt incluido</a></b><br>
-<sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 709 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ Video</a></sub><br>
+<sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 707 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -431,7 +431,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2103099194693271874"><img src="../assets/gifs/396.gif" width="100%" alt="Un robot que se da cuenta de que está atrapado en un mundo generado por IA"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2103099194693271874">Un robot que se da cuenta de que está atrapado en un mundo generado por IA</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 693 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 692 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -463,7 +463,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="Una animación estilo dibujos de los 90 en 8 horas"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">Una animación estilo dibujos de los 90 en 8 horas</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Video</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 491 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -477,7 +477,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="Una reportera anime compuesta en un vlog de paseo real, sin IA de generación de vídeo"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">Una reportera anime compuesta en un vlog de paseo real, sin IA de generación de vídeo</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 456 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 460 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -581,17 +581,17 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Shoalst0ne/status/2102640820776046818"><img src="../assets/gifs/475.gif" width="100%" alt="You are Gaspode"></a><br>
-<b><a href="https://x.com/Shoalst0ne/status/2102640820776046818">You are Gaspode</a></b><br>
-<sub><a href="https://x.com/Shoalst0ne">@Shoalst0ne</a> · ♥ 182 · <a href="https://x.com/Shoalst0ne/status/2102640820776046818">▶ Video</a></sub><br>
+<a href="https://x.com/mablesjoseph/status/2103465246014746943"><img src="../assets/gifs/476.gif" width="100%" alt="Un corto de 45 segundos pintado a mano"></a><br>
+<b><a href="https://x.com/mablesjoseph/status/2103465246014746943">Un corto de 45 segundos pintado a mano</a></b><br>
+<sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · ♥ 182 · <a href="https://x.com/mablesjoseph/status/2103465246014746943">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/mablesjoseph/status/2103465246014746943"><img src="../assets/gifs/476.gif" width="100%" alt="Un corto de 45 segundos pintado a mano"></a><br>
-<b><a href="https://x.com/mablesjoseph/status/2103465246014746943">Un corto de 45 segundos pintado a mano</a></b><br>
-<sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · ♥ 182 · <a href="https://x.com/mablesjoseph/status/2103465246014746943">▶ Video</a></sub><br>
+<a href="https://x.com/Shoalst0ne/status/2102640820776046818"><img src="../assets/gifs/475.gif" width="100%" alt="You are Gaspode"></a><br>
+<b><a href="https://x.com/Shoalst0ne/status/2102640820776046818">You are Gaspode</a></b><br>
+<sub><a href="https://x.com/Shoalst0ne">@Shoalst0ne</a> · ♥ 181 · <a href="https://x.com/Shoalst0ne/status/2102640820776046818">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -603,7 +603,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/gandamu_ml/status/2103116003689550013"><img src="../assets/gifs/483.gif" width="100%" alt="Una demo en pixel art para Nightcall"></a><br>
 <b><a href="https://x.com/gandamu_ml/status/2103116003689550013">Una demo en pixel art para Nightcall</a></b><br>
-<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 164 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 165 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -663,7 +663,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/Jeremybtc/status/2103153744523489659"><img src="../assets/gifs/505.gif" width="100%" alt="El universo de Clawd contra el universo de Grok Bot"></a><br>
 <b><a href="https://x.com/Jeremybtc/status/2103153744523489659">El universo de Clawd contra el universo de Grok Bot</a></b><br>
-<sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 110 · <a href="https://x.com/Jeremybtc/status/2103153744523489659">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 109 · <a href="https://x.com/Jeremybtc/status/2103153744523489659">▶ Video</a></sub><br>
 
 </td>
 </tr>

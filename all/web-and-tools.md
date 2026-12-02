@@ -98,13 +98,13 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
 <sub>See the fastest routes into every US city, find the fairest place in America to meet up, and view the "watersheds" of the largest cities. Made by Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Video</a></sub><br>
 <sub>A tiny garden that grows itself, as a web page made with Opus 5.5.</sub>
 </td>
 </tr>
@@ -130,6 +130,12 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — a harsh noise modular synth with pachinko visuals"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — a harsh noise modular synth with pachinko visuals</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub>A deep-fried harsh noise modular synthesizer with over-the-top pachinko-style visuals, inspired by hyperbaroque aesthetics. Fully patchable, with randomizable presets and punch-in effects. Made with Fable 5.2, Opus 5.5 and Astra 6.2.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
 <sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Video</a></sub><br>
@@ -140,12 +146,6 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <b><a href="https://iamtechartist.com/breathing-and-respiration/">Breathing and Respiration</a></b><br>
 <sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 590 · <a href="https://x.com/techartist_/status/2115565230772392277">▶ Video</a></sub><br>
 <sub>An interactive 3D biology lesson on how oxygen gets from the air into cells: breathing, gas exchange, circulation and respiration, each with a demo, an exercise and questions. Built with Opus 5.5 and three.js.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — a harsh noise modular synth with pachinko visuals"></a><br>
-<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — a harsh noise modular synth with pachinko visuals</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
-<sub>A deep-fried harsh noise modular synthesizer with over-the-top pachinko-style visuals, inspired by hyperbaroque aesthetics. Fully patchable, with randomizable presets and punch-in effects. Made with Fable 5.2, Opus 5.5 and Astra 6.2.</sub>
 </td>
 </tr>
 <tr>
@@ -237,23 +237,23 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>An AI data center you can take apart in the browser: open a 72-GPU rack, follow the cooling water, pull a tray, then kill the pumps and watch the chips hit 100 °C.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — an agent that pretends to do your job"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — an agent that pretends to do your job</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 69 · <a href="https://x.com/jayypatel18/status/2127815825398845562">Post</a></sub><br>
+<sub>A fake AI agent screen that looks busy doing your work. Full-screen it and go to lunch. Built by Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now: live visitors on a globe"></a><br>
 <b><a href="https://sael.net/here">Here now: live visitors on a globe</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ Video</a></sub><br>
 <sub>Opus 5.5 turned the site's live visitor count into a globe worth looking at.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — an agent that pretends to do your job"></a><br>
-<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — an agent that pretends to do your job</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">Post</a></sub><br>
-<sub>A fake AI agent screen that looks busy doing your work. Full-screen it and go to lunch. Built by Opus 5.5.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="Jinian — a snow globe Christmas e-card"></a><br>
 <b><a href="http://jinianpost.com">Jinian — a snow globe Christmas e-card</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 44 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Video</a></sub><br>
 <sub>Put your photos into a snow globe card: shake the phone to make it snow, wind it up to play music and press a wax seal with a snap. The recipient sees how many turns you wound, and on Christmas Eve the snow turns gold. Coded with Opus 5.5, images by GPT Image 2.6.</sub>
 </td>
 <td width="33%" valign="top">
@@ -265,7 +265,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press — a casting cell you can run"></a><br>
 <b><a href="https://airsup.ai/lab/giga-press">Giga Press — a casting cell you can run</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 14 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 20 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ Video</a></sub><br>
 <sub>A runnable Giga Press-style casting cell with the same 9,000 t press and cycle, focused on how parts flow after the robot pulls the casting out. Built by Claude Opus 5.5.</sub>
 </td>
 </tr>

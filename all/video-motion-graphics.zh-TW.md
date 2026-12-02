@@ -223,7 +223,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Varcyyyy/status/2127432595998904636"><img src="../assets/gifs/800.gif" width="100%" alt="用 Opus 5.5 做的產品發表宣傳片"></a><br>
 <b><a href="https://x.com/Varcyyyy/status/2127432595998904636">用 Opus 5.5 做的產品發表宣傳片</a></b><br>
-<sub>🆕 · <a href="https://x.com/Varcyyyy">@Varcyyyy</a> · ♥ 1.1k · <a href="https://x.com/Varcyyyy/status/2127432595998904636">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Varcyyyy">@Varcyyyy</a> · ♥ 1.2k · <a href="https://x.com/Varcyyyy/status/2127432595998904636">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -277,13 +277,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/darel023/status/2103424524297420829"><img src="../assets/gifs/366.gif" width="100%" alt="最高推理檔做的 15 秒履歷作品集"></a><br>
 <b><a href="https://x.com/darel023/status/2103424524297420829">最高推理檔做的 15 秒履歷作品集</a></b><br>
-<sub><a href="https://x.com/darel023">@darel023</a> · ♥ 941 · <a href="https://x.com/darel023/status/2103424524297420829">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/darel023">@darel023</a> · ♥ 940 · <a href="https://x.com/darel023/status/2103424524297420829">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leonabboud/status/2103576084499358051"><img src="../assets/gifs/367.gif" width="100%" alt="一句話 15 分鐘做出的進階動態圖形"></a><br>
 <b><a href="https://x.com/leonabboud/status/2103576084499358051">一句話 15 分鐘做出的進階動態圖形</a></b><br>
-<sub><a href="https://x.com/leonabboud">@leonabboud</a> · ♥ 938 · <a href="https://x.com/leonabboud/status/2103576084499358051">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/leonabboud">@leonabboud</a> · ♥ 937 · <a href="https://x.com/leonabboud/status/2103576084499358051">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -303,7 +303,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/vikktorrrre/status/2103829638799618407"><img src="../assets/gifs/383.gif" width="100%" alt="15 分鐘做的動態設計"></a><br>
 <b><a href="https://x.com/vikktorrrre/status/2103829638799618407">15 分鐘做的動態設計</a></b><br>
-<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · ♥ 811 · <a href="https://x.com/vikktorrrre/status/2103829638799618407">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · ♥ 810 · <a href="https://x.com/vikktorrrre/status/2103829638799618407">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -317,7 +317,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/adomicael/status/2103188137220427958"><img src="../assets/gifs/387.gif" width="100%" alt="一句提示詞加六個子 Agent 做的 CRM"></a><br>
 <b><a href="https://x.com/adomicael/status/2103188137220427958">一句提示詞加六個子 Agent 做的 CRM</a></b><br>
-<sub><a href="https://x.com/adomicael">@adomicael</a> · ♥ 744 · <a href="https://x.com/adomicael/status/2103188137220427958">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/adomicael">@adomicael</a> · ♥ 743 · <a href="https://x.com/adomicael/status/2103188137220427958">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -357,7 +357,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/yoshi_visuals/status/2127029072429830199"><img src="../assets/gifs/805.gif" width="100%" alt="用 Claude Opus 5.5 × three.js 做的影像作品，沒用影片生成 AI"></a><br>
 <b><a href="https://x.com/yoshi_visuals/status/2127029072429830199">用 Claude Opus 5.5 × three.js 做的影像作品，沒用影片生成 AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 575 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 612 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -371,7 +371,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/op7418/status/2103148288400924827"><img src="../assets/gifs/419.gif" width="100%" alt="一次做成的 CodePilot 宣傳片"></a><br>
 <b><a href="https://x.com/op7418/status/2103148288400924827">一次做成的 CodePilot 宣傳片</a></b><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 519 · <a href="https://x.com/op7418/status/2103148288400924827">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 518 · <a href="https://x.com/op7418/status/2103148288400924827">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -391,7 +391,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Aykutuces/status/2110019799342260630"><img src="../assets/gifs/440.gif" width="100%" alt="作者從沒親手剪過的影片"></a><br>
 <b><a href="https://x.com/Aykutuces/status/2110019799342260630">作者從沒親手剪過的影片</a></b><br>
-<sub><a href="https://x.com/Aykutuces">@Aykutuces</a> · ♥ 381 · <a href="https://x.com/Aykutuces/status/2110019799342260630">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Aykutuces">@Aykutuces</a> · ♥ 382 · <a href="https://x.com/Aykutuces/status/2110019799342260630">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -417,7 +417,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/aiwarts/status/2103419586964316483"><img src="../assets/gifs/453.gif" width="100%" alt="沒用 AI 影片、音樂或圖像模型的產品宣傳片"></a><br>
 <b><a href="https://x.com/aiwarts/status/2103419586964316483">沒用 AI 影片、音樂或圖像模型的產品宣傳片</a></b><br>
-<sub><a href="https://x.com/aiwarts">@aiwarts</a> · ♥ 278 · <a href="https://x.com/aiwarts/status/2103419586964316483">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/aiwarts">@aiwarts</a> · ♥ 277 · <a href="https://x.com/aiwarts/status/2103419586964316483">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1149,6 +1149,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="../assets/gifs/707.gif" width="100%" alt="一句話做的 30 秒提案影片"></a><br>
+<b><a href="https://x.com/SPEARwtf/status/2103857153308029058">一句話做的 30 秒提案影片</a></b><br>
+<sub><a href="https://x.com/SPEARwtf">@SPEARwtf</a> · ♥ 3 · <a href="https://x.com/SPEARwtf/status/2103857153308029058">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/xadahiya/status/2104051471377633400"><img src="../assets/gifs/694.gif" width="100%" alt="SideSwipe Labs 的動態作品"></a><br>
 <b><a href="https://x.com/xadahiya/status/2104051471377633400">SideSwipe Labs 的動態作品</a></b><br>
 <sub><a href="https://x.com/xadahiya">@xadahiya</a> · ♥ 2 · <a href="https://x.com/xadahiya/status/2104051471377633400">▶ 影片</a></sub><br>
@@ -1160,14 +1166,14 @@
 <sub><a href="https://x.com/ito_jo">@ito_jo</a> · ♥ 2 · <a href="https://x.com/ito_jo/status/2104045451989454910">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/midasavocado/status/2104019705917018536"><img src="../assets/gifs/697.gif" width="100%" alt="用它自己的程式碼做的影片"></a><br>
 <b><a href="https://x.com/midasavocado/status/2104019705917018536">用它自己的程式碼做的影片</a></b><br>
 <sub><a href="https://x.com/midasavocado">@midasavocado</a> · ♥ 2 · <a href="https://x.com/midasavocado/status/2104019705917018536">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/robvjourney/status/2103768390322237474"><img src="../assets/gifs/698.gif" width="100%" alt="nohandslabs 的 15 秒動態作品"></a><br>
 <b><a href="https://x.com/robvjourney/status/2103768390322237474">nohandslabs 的 15 秒動態作品</a></b><br>
@@ -1180,14 +1186,14 @@
 <sub><a href="https://x.com/DoylePatri9902">@DoylePatri9902</a> · ♥ 2 · <a href="https://x.com/DoylePatri9902/status/2104010718601191702">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/WoCStreet/status/2104009930412019774"><img src="../assets/gifs/701.gif" width="100%" alt="RankControl 的講解影片"></a><br>
 <b><a href="https://x.com/WoCStreet/status/2104009930412019774">RankControl 的講解影片</a></b><br>
 <sub><a href="https://x.com/WoCStreet">@WoCStreet</a> · ♥ 2 · <a href="https://x.com/WoCStreet/status/2104009930412019774">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pensezavous/status/2104002680343724047"><img src="../assets/gifs/705.gif" width="100%" alt="自製動態工具做的 Demo"></a><br>
 <b><a href="https://x.com/pensezavous/status/2104002680343724047">自製動態工具做的 Demo</a></b><br>
@@ -1198,12 +1204,6 @@
 <a href="https://x.com/LorenzoElijah/status/2103987979685384385"><img src="../assets/gifs/706.gif" width="100%" alt="照網站風格做的軟體 Demo"></a><br>
 <b><a href="https://x.com/LorenzoElijah/status/2103987979685384385">照網站風格做的軟體 Demo</a></b><br>
 <sub><a href="https://x.com/LorenzoElijah">@LorenzoElijah</a> · ♥ 2 · <a href="https://x.com/LorenzoElijah/status/2103987979685384385">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="../assets/gifs/707.gif" width="100%" alt="一句話做的 30 秒提案影片"></a><br>
-<b><a href="https://x.com/SPEARwtf/status/2103857153308029058">一句話做的 30 秒提案影片</a></b><br>
-<sub><a href="https://x.com/SPEARwtf">@SPEARwtf</a> · ♥ 2 · <a href="https://x.com/SPEARwtf/status/2103857153308029058">▶ 影片</a></sub><br>
 
 </td>
 </tr>

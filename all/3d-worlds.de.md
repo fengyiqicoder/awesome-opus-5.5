@@ -1,4 +1,4 @@
-# 🌍 3D-Welten & Szenen · alle 39
+# 🌍 3D-Welten & Szenen · alle 41
 
 [← Zurück zur Liste](../README.de.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · **Deutsch** · [Русский](3d-worlds.ru.md)
 
@@ -64,7 +64,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 935 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Video</a></sub><br>
 <sub>Drei prozedurale Gebäude, von Blender Geometry Nodes ins Web portiert. Die Node-Graphen laufen live in three.js in einer prozeduralen Stadt, mit Licht- und Kamera-Presets; Quellcode und .blend-Dateien inklusive.</sub>
 </td>
 </tr>
@@ -72,7 +72,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: eine Szene im Evangelion-Stil"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: eine Szene im Evangelion-Stil</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
 <sub>Ein Three.js- und WebGL-Experiment nach Neon Genesis Evangelion, in etwa 45 Minuten mit drei Prompts entstanden.</sub>
 </td>
 <td width="33%" valign="top">
@@ -82,13 +82,19 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Eine three.js-Tour durch Poseidia, die letzte erhaltene Insel von Atlantis; auch der Trailer stammt von Opus 5.5. Laut Urheber hat es etwa zwei Stunden gedauert.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab in deiner Stadt — eine Megafabrik in Originalgröße"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab in deiner Stadt — eine Megafabrik in Originalgröße</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
+<sub>Die geplante Terafab, das künftig größte Gebäude der Erde, in Originalgröße: Setz sie nach Manhattan oder in deine Stadt und sieh, wie groß sie ist. Gebaut mit Claude Opus 5.5.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Y4jDA8W423ZFWPJmi5ThKa"><img src="../assets/gifs/047.gif" width="100%" alt="District Seven, Lower Level"></a><br>
 <b><a href="https://claude.ai/artifact/Y4jDA8W423ZFWPJmi5ThKa">District Seven, Lower Level</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 801 · <a href="https://x.com/akakuma0219/status/2103820733159981151">▶ Video</a></sub><br>
 <sub>Eine three.js-Diorama-Stadt: ein überflutetes unteres Viertel unter riesigen Hochbahngleisen. Zwischen 7 Kameras wechseln, Bewohnern folgen, eine Drohne fliegen, mit der Magnetbahn fahren und das Wetter ändern; Gebäude, Schilder, Menschen und Regen sind alle aus Code.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://re-presentation.jp/tool/KigumiArchitecture.html"><img src="../assets/gifs/049.gif" width="100%" alt="Kigumi: japanische Architektur als 3D-Holzverbindungen"></a><br>
 <b><a href="https://re-presentation.jp/tool/KigumiArchitecture.html">Kigumi: japanische Architektur als 3D-Holzverbindungen</a></b><br>
@@ -101,14 +107,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 620 · <a href="https://x.com/LexnLin/status/2103194052850241739">▶ Video</a></sub><br>
 <sub>Eine detaillierte 3D-Welt voller seltsamer Bauten, aus einem Prompt in unter 8 Stunden. Der Prompt steht in den Antworten des Urhebers.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://s.baoyu.io/files/taohuayuan/index.html"><img src="../assets/gifs/059.gif" width="100%" alt="Peach Blossom Spring"></a><br>
 <b><a href="https://s.baoyu.io/files/taohuayuan/index.html">Peach Blossom Spring</a></b><br>
 <sub><a href="https://x.com/dotey">@dotey</a> · ♥ 597 · <a href="https://x.com/dotey/status/2102940980379017293">▶ Video</a></sub><br>
 <sub>Eine three.js-Umsetzung der klassischen chinesischen Erzählung vom Pfirsichblütenquell, über viele Runden verfeinert, mit kostenlosen 3D-Modellen, die das Modell selbst gefunden hat. Zum Betreten unten rechts auf den Button klicken.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5.riba2534.cn/"><img src="../assets/gifs/061.gif" width="100%" alt="Pelikan auf dem Fahrrad"></a><br>
 <b><a href="https://claude-opus-5-5.riba2534.cn/">Pelikan auf dem Fahrrad</a></b><br>
@@ -122,14 +128,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 566 · <a href="https://x.com/LexnLin/status/2108694114476650840">▶ Video</a></sub><br>
 <sub>Ein tropischer Strand, an dem Wellen, Palmen, Schatten und sogar die Geräusche in Code erzeugt werden.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="../assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Video</a></sub><br>
 <sub>Ein voll interaktiver 3D-Blick in ein KI-Rechenzentrum: ein Rack überlasten und zusehen, wie die GPUs drosseln, dann der Wärme bis aufs Dach folgen. One Shot, 1 h 53 min, $38.99 API-Kosten.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://autumn-line.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Autumn Line"></a><br>
 <b><a href="https://autumn-line.vercel.app/">Autumn Line</a></b><br>
@@ -142,18 +148,18 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 432 · <a href="https://x.com/AmirMushich/status/2111920496208204235">▶ Video</a></sub><br>
 <sub>Ein Ozean zum Schwimmen in einer einzigen 58,5-KB-Datei. Der Prompt stammt von @sashikantsingh_.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="../assets/gifs/077.gif" width="100%" alt="Nairobi National Museum, ein 3D-Rundgang"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">Nairobi National Museum, ein 3D-Rundgang</a></b><br>
 <sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ Video</a></sub><br>
 <sub>Ein begehbarer 3D-Rundgang durch das Nairobi National Museum mit 14 Räumen, Hotspots, Karten und Navigation per WASD oder Touch.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="../assets/gifs/081.gif" width="100%" alt="Tiefseefischschwarm (WebGPU)"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">Tiefseefischschwarm (WebGPU)</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Video</a></sub><br>
 <sub>Eine realistische Unterwasser-Simulation eines Fischschwarms in three.js WebGPU, mit natürlichem Schwarmverhalten.</sub>
 </td>
 <td width="33%" valign="top">
@@ -162,14 +168,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 362 · <a href="https://x.com/thebuggeddev/status/2107449104926482912">▶ Video</a></sub><br>
 <sub>Eine interaktive Napoleon-Feldkanone von 1857 ohne Blender, Assets oder Texturen, nur prozedurales Three.js WebGPU und TSL-Shader. Die technischen Zeichnungen sind live orthografische Renderings desselben Modells.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="../assets/gifs/089.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice</a></b><br>
 <sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ Video</a></sub><br>
 <sub>Eine Rust- + WebGPU-Bibliothek nach dem Vorbild von Lighting und Nanite in Unreal Engine, mit dem Ziel Unreal-Qualität im Browser. Opus 5.5 Medium, 1 h 20 min insgesamt.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://sael.net/ai-museum"><img src="../assets/gifs/094.gif" width="100%" alt="Model Museum"></a><br>
 <b><a href="http://sael.net/ai-museum">Model Museum</a></b><br>
@@ -182,14 +188,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 206 · <a href="https://x.com/titepommee/status/2117245383009050867">▶ Video</a></sub><br>
 <sub>Gestalte eine Wohnung im Browser: Räume, Wände, Türen, Glas, Möbel, Tapete, ein Obergeschoss und ein Dach, dann vom Sonnenuntergang bis in die Nacht. Gebaut mit three.js und Opus 5.5.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ask.jig.com/j/mVwDz2UfKSat"><img src="../assets/gifs/103.gif" width="100%" alt="Im Inneren eines Game Boy"></a><br>
 <b><a href="https://ask.jig.com/j/mVwDz2UfKSat">Im Inneren eines Game Boy</a></b><br>
-<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 188 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ Video</a></sub><br>
+<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 187 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ Video</a></sub><br>
 <sub>Ein voll spielbarer Game Boy aus einem Prompt: Tetris spielen und ins Innere des Geräts schauen. Gemacht mit Opus 5.5 und Jig.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QGrrKbAULwNhAskt1EQQbz"><img src="../assets/gifs/107.gif" width="100%" alt="Kaiju-Simulation"></a><br>
 <b><a href="https://claude.ai/artifact/QGrrKbAULwNhAskt1EQQbz">Kaiju-Simulation</a></b><br>
@@ -202,6 +208,8 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 157 · <a href="https://x.com/LexnLin/status/2103153535252582792">▶ Video</a></sub><br>
 <sub>Ein Museum, in dem die Physik kaputt ist: seitliche Schwerkraft, aufwärts fließendes Wasser, rückwärts laufende Zeit und langsames Licht. Keine Assets; alles wird in Code erzeugt.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://amirmushichge.github.io/bottle-studio/"><img src="../assets/gifs/112.gif" width="100%" alt="Bottle Studio"></a><br>
 <b><a href="https://amirmushichge.github.io/bottle-studio/">Bottle Studio</a></b><br>
@@ -209,14 +217,20 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Das Design einer edlen Whiskyflasche, im Browser mit three.js gerendert, in einer einzigen Open-Source-HTML-Datei.</sub><br>
 <sub><a href="https://github.com/amirmushichge/bottle-studio">Quellcode</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — ein Live-3D-Zwilling des Flughafens JFK"></a><br>
+<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — ein Live-3D-Zwilling des Flughafens JFK</a></b><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Video</a></sub><br>
+<sub>Jedes Flugzeug ist ein echter Flug am JFK, an seiner echten Position und in echter Lackierung. Folge jedem Flug oder beobachte vom Tower aus mit dem Fernglas, mit Live-Wetter und echter Sonne; später kam Hongkong dazu. Gebaut mit Claude Opus 5.5 und Fable 5.2, läuft im Browser.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://vangok-opus.vercel.app/"><img src="../assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>
 <b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky</a></b><br>
 <sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ Video</a></sub><br>
 <sub>Ein von Van Gogh inspiriertes Weizenfeld als Gaussian Splat. Opus 5.5 brauchte 53 Minuten und etwa $12.14.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://boring-forest.vercel.app/"><img src="../assets/gifs/115.gif" width="100%" alt="Boring Forest"></a><br>
 <b><a href="https://boring-forest.vercel.app/">Boring Forest</a></b><br>
@@ -226,17 +240,17 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd"><img src="../assets/gifs/124.gif" width="100%" alt="Yoikawa-Feuerwerksfest"></a><br>
 <b><a href="https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd">Yoikawa-Feuerwerksfest</a></b><br>
-<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 101 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ Video</a></sub><br>
+<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 100 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ Video</a></sub><br>
 <sub>Der Urheber bekam dieses Jahr keine Tickets für das Feuerwerksfest und baute deshalb mit Opus 5.5 und Three.js ein ganzes Fest im Browser, mit sorgfältigem Sound und nachziehendem Rauch.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play-de-claude.vercel.app/"><img src="../assets/gifs/246.gif" width="100%" alt="Play De Claude: Nachbau eines Plattenladens der 1990er"></a><br>
 <b><a href="https://play-de-claude.vercel.app/">Play De Claude: Nachbau eines Plattenladens der 1990er</a></b><br>
 <sub><a href="https://x.com/illscience">@illscience</a> · ♥ 66 · <a href="https://x.com/illscience/status/2102913284190220421">▶ Video</a></sub><br>
 <sub>Ein begehbarer One-Shot-Nachbau eines echten Plattenladens aus dem Toronto der 1990er, „play de record“. Laut Urheber hat Opus 5.5 Blender benutzt und sogar die Musik gefunden. Am besten am Desktop.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.roblox.com/games/115404945679619/Effects-Showcase"><img src="../assets/gifs/250.gif" width="100%" alt="Effects Showcase auf Roblox"></a><br>
 <b><a href="https://www.roblox.com/games/115404945679619/Effects-Showcase">Effects Showcase auf Roblox</a></b><br>
@@ -249,14 +263,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/nicceasy">@nicceasy</a> · ♥ 32 · <a href="https://x.com/nicceasy/status/2108018789468250448">▶ Video</a></sub><br>
 <sub>Ein Produktfilm für den Braun PS550, den Opus 5.5 komplett gebaut hat, von CAD bis Sound, ohne Blender zu öffnen.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu"><img src="../assets/gifs/255.gif" width="100%" alt="Strawberry Cake (WebGPU)"></a><br>
 <b><a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu">Strawberry Cake (WebGPU)</a></b><br>
 <sub><a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a> · ♥ 23 · <a href="https://x.com/ImaStudio_ai/status/2104514806443303238">▶ Video</a></sub><br>
 <sub>Eine Erdbeertorte in einer HTML-Datei mit WebGPU und Echtzeit-Softbody-Physik: drücken, werfen, schneiden, und jedes Stück wackelt.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://particle-beach.vercel.app/"><img src="../assets/gifs/258.gif" width="100%" alt="Particle Beach"></a><br>
 <b><a href="https://particle-beach.vercel.app/">Particle Beach</a></b><br>

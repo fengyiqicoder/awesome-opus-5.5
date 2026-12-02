@@ -231,13 +231,13 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/smart_poly/status/2104271354904387905"><img src="../assets/gifs/377.gif" width="100%" alt="ARK no Unreal Engine 5, em 24 horas"></a><br>
 <b><a href="https://x.com/smart_poly/status/2104271354904387905">ARK no Unreal Engine 5, em 24 horas</a></b><br>
-<sub><a href="https://x.com/smart_poly">@smart_poly</a> · ♥ 849 · <a href="https://x.com/smart_poly/status/2104271354904387905">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/smart_poly">@smart_poly</a> · ♥ 850 · <a href="https://x.com/smart_poly/status/2104271354904387905">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jurlycat/status/2104002281641542008"><img src="../assets/gifs/378.gif" width="100%" alt="Willowmere, um jogo em three.js sem arquivos de assets"></a><br>
 <b><a href="https://x.com/jurlycat/status/2104002281641542008">Willowmere, um jogo em three.js sem arquivos de assets</a></b><br>
-<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 846 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 847 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

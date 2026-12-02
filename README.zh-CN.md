@@ -5,9 +5,9 @@
 <h3>用 Claude Opus 5.5 做出来、能直接打开玩的东西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/可打开作品-185-6b4eff)](#-游戏)
+[![Works](https://img.shields.io/badge/可打开作品-189-6b4eff)](#-游戏)
 [![Demos](https://img.shields.io/badge/视频演示-620-ff7a59)](#-视频演示)
-[![Links checked](https://img.shields.io/badge/链接实测-2026--12--02-2ea44f)](#-投稿)
+[![Links checked](https://img.shields.io/badge/链接实测-2026--12--03-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,13 +18,13 @@
 
 </div>
 
-185 个能直接打开的作品 + 620 个视频演示，都是用 Claude Opus 5.5 做的，链接 2026-12-02 实测过。每天更新，觉得有用就点个 ⭐。
+189 个能直接打开的作品 + 620 个视频演示，都是用 Claude Opus 5.5 做的，链接 2026-12-03 实测过。每天更新，觉得有用就点个 ⭐。
 
 
 
 ## 📑 目录
 
-[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 98 · [🌍 3D 世界与场景](#-3d-世界与场景) 39 · [🧰 网页与工具](#-网页与工具) 40 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 8 · [🎞 动效与宣传片](#-动效与宣传片) 223 · [📚 讲解与科普](#-讲解与科普) 86 · [🧊 3D 与模拟](#-3d-与模拟) 82 · [🕹 游戏实机](#-游戏实机) 76 · [🎵 音乐、MV 与短片](#-音乐mv-与短片) 153 · [🤝 投稿](#-投稿)
+[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 100 · [🌍 3D 世界与场景](#-3d-世界与场景) 41 · [🧰 网页与工具](#-网页与工具) 40 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 8 · [🎞 动效与宣传片](#-动效与宣传片) 223 · [📚 讲解与科普](#-讲解与科普) 86 · [🧊 3D 与模拟](#-3d-与模拟) 82 · [🕹 游戏实机](#-游戏实机) 76 · [🎵 音乐、MV 与短片](#-音乐mv-与短片) 153 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受欢迎
 
@@ -39,7 +39,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,7 +80,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
@@ -91,13 +91,19 @@
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">源码</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
-<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
-<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放进你的城市 真实比例巨型工厂"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab 放进你的城市 真实比例巨型工厂</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
+<sub>按真实比例做的 Terafab（计划中的地球最大建筑），可以把它放到曼哈顿或你自己的城市里看有多大；Claude Opus 5.5 做的</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide Windows 液态玻璃侧边栏"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide Windows 液态玻璃侧边栏</a></b><br>
@@ -105,16 +111,10 @@
 <sub>屏幕边上的液态玻璃风格侧边栏：剪贴板历史、截图录屏、最近截图、文件架、待办和正在播放，用 Opus 5.5 做的开源 Windows 工具</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="assets/no-preview.svg" width="100%" alt="Fake AI Agent 假装在干活的 AI 助手"></a><br>
-<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent 假装在干活的 AI 助手</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">原帖</a></sub><br>
-<sub>一个假装在替你干活的 AI Agent 界面，全屏打开就能去吃午饭；Opus 5.5 做的</sub>
-</td>
-<td width="33%" valign="top">
-<a href="http://jinianpost.com"><img src="assets/gifs/798.gif" width="100%" alt="寄念 雪花球圣诞电子贺卡"></a><br>
-<b><a href="http://jinianpost.com">寄念 雪花球圣诞电子贺卡</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 视频</a></sub><br>
-<sub>把纪念照片装进雪花球的圣诞电子贺卡：手机摇一摇会下雪、拧发条会唱歌、盖火漆有「啪」一声，对方能看到你拧了几圈发条，平安夜雪会变成金色；Opus 5.5 写代码，GPT Image 2.6 出图</sub>
+<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="assets/gifs/808.gif" width="100%" alt="JFK Live 3D 肯尼迪机场实时 3D 孪生"></a><br>
+<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D 肯尼迪机场实时 3D 孪生</a></b><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 视频</a></sub><br>
+<sub>肯尼迪机场的实时 3D 孪生：每架飞机都是真实航班、真实位置和航司涂装，可以跟拍任意航班、站在塔台用望远镜看，天气和太阳位置也是实时的，后来又加了香港机场；Claude Opus 5.5 和 Fable 5.2 做的，浏览器里能开</sub>
 </td>
 </tr>
 </table>
@@ -126,7 +126,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.4k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
@@ -220,7 +220,7 @@
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="assets/gifs/040.gif" width="100%" alt="Tidewater 海边小镇钓鱼游戏"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater 海边小镇钓鱼游戏</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 891 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 893 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 视频</a></sub><br>
 <sub>从海岸小镇演示改成的休闲钓鱼游戏：钓鱼、卖鱼、买渔具和船零件；改用原生 WebGPU，优化后从 60 帧提到 100 帧。</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">源码</a></sub>
 </td>
@@ -235,7 +235,7 @@
 <td width="33%" valign="top">
 <a href="https://wavedash.com/games/pressure-wash-panic"><img src="assets/gifs/045.gif" width="100%" alt="Pressure Wash Panic 高压水枪"></a><br>
 <b><a href="https://wavedash.com/games/pressure-wash-panic">Pressure Wash Panic 高压水枪</a></b><br>
-<sub><a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 812 · <a href="https://x.com/chongdashu/status/2102674509593796808">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 813 · <a href="https://x.com/chongdashu/status/2102674509593796808">▶ 视频</a></sub><br>
 <sub>你扮演一把高压水枪，冲干净场地但别冲到植物、车和猫；Blender 加 Tripo 做素材，Rust + Wasm + WebGPU，手机也能玩</sub>
 </td>
 <td width="33%" valign="top">
@@ -249,7 +249,7 @@
 <td width="33%" valign="top">
 <a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/"><img src="assets/gifs/048.gif" width="100%" alt="像素上海：弄堂电台"></a><br>
 <b><a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/">像素上海：弄堂电台</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 753 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 754 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ 视频</a></sub><br>
 <sub>作者把一年前的像素短片《像素上海》交给 Opus 5.5 做成游戏：主角小满在城市里收集 42 段上海记忆，音乐音效在网页里实时合成，一次做成</sub>
 </td>
 <td width="33%" valign="top">
@@ -288,7 +288,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-CN.md">查看全部 98 个 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-CN.md">查看全部 100 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -354,7 +354,7 @@
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator 程序化建筑配置器"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator 程序化建筑配置器</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 935 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 视频</a></sub><br>
 <sub>把 3 栋 Blender 几何节点做的程序化建筑搬到网页上：节点图在 three.js 里实时运行，周围还有一圈程序化城市，带灯光和机位预设；源码和 .blend 文件一起放出</sub>
 </td>
 </tr>
@@ -362,7 +362,7 @@
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre 新世纪福音战士主题 3D 场景"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre 新世纪福音战士主题 3D 场景</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 视频</a></sub><br>
 <sub>以《新世纪福音战士》为题的 Three.js / WebGL 场景，三句提示词、约 45 分钟</sub>
 </td>
 <td width="33%" valign="top">
@@ -372,13 +372,19 @@
 <sub>用 three.js 做的亚特兰蒂斯最后一座岛 Poseidia 导览，预告片也是 Opus 5.5 做的；作者说用了约两小时。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放进你的城市 真实比例巨型工厂"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab 放进你的城市 真实比例巨型工厂</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
+<sub>按真实比例做的 Terafab（计划中的地球最大建筑），可以把它放到曼哈顿或你自己的城市里看有多大；Claude Opus 5.5 做的</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Y4jDA8W423ZFWPJmi5ThKa"><img src="assets/gifs/047.gif" width="100%" alt="第七区 下层 赛博箱庭城市"></a><br>
 <b><a href="https://claude.ai/artifact/Y4jDA8W423ZFWPJmi5ThKa">第七区 下层 赛博箱庭城市</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 801 · <a href="https://x.com/akakuma0219/status/2103820733159981151">▶ 视频</a></sub><br>
 <sub>three.js 箱庭城市：水淹的下层街区上横着巨大高架，可切 7 台监控、跟踪居民、开无人机、坐磁悬浮，换酸雨、雾霾、停电天气；建筑、招牌文字、居民和雨光全是代码生成</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://re-presentation.jp/tool/KigumiArchitecture.html"><img src="assets/gifs/049.gif" width="100%" alt="Kigumi 日本建筑立体木组图"></a><br>
 <b><a href="https://re-presentation.jp/tool/KigumiArchitecture.html">Kigumi 日本建筑立体木组图</a></b><br>
@@ -391,14 +397,14 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 620 · <a href="https://x.com/LexnLin/status/2103194052850241739">▶ 视频</a></sub><br>
 <sub>一句提示词、不到 8 小时做出的 3D 世界，里面有很多古怪的建筑；提示词在作者跟帖里。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://s.baoyu.io/files/taohuayuan/index.html"><img src="assets/gifs/059.gif" width="100%" alt="桃源 · 桃花源记"></a><br>
 <b><a href="https://s.baoyu.io/files/taohuayuan/index.html">桃源 · 桃花源记</a></b><br>
 <sub><a href="https://x.com/dotey">@dotey</a> · ♥ 597 · <a href="https://x.com/dotey/status/2102940980379017293">▶ 视频</a></sub><br>
 <sub>用 three.js 重做的《桃花源记》场景，反复打磨了多次，还让它自己找了免费 3D 模型；点右下角「循文入境」</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5.riba2534.cn/"><img src="assets/gifs/061.gif" width="100%" alt="鹈鹕骑单车"></a><br>
 <b><a href="https://claude-opus-5-5.riba2534.cn/">鹈鹕骑单车</a></b><br>
@@ -412,14 +418,14 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 566 · <a href="https://x.com/LexnLin/status/2108694114476650840">▶ 视频</a></sub><br>
 <sub>一片热带海滩，海浪、棕榈树、阴影甚至声音都是代码生成的</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center 数据中心内部"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center 数据中心内部</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 视频</a></sub><br>
 <sub>可交互的 AI 数据中心 3D 剖面：让机柜过载看 GPU 降频，再跟着热量从屋顶出去；一次做成，1 小时 53 分，API 花费 $38.99。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://autumn-line.vercel.app/"><img src="assets/gifs/069.gif" width="100%" alt="Autumn Line 照片变卡通 3D 场景"></a><br>
 <b><a href="https://autumn-line.vercel.app/">Autumn Line 照片变卡通 3D 场景</a></b><br>
@@ -432,18 +438,18 @@
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 432 · <a href="https://x.com/AmirMushich/status/2111920496208204235">▶ 视频</a></sub><br>
 <sub>整片可以游进去的海洋只有 58.5KB 一个文件，提示词来自 @sashikantsingh_</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="assets/gifs/077.gif" width="100%" alt="Nairobi National Museum 内罗毕国家博物馆 3D 漫游"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">Nairobi National Museum 内罗毕国家博物馆 3D 漫游</a></b><br>
 <sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 视频</a></sub><br>
 <sub>可以在浏览器里走的肯尼亚内罗毕国家博物馆，14 个展厅，有热点、地图，WASD 或触屏移动</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="assets/gifs/081.gif" width="100%" alt="深海鱼群 WebGPU 水下模拟"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">深海鱼群 WebGPU 水下模拟</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 视频</a></sub><br>
 <sub>用 three.js WebGPU 做的写实水下鱼群模拟，鱼群游动很自然</sub>
 </td>
 <td width="33%" valign="top">
@@ -452,16 +458,10 @@
 <sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 362 · <a href="https://x.com/thebuggeddev/status/2107449104926482912">▶ 视频</a></sub><br>
 <sub>可交互的 1857 年拿破仑野战炮，不用 Blender 和贴图，全是 Three.js WebGPU 和 TSL 着色器；旁边的技术图纸是同一模型的实时正交渲染</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://samg-coder.github.io/solstice/"><img src="assets/gifs/089.gif" width="100%" alt="Solstice 浏览器里的虚幻式光照"></a><br>
-<b><a href="https://samg-coder.github.io/solstice/">Solstice 浏览器里的虚幻式光照</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 视频</a></sub><br>
-<sub>要求用 Rust 加 WebGPU 写一套类似虚幻引擎光照和 Nanite 的底层库，Opus 5.5 Medium 一共 1 小时 20 分钟</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 39 个 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 41 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -561,13 +561,13 @@
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="assets/gifs/043.gif" width="100%" alt="All Roads Lead To 全美最快路线地图"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To 全美最快路线地图</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
 <sub>看美国每座城市的最快进城路线、找全美最公平的见面地点、看大城市的「分水岭」，Opus 5.5 做的</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Little Habitats 会自己长的小花园"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats 会自己长的小花园</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
 <sub>一个会自己生长的小花园网页，用 Opus 5.5 做的。</sub>
 </td>
 </tr>
@@ -593,6 +593,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="assets/gifs/058.gif" width="100%" alt="Pulsr 开源的 Apple Watch 恢复和睡眠教练"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr 开源的 Apple Watch 恢复和睡眠教练</a></b><br>
 <sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 视频</a></sub><br>
@@ -603,12 +609,6 @@
 <b><a href="https://iamtechartist.com/breathing-and-respiration/">Breathing and Respiration 呼吸与气体交换 3D 生物课</a></b><br>
 <sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 590 · <a href="https://x.com/techartist_/status/2115565230772392277">▶ 视频</a></sub><br>
 <sub>讲氧气怎么从空气进到细胞的 3D 生物课：呼吸、气体交换、循环和细胞呼吸，每部分有演示、练习和小测；Opus 5.5 加 three.js。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
-<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
-<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 </tr>
 <tr>
@@ -836,7 +836,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/treyscalez/status/2124805520263422440"><img src="assets/gifs/309.gif" width="100%" alt="Vox 风格的地图讲解动画"></a><br>
 <b><a href="https://x.com/treyscalez/status/2124805520263422440">Vox 风格的地图讲解动画</a></b><br>
-<sub><a href="https://x.com/treyscalez">@treyscalez</a> · ♥ 3.8k · <a href="https://x.com/treyscalez/status/2124805520263422440">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/treyscalez">@treyscalez</a> · ♥ 3.9k · <a href="https://x.com/treyscalez/status/2124805520263422440">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -895,7 +895,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/arafune/status/2118582485412131107"><img src="assets/gifs/146.gif" width="100%" alt="Opus 5.5 在 Blender 里自己建模的场景"></a><br>
 <b><a href="https://x.com/arafune/status/2118582485412131107">Opus 5.5 在 Blender 里自己建模的场景</a></b><br>
-<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.5k · <a href="https://x.com/arafune/status/2118582485412131107">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -1157,7 +1157,7 @@
 
 ## 📰 更新
 
-- **2026-12-02**：新增 6 个可打开作品和 7 个视频演示。
+- **2026-12-02**：新增 10 个可打开作品和 7 个视频演示。
 - **2026-12-01**：新增 179 个可打开作品和 613 个视频演示。
 - **2026-12-01**：每个作品都加上了动图预览。
 - **2026-12-01**：首版，57 个可打开作品 + 61 个视频演示。

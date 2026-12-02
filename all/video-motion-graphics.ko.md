@@ -223,7 +223,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Varcyyyy/status/2127432595998904636"><img src="../assets/gifs/800.gif" width="100%" alt="Opus 5.5로 만든 제품 출시 영상"></a><br>
 <b><a href="https://x.com/Varcyyyy/status/2127432595998904636">Opus 5.5로 만든 제품 출시 영상</a></b><br>
-<sub>🆕 · <a href="https://x.com/Varcyyyy">@Varcyyyy</a> · ♥ 1.1k · <a href="https://x.com/Varcyyyy/status/2127432595998904636">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Varcyyyy">@Varcyyyy</a> · ♥ 1.2k · <a href="https://x.com/Varcyyyy/status/2127432595998904636">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -277,13 +277,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/darel023/status/2103424524297420829"><img src="../assets/gifs/366.gif" width="100%" alt="max 설정으로 만든 15초 이력서 릴"></a><br>
 <b><a href="https://x.com/darel023/status/2103424524297420829">max 설정으로 만든 15초 이력서 릴</a></b><br>
-<sub><a href="https://x.com/darel023">@darel023</a> · ♥ 941 · <a href="https://x.com/darel023/status/2103424524297420829">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/darel023">@darel023</a> · ♥ 940 · <a href="https://x.com/darel023/status/2103424524297420829">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leonabboud/status/2103576084499358051"><img src="../assets/gifs/367.gif" width="100%" alt="한 문장으로 15분 만에 만든 고급 모션 그래픽"></a><br>
 <b><a href="https://x.com/leonabboud/status/2103576084499358051">한 문장으로 15분 만에 만든 고급 모션 그래픽</a></b><br>
-<sub><a href="https://x.com/leonabboud">@leonabboud</a> · ♥ 938 · <a href="https://x.com/leonabboud/status/2103576084499358051">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/leonabboud">@leonabboud</a> · ♥ 937 · <a href="https://x.com/leonabboud/status/2103576084499358051">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -303,7 +303,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/vikktorrrre/status/2103829638799618407"><img src="../assets/gifs/383.gif" width="100%" alt="15분 만에 만든 모션 디자인"></a><br>
 <b><a href="https://x.com/vikktorrrre/status/2103829638799618407">15분 만에 만든 모션 디자인</a></b><br>
-<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · ♥ 811 · <a href="https://x.com/vikktorrrre/status/2103829638799618407">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · ♥ 810 · <a href="https://x.com/vikktorrrre/status/2103829638799618407">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -317,7 +317,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/adomicael/status/2103188137220427958"><img src="../assets/gifs/387.gif" width="100%" alt="프롬프트 하나와 서브에이전트 6개로 만든 CRM"></a><br>
 <b><a href="https://x.com/adomicael/status/2103188137220427958">프롬프트 하나와 서브에이전트 6개로 만든 CRM</a></b><br>
-<sub><a href="https://x.com/adomicael">@adomicael</a> · ♥ 744 · <a href="https://x.com/adomicael/status/2103188137220427958">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/adomicael">@adomicael</a> · ♥ 743 · <a href="https://x.com/adomicael/status/2103188137220427958">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -357,7 +357,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/yoshi_visuals/status/2127029072429830199"><img src="../assets/gifs/805.gif" width="100%" alt="Claude Opus 5.5 × three.js로 만든 영상 작품, 영상 생성 AI 미사용"></a><br>
 <b><a href="https://x.com/yoshi_visuals/status/2127029072429830199">Claude Opus 5.5 × three.js로 만든 영상 작품, 영상 생성 AI 미사용</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 575 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 612 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -371,7 +371,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/op7418/status/2103148288400924827"><img src="../assets/gifs/419.gif" width="100%" alt="한 번에 만든 CodePilot 홍보 영상"></a><br>
 <b><a href="https://x.com/op7418/status/2103148288400924827">한 번에 만든 CodePilot 홍보 영상</a></b><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 519 · <a href="https://x.com/op7418/status/2103148288400924827">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 518 · <a href="https://x.com/op7418/status/2103148288400924827">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -391,7 +391,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Aykutuces/status/2110019799342260630"><img src="../assets/gifs/440.gif" width="100%" alt="제작자가 손으로 한 번도 편집하지 않은 영상"></a><br>
 <b><a href="https://x.com/Aykutuces/status/2110019799342260630">제작자가 손으로 한 번도 편집하지 않은 영상</a></b><br>
-<sub><a href="https://x.com/Aykutuces">@Aykutuces</a> · ♥ 381 · <a href="https://x.com/Aykutuces/status/2110019799342260630">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Aykutuces">@Aykutuces</a> · ♥ 382 · <a href="https://x.com/Aykutuces/status/2110019799342260630">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -417,7 +417,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/aiwarts/status/2103419586964316483"><img src="../assets/gifs/453.gif" width="100%" alt="AI 영상·음악·이미지 모델 없이 만든 제품 홍보 영상"></a><br>
 <b><a href="https://x.com/aiwarts/status/2103419586964316483">AI 영상·음악·이미지 모델 없이 만든 제품 홍보 영상</a></b><br>
-<sub><a href="https://x.com/aiwarts">@aiwarts</a> · ♥ 278 · <a href="https://x.com/aiwarts/status/2103419586964316483">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/aiwarts">@aiwarts</a> · ♥ 277 · <a href="https://x.com/aiwarts/status/2103419586964316483">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1149,6 +1149,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="../assets/gifs/707.gif" width="100%" alt="한 문장으로 만든 30초 피치 영상"></a><br>
+<b><a href="https://x.com/SPEARwtf/status/2103857153308029058">한 문장으로 만든 30초 피치 영상</a></b><br>
+<sub><a href="https://x.com/SPEARwtf">@SPEARwtf</a> · ♥ 3 · <a href="https://x.com/SPEARwtf/status/2103857153308029058">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/xadahiya/status/2104051471377633400"><img src="../assets/gifs/694.gif" width="100%" alt="SideSwipe Labs 모션 작품"></a><br>
 <b><a href="https://x.com/xadahiya/status/2104051471377633400">SideSwipe Labs 모션 작품</a></b><br>
 <sub><a href="https://x.com/xadahiya">@xadahiya</a> · ♥ 2 · <a href="https://x.com/xadahiya/status/2104051471377633400">▶ 영상</a></sub><br>
@@ -1160,14 +1166,14 @@
 <sub><a href="https://x.com/ito_jo">@ito_jo</a> · ♥ 2 · <a href="https://x.com/ito_jo/status/2104045451989454910">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/midasavocado/status/2104019705917018536"><img src="../assets/gifs/697.gif" width="100%" alt="자기 코드로 만든 영상"></a><br>
 <b><a href="https://x.com/midasavocado/status/2104019705917018536">자기 코드로 만든 영상</a></b><br>
 <sub><a href="https://x.com/midasavocado">@midasavocado</a> · ♥ 2 · <a href="https://x.com/midasavocado/status/2104019705917018536">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/robvjourney/status/2103768390322237474"><img src="../assets/gifs/698.gif" width="100%" alt="nohandslabs 15초 모션 작품"></a><br>
 <b><a href="https://x.com/robvjourney/status/2103768390322237474">nohandslabs 15초 모션 작품</a></b><br>
@@ -1180,14 +1186,14 @@
 <sub><a href="https://x.com/DoylePatri9902">@DoylePatri9902</a> · ♥ 2 · <a href="https://x.com/DoylePatri9902/status/2104010718601191702">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/WoCStreet/status/2104009930412019774"><img src="../assets/gifs/701.gif" width="100%" alt="RankControl 설명 영상"></a><br>
 <b><a href="https://x.com/WoCStreet/status/2104009930412019774">RankControl 설명 영상</a></b><br>
 <sub><a href="https://x.com/WoCStreet">@WoCStreet</a> · ♥ 2 · <a href="https://x.com/WoCStreet/status/2104009930412019774">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pensezavous/status/2104002680343724047"><img src="../assets/gifs/705.gif" width="100%" alt="직접 만든 모션 도구 데모"></a><br>
 <b><a href="https://x.com/pensezavous/status/2104002680343724047">직접 만든 모션 도구 데모</a></b><br>
@@ -1198,12 +1204,6 @@
 <a href="https://x.com/LorenzoElijah/status/2103987979685384385"><img src="../assets/gifs/706.gif" width="100%" alt="사이트 고유 스타일로 만든 소프트웨어 데모"></a><br>
 <b><a href="https://x.com/LorenzoElijah/status/2103987979685384385">사이트 고유 스타일로 만든 소프트웨어 데모</a></b><br>
 <sub><a href="https://x.com/LorenzoElijah">@LorenzoElijah</a> · ♥ 2 · <a href="https://x.com/LorenzoElijah/status/2103987979685384385">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="../assets/gifs/707.gif" width="100%" alt="한 문장으로 만든 30초 피치 영상"></a><br>
-<b><a href="https://x.com/SPEARwtf/status/2103857153308029058">한 문장으로 만든 30초 피치 영상</a></b><br>
-<sub><a href="https://x.com/SPEARwtf">@SPEARwtf</a> · ♥ 2 · <a href="https://x.com/SPEARwtf/status/2103857153308029058">▶ 영상</a></sub><br>
 
 </td>
 </tr>

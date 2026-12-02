@@ -329,6 +329,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 972 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Voxyz_ai/status/2102531681450119426"><img src="../assets/gifs/365.gif" width="100%" alt="《Small Print》把请求里的人话变成星星"></a><br>
 <b><a href="https://x.com/Voxyz_ai/status/2102531681450119426">《Small Print》把请求里的人话变成星星</a></b><br>
 <sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 953 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ 视频</a></sub><br>
@@ -337,17 +343,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Hesamation/status/2103457566978162901"><img src="../assets/gifs/368.gif" width="100%" alt="2076 年 AI 消灭人类后的故事"></a><br>
 <b><a href="https://x.com/Hesamation/status/2103457566978162901">2076 年 AI 消灭人类后的故事</a></b><br>
-<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 936 · <a href="https://x.com/Hesamation/status/2103457566978162901">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 935 · <a href="https://x.com/Hesamation/status/2103457566978162901">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RileyRalmuto/status/2102679018206052828"><img src="../assets/gifs/369.gif" width="100%" alt="用数学和代码画出的测试片段"></a><br>
 <b><a href="https://x.com/RileyRalmuto/status/2102679018206052828">用数学和代码画出的测试片段</a></b><br>
 <sub><a href="https://x.com/RileyRalmuto">@RileyRalmuto</a> · ♥ 905 · <a href="https://x.com/RileyRalmuto/status/2102679018206052828">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102493303388475855"><img src="../assets/gifs/371.gif" width="100%" alt="14 分 48 秒一次做成的《Oktoberfest》动画"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102493303388475855">14 分 48 秒一次做成的《Oktoberfest》动画</a></b><br>
@@ -360,30 +366,24 @@
 <sub><a href="https://x.com/dashiAIxz">@dashiAIxz</a> · ♥ 869 · <a href="https://x.com/dashiAIxz/status/2103344448696648058">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nickwalton00/status/2102774951434695083"><img src="../assets/gifs/374.gif" width="100%" alt="把 AI Dungeon 故事做成动画"></a><br>
 <b><a href="https://x.com/nickwalton00/status/2102774951434695083">把 AI Dungeon 故事做成动画</a></b><br>
 <sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 867 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102482039522107417"><img src="../assets/gifs/379.gif" width="100%" alt="音乐和画面全用 JS 写的短片"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102482039522107417">音乐和画面全用 JS 写的短片</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 840 · <a href="https://x.com/chetaslua/status/2102482039522107417">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 839 · <a href="https://x.com/chetaslua/status/2102482039522107417">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="一切都不对劲的密室逃脱宣传片"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">一切都不对劲的密室逃脱宣传片</a></b><br>
 <sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 825 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作"></a><br>
-<b><a href="https://x.com/nakazakifam/status/2127657602318270867">不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 796 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -417,13 +417,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ring_hyacinth/status/2102986085328716066"><img src="../assets/gifs/391.gif" width="100%" alt="中秋拼贴风小动画"></a><br>
 <b><a href="https://x.com/ring_hyacinth/status/2102986085328716066">中秋拼贴风小动画</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 716 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/koldo2k/status/2103129343253778767"><img src="../assets/gifs/393.gif" width="100%" alt="附提示词的动画短片"></a><br>
 <b><a href="https://x.com/koldo2k/status/2103129343253778767">附提示词的动画短片</a></b><br>
-<sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 709 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 707 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -431,7 +431,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2103099194693271874"><img src="../assets/gifs/396.gif" width="100%" alt="发现自己活在 AI 世界里的机器人"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2103099194693271874">发现自己活在 AI 世界里的机器人</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 693 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 692 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -463,7 +463,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="8 小时做的 90 年代卡通动画"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">8 小时做的 90 年代卡通动画</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 491 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -477,7 +477,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 456 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 460 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -581,17 +581,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Shoalst0ne/status/2102640820776046818"><img src="../assets/gifs/475.gif" width="100%" alt="《You are Gaspode》MV"></a><br>
-<b><a href="https://x.com/Shoalst0ne/status/2102640820776046818">《You are Gaspode》MV</a></b><br>
-<sub><a href="https://x.com/Shoalst0ne">@Shoalst0ne</a> · ♥ 182 · <a href="https://x.com/Shoalst0ne/status/2102640820776046818">▶ 视频</a></sub><br>
+<a href="https://x.com/mablesjoseph/status/2103465246014746943"><img src="../assets/gifs/476.gif" width="100%" alt="45 秒手绘水彩短片"></a><br>
+<b><a href="https://x.com/mablesjoseph/status/2103465246014746943">45 秒手绘水彩短片</a></b><br>
+<sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · ♥ 182 · <a href="https://x.com/mablesjoseph/status/2103465246014746943">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/mablesjoseph/status/2103465246014746943"><img src="../assets/gifs/476.gif" width="100%" alt="45 秒手绘水彩短片"></a><br>
-<b><a href="https://x.com/mablesjoseph/status/2103465246014746943">45 秒手绘水彩短片</a></b><br>
-<sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · ♥ 182 · <a href="https://x.com/mablesjoseph/status/2103465246014746943">▶ 视频</a></sub><br>
+<a href="https://x.com/Shoalst0ne/status/2102640820776046818"><img src="../assets/gifs/475.gif" width="100%" alt="《You are Gaspode》MV"></a><br>
+<b><a href="https://x.com/Shoalst0ne/status/2102640820776046818">《You are Gaspode》MV</a></b><br>
+<sub><a href="https://x.com/Shoalst0ne">@Shoalst0ne</a> · ♥ 181 · <a href="https://x.com/Shoalst0ne/status/2102640820776046818">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -603,7 +603,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gandamu_ml/status/2103116003689550013"><img src="../assets/gifs/483.gif" width="100%" alt="给《Nightcall》配的像素实时演示"></a><br>
 <b><a href="https://x.com/gandamu_ml/status/2103116003689550013">给《Nightcall》配的像素实时演示</a></b><br>
-<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 164 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 165 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -663,7 +663,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Jeremybtc/status/2103153744523489659"><img src="../assets/gifs/505.gif" width="100%" alt="Clawd 的宇宙对 Grok Bot 的宇宙"></a><br>
 <b><a href="https://x.com/Jeremybtc/status/2103153744523489659">Clawd 的宇宙对 Grok Bot 的宇宙</a></b><br>
-<sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 110 · <a href="https://x.com/Jeremybtc/status/2103153744523489659">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 109 · <a href="https://x.com/Jeremybtc/status/2103153744523489659">▶ 视频</a></sub><br>
 
 </td>
 </tr>

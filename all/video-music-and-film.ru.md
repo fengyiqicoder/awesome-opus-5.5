@@ -329,6 +329,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="Комедийное аниме с тремя персонажами про урезанный бюджет анимации, без ИИ для генерации видео"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">Комедийное аниме с тремя персонажами про урезанный бюджет анимации, без ИИ для генерации видео</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 972 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Voxyz_ai/status/2102531681450119426"><img src="../assets/gifs/365.gif" width="100%" alt="Small Print"></a><br>
 <b><a href="https://x.com/Voxyz_ai/status/2102531681450119426">Small Print</a></b><br>
 <sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 953 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ Видео</a></sub><br>
@@ -337,17 +343,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Hesamation/status/2103457566978162901"><img src="../assets/gifs/368.gif" width="100%" alt="История 2076 года"></a><br>
 <b><a href="https://x.com/Hesamation/status/2103457566978162901">История 2076 года</a></b><br>
-<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 936 · <a href="https://x.com/Hesamation/status/2103457566978162901">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 935 · <a href="https://x.com/Hesamation/status/2103457566978162901">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RileyRalmuto/status/2102679018206052828"><img src="../assets/gifs/369.gif" width="100%" alt="Тестовый клип из математики и кода"></a><br>
 <b><a href="https://x.com/RileyRalmuto/status/2102679018206052828">Тестовый клип из математики и кода</a></b><br>
 <sub><a href="https://x.com/RileyRalmuto">@RileyRalmuto</a> · ♥ 905 · <a href="https://x.com/RileyRalmuto/status/2102679018206052828">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102493303388475855"><img src="../assets/gifs/371.gif" width="100%" alt="«Oktoberfest», с одного раза за 14 минут"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102493303388475855">«Oktoberfest», с одного раза за 14 минут</a></b><br>
@@ -360,30 +366,24 @@
 <sub><a href="https://x.com/dashiAIxz">@dashiAIxz</a> · ♥ 869 · <a href="https://x.com/dashiAIxz/status/2103344448696648058">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nickwalton00/status/2102774951434695083"><img src="../assets/gifs/374.gif" width="100%" alt="История из AI Dungeon, анимированная"></a><br>
 <b><a href="https://x.com/nickwalton00/status/2102774951434695083">История из AI Dungeon, анимированная</a></b><br>
 <sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 867 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102482039522107417"><img src="../assets/gifs/379.gif" width="100%" alt="Короткометражка, где музыка и картинка — всё на JavaScript"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102482039522107417">Короткометражка, где музыка и картинка — всё на JavaScript</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 840 · <a href="https://x.com/chetaslua/status/2102482039522107417">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 839 · <a href="https://x.com/chetaslua/status/2102482039522107417">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="Промо квест-комнаты, где всё не так"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">Промо квест-комнаты, где всё не так</a></b><br>
 <sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 825 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="Комедийное аниме с тремя персонажами про урезанный бюджет анимации, без ИИ для генерации видео"></a><br>
-<b><a href="https://x.com/nakazakifam/status/2127657602318270867">Комедийное аниме с тремя персонажами про урезанный бюджет анимации, без ИИ для генерации видео</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 796 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -417,13 +417,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ring_hyacinth/status/2102986085328716066"><img src="../assets/gifs/391.gif" width="100%" alt="Коллажная анимация к празднику середины осени"></a><br>
 <b><a href="https://x.com/ring_hyacinth/status/2102986085328716066">Коллажная анимация к празднику середины осени</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 716 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/koldo2k/status/2103129343253778767"><img src="../assets/gifs/393.gif" width="100%" alt="Анимация, промпт прилагается"></a><br>
 <b><a href="https://x.com/koldo2k/status/2103129343253778767">Анимация, промпт прилагается</a></b><br>
-<sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 709 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 707 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -431,7 +431,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2103099194693271874"><img src="../assets/gifs/396.gif" width="100%" alt="Робот, который понимает, что застрял в мире, созданном ИИ"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2103099194693271874">Робот, который понимает, что застрял в мире, созданном ИИ</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 693 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 692 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -463,7 +463,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="Анимация в стиле мультфильмов 90-х за 8 часов"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">Анимация в стиле мультфильмов 90-х за 8 часов</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 491 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -477,7 +477,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="Аниме-репортёр, вмонтированный в настоящий влог с прогулки, без ИИ-генерации видео"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">Аниме-репортёр, вмонтированный в настоящий влог с прогулки, без ИИ-генерации видео</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 456 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 460 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -581,17 +581,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Shoalst0ne/status/2102640820776046818"><img src="../assets/gifs/475.gif" width="100%" alt="You are Gaspode"></a><br>
-<b><a href="https://x.com/Shoalst0ne/status/2102640820776046818">You are Gaspode</a></b><br>
-<sub><a href="https://x.com/Shoalst0ne">@Shoalst0ne</a> · ♥ 182 · <a href="https://x.com/Shoalst0ne/status/2102640820776046818">▶ Видео</a></sub><br>
+<a href="https://x.com/mablesjoseph/status/2103465246014746943"><img src="../assets/gifs/476.gif" width="100%" alt="45-секундная рисованная короткометражка"></a><br>
+<b><a href="https://x.com/mablesjoseph/status/2103465246014746943">45-секундная рисованная короткометражка</a></b><br>
+<sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · ♥ 182 · <a href="https://x.com/mablesjoseph/status/2103465246014746943">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/mablesjoseph/status/2103465246014746943"><img src="../assets/gifs/476.gif" width="100%" alt="45-секундная рисованная короткометражка"></a><br>
-<b><a href="https://x.com/mablesjoseph/status/2103465246014746943">45-секундная рисованная короткометражка</a></b><br>
-<sub><a href="https://x.com/mablesjoseph">@mablesjoseph</a> · ♥ 182 · <a href="https://x.com/mablesjoseph/status/2103465246014746943">▶ Видео</a></sub><br>
+<a href="https://x.com/Shoalst0ne/status/2102640820776046818"><img src="../assets/gifs/475.gif" width="100%" alt="You are Gaspode"></a><br>
+<b><a href="https://x.com/Shoalst0ne/status/2102640820776046818">You are Gaspode</a></b><br>
+<sub><a href="https://x.com/Shoalst0ne">@Shoalst0ne</a> · ♥ 181 · <a href="https://x.com/Shoalst0ne/status/2102640820776046818">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -603,7 +603,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gandamu_ml/status/2103116003689550013"><img src="../assets/gifs/483.gif" width="100%" alt="Пиксельное демо для Nightcall"></a><br>
 <b><a href="https://x.com/gandamu_ml/status/2103116003689550013">Пиксельное демо для Nightcall</a></b><br>
-<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 164 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 165 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -663,7 +663,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Jeremybtc/status/2103153744523489659"><img src="../assets/gifs/505.gif" width="100%" alt="Вселенная Clawd против вселенной Grok Bot"></a><br>
 <b><a href="https://x.com/Jeremybtc/status/2103153744523489659">Вселенная Clawd против вселенной Grok Bot</a></b><br>
-<sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 110 · <a href="https://x.com/Jeremybtc/status/2103153744523489659">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Jeremybtc">@Jeremybtc</a> · ♥ 109 · <a href="https://x.com/Jeremybtc/status/2103153744523489659">▶ Видео</a></sub><br>
 
 </td>
 </tr>

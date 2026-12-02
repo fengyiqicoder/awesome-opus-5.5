@@ -98,13 +98,13 @@
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">原文</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">原文</a></sub><br>
 <sub>看進入美國每座城市的最快路線，找出全美最公平的碰面地點，再看各大城市的「分水嶺」。由 Opus 5.5 製作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 影片</a></sub><br>
 <sub>會自己生長的小花園，用 Opus 5.5 做成的網頁。</sub>
 </td>
 </tr>
@@ -130,6 +130,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — 帶柏青哥風視覺的刺耳噪音模組合成器"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — 帶柏青哥風視覺的刺耳噪音模組合成器</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 影片</a></sub><br>
+<sub>受「超巴洛克」美學啟發的炸裂刺耳噪音模組合成器，搭配誇張的柏青哥風格視覺。可自由跳線，預設可隨機生成，還有插入式效果。用 Fable 5.2、Opus 5.5 和 Astra 6.2 製作。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
 <sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 影片</a></sub><br>
@@ -140,12 +146,6 @@
 <b><a href="https://iamtechartist.com/breathing-and-respiration/">Breathing and Respiration</a></b><br>
 <sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 590 · <a href="https://x.com/techartist_/status/2115565230772392277">▶ 影片</a></sub><br>
 <sub>互動 3D 生物課，講氧氣怎麼從空氣進到細胞：呼吸、氣體交換、循環和細胞呼吸，每部分都有示範、練習和題目。用 Opus 5.5 和 three.js 做的。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — 帶柏青哥風視覺的刺耳噪音模組合成器"></a><br>
-<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — 帶柏青哥風視覺的刺耳噪音模組合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 影片</a></sub><br>
-<sub>受「超巴洛克」美學啟發的炸裂刺耳噪音模組合成器，搭配誇張的柏青哥風格視覺。可自由跳線，預設可隨機生成，還有插入式效果。用 Fable 5.2、Opus 5.5 和 Astra 6.2 製作。</sub>
 </td>
 </tr>
 <tr>
@@ -237,23 +237,23 @@
 <sub>在瀏覽器裡拆開 AI 資料中心：打開 72 顆 GPU 的機櫃，跟著冷卻水走，抽出托盤，再關掉泵浦看晶片衝到 100 °C。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — 假裝在幫你上班的 Agent"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — 假裝在幫你上班的 Agent</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 69 · <a href="https://x.com/jayypatel18/status/2127815825398845562">原文</a></sub><br>
+<sub>一個看起來很忙、假裝在幫你做事的 AI Agent 畫面。開全螢幕就可以去吃午餐了。由 Opus 5.5 打造。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now：地球上的即時訪客"></a><br>
 <b><a href="https://sael.net/here">Here now：地球上的即時訪客</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ 影片</a></sub><br>
 <sub>Opus 5.5 把網站的即時訪客數做成了一顆值得一看的地球。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — 假裝在幫你上班的 Agent"></a><br>
-<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — 假裝在幫你上班的 Agent</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">原文</a></sub><br>
-<sub>一個看起來很忙、假裝在幫你做事的 AI Agent 畫面。開全螢幕就可以去吃午餐了。由 Opus 5.5 打造。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 — 雪花球聖誕電子賀卡"></a><br>
 <b><a href="http://jinianpost.com">寄念 — 雪花球聖誕電子賀卡</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 44 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 影片</a></sub><br>
 <sub>把照片放進雪花球賀卡：搖手機會下雪、轉發條會唱歌、蓋火漆會「啪」一聲。收件人看得到你轉了幾圈發條，平安夜雪還會變成金色。用 Opus 5.5 寫程式，圖片由 GPT Image 2.6 生成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -265,7 +265,7 @@
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press — 可以實際運轉的一體壓鑄單元"></a><br>
 <b><a href="https://airsup.ai/lab/giga-press">Giga Press — 可以實際運轉的一體壓鑄單元</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 14 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 20 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 影片</a></sub><br>
 <sub>一個可運轉的 Giga Press 式壓鑄單元，同樣 9,000 噸壓機、同樣節拍，重點在機械手臂取出鑄件後的零件流轉。由 Claude Opus 5.5 打造。</sub>
 </td>
 </tr>

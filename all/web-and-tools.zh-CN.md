@@ -98,13 +98,13 @@
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To 全美最快路线地图"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To 全美最快路线地图</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
 <sub>看美国每座城市的最快进城路线、找全美最公平的见面地点、看大城市的「分水岭」，Opus 5.5 做的</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats 会自己长的小花园"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats 会自己长的小花园</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
 <sub>一个会自己生长的小花园网页，用 Opus 5.5 做的。</sub>
 </td>
 </tr>
@@ -130,6 +130,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr 开源的 Apple Watch 恢复和睡眠教练"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr 开源的 Apple Watch 恢复和睡眠教练</a></b><br>
 <sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 视频</a></sub><br>
@@ -140,12 +146,6 @@
 <b><a href="https://iamtechartist.com/breathing-and-respiration/">Breathing and Respiration 呼吸与气体交换 3D 生物课</a></b><br>
 <sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 590 · <a href="https://x.com/techartist_/status/2115565230772392277">▶ 视频</a></sub><br>
 <sub>讲氧气怎么从空气进到细胞的 3D 生物课：呼吸、气体交换、循环和细胞呼吸，每部分有演示、练习和小测；Opus 5.5 加 three.js。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
-<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
-<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 </tr>
 <tr>
@@ -237,23 +237,23 @@
 <sub>让 Opus 5.5 做一个能在浏览器里拆开的 AI 数据中心：打开 72 块 GPU 的机柜、顺着冷却水走、抽出托盘，再关掉水泵看芯片升到 100 °C</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent 假装在干活的 AI 助手"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent 假装在干活的 AI 助手</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 69 · <a href="https://x.com/jayypatel18/status/2127815825398845562">原帖</a></sub><br>
+<sub>一个假装在替你干活的 AI Agent 界面，全屏打开就能去吃午饭；Opus 5.5 做的</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now 实时访客地球"></a><br>
 <b><a href="https://sael.net/here">Here now 实时访客地球</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ 视频</a></sub><br>
 <sub>让 Opus 5.5 把网站的实时访客数做成一个好看的地球页面。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent 假装在干活的 AI 助手"></a><br>
-<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent 假装在干活的 AI 助手</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">原帖</a></sub><br>
-<sub>一个假装在替你干活的 AI Agent 界面，全屏打开就能去吃午饭；Opus 5.5 做的</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 雪花球圣诞电子贺卡"></a><br>
 <b><a href="http://jinianpost.com">寄念 雪花球圣诞电子贺卡</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 44 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 视频</a></sub><br>
 <sub>把纪念照片装进雪花球的圣诞电子贺卡：手机摇一摇会下雪、拧发条会唱歌、盖火漆有「啪」一声，对方能看到你拧了几圈发条，平安夜雪会变成金色；Opus 5.5 写代码，GPT Image 2.6 出图</sub>
 </td>
 <td width="33%" valign="top">
@@ -265,7 +265,7 @@
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press 一体压铸单元模拟"></a><br>
 <b><a href="https://airsup.ai/lab/giga-press">Giga Press 一体压铸单元模拟</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 14 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 20 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 视频</a></sub><br>
 <sub>能实际运行的 9000 吨一体压铸单元：同样的压机、同样的节拍，重点看机械臂取出铸件之后的零件流转；Claude Opus 5.5 做的</sub>
 </td>
 </tr>

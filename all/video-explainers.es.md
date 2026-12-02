@@ -51,7 +51,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/treyscalez/status/2124805520263422440"><img src="../assets/gifs/309.gif" width="100%" alt="Una animación de mapas al estilo Vox"></a><br>
 <b><a href="https://x.com/treyscalez/status/2124805520263422440">Una animación de mapas al estilo Vox</a></b><br>
-<sub><a href="https://x.com/treyscalez">@treyscalez</a> · ♥ 3.8k · <a href="https://x.com/treyscalez/status/2124805520263422440">▶ Video</a></sub><br>
+<sub><a href="https://x.com/treyscalez">@treyscalez</a> · ♥ 3.9k · <a href="https://x.com/treyscalez/status/2124805520263422440">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -231,7 +231,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="Opus 5.5 sobre la historia de cómo llegó a existir"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">Opus 5.5 sobre la historia de cómo llegó a existir</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="Una explicación de la recursión que cambia de estilo en cada paso"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">Una explicación de la recursión que cambia de estilo en cada paso</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="Una historia de la ingeniería contada a través del eje giratorio"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">Una historia de la ingeniería contada a través del eje giratorio</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 479 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -303,7 +303,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2102680453912449223"><img src="../assets/gifs/461.gif" width="100%" alt="Un problema de olimpiada de física, resuelto y explicado"></a><br>
 <b><a href="https://x.com/akokoi1/status/2102680453912449223">Un problema de olimpiada de física, resuelto y explicado</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 240 · <a href="https://x.com/akokoi1/status/2102680453912449223">▶ Video</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 241 · <a href="https://x.com/akokoi1/status/2102680453912449223">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -343,7 +343,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/cagrimbakirci/status/2104011756397842869"><img src="../assets/gifs/494.gif" width="100%" alt="Cómo la evolución construyó el ojo"></a><br>
 <b><a href="https://x.com/cagrimbakirci/status/2104011756397842869">Cómo la evolución construyó el ojo</a></b><br>
-<sub><a href="https://x.com/cagrimbakirci">@cagrimbakirci</a> · ♥ 140 · <a href="https://x.com/cagrimbakirci/status/2104011756397842869">▶ Video</a></sub><br>
+<sub><a href="https://x.com/cagrimbakirci">@cagrimbakirci</a> · ♥ 141 · <a href="https://x.com/cagrimbakirci/status/2104011756397842869">▶ Video</a></sub><br>
 
 </td>
 </tr>

@@ -98,13 +98,13 @@
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">Пост</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">Пост</a></sub><br>
 <sub>Самые быстрые маршруты в каждый город США, самое справедливое место для встречи в Америке и «водоразделы» крупнейших городов. Сделано Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Видео</a></sub><br>
 <sub>Крошечный сад, который растёт сам, в виде веб-страницы, сделанной с Opus 5.5.</sub>
 </td>
 </tr>
@@ -130,6 +130,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
+<sub>Модульный синтезатор harsh noise на пределе, с нарочито избыточным визуалом в стиле пачинко, вдохновлённый гипербарочной эстетикой. Полностью патчится, есть случайные пресеты и punch-in-эффекты. Сделан с Fable 5.2, Opus 5.5 и Astra 6.2.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
 <sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Видео</a></sub><br>
@@ -140,12 +146,6 @@
 <b><a href="https://iamtechartist.com/breathing-and-respiration/">Дыхание и клеточное дыхание</a></b><br>
 <sub><a href="https://x.com/techartist_">@techartist_</a> · ♥ 590 · <a href="https://x.com/techartist_/status/2115565230772392277">▶ Видео</a></sub><br>
 <sub>Интерактивный 3D-урок биологии о том, как кислород попадает из воздуха в клетки: дыхание, газообмен, кровообращение и клеточное дыхание, у каждого — демо, упражнение и вопросы. Сделан с Opus 5.5 и three.js.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко"></a><br>
-<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
-<sub>Модульный синтезатор harsh noise на пределе, с нарочито избыточным визуалом в стиле пачинко, вдохновлённый гипербарочной эстетикой. Полностью патчится, есть случайные пресеты и punch-in-эффекты. Сделан с Fable 5.2, Opus 5.5 и Astra 6.2.</sub>
 </td>
 </tr>
 <tr>
@@ -237,23 +237,23 @@
 <sub>ИИ-дата-центр, который можно разобрать в браузере: откройте стойку на 72 GPU, проследите путь охлаждающей воды, вытащите лоток, затем отключите насосы и смотрите, как чипы нагреваются до 100 °C.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — Agent, который делает вид, что работает за вас"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — Agent, который делает вид, что работает за вас</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 69 · <a href="https://x.com/jayypatel18/status/2127815825398845562">Пост</a></sub><br>
+<sub>Экран фальшивого AI Agent, который выглядит очень занятым вашей работой. Разверните на весь экран и идите обедать. Сделано Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now: посетители сайта на глобусе"></a><br>
 <b><a href="https://sael.net/here">Here now: посетители сайта на глобусе</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 52 · <a href="https://x.com/RyanSael/status/2107683152865173619">▶ Видео</a></sub><br>
 <sub>Opus 5.5 превратил счётчик посетителей сайта в реальном времени в глобус, на который приятно смотреть.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — Agent, который делает вид, что работает за вас"></a><br>
-<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — Agent, который делает вид, что работает за вас</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">Пост</a></sub><br>
-<sub>Экран фальшивого AI Agent, который выглядит очень занятым вашей работой. Разверните на весь экран и идите обедать. Сделано Opus 5.5.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 (Jinian) — новогодняя открытка-снежный шар"></a><br>
 <b><a href="http://jinianpost.com">寄念 (Jinian) — новогодняя открытка-снежный шар</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 44 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Видео</a></sub><br>
 <sub>Поместите фото в снежный шар: встряхните телефон — пойдёт снег, заведите — заиграет музыка, поставьте сургучную печать — раздастся «щелчок». Получатель видит, сколько оборотов вы завели, а в сочельник снег становится золотым. Код — Opus 5.5, картинки — GPT Image 2.6.</sub>
 </td>
 <td width="33%" valign="top">
@@ -265,7 +265,7 @@
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press — литейная ячейка, которую можно запустить"></a><br>
 <b><a href="https://airsup.ai/lab/giga-press">Giga Press — литейная ячейка, которую можно запустить</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 14 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 20 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ Видео</a></sub><br>
 <sub>Работающая литейная ячейка в стиле Giga Press с тем же прессом на 9 000 т и тем же циклом; главное — как движутся детали после того, как робот извлёк отливку. Сделано Claude Opus 5.5.</sub>
 </td>
 </tr>

@@ -1,4 +1,4 @@
-# 🌍 3D 월드와 장면 · 전체 39개
+# 🌍 3D 월드와 장면 · 전체 41개
 
 [← 메인 목록으로](../README.ko.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · **한국어** · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -64,7 +64,7 @@
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 935 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 영상</a></sub><br>
 <sub>Blender 지오메트리 노드로 만든 절차적 건물 세 채를 웹으로 옮겼습니다. 노드 그래프가 절차적 도시 안에서 three.js로 실시간 실행되고, 조명과 카메라 프리셋이 있습니다. 소스와 .blend 파일 포함.</sub>
 </td>
 </tr>
@@ -72,7 +72,7 @@
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: 에반게리온 테마 장면"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: 에반게리온 테마 장면</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 영상</a></sub><br>
 <sub>『신세기 에반게리온』을 바탕으로 한 Three.js·WebGL 실험작. 프롬프트 세 번, 약 45분 만에 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -82,13 +82,19 @@
 <sub>아틀란티스에서 마지막으로 살아남은 섬 포세이디아를 도는 three.js 투어. 트레일러도 Opus 5.5가 만들었습니다. 제작자는 약 두 시간 걸렸다고 합니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
+<sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Y4jDA8W423ZFWPJmi5ThKa"><img src="../assets/gifs/047.gif" width="100%" alt="District Seven, Lower Level"></a><br>
 <b><a href="https://claude.ai/artifact/Y4jDA8W423ZFWPJmi5ThKa">District Seven, Lower Level</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 801 · <a href="https://x.com/akakuma0219/status/2103820733159981151">▶ 영상</a></sub><br>
 <sub>three.js 디오라마 도시. 거대한 고가 선로 아래 물에 잠긴 하층 구역입니다. 카메라 7대를 오가고, 주민을 따라가고, 드론을 날리고, 자기부상열차를 타고, 날씨를 바꿀 수 있습니다. 건물, 간판, 사람, 비 모두 코드로 생성됩니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://re-presentation.jp/tool/KigumiArchitecture.html"><img src="../assets/gifs/049.gif" width="100%" alt="Kigumi: 3D 결구로 본 일본 건축"></a><br>
 <b><a href="https://re-presentation.jp/tool/KigumiArchitecture.html">Kigumi: 3D 결구로 본 일본 건축</a></b><br>
@@ -101,14 +107,14 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 620 · <a href="https://x.com/LexnLin/status/2103194052850241739">▶ 영상</a></sub><br>
 <sub>기묘한 구조물로 가득한 정교한 3D 세계. 프롬프트 하나로 8시간 안에 만들었습니다. 프롬프트는 제작자의 답글에 있습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://s.baoyu.io/files/taohuayuan/index.html"><img src="../assets/gifs/059.gif" width="100%" alt="Peach Blossom Spring"></a><br>
 <b><a href="https://s.baoyu.io/files/taohuayuan/index.html">Peach Blossom Spring</a></b><br>
 <sub><a href="https://x.com/dotey">@dotey</a> · ♥ 597 · <a href="https://x.com/dotey/status/2102940980379017293">▶ 영상</a></sub><br>
 <sub>중국 고전 『도화원기』를 three.js로 옮긴 작품. 여러 차례 다듬었고, 모델이 직접 찾은 무료 3D 모델을 썼습니다. 오른쪽 아래 버튼을 눌러 들어갑니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5.riba2534.cn/"><img src="../assets/gifs/061.gif" width="100%" alt="자전거 타는 펠리컨"></a><br>
 <b><a href="https://claude-opus-5-5.riba2534.cn/">자전거 타는 펠리컨</a></b><br>
@@ -122,14 +128,14 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 566 · <a href="https://x.com/LexnLin/status/2108694114476650840">▶ 영상</a></sub><br>
 <sub>파도, 야자수, 그림자, 소리까지 코드로 생성한 열대 해변.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="../assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 영상</a></sub><br>
 <sub>AI 데이터센터 내부를 완전히 인터랙티브하게 보는 3D 작품. 랙에 과부하를 걸어 GPU가 스로틀링되는 걸 보고, 열이 지붕으로 빠져나가는 길을 따라갑니다. 원샷, 1시간 53분, API 비용 $38.99.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://autumn-line.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Autumn Line"></a><br>
 <b><a href="https://autumn-line.vercel.app/">Autumn Line</a></b><br>
@@ -142,18 +148,18 @@
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 432 · <a href="https://x.com/AmirMushich/status/2111920496208204235">▶ 영상</a></sub><br>
 <sub>58.5KB 파일 하나에 담긴, 헤엄칠 수 있는 바다. 프롬프트는 @sashikantsingh_가 제공했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="../assets/gifs/077.gif" width="100%" alt="나이로비 국립박물관 3D 산책"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">나이로비 국립박물관 3D 산책</a></b><br>
 <sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 영상</a></sub><br>
 <sub>나이로비 국립박물관을 걸어서 둘러보는 3D 투어. 전시실 14개, 핫스폿, 지도, WASD 또는 터치 이동을 지원합니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="../assets/gifs/081.gif" width="100%" alt="심해 물고기 떼 (WebGPU)"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">심해 물고기 떼 (WebGPU)</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 영상</a></sub><br>
 <sub>three.js WebGPU로 만든 사실적인 수중 물고기 떼 시뮬레이션. 무리 짓는 움직임이 자연스럽습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -162,14 +168,14 @@
 <sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 362 · <a href="https://x.com/thebuggeddev/status/2107449104926482912">▶ 영상</a></sub><br>
 <sub>Blender, 에셋, 텍스처 없이 절차적 Three.js WebGPU와 TSL 셰이더만으로 만든 인터랙티브 1857년형 나폴레옹 야포. 기술 도면은 같은 모델을 실시간 정사영으로 렌더링한 것입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="../assets/gifs/089.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice</a></b><br>
 <sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 영상</a></sub><br>
 <sub>Unreal Engine의 조명과 Nanite 방식을 본뜬 Rust + WebGPU 라이브러리로, 브라우저에서 Unreal 품질을 목표로 합니다. Opus 5.5 Medium, 총 1시간 20분.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://sael.net/ai-museum"><img src="../assets/gifs/094.gif" width="100%" alt="Model Museum"></a><br>
 <b><a href="http://sael.net/ai-museum">Model Museum</a></b><br>
@@ -182,14 +188,14 @@
 <sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 206 · <a href="https://x.com/titepommee/status/2117245383009050867">▶ 영상</a></sub><br>
 <sub>브라우저에서 아파트를 설계합니다. 방, 벽, 문, 유리, 가구, 벽지, 위층과 지붕까지 만들고 해 질 녘부터 밤까지 볼 수 있습니다. three.js와 Opus 5.5로 만들었습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ask.jig.com/j/mVwDz2UfKSat"><img src="../assets/gifs/103.gif" width="100%" alt="게임보이 속으로"></a><br>
 <b><a href="https://ask.jig.com/j/mVwDz2UfKSat">게임보이 속으로</a></b><br>
-<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 188 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 187 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ 영상</a></sub><br>
 <sub>프롬프트 하나로 만든 완전히 플레이 가능한 게임보이. 테트리스를 하면서 기기 내부를 볼 수 있습니다. Opus 5.5와 Jig로 만들었습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QGrrKbAULwNhAskt1EQQbz"><img src="../assets/gifs/107.gif" width="100%" alt="괴수 시뮬레이션"></a><br>
 <b><a href="https://claude.ai/artifact/QGrrKbAULwNhAskt1EQQbz">괴수 시뮬레이션</a></b><br>
@@ -202,6 +208,8 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 157 · <a href="https://x.com/LexnLin/status/2103153535252582792">▶ 영상</a></sub><br>
 <sub>물리가 고장 난 박물관. 옆으로 작용하는 중력, 위로 흐르는 물, 거꾸로 가는 시간, 느린 빛. 에셋 없이 모두 코드로 생성합니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://amirmushichge.github.io/bottle-studio/"><img src="../assets/gifs/112.gif" width="100%" alt="Bottle Studio"></a><br>
 <b><a href="https://amirmushichge.github.io/bottle-studio/">Bottle Studio</a></b><br>
@@ -209,14 +217,20 @@
 <sub>three.js로 브라우저에서 렌더링한 프리미엄 위스키 병 디자인. HTML 파일 하나, 오픈소스.</sub><br>
 <sub><a href="https://github.com/amirmushichge/bottle-studio">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — JFK 공항 실시간 3D 트윈"></a><br>
+<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — JFK 공항 실시간 3D 트윈</a></b><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 영상</a></sub><br>
+<sub>모든 비행기가 JFK의 실제 항공편이며 위치와 도색도 실제입니다. 원하는 항공편을 따라가거나 관제탑에서 쌍안경으로 볼 수 있고, 날씨와 태양도 실시간입니다. 나중에 홍콩도 추가되었습니다. Claude Opus 5.5와 Fable 5.2로 만들었고 브라우저에서 실행됩니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://vangok-opus.vercel.app/"><img src="../assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>
 <b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky</a></b><br>
 <sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ 영상</a></sub><br>
 <sub>반 고흐에서 영감을 받은 가우시안 스플랫 밀밭. Opus 5.5로 53분, 약 $12.14.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://boring-forest.vercel.app/"><img src="../assets/gifs/115.gif" width="100%" alt="Boring Forest"></a><br>
 <b><a href="https://boring-forest.vercel.app/">Boring Forest</a></b><br>
@@ -226,17 +240,17 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd"><img src="../assets/gifs/124.gif" width="100%" alt="Yoikawa Fireworks Festival"></a><br>
 <b><a href="https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd">Yoikawa Fireworks Festival</a></b><br>
-<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 101 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 100 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ 영상</a></sub><br>
 <sub>올해 불꽃놀이 티켓을 못 구한 제작자가 Opus 5.5와 Three.js로 브라우저 속에 축제 전체를 만들었습니다. 소리와 남는 연기까지 공을 들였습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play-de-claude.vercel.app/"><img src="../assets/gifs/246.gif" width="100%" alt="Play De Claude: 1990년대 레코드 가게 재현"></a><br>
 <b><a href="https://play-de-claude.vercel.app/">Play De Claude: 1990년대 레코드 가게 재현</a></b><br>
 <sub><a href="https://x.com/illscience">@illscience</a> · ♥ 66 · <a href="https://x.com/illscience/status/2102913284190220421">▶ 영상</a></sub><br>
 <sub>1990년대 토론토의 실제 레코드 가게 "play de record"를 걸어 다닐 수 있게 한 번에 재현했습니다. 제작자에 따르면 Opus 5.5가 Blender를 쓰고 음악까지 직접 찾았습니다. 데스크톱 권장.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.roblox.com/games/115404945679619/Effects-Showcase"><img src="../assets/gifs/250.gif" width="100%" alt="Roblox 이펙트 쇼케이스"></a><br>
 <b><a href="https://www.roblox.com/games/115404945679619/Effects-Showcase">Roblox 이펙트 쇼케이스</a></b><br>
@@ -249,14 +263,14 @@
 <sub><a href="https://x.com/nicceasy">@nicceasy</a> · ♥ 32 · <a href="https://x.com/nicceasy/status/2108018789468250448">▶ 영상</a></sub><br>
 <sub>Opus 5.5가 Blender를 열지 않고 CAD부터 사운드까지 처음부터 끝까지 만든 Braun PS550 제품 영상.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu"><img src="../assets/gifs/255.gif" width="100%" alt="Strawberry Cake (WebGPU)"></a><br>
 <b><a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu">Strawberry Cake (WebGPU)</a></b><br>
 <sub><a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a> · ♥ 23 · <a href="https://x.com/ImaStudio_ai/status/2104514806443303238">▶ 영상</a></sub><br>
 <sub>WebGPU와 실시간 소프트바디 물리를 쓴 HTML 파일 하나짜리 딸기 케이크. 누르고 던지고 자를 수 있고 조각마다 출렁입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://particle-beach.vercel.app/"><img src="../assets/gifs/258.gif" width="100%" alt="Particle Beach"></a><br>
 <b><a href="https://particle-beach.vercel.app/">Particle Beach</a></b><br>

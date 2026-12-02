@@ -51,7 +51,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/treyscalez/status/2124805520263422440"><img src="../assets/gifs/309.gif" width="100%" alt="Vox 風の地図アニメーション"></a><br>
 <b><a href="https://x.com/treyscalez/status/2124805520263422440">Vox 風の地図アニメーション</a></b><br>
-<sub><a href="https://x.com/treyscalez">@treyscalez</a> · ♥ 3.8k · <a href="https://x.com/treyscalez/status/2124805520263422440">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/treyscalez">@treyscalez</a> · ♥ 3.9k · <a href="https://x.com/treyscalez/status/2124805520263422440">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -231,7 +231,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="Opus 5.5 が語る自分の誕生の歴史"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">Opus 5.5 が語る自分の誕生の歴史</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="一歩ごとに画風が変わる再帰の解説"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">一歩ごとに画風が変わる再帰の解説</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="回転軸で語る工学の歴史"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">回転軸で語る工学の歴史</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 479 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -303,7 +303,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2102680453912449223"><img src="../assets/gifs/461.gif" width="100%" alt="物理コンテストの問題を解いて解説"></a><br>
 <b><a href="https://x.com/akokoi1/status/2102680453912449223">物理コンテストの問題を解いて解説</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 240 · <a href="https://x.com/akokoi1/status/2102680453912449223">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 241 · <a href="https://x.com/akokoi1/status/2102680453912449223">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -343,7 +343,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cagrimbakirci/status/2104011756397842869"><img src="../assets/gifs/494.gif" width="100%" alt="進化はどうやって目を作ったか"></a><br>
 <b><a href="https://x.com/cagrimbakirci/status/2104011756397842869">進化はどうやって目を作ったか</a></b><br>
-<sub><a href="https://x.com/cagrimbakirci">@cagrimbakirci</a> · ♥ 140 · <a href="https://x.com/cagrimbakirci/status/2104011756397842869">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/cagrimbakirci">@cagrimbakirci</a> · ♥ 141 · <a href="https://x.com/cagrimbakirci/status/2104011756397842869">▶ 動画</a></sub><br>
 
 </td>
 </tr>

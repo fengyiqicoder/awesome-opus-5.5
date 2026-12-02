@@ -223,7 +223,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/Varcyyyy/status/2127432595998904636"><img src="../assets/gifs/800.gif" width="100%" alt="A product launch video made with Opus 5.5"></a><br>
 <b><a href="https://x.com/Varcyyyy/status/2127432595998904636">A product launch video made with Opus 5.5</a></b><br>
-<sub>🆕 · <a href="https://x.com/Varcyyyy">@Varcyyyy</a> · ♥ 1.1k · <a href="https://x.com/Varcyyyy/status/2127432595998904636">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Varcyyyy">@Varcyyyy</a> · ♥ 1.2k · <a href="https://x.com/Varcyyyy/status/2127432595998904636">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -277,13 +277,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/darel023/status/2103424524297420829"><img src="../assets/gifs/366.gif" width="100%" alt="A 15-second résumé reel on max effort"></a><br>
 <b><a href="https://x.com/darel023/status/2103424524297420829">A 15-second résumé reel on max effort</a></b><br>
-<sub><a href="https://x.com/darel023">@darel023</a> · ♥ 941 · <a href="https://x.com/darel023/status/2103424524297420829">▶ Video</a></sub><br>
+<sub><a href="https://x.com/darel023">@darel023</a> · ♥ 940 · <a href="https://x.com/darel023/status/2103424524297420829">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leonabboud/status/2103576084499358051"><img src="../assets/gifs/367.gif" width="100%" alt="Advanced motion graphics from one sentence in 15 minutes"></a><br>
 <b><a href="https://x.com/leonabboud/status/2103576084499358051">Advanced motion graphics from one sentence in 15 minutes</a></b><br>
-<sub><a href="https://x.com/leonabboud">@leonabboud</a> · ♥ 938 · <a href="https://x.com/leonabboud/status/2103576084499358051">▶ Video</a></sub><br>
+<sub><a href="https://x.com/leonabboud">@leonabboud</a> · ♥ 937 · <a href="https://x.com/leonabboud/status/2103576084499358051">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -303,7 +303,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/vikktorrrre/status/2103829638799618407"><img src="../assets/gifs/383.gif" width="100%" alt="Motion design in 15 minutes"></a><br>
 <b><a href="https://x.com/vikktorrrre/status/2103829638799618407">Motion design in 15 minutes</a></b><br>
-<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · ♥ 811 · <a href="https://x.com/vikktorrrre/status/2103829638799618407">▶ Video</a></sub><br>
+<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · ♥ 810 · <a href="https://x.com/vikktorrrre/status/2103829638799618407">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -317,7 +317,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/adomicael/status/2103188137220427958"><img src="../assets/gifs/387.gif" width="100%" alt="A CRM from one prompt and six subagents"></a><br>
 <b><a href="https://x.com/adomicael/status/2103188137220427958">A CRM from one prompt and six subagents</a></b><br>
-<sub><a href="https://x.com/adomicael">@adomicael</a> · ♥ 744 · <a href="https://x.com/adomicael/status/2103188137220427958">▶ Video</a></sub><br>
+<sub><a href="https://x.com/adomicael">@adomicael</a> · ♥ 743 · <a href="https://x.com/adomicael/status/2103188137220427958">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -357,7 +357,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/yoshi_visuals/status/2127029072429830199"><img src="../assets/gifs/805.gif" width="100%" alt="A cinematic piece made with Claude Opus 5.5 × three.js, no video-generation AI"></a><br>
 <b><a href="https://x.com/yoshi_visuals/status/2127029072429830199">A cinematic piece made with Claude Opus 5.5 × three.js, no video-generation AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 575 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 612 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -371,7 +371,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/op7418/status/2103148288400924827"><img src="../assets/gifs/419.gif" width="100%" alt="A one-shot promo for CodePilot"></a><br>
 <b><a href="https://x.com/op7418/status/2103148288400924827">A one-shot promo for CodePilot</a></b><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 519 · <a href="https://x.com/op7418/status/2103148288400924827">▶ Video</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 518 · <a href="https://x.com/op7418/status/2103148288400924827">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -391,7 +391,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/Aykutuces/status/2110019799342260630"><img src="../assets/gifs/440.gif" width="100%" alt="A video the creator never edited by hand"></a><br>
 <b><a href="https://x.com/Aykutuces/status/2110019799342260630">A video the creator never edited by hand</a></b><br>
-<sub><a href="https://x.com/Aykutuces">@Aykutuces</a> · ♥ 381 · <a href="https://x.com/Aykutuces/status/2110019799342260630">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Aykutuces">@Aykutuces</a> · ♥ 382 · <a href="https://x.com/Aykutuces/status/2110019799342260630">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -417,7 +417,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/aiwarts/status/2103419586964316483"><img src="../assets/gifs/453.gif" width="100%" alt="A product promo with no AI video, music or image models"></a><br>
 <b><a href="https://x.com/aiwarts/status/2103419586964316483">A product promo with no AI video, music or image models</a></b><br>
-<sub><a href="https://x.com/aiwarts">@aiwarts</a> · ♥ 278 · <a href="https://x.com/aiwarts/status/2103419586964316483">▶ Video</a></sub><br>
+<sub><a href="https://x.com/aiwarts">@aiwarts</a> · ♥ 277 · <a href="https://x.com/aiwarts/status/2103419586964316483">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1149,6 +1149,12 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="../assets/gifs/707.gif" width="100%" alt="A 30-second pitch video from one sentence"></a><br>
+<b><a href="https://x.com/SPEARwtf/status/2103857153308029058">A 30-second pitch video from one sentence</a></b><br>
+<sub><a href="https://x.com/SPEARwtf">@SPEARwtf</a> · ♥ 3 · <a href="https://x.com/SPEARwtf/status/2103857153308029058">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/xadahiya/status/2104051471377633400"><img src="../assets/gifs/694.gif" width="100%" alt="A motion piece for SideSwipe Labs"></a><br>
 <b><a href="https://x.com/xadahiya/status/2104051471377633400">A motion piece for SideSwipe Labs</a></b><br>
 <sub><a href="https://x.com/xadahiya">@xadahiya</a> · ♥ 2 · <a href="https://x.com/xadahiya/status/2104051471377633400">▶ Video</a></sub><br>
@@ -1160,14 +1166,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/ito_jo">@ito_jo</a> · ♥ 2 · <a href="https://x.com/ito_jo/status/2104045451989454910">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/midasavocado/status/2104019705917018536"><img src="../assets/gifs/697.gif" width="100%" alt="A video made of its own code"></a><br>
 <b><a href="https://x.com/midasavocado/status/2104019705917018536">A video made of its own code</a></b><br>
 <sub><a href="https://x.com/midasavocado">@midasavocado</a> · ♥ 2 · <a href="https://x.com/midasavocado/status/2104019705917018536">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/robvjourney/status/2103768390322237474"><img src="../assets/gifs/698.gif" width="100%" alt="A 15-second motion piece for nohandslabs"></a><br>
 <b><a href="https://x.com/robvjourney/status/2103768390322237474">A 15-second motion piece for nohandslabs</a></b><br>
@@ -1180,14 +1186,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/DoylePatri9902">@DoylePatri9902</a> · ♥ 2 · <a href="https://x.com/DoylePatri9902/status/2104010718601191702">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/WoCStreet/status/2104009930412019774"><img src="../assets/gifs/701.gif" width="100%" alt="An explainer video for RankControl"></a><br>
 <b><a href="https://x.com/WoCStreet/status/2104009930412019774">An explainer video for RankControl</a></b><br>
 <sub><a href="https://x.com/WoCStreet">@WoCStreet</a> · ♥ 2 · <a href="https://x.com/WoCStreet/status/2104009930412019774">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pensezavous/status/2104002680343724047"><img src="../assets/gifs/705.gif" width="100%" alt="A demo from a homemade motion tool"></a><br>
 <b><a href="https://x.com/pensezavous/status/2104002680343724047">A demo from a homemade motion tool</a></b><br>
@@ -1198,12 +1204,6 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <a href="https://x.com/LorenzoElijah/status/2103987979685384385"><img src="../assets/gifs/706.gif" width="100%" alt="A software demo in the site's own style"></a><br>
 <b><a href="https://x.com/LorenzoElijah/status/2103987979685384385">A software demo in the site's own style</a></b><br>
 <sub><a href="https://x.com/LorenzoElijah">@LorenzoElijah</a> · ♥ 2 · <a href="https://x.com/LorenzoElijah/status/2103987979685384385">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="../assets/gifs/707.gif" width="100%" alt="A 30-second pitch video from one sentence"></a><br>
-<b><a href="https://x.com/SPEARwtf/status/2103857153308029058">A 30-second pitch video from one sentence</a></b><br>
-<sub><a href="https://x.com/SPEARwtf">@SPEARwtf</a> · ♥ 2 · <a href="https://x.com/SPEARwtf/status/2103857153308029058">▶ Video</a></sub><br>
 
 </td>
 </tr>

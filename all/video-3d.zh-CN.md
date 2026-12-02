@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/arafune/status/2118582485412131107"><img src="../assets/gifs/146.gif" width="100%" alt="Opus 5.5 在 Blender 里自己建模的场景"></a><br>
 <b><a href="https://x.com/arafune/status/2118582485412131107">Opus 5.5 在 Blender 里自己建模的场景</a></b><br>
-<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.4k · <a href="https://x.com/arafune/status/2118582485412131107">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/arafune">@arafune</a> · ♥ 5.5k · <a href="https://x.com/arafune/status/2118582485412131107">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -117,7 +117,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/poolio/status/2102445641205248145"><img src="../assets/gifs/314.gif" width="100%" alt="手绘草图变成物理模拟"></a><br>
 <b><a href="https://x.com/poolio/status/2102445641205248145">手绘草图变成物理模拟</a></b><br>
-<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.3k · <a href="https://x.com/poolio/status/2102445641205248145">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.4k · <a href="https://x.com/poolio/status/2102445641205248145">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -209,6 +209,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.5k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/superalesha/status/2102487989381156991"><img src="../assets/gifs/335.gif" width="100%" alt="Opus 驱动 Blender 做的 1 分钟动画"></a><br>
 <b><a href="https://x.com/superalesha/status/2102487989381156991">Opus 驱动 Blender 做的 1 分钟动画</a></b><br>
 <sub><a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.4k · <a href="https://x.com/superalesha/status/2102487989381156991">▶ 视频</a></sub><br>
@@ -220,14 +226,14 @@
 <sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · ♥ 1.3k · <a href="https://x.com/maxt3chno/status/2105216139647127750">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AlexPi194641/status/2120248196584648758"><img src="../assets/gifs/240.gif" width="100%" alt="电影级 VFX 流程做的特效镜头"></a><br>
 <b><a href="https://x.com/AlexPi194641/status/2120248196584648758">电影级 VFX 流程做的特效镜头</a></b><br>
 <sub><a href="https://x.com/AlexPi194641">@AlexPi194641</a> · ♥ 1.3k · <a href="https://x.com/AlexPi194641/status/2120248196584648758">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetanankola/status/2103393323520299428"><img src="../assets/gifs/349.gif" width="100%" alt="从一张插画长出来的港口小镇"></a><br>
 <b><a href="https://x.com/chetanankola/status/2103393323520299428">从一张插画长出来的港口小镇</a></b><br>
@@ -240,14 +246,14 @@
 <sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 1.2k · <a href="https://x.com/alexalbert__/status/2102466523164274839">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="租房平面图一路做到 Blender 效果图"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">租房平面图一路做到 Blender 效果图</a></b><br>
 <sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 878 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ayu_AI_0912/status/2103737014508216515"><img src="../assets/gifs/372.gif" width="100%" alt="Blender 里的严岛神社"></a><br>
 <b><a href="https://x.com/Ayu_AI_0912/status/2103737014508216515">Blender 里的严岛神社</a></b><br>
@@ -257,27 +263,21 @@
 <td width="33%" valign="top">
 <a href="https://x.com/shion_takk/status/2110896887096369573"><img src="../assets/gifs/376.gif" width="100%" alt="让 Opus 5.5 操作 Blender 做的虚构书房"></a><br>
 <b><a href="https://x.com/shion_takk/status/2110896887096369573">让 Opus 5.5 操作 Blender 做的虚构书房</a></b><br>
-<sub><a href="https://x.com/shion_takk">@shion_takk</a> · ♥ 855 · <a href="https://x.com/shion_takk/status/2110896887096369573">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/shion_takk">@shion_takk</a> · ♥ 854 · <a href="https://x.com/shion_takk/status/2110896887096369573">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/manaimovie/status/2103138089790996843"><img src="../assets/gifs/390.gif" width="100%" alt="只用 Tripo 和 Opus 5.5 的 Blender 角色"></a><br>
 <b><a href="https://x.com/manaimovie/status/2103138089790996843">只用 Tripo 和 Opus 5.5 的 Blender 角色</a></b><br>
 <sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 723 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ALSK_ai/status/2103135536634630632"><img src="../assets/gifs/395.gif" width="100%" alt="从一张图生成、还带光追的动画"></a><br>
 <b><a href="https://x.com/ALSK_ai/status/2103135536634630632">从一张图生成、还带光追的动画</a></b><br>
 <sub><a href="https://x.com/ALSK_ai">@ALSK_ai</a> · ♥ 702 · <a href="https://x.com/ALSK_ai/status/2103135536634630632">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 681 · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -317,13 +317,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2102641562824135022"><img src="../assets/gifs/416.gif" width="100%" alt="3D 怪物的绑定和动画"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2102641562824135022">3D 怪物的绑定和动画</a></b><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 552 · <a href="https://x.com/Stefan_3D_AI/status/2102641562824135022">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 553 · <a href="https://x.com/Stefan_3D_AI/status/2102641562824135022">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/xiaohua_888/status/2103037354101629157"><img src="../assets/gifs/418.gif" width="100%" alt="3 小时 2 万行的东京 3D 城市模拟器"></a><br>
 <b><a href="https://x.com/xiaohua_888/status/2103037354101629157">3 小时 2 万行的东京 3D 城市模拟器</a></b><br>
-<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 532 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 534 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -351,7 +351,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/luta_ai/status/2126682536508367164"><img src="../assets/gifs/806.gif" width="100%" alt="不靠 Meshy 一次生成，用 Claude Code（Fable 5.2 / Opus 5.5）+ Blender 两天做出能改、能动的角色身体和衣服"></a><br>
 <b><a href="https://x.com/luta_ai/status/2126682536508367164">不靠 Meshy 一次生成，用 Claude Code（Fable 5.2 / Opus 5.5）+ Blender 两天做出能改、能动的角色身体和衣服</a></b><br>
-<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 390 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 391 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
