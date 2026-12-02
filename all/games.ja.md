@@ -1,4 +1,4 @@
-# 🎮 ゲーム · 全 97 件
+# 🎮 ゲーム · 全 98 件
 
 [← メインリストに戻る](../README.ja.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · **日本語** · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -103,7 +103,7 @@
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="../assets/gifs/040.gif" width="100%" alt="Tidewater"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 892 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 891 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 動画</a></sub><br>
 <sub>海辺の町のデモから育ったまったり釣りゲーム。魚を釣って売り、釣り具や船のパーツを買う。ネイティブ WebGPU に移行し、最適化で 60 FPS から 100 FPS に。</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">ソースコード</a></sub>
 </td>
@@ -164,7 +164,7 @@
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/"><img src="../assets/gifs/062.gif" width="100%" alt="QQ スピード、CrossFire のマップほか"></a><br>
 <b><a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/">QQ スピード、CrossFire のマップほか</a></b><br>
-<sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 580 · <a href="https://x.com/riba2534/status/2102657259197403463">投稿</a></sub><br>
+<sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 587 · <a href="https://x.com/riba2534/status/2102657259197403463">投稿</a></sub><br>
 <sub>1 プロンプトずつで作ったブラウザ 3D ゲーム 3 本：QQ スピードのファン製レース、CrossFire の輸送船マップ、自転車に乗るペリカン。コードとプロンプトはオープンソース。</sub><br>
 <sub><a href="https://claude-opus-5-5-cf-transport-ship.pages.dev/">CrossFire level</a> · <a href="https://claude-opus-5-5.riba2534.cn/">Pelican on a bike</a> · <a href="https://github.com/riba2534/claude-opus-5-5-demo">ソースコード</a></sub>
 </td>
@@ -225,7 +225,7 @@
 <td width="33%" valign="top">
 <a href="https://brant-airster.wasmer.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Brant Airster"></a><br>
 <b><a href="https://brant-airster.wasmer.app/">Brant Airster</a></b><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 322 · <a href="https://x.com/thebuggeddev/status/2114377433369739331">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 321 · <a href="https://x.com/thebuggeddev/status/2114377433369739331">▶ 動画</a></sub><br>
 <sub>Tesla Roadster に着想を得た、道を走り空へ飛び立つ乗り物。すべてコードで、走行と飛行の切り替えがなめらか。</sub>
 </td>
 </tr>
@@ -253,7 +253,7 @@
 <td width="33%" valign="top">
 <a href="http://skyhold-ten.vercel.app"><img src="../assets/gifs/096.gif" width="100%" alt="Skyhold"></a><br>
 <b><a href="http://skyhold-ten.vercel.app">Skyhold</a></b><br>
-<sub><a href="https://x.com/0xbobaaa">@0xbobaaa</a> · ♥ 241 · <a href="https://x.com/0xbobaaa/status/2108495368585371666">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/0xbobaaa">@0xbobaaa</a> · ♥ 240 · <a href="https://x.com/0xbobaaa/status/2108495368585371666">▶ 動画</a></sub><br>
 <sub>3 時間未満で作った空島の建設ゲーム。家は気球で届き、建てるほど島が傾き、15° を超えると滑り始める。島 5 つ＋デイリー島。three.js 7,511 行、素材なし。</sub>
 </td>
 <td width="33%" valign="top">
@@ -299,7 +299,7 @@
 <td width="33%" valign="top">
 <a href="http://mars-gt.vercel.app"><img src="../assets/gifs/114.gif" width="100%" alt="Mars GT"></a><br>
 <b><a href="http://mars-gt.vercel.app">Mars GT</a></b><br>
-<sub><a href="https://x.com/AndreiProvkin">@AndreiProvkin</a> · ♥ 132 · <a href="https://x.com/AndreiProvkin/status/2106449409978626416">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/AndreiProvkin">@AndreiProvkin</a> · ♥ 130 · <a href="https://x.com/AndreiProvkin/status/2106449409978626416">▶ 動画</a></sub><br>
 <sub>参考画像 1 枚から作った運転できるデモ：緑の火星の坂を GT で下る。車、地形、木、建物、エンジン音はすべてコード。42 セッション、23 時間 42 分、API 価格で約 $259。</sub>
 </td>
 <td width="33%" valign="top">
@@ -317,7 +317,7 @@
 <sub>完全 3D のスネークゲーム。ジャンプし、よじ登り、砂や水などの地形を 60 fps で進む。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://myth.game"><img src="../assets/no-preview.svg" width="100%" alt="Myth: The Fallen Levels"></a><br>
+<a href="https://myth.game"><img src="../assets/gifs/118.gif" width="100%" alt="Myth: The Fallen Levels"></a><br>
 <b><a href="https://myth.game">Myth: The Fallen Levels</a></b><br>
 <sub><a href="https://x.com/koomen">@koomen</a> · ♥ 114 · <a href="https://x.com/koomen/status/2106877267255423338">投稿</a></sub><br>
 <sub>Opus 5.5 が Bungie の古いゲーム『Myth』を WebAssembly に移植。理論上はシングルキャンペーン全編と PvP マルチプレイに対応。</sub>
@@ -331,17 +331,17 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://globehunt.aehyok.uk"><img src="../assets/gifs/123.gif" width="100%" alt="GlobeHunt"></a><br>
+<b><a href="https://globehunt.aehyok.uk">GlobeHunt</a></b><br>
+<sub><a href="https://x.com/aehyok">@aehyok</a> · ♥ 103 · <a href="https://x.com/aehyok/status/2119670252414128387">▶ 動画</a></sub><br>
+<sub>3D の地球儀でモノを探すゲーム。Opus 5.5 が計画し、CesiumJS、GPT Image、Tripo、Blender でモデルを作った。制作過程はすべてオープンソース。</sub><br>
+<sub><a href="https://github.com/aehyok/tripo">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://DegenU.fun"><img src="../assets/gifs/122.gif" width="100%" alt="Degen U：遊んで学ぶ暗号資産"></a><br>
 <b><a href="http://DegenU.fun">Degen U：遊んで学ぶ暗号資産</a></b><br>
 <sub><a href="https://x.com/NotSoEasyMoney">@NotSoEasyMoney</a> · ♥ 102 · <a href="https://x.com/NotSoEasyMoney/status/2104715453713002768">▶ 動画</a></sub><br>
 <sub>一晩で作った遊べる世界。金融の歴史、ミームコイン、無期限先物をたどり、収集要素、6 つのボス戦、スマホ向け UI つき。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://globehunt.aehyok.uk"><img src="../assets/gifs/123.gif" width="100%" alt="GlobeHunt"></a><br>
-<b><a href="https://globehunt.aehyok.uk">GlobeHunt</a></b><br>
-<sub><a href="https://x.com/aehyok">@aehyok</a> · ♥ 101 · <a href="https://x.com/aehyok/status/2119670252414128387">▶ 動画</a></sub><br>
-<sub>3D の地球儀でモノを探すゲーム。Opus 5.5 が計画し、CesiumJS、GPT Image、Tripo、Blender でモデルを作った。制作過程はすべてオープンソース。</sub><br>
-<sub><a href="https://github.com/aehyok/tripo">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://mandelduck.com/vincents-cats/"><img src="../assets/gifs/245.gif" width="100%" alt="Vincent's Cats"></a><br>
@@ -384,13 +384,19 @@
 <sub>Opus 5.5 で作った、ピンボール台 3 つのゲームセンター。PC のみ。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://ainthropos.itch.io/nacre"><img src="../assets/gifs/795.gif" width="100%" alt="NACRE — 700 KB の HTML 1 枚で動くアドベンチャーゲーム"></a><br>
+<b><a href="https://ainthropos.itch.io/nacre">NACRE — 700 KB の HTML 1 枚で動くアドベンチャーゲーム</a></b><br>
+<sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ 動画</a></sub><br>
+<sub>第 1 章が遊べるアドベンチャーゲーム。ゲーム全体が 700 KB の HTML ファイル 1 つで、8 時間でゼロから vibe coding。three.js は使わず、Opus 5.5 が独自の WebGL2 エンジンを書き、サウンドだけ Magnific MCP を使用。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss"></a><br>
 <b><a href="https://sael.net/final-boss">The Final Boss</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 22 · <a href="https://x.com/RyanSael/status/2102970980398489940">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で作ったミニチュアのボス戦アリーナ。金色の雷竜が 1 体と、倒されたライバルが 3 人。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://transformer.scottsun.io"><img src="../assets/gifs/259.gif" width="100%" alt="Transformer"></a><br>
 <b><a href="https://transformer.scottsun.io">Transformer</a></b><br>
@@ -403,14 +409,14 @@
 <sub><a href="https://x.com/lucaxyzz">@lucaxyzz</a> · ♥ 17 · <a href="https://x.com/lucaxyzz/status/2104198092845420553">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で 3 日かけて作ったゴッド・オブ・ウォー風アクション。4 幕構成でタルタロスから脱出し、鎖付き刃のコンボ、打ち上げ技、魔法を使う。ティーザーはゲーム内で録画。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://homie.rocks/span-nine/"><img src="../assets/gifs/261.gif" width="100%" alt="Span Nine、オンライン対戦の宇宙レース"></a><br>
 <b><a href="https://homie.rocks/span-nine/">Span Nine、オンライン対戦の宇宙レース</a></b><br>
 <sub><a href="https://x.com/Ryancampbell">@Ryancampbell</a> · ♥ 13 · <a href="https://x.com/Ryancampbell/status/2105160746363662816">▶ 動画</a></sub><br>
 <sub>Opus 5.1 がカートゲームを宇宙レースにし、Opus 5.5 が磨き上げてオンライン対戦にした。PC、スマホ、テレビのブラウザで遊べる。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://contAInment.replit.app"><img src="../assets/gifs/262.gif" width="100%" alt="Containment"></a><br>
 <b><a href="https://contAInment.replit.app">Containment</a></b><br>
@@ -423,14 +429,14 @@
 <sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · ♥ 12 · <a href="https://x.com/EnvolDev/status/2104947552328261810">▶ 動画</a></sub><br>
 <sub>プロンプト 1 つで作ったマリオカート風レースゲーム。4 コース、8 人のレーサー、9 種のアイテム、ドリフトとグランプリ付き。約 5 時間、$125。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tmquy.com/pokemon-battleline"><img src="../assets/gifs/264.gif" width="100%" alt="Pokémon Battleline"></a><br>
 <b><a href="https://tmquy.com/pokemon-battleline">Pokémon Battleline</a></b><br>
 <sub><a href="https://x.com/MQuy90">@MQuy90</a> · ♥ 12 · <a href="https://x.com/MQuy90/status/2104910127237398789">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で作ったポケモンのタワーディフェンス RPG。ストーリーモード、マップエディター、2〜6 人の協力プレイ付き。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP"><img src="../assets/gifs/265.gif" width="100%" alt="The Kite"></a><br>
 <b><a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP">The Kite</a></b><br>
@@ -444,14 +450,14 @@
 <sub>Opus 5.5 で作った 3D バトルロイヤル＆ゾンビサバイバルゲーム。</sub><br>
 <sub><a href="https://github.com/harukaappscreate/LASTFALL">ソースコード</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.aikids.guru/boatrace"><img src="../assets/gifs/267.gif" width="100%" alt="River Rush"></a><br>
 <b><a href="https://www.aikids.guru/boatrace">River Rush</a></b><br>
 <sub><a href="https://x.com/phildani7">@phildani7</a> · ♥ 6 · <a href="https://x.com/phildani7/status/2104426781923237926">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で作った川のボートレースゲーム。別の作者のシーンに着想を得た。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://avengers-last-stand.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="Avengers: Last Stand"></a><br>
 <b><a href="https://avengers-last-stand.vercel.app">Avengers: Last Stand</a></b><br>
@@ -464,14 +470,14 @@
 <sub><a href="https://x.com/_nilni">@_nilni</a> · ♥ 5 · <a href="https://x.com/_nilni/status/2105157614355268011">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で作った 3v3 の ARAM 風 MOBA。ブラウザで動き、スマホを縦持ちで遊ぶ前提。友だちと一緒に遊べる。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://clunk.games/en"><img src="../assets/gifs/270.gif" width="100%" alt="Clunk Games"></a><br>
 <b><a href="https://clunk.games/en">Clunk Games</a></b><br>
 <sub><a href="https://x.com/clunk_games">@clunk_games</a> · ♥ 5 · <a href="https://x.com/clunk_games/status/2104406342643634376">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で作ったブロック系ミニゲーム 3 本（タワー、スマッシュ、パズル）。スマホでも PC でもブラウザで遊べる。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://flipclash.hii-studio.com/?auto=1&theme=city"><img src="../assets/gifs/271.gif" width="100%" alt="FLIP CLASH の街"></a><br>
 <b><a href="https://flipclash.hii-studio.com/?auto=1&theme=city">FLIP CLASH の街</a></b><br>
@@ -484,14 +490,14 @@
 <sub><a href="https://x.com/israelfemiojo">@israelfemiojo</a> · ♥ 5 · <a href="https://x.com/israelfemiojo/status/2104900132105818548">投稿</a></sub><br>
 <sub>Opus 5.5 で作ったゲーム。キャラクターを説得して「イエス」と言わせる。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://poker.gustycube.com"><img src="../assets/gifs/273.gif" width="100%" alt="Pixel Poker"></a><br>
 <b><a href="https://poker.gustycube.com">Pixel Poker</a></b><br>
 <sub><a href="https://x.com/BennettSchwartz">@BennettSchwartz</a> · ♥ 4 · <a href="https://x.com/BennettSchwartz/status/2104791643107000437">投稿</a></sub><br>
 <sub>Opus 5.5 で作った Balatro 風のテキサスホールデム。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://volleyball-zeta.vercel.app/"><img src="../assets/gifs/274.gif" width="100%" alt="Volley Rally、3D バレーボール"></a><br>
 <b><a href="https://volleyball-zeta.vercel.app/">Volley Rally、3D バレーボール</a></b><br>
@@ -505,14 +511,14 @@
 <sub><a href="https://x.com/balwahidi_">@balwahidi_</a> · ♥ 4 · <a href="https://x.com/balwahidi_/status/2104616075111628804">▶ 動画</a></sub><br>
 <sub>カワウソの Devin が、撃つと PR に変わるバグを撃ちまくる。5 つのワールド、5 体のボス、実況するターミナル付き。Opus 5.5 と SWE-2 で制作。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://convergence-rts.vercel.app"><img src="../assets/gifs/276.gif" width="100%" alt="Convergence RTS"></a><br>
 <b><a href="https://convergence-rts.vercel.app">Convergence RTS</a></b><br>
 <sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 3 · <a href="https://x.com/riccoasi/status/2104761613433831490">▶ 動画</a></sub><br>
 <sub>Opus 5.5 が Godot で作ったアベンジャーズ対 DC のリアルタイムストラテジー。ブラウザで遊べる。2 陣営にそれぞれ建物 12、歩兵 8、車両 12、航空機 4 種類。トレーラーも Opus 5.5 製。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.fierro.ai"><img src="../assets/gifs/278.gif" width="100%" alt="Fierro：ロンドン上空の英空軍ドッグファイト"></a><br>
 <b><a href="https://www.fierro.ai">Fierro：ロンドン上空の英空軍ドッグファイト</a></b><br>
@@ -525,16 +531,16 @@
 <sub><a href="https://x.com/macomoroni">@macomoroni</a> · ♥ 3 · <a href="https://x.com/macomoroni/status/2104968782670188955">▶ 動画</a></sub><br>
 <sub>ぷにぷにの 3D の頭をつぶしてストレス発散するゲーム。ゲームも動画も Opus 5.5 製。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.angiecarel.com/jiggle-buddies"><img src="../assets/gifs/280.gif" width="100%" alt="Jiggle Buddies"></a><br>
 <b><a href="https://www.angiecarel.com/jiggle-buddies">Jiggle Buddies</a></b><br>
 <sub><a href="https://x.com/angie_carel">@angie_carel</a> · ♥ 3 · <a href="https://x.com/angie_carel/status/2103876982819954689">▶ 動画</a></sub><br>
 <sub>Opus 5.5 のゼリー質感（反射、透明感、ぷるぷる）のテストのつもりが、作者の息子が帰り道ずっと遊ぶゲームになった。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://discodino.netlify.app"><img src="../assets/no-preview.svg" width="100%" alt="DiscoDino: Lost Worlds"></a><br>
+<a href="https://discodino.netlify.app"><img src="../assets/gifs/281.gif" width="100%" alt="DiscoDino: Lost Worlds"></a><br>
 <b><a href="https://discodino.netlify.app">DiscoDino: Lost Worlds</a></b><br>
 <sub><a href="https://x.com/goethecoin">@goethecoin</a> · ♥ 3 · <a href="https://x.com/goethecoin/status/2104376288127684938">投稿</a></sub><br>
 <sub>Opus 5.5 で作ったピクセルアートのゲーム。11 ステージで 50 種の先史時代の生き物を探して写真に撮る。スマホでも PC でもブラウザで遊べる。</sub>
@@ -545,14 +551,14 @@
 <sub><a href="https://x.com/code_hiyouga">@code_hiyouga</a> · ♥ 2 · <a href="https://x.com/code_hiyouga/status/2103083781490176212">▶ 動画</a></sub><br>
 <sub>プロンプト 1 つで作ったリアルタイム 3D ゲーム。ペリカンが自転車で海辺の世界を走る。物理、波、釣り、天気、映画風カメラ、変化する音楽付き。スマホでも PC でも遊べる。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bug.games/games/carbon-body"><img src="../assets/gifs/284.gif" width="100%" alt="Carbon Body、探偵ゲーム"></a><br>
 <b><a href="https://bug.games/games/carbon-body">Carbon Body、探偵ゲーム</a></b><br>
 <sub><a href="https://x.com/yelnur_k">@yelnur_k</a> · ♥ 2 · <a href="https://x.com/yelnur_k/status/2105046481136717901">▶ 動画</a></sub><br>
 <sub>暴走した AI Agent が上司をクビにする探偵ゲーム。舞台は架空の Mac デスクトップで、Opus 5.5 と Three.js で作られた。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://minimart-lab.pages.dev"><img src="../assets/gifs/285.gif" width="100%" alt="Mini Mart Lab"></a><br>
 <b><a href="https://minimart-lab.pages.dev">Mini Mart Lab</a></b><br>
@@ -565,14 +571,14 @@
 <sub><a href="https://x.com/agentcelldotdev">@agentcelldotdev</a> · ♥ 2 · <a href="https://x.com/agentcelldotdev/status/2104893456028160336">投稿</a></sub><br>
 <sub>Claude Opus 5.5 で作ったオープンワールドのブラウザゲーム。100% コードで素材ゼロ。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/R2HPqmhaqwHrZHXGgKcXLA"><img src="../assets/gifs/287.gif" width="100%" alt="Honda RC30 に着想を得たバイクレース"></a><br>
 <b><a href="https://claude.ai/artifact/R2HPqmhaqwHrZHXGgKcXLA">Honda RC30 に着想を得たバイクレース</a></b><br>
 <sub><a href="https://x.com/worldofray">@worldofray</a> · ♥ 1 · <a href="https://x.com/worldofray/status/2104711402867105935">▶ 動画</a></sub><br>
 <sub>Honda RC30 に着想を得た、難しいけど楽しいバイクレースゲーム。$20 の Pro プランで週の使用量の約 15%、バイクの参考画像は 1 枚だけ。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://landslide-escape.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Landslide、脱出ゲーム"></a><br>
 <b><a href="https://landslide-escape.vercel.app/">Landslide、脱出ゲーム</a></b><br>
@@ -580,19 +586,19 @@
 <sub>Claude Opus 5.5 で作った土砂崩れからの脱出ゲーム。作者によると 1 日以上、3,000 万トークンかかった。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://thepaninosoffline.itch.io/carry-the-ring"><img src="../assets/no-preview.svg" width="100%" alt="Carry the Ring"></a><br>
+<a href="https://thepaninosoffline.itch.io/carry-the-ring"><img src="../assets/gifs/289.gif" width="100%" alt="Carry the Ring"></a><br>
 <b><a href="https://thepaninosoffline.itch.io/carry-the-ring">Carry the Ring</a></b><br>
 <sub><a href="https://x.com/Paninosoffline">@Paninosoffline</a> · ♥ 1 · <a href="https://x.com/Paninosoffline/status/2105179882216952220">投稿</a></sub><br>
 <sub>Opus 5.5 で作った小さくシンプルなゲーム。itch.io で公開。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://saigonrush.tkvy.dev"><img src="../assets/no-preview.svg" width="100%" alt="Sài Gòn Vội Vã"></a><br>
 <b><a href="https://saigonrush.tkvy.dev">Sài Gòn Vội Vã</a></b><br>
 <sub><a href="https://x.com/trankhac_vy">@trankhac_vy</a> · ♥ 1 · <a href="https://x.com/trankhac_vy/status/2104530933345116651">投稿</a></sub><br>
 <sub>ベトナムのプレイヤー向けの 3 分間の荷物配達ゲーム。余った Opus 5.5 の使用量で作った。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dawnroll.vercel.app"><img src="../assets/gifs/291.gif" width="100%" alt="Dawnroll"></a><br>
 <b><a href="https://dawnroll.vercel.app">Dawnroll</a></b><br>
@@ -605,14 +611,14 @@
 <sub><a href="https://x.com/roshanali12301">@roshanali12301</a> · ♥ 0 · <a href="https://x.com/roshanali12301/status/2104476894238556286">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で作った 3D のブラウザ経営ゲーム。魚を焼き、皿を積み、スタッフを雇い、眠たげな桟橋を賑わう港に育てる。スマホでも PC でも動く。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dubai-red-ten.vercel.app"><img src="../assets/gifs/293.gif" width="100%" alt="Finals Night：3D 卓球"></a><br>
 <b><a href="https://dubai-red-ten.vercel.app">Finals Night：3D 卓球</a></b><br>
 <sub><a href="https://x.com/worldpeace289">@worldpeace289</a> · ♥ 0 · <a href="https://x.com/worldpeace289/status/2105185212355535294">投稿</a></sub><br>
 <sub>Opus 5.5 で 1 時間で作った 3D 卓球ゲーム。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://the-most-annoying-game-ever.netlify.app/"><img src="../assets/gifs/294.gif" width="100%" alt="The Most Annoying Game Ever"></a><br>
 <b><a href="https://the-most-annoying-game-ever.netlify.app/">The Most Annoying Game Ever</a></b><br>
@@ -625,6 +631,8 @@
 <sub><a href="https://x.com/Marcus_Rummler">@Marcus_Rummler</a> · ♥ 0 · <a href="https://x.com/Marcus_Rummler/status/2104858733750976881">投稿</a></sub><br>
 <sub>Claude Opus 5.5 で作った戦略ゲーム。架空の保険会社を 3 年間経営し、リスクに値付けし、保険金を払い、雹、山火事、洪水を乗り切る。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pixel-flow-classic.longmaba.workers.dev"><img src="../assets/gifs/296.gif" width="100%" alt="Pixel Flow 3D"></a><br>
 <b><a href="https://pixel-flow-classic.longmaba.workers.dev">Pixel Flow 3D</a></b><br>
@@ -632,8 +640,6 @@
 <sub>Pixel Flow 3D の Opus 5.5 版。作者は比較用に Sonnet 5.5 版も公開している。</sub><br>
 <sub><a href="https://pixel-flow-sonnet.longmaba.workers.dev">Sonnet 5.5 version</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://archer-tower.web.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Tower Archer、レトロな弓矢ゲーム"></a><br>
 <b><a href="https://archer-tower.web.app/">Tower Archer、レトロな弓矢ゲーム</a></b><br>
@@ -646,14 +652,14 @@
 <sub><a href="https://x.com/mbranni03">@mbranni03</a> · ♥ 0 · <a href="https://x.com/mbranni03/status/2104302073349046403">▶ 動画</a></sub><br>
 <sub>ブラウザで遊べるスマブラ風の対戦アクション。Clawd で Grok Bot と戦い、スヌーピーも参戦。トレーラーと変更は Opus 5.5 による。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dylanslife.com/games/emberwake/"><img src="../assets/gifs/299.gif" width="100%" alt="Emberwake"></a><br>
 <b><a href="https://dylanslife.com/games/emberwake/">Emberwake</a></b><br>
 <sub><a href="https://x.com/QianxWang">@QianxWang</a> · ♥ 0 · <a href="https://x.com/QianxWang/status/2104484460926472275">投稿</a></sub><br>
 <sub>『Don't Starve』を 3D にしたもの。Opus 5.5 へのプロンプト 2 つで作った。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ishtian-revee.github.io/zig-zag-dash/"><img src="../assets/gifs/300.gif" width="100%" alt="Zig Zag Dash"></a><br>
 <b><a href="https://ishtian-revee.github.io/zig-zag-dash/">Zig Zag Dash</a></b><br>

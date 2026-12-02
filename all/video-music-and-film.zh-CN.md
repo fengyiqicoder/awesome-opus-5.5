@@ -1,4 +1,4 @@
-# 🎵 音乐、MV 与短片 · 全部 150 个
+# 🎵 音乐、MV 与短片 · 全部 153 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-music-and-film.md) · **简体中文** · [繁體中文](video-music-and-film.zh-TW.md) · [日本語](video-music-and-film.ja.md) · [한국어](video-music-and-film.ko.md) · [Español](video-music-and-film.es.md) · [Português](video-music-and-film.pt-BR.md) · [Français](video-music-and-film.fr.md) · [Deutsch](video-music-and-film.de.md) · [Русский](video-music-and-film.ru.md)
 
@@ -323,7 +323,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="《Sweet Tooth》18 分钟一次做成的动画"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">《Sweet Tooth》18 分钟一次做成的动画</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 996 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -331,7 +331,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Voxyz_ai/status/2102531681450119426"><img src="../assets/gifs/365.gif" width="100%" alt="《Small Print》把请求里的人话变成星星"></a><br>
 <b><a href="https://x.com/Voxyz_ai/status/2102531681450119426">《Small Print》把请求里的人话变成星星</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 952 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 953 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -351,7 +351,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102493303388475855"><img src="../assets/gifs/371.gif" width="100%" alt="14 分 48 秒一次做成的《Oktoberfest》动画"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102493303388475855">14 分 48 秒一次做成的《Oktoberfest》动画</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 876 · <a href="https://x.com/cherry_mx_reds/status/2102493303388475855">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 877 · <a href="https://x.com/cherry_mx_reds/status/2102493303388475855">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -381,19 +381,33 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aj_dev_smith/status/2102504509637587339"><img src="../assets/gifs/384.gif" width="100%" alt="一句话写出的贝斯音乐"></a><br>
-<b><a href="https://x.com/aj_dev_smith/status/2102504509637587339">一句话写出的贝斯音乐</a></b><br>
-<sub><a href="https://x.com/aj_dev_smith">@aj_dev_smith</a> · ♥ 783 · <a href="https://x.com/aj_dev_smith/status/2102504509637587339">▶ 视频</a></sub><br>
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 796 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="《Runaway》歌词视频"></a><br>
-<b><a href="https://x.com/blueemi99/status/2104323319365275785">《Runaway》歌词视频</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 771 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 视频</a></sub><br>
+<a href="https://x.com/aj_dev_smith/status/2102504509637587339"><img src="../assets/gifs/384.gif" width="100%" alt="一句话写出的贝斯音乐"></a><br>
+<b><a href="https://x.com/aj_dev_smith/status/2102504509637587339">一句话写出的贝斯音乐</a></b><br>
+<sub><a href="https://x.com/aj_dev_smith">@aj_dev_smith</a> · ♥ 783 · <a href="https://x.com/aj_dev_smith/status/2102504509637587339">▶ 视频</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="《Runaway》歌词视频"></a><br>
+<b><a href="https://x.com/blueemi99/status/2104323319365275785">《Runaway》歌词视频</a></b><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="每一帧都是代码的恐怖短片：没有摄像机、没有 Blender、没有 AI 视频，只用 Opus 5.5 × three.js"></a><br>
+<b><a href="https://x.com/Aygramm_/status/2127077001861406746">每一帧都是代码的恐怖短片：没有摄像机、没有 Blender、没有 AI 视频，只用 Opus 5.5 × three.js</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 743 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ciguleva/status/2104051187825946929"><img src="../assets/gifs/389.gif" width="100%" alt="用 1000 多张 Midjourney 图剪成的片子"></a><br>
 <b><a href="https://x.com/ciguleva/status/2104051187825946929">用 1000 多张 Midjourney 图剪成的片子</a></b><br>
@@ -406,18 +420,18 @@
 <sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/koldo2k/status/2103129343253778767"><img src="../assets/gifs/393.gif" width="100%" alt="附提示词的动画短片"></a><br>
 <b><a href="https://x.com/koldo2k/status/2103129343253778767">附提示词的动画短片</a></b><br>
 <sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 709 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2103099194693271874"><img src="../assets/gifs/396.gif" width="100%" alt="发现自己活在 AI 世界里的机器人"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2103099194693271874">发现自己活在 AI 世界里的机器人</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 692 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 693 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -426,18 +440,18 @@
 <sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 685 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AndrewOnXYZ/status/2102817596009504849"><img src="../assets/gifs/399.gif" width="100%" alt="讲自己「感受」的动画"></a><br>
 <b><a href="https://x.com/AndrewOnXYZ/status/2102817596009504849">讲自己「感受」的动画</a></b><br>
 <sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · ♥ 679 · <a href="https://x.com/AndrewOnXYZ/status/2102817596009504849">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102717699600368045"><img src="../assets/gifs/411.gif" width="100%" alt="《Claude's Plan》一次做成的短片"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102717699600368045">《Claude's Plan》一次做成的短片</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 575 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 576 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -446,18 +460,24 @@
 <sub><a href="https://x.com/yugen_matuni">@yugen_matuni</a> · ♥ 546 · <a href="https://x.com/yugen_matuni/status/2102623847166116294">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="8 小时做的 90 年代卡通动画"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">8 小时做的 90 年代卡通动画</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 489 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="CodeRabbit 兔子的一生 MV"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">CodeRabbit 兔子的一生 MV</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2126966477441929257">把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 456 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -503,7 +523,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/goodside/status/2102884238576296179"><img src="../assets/gifs/446.gif" width="100%" alt="后室里的失败 AI 测试图"></a><br>
 <b><a href="https://x.com/goodside/status/2102884238576296179">后室里的失败 AI 测试图</a></b><br>
-<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 331 · <a href="https://x.com/goodside/status/2102884238576296179">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 332 · <a href="https://x.com/goodside/status/2102884238576296179">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -551,7 +571,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt="《我真的怕线性代数》MV"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">《我真的怕线性代数》MV</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 189 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

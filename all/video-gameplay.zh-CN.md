@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/karankendre/status/2103456630679773669"><img src="../assets/gifs/326.gif" width="100%" alt="让 Opus 5.5 做的 3D 射击游戏"></a><br>
 <b><a href="https://x.com/karankendre/status/2103456630679773669">让 Opus 5.5 做的 3D 射击游戏</a></b><br>
-<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 1.8k · <a href="https://x.com/karankendre/status/2103456630679773669">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 1.7k · <a href="https://x.com/karankendre/status/2103456630679773669">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/KalraIshaan11/status/2105065901972173054"><img src="../assets/gifs/409.gif" width="100%" alt="漫画风蜘蛛侠同人游戏"></a><br>
 <b><a href="https://x.com/KalraIshaan11/status/2105065901972173054">漫画风蜘蛛侠同人游戏</a></b><br>
-<sub><a href="https://x.com/KalraIshaan11">@KalraIshaan11</a> · ♥ 590 · <a href="https://x.com/KalraIshaan11/status/2105065901972173054">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/KalraIshaan11">@KalraIshaan11</a> · ♥ 589 · <a href="https://x.com/KalraIshaan11/status/2105065901972173054">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -277,7 +277,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/didier_lopes/status/2104203064257228820"><img src="../assets/gifs/431.gif" width="100%" alt="用语音指挥宝可梦对战"></a><br>
 <b><a href="https://x.com/didier_lopes/status/2104203064257228820">用语音指挥宝可梦对战</a></b><br>
-<sub><a href="https://x.com/didier_lopes">@didier_lopes</a> · ♥ 445 · <a href="https://x.com/didier_lopes/status/2104203064257228820">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/didier_lopes">@didier_lopes</a> · ♥ 446 · <a href="https://x.com/didier_lopes/status/2104203064257228820">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

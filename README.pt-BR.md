@@ -5,9 +5,9 @@
 <h3>O que as pessoas criaram com o Claude Opus 5.5 e que dá para abrir e jogar</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/obras-179-6b4eff)](#-jogos)
-[![Demos](https://img.shields.io/badge/demos_em_vídeo-613-ff7a59)](#-demos-em-vídeo)
-[![Links checked](https://img.shields.io/badge/links_conferidos-2026--12--01-2ea44f)](#-contribuir)
+[![Works](https://img.shields.io/badge/obras-185-6b4eff)](#-jogos)
+[![Demos](https://img.shields.io/badge/demos_em_vídeo-620-ff7a59)](#-demos-em-vídeo)
+[![Links checked](https://img.shields.io/badge/links_conferidos-2026--12--02-2ea44f)](#-contribuir)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Português** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,13 +18,13 @@
 
 </div>
 
-179 obras no ar e 613 demos em vídeo feitas com o Claude Opus 5.5, links conferidos em 2026-12-01. Atualizado todo dia; uma ⭐ ajuda.
+185 obras no ar e 620 demos em vídeo feitas com o Claude Opus 5.5, links conferidos em 2026-12-02. Atualizado todo dia; uma ⭐ ajuda.
 
 
 
 ## 📑 Conteúdo
 
-[⭐ Os mais curtidos](#-os-mais-curtidos) · [🆕 Recentes](#-recentes) · [🎮 Jogos](#-jogos) 97 · [🌍 Mundos e cenas 3D](#-mundos-e-cenas-3d) 38 · [🧰 Páginas e ferramentas](#-páginas-e-ferramentas) 36 · [🎬 Animação e filmes](#-animação-e-filmes) 8 · [🎞 Motion graphics e promos](#-motion-graphics-e-promos) 221 · [📚 Explicações e educação](#-explicações-e-educação) 86 · [🧊 3D e simulações](#-3d-e-simulações) 80 · [🕹 Gameplay em vídeo](#-gameplay-em-vídeo) 76 · [🎵 Música, clipes e curtas](#-música-clipes-e-curtas) 150 · [🤝 Contribuir](#-contribuir)
+[⭐ Os mais curtidos](#-os-mais-curtidos) · [🆕 Recentes](#-recentes) · [🎮 Jogos](#-jogos) 98 · [🌍 Mundos e cenas 3D](#-mundos-e-cenas-3d) 39 · [🧰 Páginas e ferramentas](#-páginas-e-ferramentas) 40 · [🎬 Animação e filmes](#-animação-e-filmes) 8 · [🎞 Motion graphics e promos](#-motion-graphics-e-promos) 223 · [📚 Explicações e educação](#-explicações-e-educação) 86 · [🧊 3D e simulações](#-3d-e-simulações) 82 · [🕹 Gameplay em vídeo](#-gameplay-em-vídeo) 76 · [🎵 Música, clipes e curtas](#-música-clipes-e-curtas) 153 · [🤝 Contribuir](#-contribuir)
 
 ## ⭐ Os mais curtidos
 
@@ -33,7 +33,7 @@
 <td width="33%" valign="top">
 <a href="https://hackertube.org/"><img src="assets/gifs/001.gif" width="100%" alt="HackerTube"></a><br>
 <b><a href="https://hackertube.org/">HackerTube</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.8k · <a href="https://x.com/karpathy/status/2116957135661945283">Post</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">Post</a></sub><br>
 <sub>Um site de vídeos montado a partir de 43 milhões de comentários do Hacker News ao longo de 20 anos, filtrado até 6.454 vídeos que as pessoas recomendam sem parar. Sem login; o autor diz que levou cerca de 2 horas com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -84,16 +84,37 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub>Um mapa dos EUA no estilo Civilization, cheio de dados reais. O Opus 5.5 reuniu e conciliou 31 fontes públicas (Census, BEA, BLS, NOAA, FAA e outras) numa única grade hexagonal de 25 km, em 7 horas e 45 mil linhas de código.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — a otimização de árvores do GTA 6 em three.js"></a><br>
+<b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — a otimização de árvores do GTA 6 em three.js</a></b><br>
+<sub>🆕 · <a href="https://x.com/vladkrutenyuk">@vladkrutenyuk</a> · ♥ 1.2k · <a href="https://x.com/vladkrutenyuk/status/2126703284819751200">▶ Vídeo</a></sub><br>
+<sub>A versão do autor do truque de impostores de árvores do GTA 6 em three.js: árvores distantes são simuladas com texturas octaédricas para a floresta inteira rodar leve. Vem com tutorial e o código completo, que abre no editor do navegador; os assets foram feitos no Blender com Claude Opus 5.5 via MCP.</sub><br>
+<sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">Código-fonte</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vídeo</a></sub><br>
+<sub>Um sintetizador modular de harsh noise levado ao extremo, com visuais exagerados no estilo pachinko e inspirado na estética hiperbarroca. Totalmente patcheável, com presets aleatórios e efeitos punch-in. Feito com Fable 5.2, Opus 5.5 e Astra 6.2.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide: uma barra lateral de vidro líquido para Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: uma barra lateral de vidro líquido para Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vídeo</a></sub><br>
 <sub>Uma pequena pílula na borda da tela com histórico da área de transferência, botões de captura e gravação, capturas recentes, uma prateleira de arquivos, tarefas e o que está tocando. Código aberto, feito com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vangok-opus.vercel.app/"><img src="assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>
-<b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky</a></b><br>
-<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ Vídeo</a></sub><br>
-<sub>Um campo de trigo em gaussian splat inspirado em Van Gogh. O Opus 5.5 levou 53 minutos e cerca de US$ 12,14.</sub>
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="assets/no-preview.svg" width="100%" alt="Fake AI Agent — um Agent que finge fazer seu trabalho"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — um Agent que finge fazer seu trabalho</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">Post</a></sub><br>
+<sub>Uma tela de AI Agent falso que parece ocupadíssimo fazendo seu trabalho. Coloque em tela cheia e vá almoçar. Feito pelo Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://jinianpost.com"><img src="assets/gifs/798.gif" width="100%" alt="寄念 (Jinian) — um cartão de Natal de globo de neve"></a><br>
+<b><a href="http://jinianpost.com">寄念 (Jinian) — um cartão de Natal de globo de neve</a></b><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Vídeo</a></sub><br>
+<sub>Coloque suas fotos num globo de neve: chacoalhe o celular para nevar, dê corda para tocar música e carimbe um selo de cera com um «clac». Quem recebe vê quantas voltas de corda você deu, e na véspera de Natal a neve fica dourada. Código com Opus 5.5, imagens com GPT Image 2.6.</sub>
 </td>
 </tr>
 </table>
@@ -199,7 +220,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="assets/gifs/040.gif" width="100%" alt="Tidewater"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 892 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 891 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ Vídeo</a></sub><br>
 <sub>Um jogo de pesca aconchegante que nasceu de uma demo de cidade costeira: pegue peixes, venda e compre equipamentos e peças de barco. Agora usa WebGPU nativo, e uma rodada de otimização levou de 60 para 100 FPS.</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">Código-fonte</a></sub>
 </td>
@@ -260,14 +281,14 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/"><img src="assets/gifs/062.gif" width="100%" alt="Corrida QQ Speed, mapa de CrossFire e mais"></a><br>
 <b><a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/">Corrida QQ Speed, mapa de CrossFire e mais</a></b><br>
-<sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 580 · <a href="https://x.com/riba2534/status/2102657259197403463">Post</a></sub><br>
+<sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 587 · <a href="https://x.com/riba2534/status/2102657259197403463">Post</a></sub><br>
 <sub>Três jogos 3D de navegador, um prompt cada: uma corrida fã de QQ Speed, o mapa do navio de transporte de CrossFire e um pelicano de bicicleta. Código e prompts abertos.</sub><br>
 <sub><a href="https://claude-opus-5-5-cf-transport-ship.pages.dev/">CrossFire level</a> · <a href="https://claude-opus-5-5.riba2534.cn/">Pelican on a bike</a> · <a href="https://github.com/riba2534/claude-opus-5-5-demo">Código-fonte</a></sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.pt-BR.md">Ver todos os 97 →</a></b></p>
+<p align="center"><b><a href="all/games.pt-BR.md">Ver todos os 98 →</a></b></p>
 
 <div align="right"><a href="#-conteúdo">↑ Voltar ao conteúdo</a></div>
 
@@ -310,13 +331,20 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub><a href="https://youtu.be/uSCUkGlHY30">Video</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — a otimização de árvores do GTA 6 em three.js"></a><br>
+<b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — a otimização de árvores do GTA 6 em three.js</a></b><br>
+<sub>🆕 · <a href="https://x.com/vladkrutenyuk">@vladkrutenyuk</a> · ♥ 1.2k · <a href="https://x.com/vladkrutenyuk/status/2126703284819751200">▶ Vídeo</a></sub><br>
+<sub>A versão do autor do truque de impostores de árvores do GTA 6 em three.js: árvores distantes são simuladas com texturas octaédricas para a floresta inteira rodar leve. Vem com tutorial e o código completo, que abre no editor do navegador; os assets foram feitos no Blender com Claude Opus 5.5 via MCP.</sub><br>
+<sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">Código-fonte</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="assets/gifs/034.gif" width="100%" alt="River Voyage"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.0k · <a href="https://x.com/MengTo/status/2103122947133309311">▶ Vídeo</a></sub><br>
 <sub>Um navio esculpido inteiramente em código, com dragão, velas e arquitetura à beira do rio. O autor fez o Opus dar nota a cada parte da cena e seguir melhorando até cada parte chegar a 8 de 10.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/3bhygX763cPdpcHQYmfrPk"><img src="assets/gifs/035.gif" width="100%" alt="Um mundinho numa caixa de vidro"></a><br>
 <b><a href="https://claude.ai/artifact/3bhygX763cPdpcHQYmfrPk">Um mundinho numa caixa de vidro</a></b><br>
@@ -329,14 +357,14 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 935 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Vídeo</a></sub><br>
 <sub>Três prédios procedurais levados dos geometry nodes do Blender para a web. Os grafos de nós rodam ao vivo em three.js dentro de uma cidade procedural, com presets de luz e câmera; código-fonte e arquivos .blend incluídos.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre: uma cena com tema de Evangelion"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: uma cena com tema de Evangelion</a></b><br>
 <sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Vídeo</a></sub><br>
 <sub>Um experimento em Three.js e WebGL baseado em Neon Genesis Evangelion, feito em cerca de 45 minutos com três prompts.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="assets/gifs/042.gif" width="100%" alt="Poseidia: a cidade dos portões dourados"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia: a cidade dos portões dourados</a></b><br>
@@ -349,14 +377,14 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 801 · <a href="https://x.com/akakuma0219/status/2103820733159981151">▶ Vídeo</a></sub><br>
 <sub>Uma cidade-diorama em three.js: um distrito baixo alagado sob trilhos elevados gigantes. Alterne entre 7 câmeras, siga moradores, pilote um drone, ande no maglev e mude o clima; prédios, placas, pessoas e chuva são todos gerados em código.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://re-presentation.jp/tool/KigumiArchitecture.html"><img src="assets/gifs/049.gif" width="100%" alt="Kigumi: arquitetura japonesa em encaixes 3D"></a><br>
 <b><a href="https://re-presentation.jp/tool/KigumiArchitecture.html">Kigumi: arquitetura japonesa em encaixes 3D</a></b><br>
 <sub><a href="https://x.com/yoshifujidesign">@yoshifujidesign</a> · ♥ 721 · <a href="https://x.com/yoshifujidesign/status/2105746986339283305">▶ Vídeo</a></sub><br>
 <sub>Cinco construções tradicionais japonesas montadas como diagramas 3D de encaixe de madeira, usando só código Three.js e Canvas 2D.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://monolithwilds.vercel.app/"><img src="assets/gifs/056.gif" width="100%" alt="Monolith Wilds"></a><br>
 <b><a href="https://monolithwilds.vercel.app/">Monolith Wilds</a></b><br>
@@ -369,6 +397,8 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub><a href="https://x.com/dotey">@dotey</a> · ♥ 597 · <a href="https://x.com/dotey/status/2102940980379017293">▶ Vídeo</a></sub><br>
 <sub>Uma versão em three.js do clássico conto chinês Peach Blossom Spring, refinada em várias rodadas, com modelos 3D gratuitos que o próprio modelo encontrou. Clique no botão no canto inferior direito para entrar.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5.riba2534.cn/"><img src="assets/gifs/061.gif" width="100%" alt="Pelicano de bicicleta"></a><br>
 <b><a href="https://claude-opus-5-5.riba2534.cn/">Pelicano de bicicleta</a></b><br>
@@ -376,8 +406,6 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub>Um teste do pelicano andando de bicicleta feito no dia do lançamento do Opus 5.5. O mesmo autor também recriou em 3D uma corrida de QQ Speed e um navio de transporte de CrossFire.</sub><br>
 <sub><a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/">QQ Speed 3D</a> · <a href="https://claude-opus-5-5-cf-transport-ship.pages.dev/">CrossFire transport ship</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VnZjdNrSqAGv8JQ3URwe17"><img src="assets/gifs/065.gif" width="100%" alt="Praia tropical, toda em código"></a><br>
 <b><a href="https://claude.ai/artifact/VnZjdNrSqAGv8JQ3URwe17">Praia tropical, toda em código</a></b><br>
@@ -390,14 +418,14 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Vídeo</a></sub><br>
 <sub>Uma visão 3D totalmente interativa de um data center de IA: sobrecarregue um rack para ver as GPUs reduzirem o ritmo, depois siga o calor até sair pelo telhado. One shot, 1 h 53 min, US$ 38,99 de custo de API.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://autumn-line.vercel.app/"><img src="assets/gifs/069.gif" width="100%" alt="Autumn Line"></a><br>
 <b><a href="https://autumn-line.vercel.app/">Autumn Line</a></b><br>
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 539 · <a href="https://x.com/ishuagra02/status/2102543638689460488">▶ Vídeo</a></sub><br>
 <sub>Um prompt: construa uma cena 3D cel-shaded muito detalhada que reproduza fielmente esta foto. Ficou dentro dos limites de sessão do Claude Pro; cerca de US$ 38 em valores de API.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/XqzQjakQTaFV3Dx58GCPeT"><img src="assets/gifs/076.gif" width="100%" alt="O oceano num arquivo de 58,5 KB"></a><br>
 <b><a href="https://claude.ai/artifact/XqzQjakQTaFV3Dx58GCPeT">O oceano num arquivo de 58,5 KB</a></b><br>
@@ -410,14 +438,14 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ Vídeo</a></sub><br>
 <sub>Um passeio 3D pelo Museu Nacional de Nairóbi com 14 salas, pontos de interesse, mapas e navegação por WASD ou toque.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="assets/gifs/081.gif" width="100%" alt="Cardume de peixes de águas profundas (WebGPU)"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">Cardume de peixes de águas profundas (WebGPU)</a></b><br>
 <sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Vídeo</a></sub><br>
 <sub>Uma simulação realista de cardume submarino em three.js WebGPU, com movimento de cardume natural.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cannon.wasmer.app/"><img src="assets/gifs/082.gif" width="100%" alt="O canhão de campanha Napoleon de 1857"></a><br>
 <b><a href="https://cannon.wasmer.app/">O canhão de campanha Napoleon de 1857</a></b><br>
@@ -427,19 +455,13 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="assets/gifs/089.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 302 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ Vídeo</a></sub><br>
 <sub>Uma biblioteca Rust + WebGPU inspirada em como a Unreal Engine lida com iluminação e Nanite, buscando qualidade de Unreal no navegador. Opus 5.5 Medium, 1 h 20 min no total.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="http://sael.net/ai-museum"><img src="assets/gifs/094.gif" width="100%" alt="Model Museum"></a><br>
-<b><a href="http://sael.net/ai-museum">Model Museum</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 273 · <a href="https://x.com/RyanSael/status/2103021886045348073">▶ Vídeo</a></sub><br>
-<sub>Um museu de 9 anos de história da IA em que cada sala pode ser explorada. O one shot levou 1 h 30 min e US$ 29,78 de custo de API; US$ 78,19 no total depois de alguns ajustes.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.pt-BR.md">Ver todos os 38 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.pt-BR.md">Ver todos os 39 →</a></b></p>
 
 <div align="right"><a href="#-conteúdo">↑ Voltar ao conteúdo</a></div>
 
@@ -450,7 +472,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://hackertube.org/"><img src="assets/gifs/001.gif" width="100%" alt="HackerTube"></a><br>
 <b><a href="https://hackertube.org/">HackerTube</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.8k · <a href="https://x.com/karpathy/status/2116957135661945283">Post</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">Post</a></sub><br>
 <sub>Um site de vídeos montado a partir de 43 milhões de comentários do Hacker News ao longo de 20 anos, filtrado até 6.454 vídeos que as pessoas recomendam sem parar. Sem login; o autor diz que levou cerca de 2 horas com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -539,7 +561,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 864 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
 <sub>Veja as rotas mais rápidas para cada cidade dos EUA, encontre o ponto de encontro mais justo do país e veja as "bacias" das maiores cidades. Feito pelo Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -553,13 +575,13 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="http://lettersabroad.app"><img src="assets/gifs/051.gif" width="100%" alt="Letters Abroad"></a><br>
 <b><a href="http://lettersabroad.app">Letters Abroad</a></b><br>
-<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 710 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 712 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ Vídeo</a></sub><br>
 <sub>Um app de idiomas em que você troca cartas com um correspondente de IA e aprende pelo contexto. O autor diz que o Opus 5.5 fez os modelos 3D e as transições.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ki-math.github.io/orbital-elements-viewer/"><img src="assets/gifs/052.gif" width="100%" alt="Orbital Elements Viewer"></a><br>
 <b><a href="https://ki-math.github.io/orbital-elements-viewer/">Orbital Elements Viewer</a></b><br>
-<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 699 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 698 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ Vídeo</a></sub><br>
 <sub>Uma ferramenta 3D interativa para aprender os seis elementos orbitais; arraste para ver a órbita de qualquer ângulo.</sub>
 </td>
 <td width="33%" valign="top">
@@ -573,7 +595,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 603 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Vídeo</a></sub><br>
 <sub>Um app de Apple Watch de código aberto inspirado no WHOOP: recuperação, esforço, dicas de sono e um coach de IA no próprio aparelho. O autor diz que levou 2 horas com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -583,17 +605,23 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub>Uma aula interativa de biologia em 3D sobre como o oxigênio vai do ar até as células: respiração, troca gasosa, circulação e respiração celular, cada uma com demonstração, exercício e perguntas. Feito com Opus 5.5 e three.js.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="assets/no-preview.svg" width="100%" alt="Gerador de &quot;some subtle art&quot;"></a><br>
-<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">Gerador de "some subtle art"</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 549 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">Post</a></sub><br>
-<sub>Uma página de arte generativa que o Opus 5.5 fez a partir do prompt de uma linha "make me some subtle art", compartilhada no dia do lançamento por um engenheiro da Anthropic.</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vídeo</a></sub><br>
+<sub>Um sintetizador modular de harsh noise levado ao extremo, com visuais exagerados no estilo pachinko e inspirado na estética hiperbarroca. Totalmente patcheável, com presets aleatórios e efeitos punch-in. Feito com Fable 5.2, Opus 5.5 e Astra 6.2.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="assets/gifs/067.gif" width="100%" alt="Gerador de &quot;some subtle art&quot;"></a><br>
+<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">Gerador de "some subtle art"</a></b><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 548 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">Post</a></sub><br>
+<sub>Uma página de arte generativa que o Opus 5.5 fez a partir do prompt de uma linha "make me some subtle art", compartilhada no dia do lançamento por um engenheiro da Anthropic.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="assets/gifs/068.gif" width="100%" alt="Painel Spark Pixel"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Painel Spark Pixel</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Vídeo</a></sub><br>
 <sub>Um design de painel que o autor desenhou antes, transformado em página web funcional com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -602,16 +630,10 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub><a href="https://x.com/ShivaGupta4639">@ShivaGupta4639</a> · ♥ 534 · <a href="https://x.com/ShivaGupta4639/status/2103840021447110673">▶ Vídeo</a></sub><br>
 <sub>Um site feito em 2 horas em que você entra pelo terceiro olho de Shiva.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61"><img src="assets/gifs/074.gif" width="100%" alt="Como funcionam as marchas da bicicleta?"></a><br>
-<b><a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61">Como funcionam as marchas da bicicleta?</a></b><br>
-<sub><a href="https://x.com/harshitsatija">@harshitsatija</a> · ♥ 452 · <a href="https://x.com/harshitsatija/status/2108410208708169910">▶ Vídeo</a></sub><br>
-<sub>Uma explicação interativa de como funcionam as marchas da bicicleta, feita com o Opus 5.5 em cerca de 10 iterações.</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.pt-BR.md">Ver todos os 36 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.pt-BR.md">Ver todos os 40 →</a></b></p>
 
 <div align="right"><a href="#-conteúdo">↑ Voltar ao conteúdo</a></div>
 
@@ -642,7 +664,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo"><img src="assets/gifs/072.gif" width="100%" alt="Como é ser o Claude"></a><br>
 <b><a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo">Como é ser o Claude</a></b><br>
-<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 499 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 498 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ Vídeo</a></sub><br>
 <sub>Pedido para desenhar como é ser o Claude, o Opus 5.5 se fez um pequeno sol que fica sobrecarregado e guarda as memórias num pote.</sub>
 </td>
 <td width="33%" valign="top">
@@ -662,7 +684,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="assets/gifs/092.gif" width="100%" alt="UI Morph, colorido"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, colorido</a></b><br>
-<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 287 · <a href="https://x.com/__morse/status/2103485566570369333">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 288 · <a href="https://x.com/__morse/status/2103485566570369333">▶ Vídeo</a></sub><br>
 <sub>Um vídeo de motion de morph de interface só em código. One shot: todo o código num index.html, renderizado quadro a quadro com Playwright e transformado em mp4 com ffmpeg.</sub>
 </td>
 <td width="33%" valign="top">
@@ -765,7 +787,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.pt-BR.md">Ver todos os 221 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.pt-BR.md">Ver todos os 223 →</a></b></p>
 
 ### 📚 Explicações e educação
 
@@ -881,7 +903,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="Uma lavanderia sombria no Blender, só com prompts"></a><br>
 <b><a href="https://x.com/hayashimon1/status/2108913484805406859">Uma lavanderia sombria no Blender, só com prompts</a></b><br>
-<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.4k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -939,7 +961,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.pt-BR.md">Ver todos os 80 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.pt-BR.md">Ver todos os 82 →</a></b></p>
 
 ### 🕹 Gameplay em vídeo
 
@@ -1113,7 +1135,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.pt-BR.md">Ver todos os 150 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.pt-BR.md">Ver todos os 153 →</a></b></p>
 
 <div align="right"><a href="#-conteúdo">↑ Voltar ao conteúdo</a></div>
 
@@ -1135,5 +1157,6 @@ Todas as obras pertencem aos criadores. Este repositório só as indexa, com pr�
 
 ## 📰 Novidades
 
+- **2026-12-02**: +6 obras e +7 demos em vídeo.
 - **2026-12-01**: +179 obras e +613 demos em vídeo.
 - **2026-12-01**: Primeira versão: 57 obras + 61 demos em vídeo, cada uma com prévia em GIF.

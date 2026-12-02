@@ -29,7 +29,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo"><img src="../assets/gifs/072.gif" width="100%" alt="Como é ser o Claude"></a><br>
 <b><a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo">Como é ser o Claude</a></b><br>
-<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 499 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 498 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ Vídeo</a></sub><br>
 <sub>Pedido para desenhar como é ser o Claude, o Opus 5.5 se fez um pequeno sol que fica sobrecarregado e guarda as memórias num pote.</sub>
 </td>
 <td width="33%" valign="top">
@@ -49,7 +49,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph, colorido"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, colorido</a></b><br>
-<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 287 · <a href="https://x.com/__morse/status/2103485566570369333">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 288 · <a href="https://x.com/__morse/status/2103485566570369333">▶ Vídeo</a></sub><br>
 <sub>Um vídeo de motion de morph de interface só em código. One shot: todo o código num index.html, renderizado quadro a quadro com Playwright e transformado em mp4 com ffmpeg.</sub>
 </td>
 <td width="33%" valign="top">

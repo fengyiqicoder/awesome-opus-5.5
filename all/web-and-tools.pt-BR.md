@@ -1,4 +1,4 @@
-# 🧰 Páginas e ferramentas · todos os 36
+# 🧰 Páginas e ferramentas · todos os 40
 
 [← Voltar à lista](../README.pt-BR.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · **Português** · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -9,7 +9,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://hackertube.org/"><img src="../assets/gifs/001.gif" width="100%" alt="HackerTube"></a><br>
 <b><a href="https://hackertube.org/">HackerTube</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.8k · <a href="https://x.com/karpathy/status/2116957135661945283">Post</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">Post</a></sub><br>
 <sub>Um site de vídeos montado a partir de 43 milhões de comentários do Hacker News ao longo de 20 anos, filtrado até 6.454 vídeos que as pessoas recomendam sem parar. Sem login; o autor diz que levou cerca de 2 horas com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -98,7 +98,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 864 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
 <sub>Veja as rotas mais rápidas para cada cidade dos EUA, encontre o ponto de encontro mais justo do país e veja as "bacias" das maiores cidades. Feito pelo Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -112,13 +112,13 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="http://lettersabroad.app"><img src="../assets/gifs/051.gif" width="100%" alt="Letters Abroad"></a><br>
 <b><a href="http://lettersabroad.app">Letters Abroad</a></b><br>
-<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 710 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 712 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ Vídeo</a></sub><br>
 <sub>Um app de idiomas em que você troca cartas com um correspondente de IA e aprende pelo contexto. O autor diz que o Opus 5.5 fez os modelos 3D e as transições.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ki-math.github.io/orbital-elements-viewer/"><img src="../assets/gifs/052.gif" width="100%" alt="Orbital Elements Viewer"></a><br>
 <b><a href="https://ki-math.github.io/orbital-elements-viewer/">Orbital Elements Viewer</a></b><br>
-<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 699 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 698 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ Vídeo</a></sub><br>
 <sub>Uma ferramenta 3D interativa para aprender os seis elementos orbitais; arraste para ver a órbita de qualquer ângulo.</sub>
 </td>
 <td width="33%" valign="top">
@@ -132,7 +132,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 603 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Vídeo</a></sub><br>
 <sub>Um app de Apple Watch de código aberto inspirado no WHOOP: recuperação, esforço, dicas de sono e um coach de IA no próprio aparelho. O autor diz que levou 2 horas com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -142,17 +142,23 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma aula interativa de biologia em 3D sobre como o oxigênio vai do ar até as células: respiração, troca gasosa, circulação e respiração celular, cada uma com demonstração, exercício e perguntas. Feito com Opus 5.5 e three.js.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="../assets/no-preview.svg" width="100%" alt="Gerador de &quot;some subtle art&quot;"></a><br>
-<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">Gerador de "some subtle art"</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 549 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">Post</a></sub><br>
-<sub>Uma página de arte generativa que o Opus 5.5 fez a partir do prompt de uma linha "make me some subtle art", compartilhada no dia do lançamento por um engenheiro da Anthropic.</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vídeo</a></sub><br>
+<sub>Um sintetizador modular de harsh noise levado ao extremo, com visuais exagerados no estilo pachinko e inspirado na estética hiperbarroca. Totalmente patcheável, com presets aleatórios e efeitos punch-in. Feito com Fable 5.2, Opus 5.5 e Astra 6.2.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="../assets/gifs/067.gif" width="100%" alt="Gerador de &quot;some subtle art&quot;"></a><br>
+<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">Gerador de "some subtle art"</a></b><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 548 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">Post</a></sub><br>
+<sub>Uma página de arte generativa que o Opus 5.5 fez a partir do prompt de uma linha "make me some subtle art", compartilhada no dia do lançamento por um engenheiro da Anthropic.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Painel Spark Pixel"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Painel Spark Pixel</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Vídeo</a></sub><br>
 <sub>Um design de painel que o autor desenhou antes, transformado em página web funcional com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -161,18 +167,18 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/ShivaGupta4639">@ShivaGupta4639</a> · ♥ 534 · <a href="https://x.com/ShivaGupta4639/status/2103840021447110673">▶ Vídeo</a></sub><br>
 <sub>Um site feito em 2 horas em que você entra pelo terceiro olho de Shiva.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61"><img src="../assets/gifs/074.gif" width="100%" alt="Como funcionam as marchas da bicicleta?"></a><br>
 <b><a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61">Como funcionam as marchas da bicicleta?</a></b><br>
 <sub><a href="https://x.com/harshitsatija">@harshitsatija</a> · ♥ 452 · <a href="https://x.com/harshitsatija/status/2108410208708169910">▶ Vídeo</a></sub><br>
 <sub>Uma explicação interativa de como funcionam as marchas da bicicleta, feita com o Opus 5.5 em cerca de 10 iterações.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://stillwet.art"><img src="../assets/gifs/079.gif" width="100%" alt="stillwet: pinturas feitas por modelos de IA"></a><br>
 <b><a href="https://stillwet.art">stillwet: pinturas feitas por modelos de IA</a></b><br>
-<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 390 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 397 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ Vídeo</a></sub><br>
 <sub>Um motor e ambiente de pintura a óleo com tela, pincéis, tinta, sem desfazer e secagem simulada, usado para ver se o Opus 5.5 consegue pintar originais no estilo de Caspar David Friedrich sem imagens de referência.</sub>
 </td>
 <td width="33%" valign="top">
@@ -181,14 +187,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 381 · <a href="https://x.com/chetaslua/status/2102370144546889735">▶ Vídeo</a></sub><br>
 <sub>O autor deu uma obra do Fable ao Opus 5.5 e pediu um filme de lançamento sobre ajudar as pessoas; virou esta página de bairro jogável.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/grmchn/dopa-drill"><img src="../assets/gifs/087.gif" width="100%" alt="Dopa Drill"></a><br>
 <b><a href="https://github.com/grmchn/dopa-drill">Dopa Drill</a></b><br>
 <sub><a href="https://x.com/grmchn4ai">@grmchn4ai</a> · ♥ 307 · <a href="https://x.com/grmchn4ai/status/2104472064883298487">▶ Vídeo</a></sub><br>
 <sub>Um treino de aritmética no navegador em que os efeitos e o som crescem a cada resposta certa. Um app de brincadeira feito para testar o Opus 5.5; código aberto.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ghost-census.netlify.app/"><img src="../assets/gifs/090.gif" width="100%" alt="The Ghost Census"></a><br>
 <b><a href="https://ghost-census.netlify.app/">The Ghost Census</a></b><br>
@@ -198,17 +204,17 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide: uma barra lateral de vidro líquido para Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: uma barra lateral de vidro líquido para Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vídeo</a></sub><br>
 <sub>Uma pequena pílula na borda da tela com histórico da área de transferência, botões de captura e gravação, capturas recentes, uma prateleira de arquivos, tarefas e o que está tocando. Código aberto, feito com o Opus 5.5.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bosphore-1819.vercel.app"><img src="../assets/gifs/101.gif" width="100%" alt="Bosphore 1819"></a><br>
 <b><a href="https://bosphore-1819.vercel.app">Bosphore 1819</a></b><br>
 <sub><a href="https://x.com/cahidarda">@cahidarda</a> · ♥ 215 · <a href="https://x.com/cahidarda/status/2103218970115678497">▶ Vídeo</a></sub><br>
 <sub>Um mapa francês de Istambul de 200 anos atrás tornado interativo: cada nome em francês, otomano e turco moderno, com tradução para o inglês.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://share.akirafunakoshi.com/tsunami-simulation/"><img src="../assets/gifs/105.gif" width="100%" alt="Simulador hipotético de tsunami"></a><br>
 <b><a href="https://share.akirafunakoshi.com/tsunami-simulation/">Simulador hipotético de tsunami</a></b><br>
@@ -222,14 +228,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/petergyang">@petergyang</a> · ♥ 157 · <a href="https://x.com/petergyang/status/2102849349122470205">▶ Vídeo</a></sub><br>
 <sub>Envie qualquer foto e veja o Claude pintá-la no estilo de Monet, Van Gogh e outros.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/ai-data-center"><img src="../assets/gifs/121.gif" width="100%" alt="Data center de IA para desmontar"></a><br>
 <b><a href="https://airsup.ai/lab/ai-data-center">Data center de IA para desmontar</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ Vídeo</a></sub><br>
 <sub>Um data center de IA para desmontar no navegador: abra um rack de 72 GPUs, acompanhe a água de resfriamento, puxe uma bandeja, depois desligue as bombas e veja os chips chegarem a 100 °C.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now: visitantes ao vivo num globo"></a><br>
 <b><a href="https://sael.net/here">Here now: visitantes ao vivo num globo</a></b><br>
@@ -237,11 +243,33 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>O Opus 5.5 transformou a contagem de visitantes ao vivo do site num globo que dá gosto de ver.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — um Agent que finge fazer seu trabalho"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — um Agent que finge fazer seu trabalho</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">Post</a></sub><br>
+<sub>Uma tela de AI Agent falso que parece ocupadíssimo fazendo seu trabalho. Coloque em tela cheia e vá almoçar. Feito pelo Opus 5.5.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 (Jinian) — um cartão de Natal de globo de neve"></a><br>
+<b><a href="http://jinianpost.com">寄念 (Jinian) — um cartão de Natal de globo de neve</a></b><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Vídeo</a></sub><br>
+<sub>Coloque suas fotos num globo de neve: chacoalhe o celular para nevar, dê corda para tocar música e carimbe um selo de cera com um «clac». Quem recebe vê quantas voltas de corda você deu, e na véspera de Natal a neve fica dourada. Código com Opus 5.5, imagens com GPT Image 2.6.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="Um brinquedo de dia de chuva para brincar ou só olhar"></a><br>
 <b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">Um brinquedo de dia de chuva para brincar ou só olhar</a></b><br>
 <sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ Vídeo</a></sub><br>
 <sub>O autor pediu ao Opus 5.5 algo para brincar ou só ficar olhando enquanto ouvia a chuva, e recebeu este Artifact.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press — uma célula de fundição que você pode rodar"></a><br>
+<b><a href="https://airsup.ai/lab/giga-press">Giga Press — uma célula de fundição que você pode rodar</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 14 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ Vídeo</a></sub><br>
+<sub>Uma célula de fundição no estilo Giga Press que dá para rodar, com a mesma prensa de 9.000 t e o mesmo ciclo, focada no fluxo das peças depois que o robô retira a peça fundida. Feita pelo Claude Opus 5.5.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend, um buraco negro"></a><br>
 <b><a href="https://amirhjalali.com/mrai/art/bend">Bend, um buraco negro</a></b><br>

@@ -29,7 +29,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo"><img src="../assets/gifs/072.gif" width="100%" alt="Ce que ça fait d'être Claude"></a><br>
 <b><a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo">Ce que ça fait d'être Claude</a></b><br>
-<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 499 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 498 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ Vidéo</a></sub><br>
 <sub>À qui l'on demandait de dessiner ce que ça fait d'être Claude, Opus 5.5 s'est représenté en petit soleil débordé qui range ses souvenirs dans un bocal.</sub>
 </td>
 <td width="33%" valign="top">
@@ -49,7 +49,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph, en couleurs"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, en couleurs</a></b><br>
-<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 287 · <a href="https://x.com/__morse/status/2103485566570369333">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 288 · <a href="https://x.com/__morse/status/2103485566570369333">▶ Vidéo</a></sub><br>
 <sub>Une vidéo de motion design de morphing d'interface, uniquement en code. En un seul essai : tout le code dans un index.html, rendu image par image avec Playwright puis converti en mp4 avec ffmpeg.</sub>
 </td>
 <td width="33%" valign="top">

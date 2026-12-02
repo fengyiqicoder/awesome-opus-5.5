@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/karankendre/status/2103456630679773669"><img src="../assets/gifs/326.gif" width="100%" alt="3D-шутер"></a><br>
 <b><a href="https://x.com/karankendre/status/2103456630679773669">3D-шутер</a></b><br>
-<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 1.8k · <a href="https://x.com/karankendre/status/2103456630679773669">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 1.7k · <a href="https://x.com/karankendre/status/2103456630679773669">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/KalraIshaan11/status/2105065901972173054"><img src="../assets/gifs/409.gif" width="100%" alt="Фанатская игра по «Через вселенные»"></a><br>
 <b><a href="https://x.com/KalraIshaan11/status/2105065901972173054">Фанатская игра по «Через вселенные»</a></b><br>
-<sub><a href="https://x.com/KalraIshaan11">@KalraIshaan11</a> · ♥ 590 · <a href="https://x.com/KalraIshaan11/status/2105065901972173054">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/KalraIshaan11">@KalraIshaan11</a> · ♥ 589 · <a href="https://x.com/KalraIshaan11/status/2105065901972173054">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -277,7 +277,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/didier_lopes/status/2104203064257228820"><img src="../assets/gifs/431.gif" width="100%" alt="Объявлять атаки покемонов голосом"></a><br>
 <b><a href="https://x.com/didier_lopes/status/2104203064257228820">Объявлять атаки покемонов голосом</a></b><br>
-<sub><a href="https://x.com/didier_lopes">@didier_lopes</a> · ♥ 445 · <a href="https://x.com/didier_lopes/status/2104203064257228820">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/didier_lopes">@didier_lopes</a> · ♥ 446 · <a href="https://x.com/didier_lopes/status/2104203064257228820">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

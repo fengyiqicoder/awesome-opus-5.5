@@ -29,7 +29,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo"><img src="../assets/gifs/072.gif" width="100%" alt="Wie es ist, Claude zu sein"></a><br>
 <b><a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo">Wie es ist, Claude zu sein</a></b><br>
-<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 499 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ Video</a></sub><br>
+<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 498 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ Video</a></sub><br>
 <sub>Gebeten zu zeichnen, wie es ist, Claude zu sein, machte Opus 5.5 aus sich eine kleine Sonne, die überwältigt wird und ihre Erinnerungen in einem Glas aufbewahrt.</sub>
 </td>
 <td width="33%" valign="top">
@@ -49,7 +49,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph, bunt"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, bunt</a></b><br>
-<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 287 · <a href="https://x.com/__morse/status/2103485566570369333">▶ Video</a></sub><br>
+<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 288 · <a href="https://x.com/__morse/status/2103485566570369333">▶ Video</a></sub><br>
 <sub>Ein UI-Morph-Motionvideo nur aus Code. One Shot: aller Code in einer index.html, Bild für Bild mit Playwright gerendert und mit ffmpeg zu einer mp4 gemacht.</sub>
 </td>
 <td width="33%" valign="top">

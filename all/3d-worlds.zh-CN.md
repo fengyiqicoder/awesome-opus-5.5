@@ -1,4 +1,4 @@
-# 🌍 3D 世界与场景 · 全部 38 个
+# 🌍 3D 世界与场景 · 全部 39 个
 
 [← 回到首页](../README.zh-CN.md) · [English](3d-worlds.md) · **简体中文** · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -41,13 +41,20 @@
 <sub><a href="https://youtu.be/uSCUkGlHY30">视频</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kvyverse.com/octahedral-tree-impostors"><img src="../assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors 八面体树木替身优化"></a><br>
+<b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors 八面体树木替身优化</a></b><br>
+<sub>🆕 · <a href="https://x.com/vladkrutenyuk">@vladkrutenyuk</a> · ♥ 1.2k · <a href="https://x.com/vladkrutenyuk/status/2126703284819751200">▶ 视频</a></sub><br>
+<sub>照 GTA 6 那套树木替身（impostor）优化在 three.js 上自己做了一版：远处的树用八面体贴图冒充真模型，满山树也跑得动；附教程和能在浏览器编辑器里直接打开的源码，素材是用 Claude Opus 5.5 通过 MCP 操作 Blender 做的</sub><br>
+<sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">源码</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="../assets/gifs/034.gif" width="100%" alt="River Voyage 龙船河上航行"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage 龙船河上航行</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.0k · <a href="https://x.com/MengTo/status/2103122947133309311">▶ 视频</a></sub><br>
 <sub>船、龙、帆和两岸建筑全部用代码雕出来；作者让 Opus 给场景每个部分打分，低于 8 分就继续改</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/3bhygX763cPdpcHQYmfrPk"><img src="../assets/gifs/035.gif" width="100%" alt="玻璃盒里的小世界"></a><br>
 <b><a href="https://claude.ai/artifact/3bhygX763cPdpcHQYmfrPk">玻璃盒里的小世界</a></b><br>
@@ -60,14 +67,14 @@
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 935 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 视频</a></sub><br>
 <sub>把 3 栋 Blender 几何节点做的程序化建筑搬到网页上：节点图在 three.js 里实时运行，周围还有一圈程序化城市，带灯光和机位预设；源码和 .blend 文件一起放出</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre 新世纪福音战士主题 3D 场景"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre 新世纪福音战士主题 3D 场景</a></b><br>
 <sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 视频</a></sub><br>
 <sub>以《新世纪福音战士》为题的 Three.js / WebGL 场景，三句提示词、约 45 分钟</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="../assets/gifs/042.gif" width="100%" alt="Poseidia 亚特兰蒂斯之城"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia 亚特兰蒂斯之城</a></b><br>
@@ -80,14 +87,14 @@
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 801 · <a href="https://x.com/akakuma0219/status/2103820733159981151">▶ 视频</a></sub><br>
 <sub>three.js 箱庭城市：水淹的下层街区上横着巨大高架，可切 7 台监控、跟踪居民、开无人机、坐磁悬浮，换酸雨、雾霾、停电天气；建筑、招牌文字、居民和雨光全是代码生成</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://re-presentation.jp/tool/KigumiArchitecture.html"><img src="../assets/gifs/049.gif" width="100%" alt="Kigumi 日本建筑立体木组图"></a><br>
 <b><a href="https://re-presentation.jp/tool/KigumiArchitecture.html">Kigumi 日本建筑立体木组图</a></b><br>
 <sub><a href="https://x.com/yoshifujidesign">@yoshifujidesign</a> · ♥ 721 · <a href="https://x.com/yoshifujidesign/status/2105746986339283305">▶ 视频</a></sub><br>
 <sub>只用 Three.js 和 Canvas 2D 代码，搭出 5 座日本传统建筑的立体木组结构图</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://monolithwilds.vercel.app/"><img src="../assets/gifs/056.gif" width="100%" alt="Monolith Wilds 一句提示词的 3D 世界"></a><br>
 <b><a href="https://monolithwilds.vercel.app/">Monolith Wilds 一句提示词的 3D 世界</a></b><br>
@@ -100,6 +107,8 @@
 <sub><a href="https://x.com/dotey">@dotey</a> · ♥ 597 · <a href="https://x.com/dotey/status/2102940980379017293">▶ 视频</a></sub><br>
 <sub>用 three.js 重做的《桃花源记》场景，反复打磨了多次，还让它自己找了免费 3D 模型；点右下角「循文入境」</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5.riba2534.cn/"><img src="../assets/gifs/061.gif" width="100%" alt="鹈鹕骑单车"></a><br>
 <b><a href="https://claude-opus-5-5.riba2534.cn/">鹈鹕骑单车</a></b><br>
@@ -107,8 +116,6 @@
 <sub>Opus 5.5 发布当天做的「鹈鹕骑自行车」测试页；同一作者还用它做了 QQ飞车和穿越火线运输船的 3D 还原</sub><br>
 <sub><a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/">QQ飞车 3D</a> · <a href="https://claude-opus-5-5-cf-transport-ship.pages.dev/">穿越火线运输船</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VnZjdNrSqAGv8JQ3URwe17"><img src="../assets/gifs/065.gif" width="100%" alt="热带海滩，全靠代码"></a><br>
 <b><a href="https://claude.ai/artifact/VnZjdNrSqAGv8JQ3URwe17">热带海滩，全靠代码</a></b><br>
@@ -121,14 +128,14 @@
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 视频</a></sub><br>
 <sub>可交互的 AI 数据中心 3D 剖面：让机柜过载看 GPU 降频，再跟着热量从屋顶出去；一次做成，1 小时 53 分，API 花费 $38.99。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://autumn-line.vercel.app/"><img src="../assets/gifs/069.gif" width="100%" alt="Autumn Line 照片变卡通 3D 场景"></a><br>
 <b><a href="https://autumn-line.vercel.app/">Autumn Line 照片变卡通 3D 场景</a></b><br>
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 539 · <a href="https://x.com/ishuagra02/status/2102543638689460488">▶ 视频</a></sub><br>
 <sub>一句提示词：「按这张照片做一个高细节的赛璐璐卡通 3D 场景」，没超出 Claude Pro 的会话额度，折合 API 约 $38</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/XqzQjakQTaFV3Dx58GCPeT"><img src="../assets/gifs/076.gif" width="100%" alt="58.5KB 的海洋"></a><br>
 <b><a href="https://claude.ai/artifact/XqzQjakQTaFV3Dx58GCPeT">58.5KB 的海洋</a></b><br>
@@ -141,14 +148,14 @@
 <sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 视频</a></sub><br>
 <sub>可以在浏览器里走的肯尼亚内罗毕国家博物馆，14 个展厅，有热点、地图，WASD 或触屏移动</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="../assets/gifs/081.gif" width="100%" alt="深海鱼群 WebGPU 水下模拟"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">深海鱼群 WebGPU 水下模拟</a></b><br>
 <sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 视频</a></sub><br>
 <sub>用 three.js WebGPU 做的写实水下鱼群模拟，鱼群游动很自然</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cannon.wasmer.app/"><img src="../assets/gifs/082.gif" width="100%" alt="1857 拿破仑野战炮"></a><br>
 <b><a href="https://cannon.wasmer.app/">1857 拿破仑野战炮</a></b><br>
@@ -158,21 +165,21 @@
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="../assets/gifs/089.gif" width="100%" alt="Solstice 浏览器里的虚幻式光照"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice 浏览器里的虚幻式光照</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 302 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 视频</a></sub><br>
 <sub>要求用 Rust 加 WebGPU 写一套类似虚幻引擎光照和 Nanite 的底层库，Opus 5.5 Medium 一共 1 小时 20 分钟</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="http://sael.net/ai-museum"><img src="../assets/gifs/094.gif" width="100%" alt="Model Museum AI 历史博物馆"></a><br>
 <b><a href="http://sael.net/ai-museum">Model Museum AI 历史博物馆</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 273 · <a href="https://x.com/RyanSael/status/2103021886045348073">▶ 视频</a></sub><br>
 <sub>9 年 AI 历史做成的博物馆，每个展厅都能逛；一次做成用了 1 小时 30 分、API 价 $29.78，再修几轮总共 $78.19</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://madebysourasith-sudo.github.io/roomtone"><img src="../assets/gifs/102.gif" width="100%" alt="Roomtone 设计你的公寓"></a><br>
 <b><a href="https://madebysourasith-sudo.github.io/roomtone">Roomtone 设计你的公寓</a></b><br>
-<sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 205 · <a href="https://x.com/titepommee/status/2117245383009050867">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 206 · <a href="https://x.com/titepommee/status/2117245383009050867">▶ 视频</a></sub><br>
 <sub>在浏览器里搭公寓：房间、墙、门窗、家具、墙纸、楼上和屋顶，还能切到日落和夜晚；three.js 加 Opus 5.5。</sub>
 </td>
 <td width="33%" valign="top">
@@ -181,14 +188,14 @@
 <sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 188 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ 视频</a></sub><br>
 <sub>一句提示词「Inside a Game Boy」做出的可交互 Game Boy：能玩俄罗斯方块，也能看内部结构，用 Opus 5.5 加 Jig</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QGrrKbAULwNhAskt1EQQbz"><img src="../assets/gifs/107.gif" width="100%" alt="Kaiju 怪兽模拟"></a><br>
 <b><a href="https://claude.ai/artifact/QGrrKbAULwNhAskt1EQQbz">Kaiju 怪兽模拟</a></b><br>
 <sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · ♥ 170 · <a href="https://x.com/majidmanzarpour/status/2102810710791401883">▶ 视频</a></sub><br>
 <sub>纯 three.js 代码写的怪兽模拟，可以直接在 Artifact 里打开</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://wrongphysics.vercel.app/"><img src="../assets/gifs/109.gif" width="100%" alt="The Museum of Wrong Physics 物理错乱博物馆"></a><br>
 <b><a href="https://wrongphysics.vercel.app/">The Museum of Wrong Physics 物理错乱博物馆</a></b><br>
@@ -196,20 +203,20 @@
 <sub>一座物理定律被打破的博物馆：重力横着、水往上流、时间倒流、光变慢；不用任何素材，全是代码。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vangok-opus.vercel.app/"><img src="../assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky 梵高麦田"></a><br>
-<b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky 梵高麦田</a></b><br>
-<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ 视频</a></sub><br>
-<sub>梵高风格的高斯泼溅麦田世界，Opus 5.5 用了 53 分钟、约 $12.14</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://amirmushichge.github.io/bottle-studio/"><img src="../assets/gifs/112.gif" width="100%" alt="Bottle Studio 浏览器里的威士忌酒瓶"></a><br>
 <b><a href="https://amirmushichge.github.io/bottle-studio/">Bottle Studio 浏览器里的威士忌酒瓶</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 147 · <a href="https://x.com/AmirMushich/status/2118800755595292961">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 152 · <a href="https://x.com/AmirMushich/status/2118800755595292961">▶ 视频</a></sub><br>
 <sub>用 three.js 在浏览器里渲染的高端酒瓶设计，单个 HTML 文件，开源。</sub><br>
 <sub><a href="https://github.com/amirmushichge/bottle-studio">源码</a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://vangok-opus.vercel.app/"><img src="../assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky 梵高麦田"></a><br>
+<b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky 梵高麦田</a></b><br>
+<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ 视频</a></sub><br>
+<sub>梵高风格的高斯泼溅麦田世界，Opus 5.5 用了 53 分钟、约 $12.14</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://boring-forest.vercel.app/"><img src="../assets/gifs/115.gif" width="100%" alt="Boring Forest 会发光的森林"></a><br>
 <b><a href="https://boring-forest.vercel.app/">Boring Forest 会发光的森林</a></b><br>
@@ -222,14 +229,14 @@
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 101 · <a href="https://x.com/akakuma0219/status/2103309649856663595">▶ 视频</a></sub><br>
 <sub>作者今年没抢到烟花大会的票，就用 Opus 5.5 和 Three.js 在浏览器里做了一整场，声音和烟雾残留都下了功夫</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play-de-claude.vercel.app/"><img src="../assets/gifs/246.gif" width="100%" alt="Play De Claude 90 年代唱片店复刻"></a><br>
 <b><a href="https://play-de-claude.vercel.app/">Play De Claude 90 年代唱片店复刻</a></b><br>
 <sub><a href="https://x.com/illscience">@illscience</a> · ♥ 66 · <a href="https://x.com/illscience/status/2102913284190220421">▶ 视频</a></sub><br>
 <sub>一句提示词复刻多伦多 Queen West 一家真实的 90 年代唱片店「play de record」，可以在店里走动；作者说 Opus 5.5 用了 Blender，连店里的音乐都是它找的。建议用电脑打开。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.roblox.com/games/115404945679619/Effects-Showcase"><img src="../assets/gifs/250.gif" width="100%" alt="Effects Showcase Roblox 特效展示场"></a><br>
 <b><a href="https://www.roblox.com/games/115404945679619/Effects-Showcase">Effects Showcase Roblox 特效展示场</a></b><br>
@@ -242,14 +249,14 @@
 <sub><a href="https://x.com/nicceasy">@nicceasy</a> · ♥ 32 · <a href="https://x.com/nicceasy/status/2108018789468250448">▶ 视频</a></sub><br>
 <sub>不打开 Blender，Opus 5.5 从 CAD 到声音全程做的 Braun PS550 唱机产品片。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu"><img src="../assets/gifs/255.gif" width="100%" alt="Strawberry Cake 能按能切的草莓蛋糕"></a><br>
 <b><a href="https://ima-strawberry-cake.web.app/strawberry-cake-webgpu">Strawberry Cake 能按能切的草莓蛋糕</a></b><br>
 <sub><a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a> · ♥ 23 · <a href="https://x.com/ImaStudio_ai/status/2104514806443303238">▶ 视频</a></sub><br>
 <sub>一个 HTML 文件里的草莓蛋糕，WebGPU 加实时软体物理：能按、能扔、能切，每块都会晃。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://particle-beach.vercel.app/"><img src="../assets/gifs/258.gif" width="100%" alt="Particle Beach 粒子版圣莫尼卡海滩"></a><br>
 <b><a href="https://particle-beach.vercel.app/">Particle Beach 粒子版圣莫尼卡海滩</a></b><br>

@@ -1,4 +1,4 @@
-# 🧊 3D et simulations · les 80
+# 🧊 3D et simulations · les 82
 
 [← Retour à la liste](../README.fr.md) · [English](video-3d.md) · [简体中文](video-3d.zh-CN.md) · [繁體中文](video-3d.zh-TW.md) · [日本語](video-3d.ja.md) · [한국어](video-3d.ko.md) · [Español](video-3d.es.md) · [Português](video-3d.pt-BR.md) · **Français** · [Deutsch](video-3d.de.md) · [Русский](video-3d.ru.md)
 
@@ -31,7 +31,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="../assets/gifs/147.gif" width="100%" alt="Une laverie à l'ambiance sombre dans Blender, uniquement par prompts"></a><br>
 <b><a href="https://x.com/hayashimon1/status/2108913484805406859">Une laverie à l'ambiance sombre dans Blender, uniquement par prompts</a></b><br>
-<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.4k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -263,7 +263,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/manaimovie/status/2103138089790996843"><img src="../assets/gifs/390.gif" width="100%" alt="Un personnage Blender avec seulement Tripo et Opus 5.5"></a><br>
 <b><a href="https://x.com/manaimovie/status/2103138089790996843">Un personnage Blender avec seulement Tripo et Opus 5.5</a></b><br>
-<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 722 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 723 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -275,19 +275,25 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 681 · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="Une pastèque en gelée qu'on peut trancher"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">Une pastèque en gelée qu'on peut trancher</a></b><br>
 <sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2104520072014508316"><img src="../assets/gifs/403.gif" width="100%" alt="Un planificateur de maison 2D/3D à partir d'un plan"></a><br>
 <b><a href="https://x.com/akokoi1/status/2104520072014508316">Un planificateur de maison 2D/3D à partir d'un plan</a></b><br>
 <sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 641 · <a href="https://x.com/akokoi1/status/2104520072014508316">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/superalesha/status/2102779758408774104"><img src="../assets/gifs/406.gif" width="100%" alt="Une collision de protons au LHC dans Blender"></a><br>
 <b><a href="https://x.com/superalesha/status/2102779758408774104">Une collision de protons au LHC dans Blender</a></b><br>
@@ -300,14 +306,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/alin_zone">@alin_zone</a> · ♥ 593 · <a href="https://x.com/alin_zone/status/2102608618751508947">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2102511304456212763"><img src="../assets/gifs/412.gif" width="100%" alt="Opus 5.5 s'est représenté en voxels"></a><br>
 <b><a href="https://x.com/blueemi99/status/2102511304456212763">Opus 5.5 s'est représenté en voxels</a></b><br>
 <sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 571 · <a href="https://x.com/blueemi99/status/2102511304456212763">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2102641562824135022"><img src="../assets/gifs/416.gif" width="100%" alt="Rigging et animation d'une créature 3D"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2102641562824135022">Rigging et animation d'une créature 3D</a></b><br>
@@ -317,17 +323,17 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/xiaohua_888/status/2103037354101629157"><img src="../assets/gifs/418.gif" width="100%" alt="Un simulateur 3D de Tokyo, 20 000 lignes en 3 heures"></a><br>
 <b><a href="https://x.com/xiaohua_888/status/2103037354101629157">Un simulateur 3D de Tokyo, 20 000 lignes en 3 heures</a></b><br>
-<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 533 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 532 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/emmanuel_2m/status/2104522746579271776"><img src="../assets/gifs/420.gif" width="100%" alt="Toute une maison LEGO à partir d'un plan"></a><br>
 <b><a href="https://x.com/emmanuel_2m/status/2104522746579271776">Toute une maison LEGO à partir d'un plan</a></b><br>
 <sub><a href="https://x.com/emmanuel_2m">@emmanuel_2m</a> · ♥ 511 · <a href="https://x.com/emmanuel_2m/status/2104522746579271776">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SouranyPhomhome/status/2103539410302038359"><img src="../assets/gifs/422.gif" width="100%" alt="Un bassin de jardin en jardin japonais"></a><br>
 <b><a href="https://x.com/SouranyPhomhome/status/2103539410302038359">Un bassin de jardin en jardin japonais</a></b><br>
@@ -340,20 +346,28 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 410 · <a href="https://x.com/scottstts/status/2102539904274325540">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/luta_ai/status/2126682536508367164"><img src="../assets/gifs/806.gif" width="100%" alt="Un corps et une tenue de personnage modifiables et animables avec Claude Code + Blender en deux jours"></a><br>
+<b><a href="https://x.com/luta_ai/status/2126682536508367164">Un corps et une tenue de personnage modifiables et animables avec Claude Code + Blender en deux jours</a></b><br>
+<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 390 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ Vidéo</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/KanaWorks_AI/status/2104548455414980651"><img src="../assets/gifs/445.gif" width="100%" alt="Une ville cyberpunk dans Unreal Engine en 5 heures"></a><br>
 <b><a href="https://x.com/KanaWorks_AI/status/2104548455414980651">Une ville cyberpunk dans Unreal Engine en 5 heures</a></b><br>
 <sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · ♥ 338 · <a href="https://x.com/KanaWorks_AI/status/2104548455414980651">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Saccc_c/status/2103778944835326223"><img src="../assets/gifs/462.gif" width="100%" alt="La Tour de l'encens bouddhique dans Blender"></a><br>
 <b><a href="https://x.com/Saccc_c/status/2103778944835326223">La Tour de l'encens bouddhique dans Blender</a></b><br>
 <sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 238 · <a href="https://x.com/Saccc_c/status/2103778944835326223">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Izkimar/status/2102965638293827698"><img src="../assets/gifs/507.gif" width="100%" alt="Dalaran, réinventée"></a><br>
 <b><a href="https://x.com/Izkimar/status/2102965638293827698">Dalaran, réinventée</a></b><br>
@@ -366,14 +380,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a> · ♥ 82 · <a href="https://x.com/Ayu_AI_0912/status/2103021748551872907">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AxtonLiu/status/2103119648271290566"><img src="../assets/gifs/518.gif" width="100%" alt="Le pélican à vélo, version long métrage"></a><br>
 <b><a href="https://x.com/AxtonLiu/status/2103119648271290566">Le pélican à vélo, version long métrage</a></b><br>
 <sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 72 · <a href="https://x.com/AxtonLiu/status/2103119648271290566">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/liu8in/status/2102528278732894667"><img src="../assets/gifs/533.gif" width="100%" alt="Le test classique : un pélican à vélo"></a><br>
 <b><a href="https://x.com/liu8in/status/2102528278732894667">Le test classique : un pélican à vélo</a></b><br>
@@ -386,14 +400,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/rubenssoto_ai">@rubenssoto_ai</a> · ♥ 43 · <a href="https://x.com/rubenssoto_ai/status/2108512810774802657">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yoshifujidesign/status/2103987596301119645"><img src="../assets/gifs/545.gif" width="100%" alt="Un PV mêlant modèles Blender et Opus 5.5"></a><br>
 <b><a href="https://x.com/yoshifujidesign/status/2103987596301119645">Un PV mêlant modèles Blender et Opus 5.5</a></b><br>
 <sub><a href="https://x.com/yoshifujidesign">@yoshifujidesign</a> · ♥ 43 · <a href="https://x.com/yoshifujidesign/status/2103987596301119645">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/arixxbt/status/2108541814718292438"><img src="../assets/gifs/557.gif" width="100%" alt="Un jardin zen qu'on ratisse avec le curseur"></a><br>
 <b><a href="https://x.com/arixxbt/status/2108541814718292438">Un jardin zen qu'on ratisse avec le curseur</a></b><br>
@@ -406,14 +420,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · ♥ 22 · <a href="https://x.com/srikanthvaluri/status/2102828216289566725">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shion_takk/status/2104590334152056983"><img src="../assets/gifs/572.gif" width="100%" alt="Un immeuble qui marche"></a><br>
 <b><a href="https://x.com/shion_takk/status/2104590334152056983">Un immeuble qui marche</a></b><br>
 <sub><a href="https://x.com/shion_takk">@shion_takk</a> · ♥ 20 · <a href="https://x.com/shion_takk/status/2104590334152056983">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ianneo_ai/status/2110901063482237099"><img src="../assets/gifs/574.gif" width="100%" alt="Une île logistique mer, rail et air en 3D"></a><br>
 <b><a href="https://x.com/ianneo_ai/status/2110901063482237099">Une île logistique mer, rail et air en 3D</a></b><br>
@@ -426,14 +440,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/slipgatecentral">@slipgatecentral</a> · ♥ 18 · <a href="https://x.com/slipgatecentral/status/2104021676107407427">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/EnvolDev/status/2103989019227132364"><img src="../assets/gifs/582.gif" width="100%" alt="L'ouverture de La Revanche des Sith, style LEGO"></a><br>
 <b><a href="https://x.com/EnvolDev/status/2103989019227132364">L'ouverture de La Revanche des Sith, style LEGO</a></b><br>
 <sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · ♥ 17 · <a href="https://x.com/EnvolDev/status/2103989019227132364">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pagustafsson/status/2108936279081566609"><img src="../assets/gifs/631.gif" width="100%" alt="Krakatoa : lave et fumée en temps réel"></a><br>
 <b><a href="https://x.com/pagustafsson/status/2108936279081566609">Krakatoa : lave et fumée en temps réel</a></b><br>
@@ -446,14 +460,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/cheerselflin">@cheerselflin</a> · ♥ 4 · <a href="https://x.com/cheerselflin/status/2105607558467559666">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/BuildFastWithAI/status/2103483174957597035"><img src="../assets/gifs/656.gif" width="100%" alt="Une pagode explorable à partir d'un prompt"></a><br>
 <b><a href="https://x.com/BuildFastWithAI/status/2103483174957597035">Une pagode explorable à partir d'un prompt</a></b><br>
 <sub><a href="https://x.com/BuildFastWithAI">@BuildFastWithAI</a> · ♥ 4 · <a href="https://x.com/BuildFastWithAI/status/2103483174957597035">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/allforbigfire/status/2104193522715029657"><img src="../assets/gifs/659.gif" width="100%" alt="Trois véhicules qui s'assemblent en robot"></a><br>
 <b><a href="https://x.com/allforbigfire/status/2104193522715029657">Trois véhicules qui s'assemblent en robot</a></b><br>
@@ -466,14 +480,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/builderhelmai">@builderhelmai</a> · ♥ 4 · <a href="https://x.com/builderhelmai/status/2102740078347087940">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DrstaOne/status/2105245648723562584"><img src="../assets/gifs/679.gif" width="100%" alt="Un monde de Game of Thrones à partir d'une ligne"></a><br>
 <b><a href="https://x.com/DrstaOne/status/2105245648723562584">Un monde de Game of Thrones à partir d'une ligne</a></b><br>
 <sub><a href="https://x.com/DrstaOne">@DrstaOne</a> · ♥ 3 · <a href="https://x.com/DrstaOne/status/2105245648723562584">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Thusatharan/status/2108544807333433543"><img src="../assets/gifs/711.gif" width="100%" alt="Un manoir à l'heure dorée, dans le navigateur"></a><br>
 <b><a href="https://x.com/Thusatharan/status/2108544807333433543">Un manoir à l'heure dorée, dans le navigateur</a></b><br>
@@ -486,14 +500,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/anirockshady">@anirockshady</a> · ♥ 1 · <a href="https://x.com/anirockshady/status/2103195903012032809">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shunshu32385143/status/2108480534254944719"><img src="../assets/gifs/725.gif" width="100%" alt="La salle des prières pour les bonnes moissons, dessinée dans le navigateur"></a><br>
 <b><a href="https://x.com/shunshu32385143/status/2108480534254944719">La salle des prières pour les bonnes moissons, dessinée dans le navigateur</a></b><br>
 <sub><a href="https://x.com/shunshu32385143">@shunshu32385143</a> · ♥ 1 · <a href="https://x.com/shunshu32385143/status/2108480534254944719">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Kwazikot/status/2104953406708175097"><img src="../assets/gifs/742.gif" width="100%" alt="Une machine de Rube Goldberg dans Blender"></a><br>
 <b><a href="https://x.com/Kwazikot/status/2104953406708175097">Une machine de Rube Goldberg dans Blender</a></b><br>
@@ -506,14 +520,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/tonysurix">@tonysurix</a> · ♥ 1 · <a href="https://x.com/tonysurix/status/2108230699224596746">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cg_ftLab/status/2104041326539047080"><img src="../assets/gifs/759.gif" width="100%" alt="Un modèle 3D d'une horloge de 10 000 ans"></a><br>
 <b><a href="https://x.com/cg_ftLab/status/2104041326539047080">Un modèle 3D d'une horloge de 10 000 ans</a></b><br>
 <sub><a href="https://x.com/cg_ftLab">@cg_ftLab</a> · ♥ 0 · <a href="https://x.com/cg_ftLab/status/2104041326539047080">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aichrislee/status/2108347412636938609"><img src="../assets/gifs/761.gif" width="100%" alt="Une Saturn V interactive qu'on peut démonter"></a><br>
 <b><a href="https://x.com/aichrislee/status/2108347412636938609">Une Saturn V interactive qu'on peut démonter</a></b><br>
@@ -526,14 +540,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/park_danie36173">@park_danie36173</a> · ♥ 0 · <a href="https://x.com/park_danie36173/status/2104037878036824375">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/theaivice/status/2103994081953386612"><img src="../assets/gifs/776.gif" width="100%" alt="Une pièce Opus 5.5 + Blender"></a><br>
 <b><a href="https://x.com/theaivice/status/2103994081953386612">Une pièce Opus 5.5 + Blender</a></b><br>
 <sub><a href="https://x.com/theaivice">@theaivice</a> · ♥ 0 · <a href="https://x.com/theaivice/status/2103994081953386612">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/arcwrightengine/status/2110914844551528754"><img src="../assets/gifs/789.gif" width="100%" alt="Un garage construit dans le moteur du créateur"></a><br>
 <b><a href="https://x.com/arcwrightengine/status/2110914844551528754">Un garage construit dans le moteur du créateur</a></b><br>

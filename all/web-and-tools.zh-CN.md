@@ -1,4 +1,4 @@
-# 🧰 网页与工具 · 全部 36 个
+# 🧰 网页与工具 · 全部 40 个
 
 [← 回到首页](../README.zh-CN.md) · [English](web-and-tools.md) · **简体中文** · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://hackertube.org/"><img src="../assets/gifs/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
 <b><a href="https://hackertube.org/">HackerTube 用 HN 评论筛出的视频站</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.8k · <a href="https://x.com/karpathy/status/2116957135661945283">原帖</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">原帖</a></sub><br>
 <sub>把 HN 20 年里 4,300 万条评论过滤成 6,454 个反复被推荐的视频，做成不用登录的视频站；作者说用 Opus 5.5 花了约 2 小时。</sub>
 </td>
 <td width="33%" valign="top">
@@ -98,7 +98,7 @@
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To 全美最快路线地图"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To 全美最快路线地图</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 864 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
 <sub>看美国每座城市的最快进城路线、找全美最公平的见面地点、看大城市的「分水岭」，Opus 5.5 做的</sub>
 </td>
 <td width="33%" valign="top">
@@ -112,13 +112,13 @@
 <td width="33%" valign="top">
 <a href="http://lettersabroad.app"><img src="../assets/gifs/051.gif" width="100%" alt="Letters Abroad 和 AI 笔友写信学外语"></a><br>
 <b><a href="http://lettersabroad.app">Letters Abroad 和 AI 笔友写信学外语</a></b><br>
-<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 710 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 712 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ 视频</a></sub><br>
 <sub>和 AI 笔友互相写信、在语境里学外语的 App；作者说 3D 模型和过渡动画都是 Opus 5.5 做的。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ki-math.github.io/orbital-elements-viewer/"><img src="../assets/gifs/052.gif" width="100%" alt="Orbital Elements Viewer 轨道六要素"></a><br>
 <b><a href="https://ki-math.github.io/orbital-elements-viewer/">Orbital Elements Viewer 轨道六要素</a></b><br>
-<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 699 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 698 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ 视频</a></sub><br>
 <sub>可以用鼠标转着看的轨道六要素 3D 教学工具，作者说比教科书上的平面图好懂得多</sub>
 </td>
 <td width="33%" valign="top">
@@ -132,7 +132,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr 开源的 Apple Watch 恢复和睡眠教练"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr 开源的 Apple Watch 恢复和睡眠教练</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 603 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 视频</a></sub><br>
 <sub>仿 WHOOP 的开源 Apple Watch 应用：恢复度、负荷、睡眠建议和本地 AI 教练；作者说用 Opus 5.5 花了 2 小时。</sub>
 </td>
 <td width="33%" valign="top">
@@ -142,17 +142,23 @@
 <sub>讲氧气怎么从空气进到细胞的 3D 生物课：呼吸、气体交换、循环和细胞呼吸，每部分有演示、练习和小测；Opus 5.5 加 three.js。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="../assets/no-preview.svg" width="100%" alt="Subtle Art 一句话生成艺术"></a><br>
-<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">Subtle Art 一句话生成艺术</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 549 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">原帖</a></sub><br>
-<sub>作者只说了一句「make me some subtle art」，Opus 5.5 做出的生成艺术页面；作者是 Anthropic 工程师，发布当天分享。</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="../assets/gifs/067.gif" width="100%" alt="Subtle Art 一句话生成艺术"></a><br>
+<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">Subtle Art 一句话生成艺术</a></b><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 548 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">原帖</a></sub><br>
+<sub>作者只说了一句「make me some subtle art」，Opus 5.5 做出的生成艺术页面；作者是 Anthropic 工程师，发布当天分享。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spark Pixel 数据仪表盘"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Spark Pixel 数据仪表盘</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 视频</a></sub><br>
 <sub>作者把以前画的仪表盘设计稿用 Opus 5.5 做成了能用的网页。</sub>
 </td>
 <td width="33%" valign="top">
@@ -161,18 +167,18 @@
 <sub><a href="https://x.com/ShivaGupta4639">@ShivaGupta4639</a> · ♥ 534 · <a href="https://x.com/ShivaGupta4639/status/2103840021447110673">▶ 视频</a></sub><br>
 <sub>两小时做出的网站，从湿婆的第三只眼进入</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61"><img src="../assets/gifs/074.gif" width="100%" alt="How do bike gears work? 自行车变速原理"></a><br>
 <b><a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61">How do bike gears work? 自行车变速原理</a></b><br>
 <sub><a href="https://x.com/harshitsatija">@harshitsatija</a> · ♥ 452 · <a href="https://x.com/harshitsatija/status/2108410208708169910">▶ 视频</a></sub><br>
 <sub>讲自行车变速原理的交互页面，Opus 5.5 迭代了约 10 次</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://stillwet.art"><img src="../assets/gifs/079.gif" width="100%" alt="stillwet 油画引擎"></a><br>
 <b><a href="https://stillwet.art">stillwet 油画引擎</a></b><br>
-<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 390 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 397 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ 视频</a></sub><br>
 <sub>作者做了一套油画引擎：画布、笔刷、颜料、不能撤销、模拟干燥，让 Opus 5.5 不看参考图画出卡斯帕·大卫·弗里德里希风格的原创画</sub>
 </td>
 <td width="33%" valign="top">
@@ -181,14 +187,14 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 381 · <a href="https://x.com/chetaslua/status/2102370144546889735">▶ 视频</a></sub><br>
 <sub>作者把 Fable 的作品交给 Opus 5.5，让它给自己做一支「帮人干活」的发布片，做成了可以玩的小街坊网页</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/grmchn/dopa-drill"><img src="../assets/gifs/087.gif" width="100%" alt="Dopa Drill 越做越嗨的算术练习"></a><br>
 <b><a href="https://github.com/grmchn/dopa-drill">Dopa Drill 越做越嗨的算术练习</a></b><br>
 <sub><a href="https://x.com/grmchn4ai">@grmchn4ai</a> · ♥ 307 · <a href="https://x.com/grmchn4ai/status/2104472064883298487">▶ 视频</a></sub><br>
 <sub>浏览器里的算术练习，每答对一题，特效和音效就加强一档；作者说是试 Opus 5.5 时做的玩笑应用，源码开放</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ghost-census.netlify.app/"><img src="../assets/gifs/090.gif" width="100%" alt="The Ghost Census 幽灵人口普查"></a><br>
 <b><a href="https://ghost-census.netlify.app/">The Ghost Census 幽灵人口普查</a></b><br>
@@ -198,17 +204,17 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide Windows 液态玻璃侧边栏"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide Windows 液态玻璃侧边栏</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
 <sub>屏幕边上的液态玻璃风格侧边栏：剪贴板历史、截图录屏、最近截图、文件架、待办和正在播放，用 Opus 5.5 做的开源 Windows 工具</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bosphore-1819.vercel.app"><img src="../assets/gifs/101.gif" width="100%" alt="Bosphore 1819 可交互的 200 年前伊斯坦布尔地图"></a><br>
 <b><a href="https://bosphore-1819.vercel.app">Bosphore 1819 可交互的 200 年前伊斯坦布尔地图</a></b><br>
 <sub><a href="https://x.com/cahidarda">@cahidarda</a> · ♥ 215 · <a href="https://x.com/cahidarda/status/2103218970115678497">▶ 视频</a></sub><br>
 <sub>把一张 1819 年的法文伊斯坦布尔地图做成可交互的，每个标注都有法语、奥斯曼语和现代土耳其语，附英文翻译</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://share.akirafunakoshi.com/tsunami-simulation/"><img src="../assets/gifs/105.gif" width="100%" alt="津波防灾模拟"></a><br>
 <b><a href="https://share.akirafunakoshi.com/tsunami-simulation/">津波防灾模拟</a></b><br>
@@ -222,14 +228,14 @@
 <sub><a href="https://x.com/petergyang">@petergyang</a> · ♥ 157 · <a href="https://x.com/petergyang/status/2102849349122470205">▶ 视频</a></sub><br>
 <sub>上传任意一张照片，看 Claude 用莫奈、梵高等画家的风格一笔一笔画出来</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/ai-data-center"><img src="../assets/gifs/121.gif" width="100%" alt="AI Data Center 可拆的 AI 数据中心"></a><br>
 <b><a href="https://airsup.ai/lab/ai-data-center">AI Data Center 可拆的 AI 数据中心</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ 视频</a></sub><br>
 <sub>让 Opus 5.5 做一个能在浏览器里拆开的 AI 数据中心：打开 72 块 GPU 的机柜、顺着冷却水走、抽出托盘，再关掉水泵看芯片升到 100 °C</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now 实时访客地球"></a><br>
 <b><a href="https://sael.net/here">Here now 实时访客地球</a></b><br>
@@ -237,11 +243,33 @@
 <sub>让 Opus 5.5 把网站的实时访客数做成一个好看的地球页面。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent 假装在干活的 AI 助手"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent 假装在干活的 AI 助手</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">原帖</a></sub><br>
+<sub>一个假装在替你干活的 AI Agent 界面，全屏打开就能去吃午饭；Opus 5.5 做的</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 雪花球圣诞电子贺卡"></a><br>
+<b><a href="http://jinianpost.com">寄念 雪花球圣诞电子贺卡</a></b><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 视频</a></sub><br>
+<sub>把纪念照片装进雪花球的圣诞电子贺卡：手机摇一摇会下雪、拧发条会唱歌、盖火漆有「啪」一声，对方能看到你拧了几圈发条，平安夜雪会变成金色；Opus 5.5 写代码，GPT Image 2.6 出图</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="雨声小玩具 边听雨边玩的 Artifact"></a><br>
 <b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">雨声小玩具 边听雨边玩的 Artifact</a></b><br>
 <sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ 视频</a></sub><br>
 <sub>作者累了，请 Opus 5.5「做个能边听雨声边玩、也能光看着的东西」，得到这个 Artifact。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press 一体压铸单元模拟"></a><br>
+<b><a href="https://airsup.ai/lab/giga-press">Giga Press 一体压铸单元模拟</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 14 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 视频</a></sub><br>
+<sub>能实际运行的 9000 吨一体压铸单元：同样的压机、同样的节拍，重点看机械臂取出铸件之后的零件流转；Claude Opus 5.5 做的</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend 黑洞吸积盘"></a><br>
 <b><a href="https://amirhjalali.com/mrai/art/bend">Bend 黑洞吸积盘</a></b><br>

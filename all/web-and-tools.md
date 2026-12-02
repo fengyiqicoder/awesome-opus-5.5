@@ -1,4 +1,4 @@
-# 🧰 Web Pages & Tools · all 36
+# 🧰 Web Pages & Tools · all 40
 
 [← Back to the main list](../README.md) · **English** · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -9,7 +9,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://hackertube.org/"><img src="../assets/gifs/001.gif" width="100%" alt="HackerTube"></a><br>
 <b><a href="https://hackertube.org/">HackerTube</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.8k · <a href="https://x.com/karpathy/status/2116957135661945283">Post</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">Post</a></sub><br>
 <sub>A video site built from 43M Hacker News comments over 20 years, filtered down to 6,454 videos people keep recommending. No login; the creator says it took about 2 hours with Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -98,7 +98,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 864 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
 <sub>See the fastest routes into every US city, find the fairest place in America to meet up, and view the "watersheds" of the largest cities. Made by Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -112,13 +112,13 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="http://lettersabroad.app"><img src="../assets/gifs/051.gif" width="100%" alt="Letters Abroad"></a><br>
 <b><a href="http://lettersabroad.app">Letters Abroad</a></b><br>
-<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 710 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ Video</a></sub><br>
+<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 712 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ Video</a></sub><br>
 <sub>A language-learning app where you exchange letters with an AI pen pal and learn from context. The creator says Opus 5.5 built the 3D models and transitions.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ki-math.github.io/orbital-elements-viewer/"><img src="../assets/gifs/052.gif" width="100%" alt="Orbital Elements Viewer"></a><br>
 <b><a href="https://ki-math.github.io/orbital-elements-viewer/">Orbital Elements Viewer</a></b><br>
-<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 699 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ Video</a></sub><br>
+<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 698 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ Video</a></sub><br>
 <sub>An interactive 3D tool for learning the six orbital elements; drag to view the orbit from any angle.</sub>
 </td>
 <td width="33%" valign="top">
@@ -132,7 +132,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 603 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Video</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Video</a></sub><br>
 <sub>An open-source Apple Watch app modeled on WHOOP: recovery, strain, sleep advice and an on-device AI coach. The creator says it took 2 hours with Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -142,17 +142,23 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>An interactive 3D biology lesson on how oxygen gets from the air into cells: breathing, gas exchange, circulation and respiration, each with a demo, an exercise and questions. Built with Opus 5.5 and three.js.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="../assets/no-preview.svg" width="100%" alt=""Some subtle art" generator"></a><br>
-<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">"Some subtle art" generator</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 549 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">Post</a></sub><br>
-<sub>A generative art page Opus 5.5 made from the one-line prompt "make me some subtle art", shared on launch day by an Anthropic engineer.</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — a harsh noise modular synth with pachinko visuals"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — a harsh noise modular synth with pachinko visuals</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub>A deep-fried harsh noise modular synthesizer with over-the-top pachinko-style visuals, inspired by hyperbaroque aesthetics. Fully patchable, with randomizable presets and punch-in effects. Made with Fable 5.2, Opus 5.5 and Astra 6.2.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="../assets/gifs/067.gif" width="100%" alt=""Some subtle art" generator"></a><br>
+<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">"Some subtle art" generator</a></b><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 548 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">Post</a></sub><br>
+<sub>A generative art page Opus 5.5 made from the one-line prompt "make me some subtle art", shared on launch day by an Anthropic engineer.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spark Pixel dashboard"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Spark Pixel dashboard</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Video</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Video</a></sub><br>
 <sub>A dashboard design the creator drew earlier, brought to life as a working web page with Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -161,18 +167,18 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/ShivaGupta4639">@ShivaGupta4639</a> · ♥ 534 · <a href="https://x.com/ShivaGupta4639/status/2103840021447110673">▶ Video</a></sub><br>
 <sub>A website built in 2 hours that you enter through the third eye of Shiva.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61"><img src="../assets/gifs/074.gif" width="100%" alt="How do bike gears work?"></a><br>
 <b><a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61">How do bike gears work?</a></b><br>
 <sub><a href="https://x.com/harshitsatija">@harshitsatija</a> · ♥ 452 · <a href="https://x.com/harshitsatija/status/2108410208708169910">▶ Video</a></sub><br>
 <sub>An interactive explainer of how bike gears work, made with Opus 5.5 in about 10 iterations.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://stillwet.art"><img src="../assets/gifs/079.gif" width="100%" alt="stillwet: paintings by AI models"></a><br>
 <b><a href="https://stillwet.art">stillwet: paintings by AI models</a></b><br>
-<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 390 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ Video</a></sub><br>
+<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 397 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ Video</a></sub><br>
 <sub>An oil-painting engine and harness with canvas, brushes, paint, no undo and simulated drying, used to see whether Opus 5.5 can paint originals in the style of Caspar David Friedrich without reference images.</sub>
 </td>
 <td width="33%" valign="top">
@@ -181,14 +187,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 381 · <a href="https://x.com/chetaslua/status/2102370144546889735">▶ Video</a></sub><br>
 <sub>The creator gave a Fable piece to Opus 5.5 and asked it to make a launch film about helping people; it became this playable neighbourhood page.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/grmchn/dopa-drill"><img src="../assets/gifs/087.gif" width="100%" alt="Dopa Drill"></a><br>
 <b><a href="https://github.com/grmchn/dopa-drill">Dopa Drill</a></b><br>
 <sub><a href="https://x.com/grmchn4ai">@grmchn4ai</a> · ♥ 307 · <a href="https://x.com/grmchn4ai/status/2104472064883298487">▶ Video</a></sub><br>
 <sub>A browser arithmetic drill where effects and sound get bigger with every correct answer. A joke app made to test Opus 5.5; source is open.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ghost-census.netlify.app/"><img src="../assets/gifs/090.gif" width="100%" alt="The Ghost Census"></a><br>
 <b><a href="https://ghost-census.netlify.app/">The Ghost Census</a></b><br>
@@ -198,17 +204,17 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide: a liquid-glass sidebar for Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: a liquid-glass sidebar for Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Video</a></sub><br>
 <sub>A small pill on the edge of the screen with clipboard history, screenshot and record buttons, recent captures, a file shelf, todos and what is playing. Open source, built with Opus 5.5.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bosphore-1819.vercel.app"><img src="../assets/gifs/101.gif" width="100%" alt="Bosphore 1819"></a><br>
 <b><a href="https://bosphore-1819.vercel.app">Bosphore 1819</a></b><br>
 <sub><a href="https://x.com/cahidarda">@cahidarda</a> · ♥ 215 · <a href="https://x.com/cahidarda/status/2103218970115678497">▶ Video</a></sub><br>
 <sub>A 200-year-old French map of Istanbul made interactive: every label in French, Ottoman and modern Turkish, with English translations.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://share.akirafunakoshi.com/tsunami-simulation/"><img src="../assets/gifs/105.gif" width="100%" alt="Tsunami what-if simulator"></a><br>
 <b><a href="https://share.akirafunakoshi.com/tsunami-simulation/">Tsunami what-if simulator</a></b><br>
@@ -222,14 +228,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/petergyang">@petergyang</a> · ♥ 157 · <a href="https://x.com/petergyang/status/2102849349122470205">▶ Video</a></sub><br>
 <sub>Upload any photo and watch Claude paint it in the style of Monet, Van Gogh and others.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/ai-data-center"><img src="../assets/gifs/121.gif" width="100%" alt="AI data center you can take apart"></a><br>
 <b><a href="https://airsup.ai/lab/ai-data-center">AI data center you can take apart</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ Video</a></sub><br>
 <sub>An AI data center you can take apart in the browser: open a 72-GPU rack, follow the cooling water, pull a tray, then kill the pumps and watch the chips hit 100 °C.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now: live visitors on a globe"></a><br>
 <b><a href="https://sael.net/here">Here now: live visitors on a globe</a></b><br>
@@ -237,11 +243,33 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>Opus 5.5 turned the site's live visitor count into a globe worth looking at.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — an agent that pretends to do your job"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — an agent that pretends to do your job</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">Post</a></sub><br>
+<sub>A fake AI agent screen that looks busy doing your work. Full-screen it and go to lunch. Built by Opus 5.5.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="Jinian — a snow globe Christmas e-card"></a><br>
+<b><a href="http://jinianpost.com">Jinian — a snow globe Christmas e-card</a></b><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Video</a></sub><br>
+<sub>Put your photos into a snow globe card: shake the phone to make it snow, wind it up to play music and press a wax seal with a snap. The recipient sees how many turns you wound, and on Christmas Eve the snow turns gold. Coded with Opus 5.5, images by GPT Image 2.6.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="A rainy-day toy to play with or just watch"></a><br>
 <b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">A rainy-day toy to play with or just watch</a></b><br>
 <sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ Video</a></sub><br>
 <sub>The creator asked Opus 5.5 for something to play with or simply watch while listening to the rain, and got this Artifact.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press — a casting cell you can run"></a><br>
+<b><a href="https://airsup.ai/lab/giga-press">Giga Press — a casting cell you can run</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 14 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ Video</a></sub><br>
+<sub>A runnable Giga Press-style casting cell with the same 9,000 t press and cycle, focused on how parts flow after the robot pulls the casting out. Built by Claude Opus 5.5.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend, a black hole"></a><br>
 <b><a href="https://amirhjalali.com/mrai/art/bend">Bend, a black hole</a></b><br>

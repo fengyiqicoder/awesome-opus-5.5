@@ -243,7 +243,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="Uma explicação de recursão que muda de estilo a cada passo"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">Uma explicação de recursão que muda de estilo a cada passo</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="Uma história da engenharia contada pelo eixo giratório"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">Uma história da engenharia contada pelo eixo giratório</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 479 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

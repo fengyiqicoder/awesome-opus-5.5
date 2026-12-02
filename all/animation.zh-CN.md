@@ -29,7 +29,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo"><img src="../assets/gifs/072.gif" width="100%" alt="Being Claude 小太阳的自画像"></a><br>
 <b><a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo">Being Claude 小太阳的自画像</a></b><br>
-<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 499 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 498 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ 视频</a></sub><br>
 <sub>让 Opus 5.5 画「做 Claude 是什么感觉」：它把自己画成一个忙不过来、把记忆装进罐子的小太阳。</sub>
 </td>
 <td width="33%" valign="top">
@@ -49,7 +49,7 @@
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph 彩色界面变形动画"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph 彩色界面变形动画</a></b><br>
-<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 287 · <a href="https://x.com/__morse/status/2103485566570369333">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 288 · <a href="https://x.com/__morse/status/2103485566570369333">▶ 视频</a></sub><br>
 <sub>同一句提示词让它做得更多彩：一次做成，所有代码放在一个 index.html 里，用 Playwright 逐帧截图、ffmpeg 合成 mp4</sub>
 </td>
 <td width="33%" valign="top">

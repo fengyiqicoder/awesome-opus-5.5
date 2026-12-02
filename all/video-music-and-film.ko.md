@@ -1,4 +1,4 @@
-# 🎵 음악, 뮤직비디오와 단편 · 전체 150개
+# 🎵 음악, 뮤직비디오와 단편 · 전체 153개
 
 [← 메인 목록으로](../README.ko.md) · [English](video-music-and-film.md) · [简体中文](video-music-and-film.zh-CN.md) · [繁體中文](video-music-and-film.zh-TW.md) · [日本語](video-music-and-film.ja.md) · **한국어** · [Español](video-music-and-film.es.md) · [Português](video-music-and-film.pt-BR.md) · [Français](video-music-and-film.fr.md) · [Deutsch](video-music-and-film.de.md) · [Русский](video-music-and-film.ru.md)
 
@@ -323,7 +323,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="Sweet Tooth, 한 번에 만든 애니메이션"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">Sweet Tooth, 한 번에 만든 애니메이션</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 996 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -331,7 +331,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Voxyz_ai/status/2102531681450119426"><img src="../assets/gifs/365.gif" width="100%" alt="Small Print"></a><br>
 <b><a href="https://x.com/Voxyz_ai/status/2102531681450119426">Small Print</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 952 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 953 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -351,7 +351,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102493303388475855"><img src="../assets/gifs/371.gif" width="100%" alt="「Oktoberfest」, 14분 만에 한 번에"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102493303388475855">「Oktoberfest」, 14분 만에 한 번에</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 876 · <a href="https://x.com/cherry_mx_reds/status/2102493303388475855">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 877 · <a href="https://x.com/cherry_mx_reds/status/2102493303388475855">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -381,19 +381,33 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aj_dev_smith/status/2102504509637587339"><img src="../assets/gifs/384.gif" width="100%" alt="한 줄로 만든 베이스 음악"></a><br>
-<b><a href="https://x.com/aj_dev_smith/status/2102504509637587339">한 줄로 만든 베이스 음악</a></b><br>
-<sub><a href="https://x.com/aj_dev_smith">@aj_dev_smith</a> · ♥ 783 · <a href="https://x.com/aj_dev_smith/status/2102504509637587339">▶ 영상</a></sub><br>
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 796 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="Runaway 가사 영상"></a><br>
-<b><a href="https://x.com/blueemi99/status/2104323319365275785">Runaway 가사 영상</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 771 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 영상</a></sub><br>
+<a href="https://x.com/aj_dev_smith/status/2102504509637587339"><img src="../assets/gifs/384.gif" width="100%" alt="한 줄로 만든 베이스 음악"></a><br>
+<b><a href="https://x.com/aj_dev_smith/status/2102504509637587339">한 줄로 만든 베이스 음악</a></b><br>
+<sub><a href="https://x.com/aj_dev_smith">@aj_dev_smith</a> · ♥ 783 · <a href="https://x.com/aj_dev_smith/status/2102504509637587339">▶ 영상</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="Runaway 가사 영상"></a><br>
+<b><a href="https://x.com/blueemi99/status/2104323319365275785">Runaway 가사 영상</a></b><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="모든 프레임이 코드인 호러 단편 — Opus 5.5 × three.js"></a><br>
+<b><a href="https://x.com/Aygramm_/status/2127077001861406746">모든 프레임이 코드인 호러 단편 — Opus 5.5 × three.js</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 743 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ciguleva/status/2104051187825946929"><img src="../assets/gifs/389.gif" width="100%" alt="Midjourney 이미지 1,000장 이상으로 만든 영화"></a><br>
 <b><a href="https://x.com/ciguleva/status/2104051187825946929">Midjourney 이미지 1,000장 이상으로 만든 영화</a></b><br>
@@ -406,18 +420,18 @@
 <sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/koldo2k/status/2103129343253778767"><img src="../assets/gifs/393.gif" width="100%" alt="애니메이션, 프롬프트 포함"></a><br>
 <b><a href="https://x.com/koldo2k/status/2103129343253778767">애니메이션, 프롬프트 포함</a></b><br>
 <sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 709 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2103099194693271874"><img src="../assets/gifs/396.gif" width="100%" alt="AI가 만든 세계에 갇혔다는 걸 깨닫는 로봇"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2103099194693271874">AI가 만든 세계에 갇혔다는 걸 깨닫는 로봇</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 692 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 693 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -426,18 +440,18 @@
 <sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 685 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AndrewOnXYZ/status/2102817596009504849"><img src="../assets/gifs/399.gif" width="100%" alt="어떤 '느낌'인지에 관한 애니메이션"></a><br>
 <b><a href="https://x.com/AndrewOnXYZ/status/2102817596009504849">어떤 '느낌'인지에 관한 애니메이션</a></b><br>
 <sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · ♥ 679 · <a href="https://x.com/AndrewOnXYZ/status/2102817596009504849">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102717699600368045"><img src="../assets/gifs/411.gif" width="100%" alt="Claude's Plan"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102717699600368045">Claude's Plan</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 575 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 576 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -446,18 +460,24 @@
 <sub><a href="https://x.com/yugen_matuni">@yugen_matuni</a> · ♥ 546 · <a href="https://x.com/yugen_matuni/status/2102623847166116294">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="8시간 만에 만든 90년대 만화풍 애니메이션"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">8시간 만에 만든 90년대 만화풍 애니메이션</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 489 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="뮤직비디오: CodeRabbit 토끼의 일생"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">뮤직비디오: CodeRabbit 토끼의 일생</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="실사 산책 vlog에 합성한 애니메이션 리포터, 영상 생성 AI 없이"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2126966477441929257">실사 산책 vlog에 합성한 애니메이션 리포터, 영상 생성 AI 없이</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 456 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -503,7 +523,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/goodside/status/2102884238576296179"><img src="../assets/gifs/446.gif" width="100%" alt="나쁜 AI 아트의 백룸에서 발견된 영상"></a><br>
 <b><a href="https://x.com/goodside/status/2102884238576296179">나쁜 AI 아트의 백룸에서 발견된 영상</a></b><br>
-<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 331 · <a href="https://x.com/goodside/status/2102884238576296179">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 332 · <a href="https://x.com/goodside/status/2102884238576296179">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -551,7 +571,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt="「선형대수가 정말 무서워」 뮤직비디오"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">「선형대수가 정말 무서워」 뮤직비디오</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 189 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

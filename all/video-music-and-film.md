@@ -1,4 +1,4 @@
-# 🎵 Music, MVs & Short Films · all 150
+# 🎵 Music, MVs & Short Films · all 153
 
 [← Back to the main list](../README.md) · **English** · [简体中文](video-music-and-film.zh-CN.md) · [繁體中文](video-music-and-film.zh-TW.md) · [日本語](video-music-and-film.ja.md) · [한국어](video-music-and-film.ko.md) · [Español](video-music-and-film.es.md) · [Português](video-music-and-film.pt-BR.md) · [Français](video-music-and-film.fr.md) · [Deutsch](video-music-and-film.de.md) · [Русский](video-music-and-film.ru.md)
 
@@ -323,7 +323,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="Sweet Tooth, a one-shot animation"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">Sweet Tooth, a one-shot animation</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 996 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ Video</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -331,7 +331,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/Voxyz_ai/status/2102531681450119426"><img src="../assets/gifs/365.gif" width="100%" alt="Small Print"></a><br>
 <b><a href="https://x.com/Voxyz_ai/status/2102531681450119426">Small Print</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 952 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 953 · <a href="https://x.com/Voxyz_ai/status/2102531681450119426">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -351,7 +351,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102493303388475855"><img src="../assets/gifs/371.gif" width="100%" alt=""Oktoberfest", one-shot in 14 minutes"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102493303388475855">"Oktoberfest", one-shot in 14 minutes</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 876 · <a href="https://x.com/cherry_mx_reds/status/2102493303388475855">▶ Video</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 877 · <a href="https://x.com/cherry_mx_reds/status/2102493303388475855">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -381,19 +381,33 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aj_dev_smith/status/2102504509637587339"><img src="../assets/gifs/384.gif" width="100%" alt="Bass music from one line"></a><br>
-<b><a href="https://x.com/aj_dev_smith/status/2102504509637587339">Bass music from one line</a></b><br>
-<sub><a href="https://x.com/aj_dev_smith">@aj_dev_smith</a> · ♥ 783 · <a href="https://x.com/aj_dev_smith/status/2102504509637587339">▶ Video</a></sub><br>
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="A three-character comedy anime about a shrinking animation budget, no video-generation AI"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">A three-character comedy anime about a shrinking animation budget, no video-generation AI</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 796 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="A Runaway lyric video"></a><br>
-<b><a href="https://x.com/blueemi99/status/2104323319365275785">A Runaway lyric video</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 771 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Video</a></sub><br>
+<a href="https://x.com/aj_dev_smith/status/2102504509637587339"><img src="../assets/gifs/384.gif" width="100%" alt="Bass music from one line"></a><br>
+<b><a href="https://x.com/aj_dev_smith/status/2102504509637587339">Bass music from one line</a></b><br>
+<sub><a href="https://x.com/aj_dev_smith">@aj_dev_smith</a> · ♥ 783 · <a href="https://x.com/aj_dev_smith/status/2102504509637587339">▶ Video</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="A Runaway lyric video"></a><br>
+<b><a href="https://x.com/blueemi99/status/2104323319365275785">A Runaway lyric video</a></b><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="A horror short where every frame is code — Opus 5.5 × three.js"></a><br>
+<b><a href="https://x.com/Aygramm_/status/2127077001861406746">A horror short where every frame is code — Opus 5.5 × three.js</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 743 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ciguleva/status/2104051187825946929"><img src="../assets/gifs/389.gif" width="100%" alt="A film from 1,000+ Midjourney images"></a><br>
 <b><a href="https://x.com/ciguleva/status/2104051187825946929">A film from 1,000+ Midjourney images</a></b><br>
@@ -406,18 +420,18 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/koldo2k/status/2103129343253778767"><img src="../assets/gifs/393.gif" width="100%" alt="An animation, prompt included"></a><br>
 <b><a href="https://x.com/koldo2k/status/2103129343253778767">An animation, prompt included</a></b><br>
 <sub><a href="https://x.com/koldo2k">@koldo2k</a> · ♥ 709 · <a href="https://x.com/koldo2k/status/2103129343253778767">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2103099194693271874"><img src="../assets/gifs/396.gif" width="100%" alt="A robot who realises he is stuck in an AI-generated world"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2103099194693271874">A robot who realises he is stuck in an AI-generated world</a></b><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 692 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 693 · <a href="https://x.com/pradeepXkapoor/status/2103099194693271874">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -426,18 +440,18 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 685 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AndrewOnXYZ/status/2102817596009504849"><img src="../assets/gifs/399.gif" width="100%" alt="An animation on how it "feels""></a><br>
 <b><a href="https://x.com/AndrewOnXYZ/status/2102817596009504849">An animation on how it "feels"</a></b><br>
 <sub><a href="https://x.com/AndrewOnXYZ">@AndrewOnXYZ</a> · ♥ 679 · <a href="https://x.com/AndrewOnXYZ/status/2102817596009504849">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102717699600368045"><img src="../assets/gifs/411.gif" width="100%" alt="Claude's Plan"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102717699600368045">Claude's Plan</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 575 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 576 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -446,18 +460,24 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/yugen_matuni">@yugen_matuni</a> · ♥ 546 · <a href="https://x.com/yugen_matuni/status/2102623847166116294">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="A 90s-cartoon animation in 8 hours"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">A 90s-cartoon animation in 8 hours</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 489 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Video</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="A music video: the life of CodeRabbit's rabbit"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">A music video: the life of CodeRabbit's rabbit</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ Video</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="An anime reporter composited into a real autumn walk vlog in Germany, no video-generation AI"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2126966477441929257">An anime reporter composited into a real autumn walk vlog in Germany, no video-generation AI</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 456 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -503,7 +523,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/goodside/status/2102884238576296179"><img src="../assets/gifs/446.gif" width="100%" alt="Found footage from the Backrooms of bad AI art"></a><br>
 <b><a href="https://x.com/goodside/status/2102884238576296179">Found footage from the Backrooms of bad AI art</a></b><br>
-<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 331 · <a href="https://x.com/goodside/status/2102884238576296179">▶ Video</a></sub><br>
+<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 332 · <a href="https://x.com/goodside/status/2102884238576296179">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -551,7 +571,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt=""I am actually scared of linear algebra", the music video"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">"I am actually scared of linear algebra", the music video</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 189 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ Video</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

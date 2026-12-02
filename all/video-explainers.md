@@ -243,7 +243,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="A recursion explainer that changes style every step"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">A recursion explainer that changes style every step</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="A history of engineering told through the rotating axis"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">A history of engineering told through the rotating axis</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 479 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

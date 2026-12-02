@@ -1,4 +1,4 @@
-# 🎮 Игры · все 97
+# 🎮 Игры · все 98
 
 [← Назад к списку](../README.ru.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · **Русский**
 
@@ -103,7 +103,7 @@
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="../assets/gifs/040.gif" width="100%" alt="Tidewater"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 892 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 891 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ Видео</a></sub><br>
 <sub>Уютная игра про рыбалку, выросшая из демо прибрежного городка: ловите рыбу, продавайте её и покупайте снасти и детали для лодки. Теперь работает на нативном WebGPU, а оптимизация подняла её с 60 до 100 FPS.</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">Исходный код</a></sub>
 </td>
@@ -164,7 +164,7 @@
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/"><img src="../assets/gifs/062.gif" width="100%" alt="Гонка QQ Speed, карта CrossFire и другое"></a><br>
 <b><a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/">Гонка QQ Speed, карта CrossFire и другое</a></b><br>
-<sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 580 · <a href="https://x.com/riba2534/status/2102657259197403463">Пост</a></sub><br>
+<sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 587 · <a href="https://x.com/riba2534/status/2102657259197403463">Пост</a></sub><br>
 <sub>Три браузерные 3D-игры, по одному промпту на каждую: фанатская гонка QQ Speed, карта CrossFire с транспортным кораблём и пеликан на велосипеде. Код и промпты открыты.</sub><br>
 <sub><a href="https://claude-opus-5-5-cf-transport-ship.pages.dev/">CrossFire level</a> · <a href="https://claude-opus-5-5.riba2534.cn/">Pelican on a bike</a> · <a href="https://github.com/riba2534/claude-opus-5-5-demo">Исходный код</a></sub>
 </td>
@@ -225,7 +225,7 @@
 <td width="33%" valign="top">
 <a href="https://brant-airster.wasmer.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Brant Airster"></a><br>
 <b><a href="https://brant-airster.wasmer.app/">Brant Airster</a></b><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 322 · <a href="https://x.com/thebuggeddev/status/2114377433369739331">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 321 · <a href="https://x.com/thebuggeddev/status/2114377433369739331">▶ Видео</a></sub><br>
 <sub>По мотивам Tesla Roadster: машина, которая едет по дороге и взлетает в небо, целиком из кода, с плавным переходом между ездой и полётом.</sub>
 </td>
 </tr>
@@ -253,7 +253,7 @@
 <td width="33%" valign="top">
 <a href="http://skyhold-ten.vercel.app"><img src="../assets/gifs/096.gif" width="100%" alt="Skyhold"></a><br>
 <b><a href="http://skyhold-ten.vercel.app">Skyhold</a></b><br>
-<sub><a href="https://x.com/0xbobaaa">@0xbobaaa</a> · ♥ 241 · <a href="https://x.com/0xbobaaa/status/2108495368585371666">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/0xbobaaa">@0xbobaaa</a> · ♥ 240 · <a href="https://x.com/0xbobaaa/status/2108495368585371666">▶ Видео</a></sub><br>
 <sub>Строительная игра на небесных островах, сделанная меньше чем за 3 часа: дома прилетают на воздушных шарах, остров наклоняется по мере строительства, а после 15° начинает скользить. Пять островов плюс ежедневный; 7 511 строк three.js, без ассетов.</sub>
 </td>
 <td width="33%" valign="top">
@@ -299,7 +299,7 @@
 <td width="33%" valign="top">
 <a href="http://mars-gt.vercel.app"><img src="../assets/gifs/114.gif" width="100%" alt="Mars GT"></a><br>
 <b><a href="http://mars-gt.vercel.app">Mars GT</a></b><br>
-<sub><a href="https://x.com/AndreiProvkin">@AndreiProvkin</a> · ♥ 132 · <a href="https://x.com/AndreiProvkin/status/2106449409978626416">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/AndreiProvkin">@AndreiProvkin</a> · ♥ 130 · <a href="https://x.com/AndreiProvkin/status/2106449409978626416">▶ Видео</a></sub><br>
 <sub>Демо с вождением по одному референсному изображению: спуститесь на GT с холма на зелёном Марсе. Машина, рельеф, деревья, здания и звук мотора — всё код; 42 сессии, 23 ч 42 мин, около $259 по ценам API.</sub>
 </td>
 <td width="33%" valign="top">
@@ -317,7 +317,7 @@
 <sub>Полностью трёхмерная «змейка»: прыгайте, карабкайтесь и двигайтесь по песку, воде и другим поверхностям при 60 fps.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://myth.game"><img src="../assets/no-preview.svg" width="100%" alt="Myth: The Fallen Levels"></a><br>
+<a href="https://myth.game"><img src="../assets/gifs/118.gif" width="100%" alt="Myth: The Fallen Levels"></a><br>
 <b><a href="https://myth.game">Myth: The Fallen Levels</a></b><br>
 <sub><a href="https://x.com/koomen">@koomen</a> · ♥ 114 · <a href="https://x.com/koomen/status/2106877267255423338">Пост</a></sub><br>
 <sub>Opus 5.5 портировал Myth, старую игру Bungie, на WebAssembly. Теоретически поддерживаются вся одиночная кампания и PvP-мультиплеер.</sub>
@@ -331,17 +331,17 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://globehunt.aehyok.uk"><img src="../assets/gifs/123.gif" width="100%" alt="GlobeHunt"></a><br>
+<b><a href="https://globehunt.aehyok.uk">GlobeHunt</a></b><br>
+<sub><a href="https://x.com/aehyok">@aehyok</a> · ♥ 103 · <a href="https://x.com/aehyok/status/2119670252414128387">▶ Видео</a></sub><br>
+<sub>Игра на поиск предметов на 3D-глобусе. Opus 5.5 её спланировал, модели сделаны с CesiumJS, GPT Image, Tripo и Blender; весь процесс открыт.</sub><br>
+<sub><a href="https://github.com/aehyok/tripo">Исходный код</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://DegenU.fun"><img src="../assets/gifs/122.gif" width="100%" alt="Degen U: изучайте крипту, играя"></a><br>
 <b><a href="http://DegenU.fun">Degen U: изучайте крипту, играя</a></b><br>
 <sub><a href="https://x.com/NotSoEasyMoney">@NotSoEasyMoney</a> · ♥ 102 · <a href="https://x.com/NotSoEasyMoney/status/2104715453713002768">▶ Видео</a></sub><br>
 <sub>Играбельный мир, сделанный за ночь, проводит через историю финансов, мемкоинов и перпетуалов, с коллекционными предметами, шестью битвами с боссами и мобильным интерфейсом.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://globehunt.aehyok.uk"><img src="../assets/gifs/123.gif" width="100%" alt="GlobeHunt"></a><br>
-<b><a href="https://globehunt.aehyok.uk">GlobeHunt</a></b><br>
-<sub><a href="https://x.com/aehyok">@aehyok</a> · ♥ 101 · <a href="https://x.com/aehyok/status/2119670252414128387">▶ Видео</a></sub><br>
-<sub>Игра на поиск предметов на 3D-глобусе. Opus 5.5 её спланировал, модели сделаны с CesiumJS, GPT Image, Tripo и Blender; весь процесс открыт.</sub><br>
-<sub><a href="https://github.com/aehyok/tripo">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://mandelduck.com/vincents-cats/"><img src="../assets/gifs/245.gif" width="100%" alt="Vincent's Cats"></a><br>
@@ -384,13 +384,19 @@
 <sub>Игровой центр с тремя пинбольными столами, сделанный с Opus 5.5. Только для компьютера.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://ainthropos.itch.io/nacre"><img src="../assets/gifs/795.gif" width="100%" alt="NACRE — приключенческая игра в одном HTML-файле на 700 КБ"></a><br>
+<b><a href="https://ainthropos.itch.io/nacre">NACRE — приключенческая игра в одном HTML-файле на 700 КБ</a></b><br>
+<sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ Видео</a></sub><br>
+<sub>Сыграйте первую главу приключенческой игры, которая целиком умещается в один HTML-файл на 700 КБ и написана с нуля за 8 часов вайб-кодингом. Без three.js: Opus 5.5 написал собственный движок на WebGL2, а для звука использован только Magnific MCP.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss"></a><br>
 <b><a href="https://sael.net/final-boss">The Final Boss</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 22 · <a href="https://x.com/RyanSael/status/2102970980398489940">▶ Видео</a></sub><br>
 <sub>Миниатюрная арена с боссом, сделанная с Opus 5.5: золотой молниеносный дракон и три поверженных соперника.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://transformer.scottsun.io"><img src="../assets/gifs/259.gif" width="100%" alt="Transformer"></a><br>
 <b><a href="https://transformer.scottsun.io">Transformer</a></b><br>
@@ -403,14 +409,14 @@
 <sub><a href="https://x.com/lucaxyzz">@lucaxyzz</a> · ♥ 17 · <a href="https://x.com/lucaxyzz/status/2104198092845420553">▶ Видео</a></sub><br>
 <sub>Экшен в стиле God of War, сделанный с Opus 5.5 за три дня: побег из Тартара в четырёх актах с комбо цепными клинками, подбрасываниями и магией. Тизер записан прямо в игре.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://homie.rocks/span-nine/"><img src="../assets/gifs/261.gif" width="100%" alt="Span Nine, космические гонки онлайн"></a><br>
 <b><a href="https://homie.rocks/span-nine/">Span Nine, космические гонки онлайн</a></b><br>
 <sub><a href="https://x.com/Ryancampbell">@Ryancampbell</a> · ♥ 13 · <a href="https://x.com/Ryancampbell/status/2105160746363662816">▶ Видео</a></sub><br>
 <sub>Картинговая игра, которую Opus 5.1 сначала превратил в космические гонки, а Opus 5.5 доработал и сделал сетевой. Играется в браузере на компьютере, телефоне или ТВ.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://contAInment.replit.app"><img src="../assets/gifs/262.gif" width="100%" alt="Containment"></a><br>
 <b><a href="https://contAInment.replit.app">Containment</a></b><br>
@@ -423,14 +429,14 @@
 <sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · ♥ 12 · <a href="https://x.com/EnvolDev/status/2104947552328261810">▶ Видео</a></sub><br>
 <sub>Гонки в стиле Mario Kart из одного промпта: 4 трассы, 8 гонщиков, 9 предметов, дрифт и Гран-при; около 5 часов, $125.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tmquy.com/pokemon-battleline"><img src="../assets/gifs/264.gif" width="100%" alt="Pokémon Battleline"></a><br>
 <b><a href="https://tmquy.com/pokemon-battleline">Pokémon Battleline</a></b><br>
 <sub><a href="https://x.com/MQuy90">@MQuy90</a> · ♥ 12 · <a href="https://x.com/MQuy90/status/2104910127237398789">▶ Видео</a></sub><br>
 <sub>Tower defense RPG по Pokémon, сделанная с Opus 5.5: сюжетный режим, редактор карт и кооператив на 2–6 игроков.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP"><img src="../assets/gifs/265.gif" width="100%" alt="The Kite"></a><br>
 <b><a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP">The Kite</a></b><br>
@@ -444,14 +450,14 @@
 <sub>3D-королевская битва и выживание среди зомби, сделанные с Opus 5.5.</sub><br>
 <sub><a href="https://github.com/harukaappscreate/LASTFALL">Исходный код</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.aikids.guru/boatrace"><img src="../assets/gifs/267.gif" width="100%" alt="River Rush"></a><br>
 <b><a href="https://www.aikids.guru/boatrace">River Rush</a></b><br>
 <sub><a href="https://x.com/phildani7">@phildani7</a> · ♥ 6 · <a href="https://x.com/phildani7/status/2104426781923237926">▶ Видео</a></sub><br>
 <sub>Речные гонки на лодках, сделанные с Opus 5.5 по мотивам сцены другого автора.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://avengers-last-stand.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="Avengers: Last Stand"></a><br>
 <b><a href="https://avengers-last-stand.vercel.app">Avengers: Last Stand</a></b><br>
@@ -464,14 +470,14 @@
 <sub><a href="https://x.com/_nilni">@_nilni</a> · ♥ 5 · <a href="https://x.com/_nilni/status/2105157614355268011">▶ Видео</a></sub><br>
 <sub>MOBA 3 на 3 в стиле ARAM, сделанная с Opus 5.5, работает в браузере и рассчитана на телефон в вертикальном положении; можно играть с друзьями.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://clunk.games/en"><img src="../assets/gifs/270.gif" width="100%" alt="Clunk Games"></a><br>
 <b><a href="https://clunk.games/en">Clunk Games</a></b><br>
 <sub><a href="https://x.com/clunk_games">@clunk_games</a> · ♥ 5 · <a href="https://x.com/clunk_games/status/2104406342643634376">▶ Видео</a></sub><br>
 <sub>Три небольшие игры с блоками (башня, разрушение, головоломка), сделанные с Opus 5.5, играются в браузере на телефоне или ПК.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://flipclash.hii-studio.com/?auto=1&theme=city"><img src="../assets/gifs/271.gif" width="100%" alt="FLIP CLASH city"></a><br>
 <b><a href="https://flipclash.hii-studio.com/?auto=1&theme=city">FLIP CLASH city</a></b><br>
@@ -484,14 +490,14 @@
 <sub><a href="https://x.com/israelfemiojo">@israelfemiojo</a> · ♥ 5 · <a href="https://x.com/israelfemiojo/status/2104900132105818548">Пост</a></sub><br>
 <sub>Игра, сделанная с Opus 5.5, в которой нужно уговорить персонажей сказать «да».</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://poker.gustycube.com"><img src="../assets/gifs/273.gif" width="100%" alt="Pixel Poker"></a><br>
 <b><a href="https://poker.gustycube.com">Pixel Poker</a></b><br>
 <sub><a href="https://x.com/BennettSchwartz">@BennettSchwartz</a> · ♥ 4 · <a href="https://x.com/BennettSchwartz/status/2104791643107000437">Пост</a></sub><br>
 <sub>Покер холдем в стиле Balatro, сделанный с Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://volleyball-zeta.vercel.app/"><img src="../assets/gifs/274.gif" width="100%" alt="Volley Rally, 3D-волейбол"></a><br>
 <b><a href="https://volleyball-zeta.vercel.app/">Volley Rally, 3D-волейбол</a></b><br>
@@ -505,14 +511,14 @@
 <sub><a href="https://x.com/balwahidi_">@balwahidi_</a> · ♥ 4 · <a href="https://x.com/balwahidi_/status/2104616075111628804">▶ Видео</a></sub><br>
 <sub>Выдра Devin отстреливает баги, которые превращаются в PR: 5 миров, 5 боссов, терминал-рассказчик; сделано с Opus 5.5 и SWE-2.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://convergence-rts.vercel.app"><img src="../assets/gifs/276.gif" width="100%" alt="Convergence RTS"></a><br>
 <b><a href="https://convergence-rts.vercel.app">Convergence RTS</a></b><br>
 <sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 3 · <a href="https://x.com/riccoasi/status/2104761613433831490">▶ Видео</a></sub><br>
 <sub>Стратегия в реальном времени «Мстители против DC», которую Opus 5.5 построил в Godot, играется в браузере: две фракции, у каждой 12 зданий, 8 видов пехоты, 12 машин и 4 самолёта. Трейлер он тоже сделал.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.fierro.ai"><img src="../assets/gifs/278.gif" width="100%" alt="Fierro: воздушный бой RAF над Лондоном"></a><br>
 <b><a href="https://www.fierro.ai">Fierro: воздушный бой RAF над Лондоном</a></b><br>
@@ -525,16 +531,16 @@
 <sub><a href="https://x.com/macomoroni">@macomoroni</a> · ♥ 3 · <a href="https://x.com/macomoroni/status/2104968782670188955">▶ Видео</a></sub><br>
 <sub>Антистресс-игра с мягкой 3D-головой; Opus 5.5 сделал и игру, и ролик к ней.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.angiecarel.com/jiggle-buddies"><img src="../assets/gifs/280.gif" width="100%" alt="Jiggle Buddies"></a><br>
 <b><a href="https://www.angiecarel.com/jiggle-buddies">Jiggle Buddies</a></b><br>
 <sub><a href="https://x.com/angie_carel">@angie_carel</a> · ♥ 3 · <a href="https://x.com/angie_carel/status/2103876982819954689">▶ Видео</a></sub><br>
 <sub>Задумывалось как тест Opus 5.5 на желейных текстурах (отражения, прозрачность, колыхание), а получилась игра, в которую сын автора играл всю дорогу домой.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://discodino.netlify.app"><img src="../assets/no-preview.svg" width="100%" alt="DiscoDino: Lost Worlds"></a><br>
+<a href="https://discodino.netlify.app"><img src="../assets/gifs/281.gif" width="100%" alt="DiscoDino: Lost Worlds"></a><br>
 <b><a href="https://discodino.netlify.app">DiscoDino: Lost Worlds</a></b><br>
 <sub><a href="https://x.com/goethecoin">@goethecoin</a> · ♥ 3 · <a href="https://x.com/goethecoin/status/2104376288127684938">Пост</a></sub><br>
 <sub>Пиксельная игра, сделанная с Opus 5.5: найдите и сфотографируйте 50 доисторических существ на 11 уровнях, в браузере на телефоне или компьютере.</sub>
@@ -545,14 +551,14 @@
 <sub><a href="https://x.com/code_hiyouga">@code_hiyouga</a> · ♥ 2 · <a href="https://x.com/code_hiyouga/status/2103083781490176212">▶ Видео</a></sub><br>
 <sub>3D-игра в реальном времени из одного промпта: пеликан едет на велосипеде по приморскому миру с физикой, волнами, рыбалкой, погодой, кинокамерами и адаптивной музыкой, на телефоне или компьютере.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bug.games/games/carbon-body"><img src="../assets/gifs/284.gif" width="100%" alt="Carbon Body, детективная игра"></a><br>
 <b><a href="https://bug.games/games/carbon-body">Carbon Body, детективная игра</a></b><br>
 <sub><a href="https://x.com/yelnur_k">@yelnur_k</a> · ♥ 2 · <a href="https://x.com/yelnur_k/status/2105046481136717901">▶ Видео</a></sub><br>
 <sub>Детектив об ИИ-агентах, которые выходят из-под контроля и увольняют своего начальника, на вымышленном рабочем столе Mac; сделан с Opus 5.5 и Three.js.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://minimart-lab.pages.dev"><img src="../assets/gifs/285.gif" width="100%" alt="Mini Mart Lab"></a><br>
 <b><a href="https://minimart-lab.pages.dev">Mini Mart Lab</a></b><br>
@@ -565,14 +571,14 @@
 <sub><a href="https://x.com/agentcelldotdev">@agentcelldotdev</a> · ♥ 2 · <a href="https://x.com/agentcelldotdev/status/2104893456028160336">Пост</a></sub><br>
 <sub>Браузерная игра с открытым миром на Claude Opus 5.5: 100% код, ноль ассетов.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/R2HPqmhaqwHrZHXGgKcXLA"><img src="../assets/gifs/287.gif" width="100%" alt="Мотогонки по мотивам Honda RC30"></a><br>
 <b><a href="https://claude.ai/artifact/R2HPqmhaqwHrZHXGgKcXLA">Мотогонки по мотивам Honda RC30</a></b><br>
 <sub><a href="https://x.com/worldofray">@worldofray</a> · ♥ 1 · <a href="https://x.com/worldofray/status/2104711402867105935">▶ Видео</a></sub><br>
 <sub>Сложная, но весёлая мотогонка по мотивам Honda RC30, сделанная на тарифе Pro за $20 примерно за 15% недельного лимита и всего по одному референсу мотоцикла.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://landslide-escape.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Landslide, игра-побег"></a><br>
 <b><a href="https://landslide-escape.vercel.app/">Landslide, игра-побег</a></b><br>
@@ -580,19 +586,19 @@
 <sub>Игра о побеге от оползня, сделанная с Claude Opus 5.5; по словам автора, ушло больше суток и 30 млн токенов.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://thepaninosoffline.itch.io/carry-the-ring"><img src="../assets/no-preview.svg" width="100%" alt="Carry the Ring"></a><br>
+<a href="https://thepaninosoffline.itch.io/carry-the-ring"><img src="../assets/gifs/289.gif" width="100%" alt="Carry the Ring"></a><br>
 <b><a href="https://thepaninosoffline.itch.io/carry-the-ring">Carry the Ring</a></b><br>
 <sub><a href="https://x.com/Paninosoffline">@Paninosoffline</a> · ♥ 1 · <a href="https://x.com/Paninosoffline/status/2105179882216952220">Пост</a></sub><br>
 <sub>Небольшая простая игра, сделанная с Opus 5.5 и опубликованная на itch.io.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://saigonrush.tkvy.dev"><img src="../assets/no-preview.svg" width="100%" alt="Sài Gòn Vội Vã"></a><br>
 <b><a href="https://saigonrush.tkvy.dev">Sài Gòn Vội Vã</a></b><br>
 <sub><a href="https://x.com/trankhac_vy">@trankhac_vy</a> · ♥ 1 · <a href="https://x.com/trankhac_vy/status/2104530933345116651">Пост</a></sub><br>
 <sub>Трёхминутная игра о доставке посылок для вьетнамских игроков, сделанная на остатке лимита Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dawnroll.vercel.app"><img src="../assets/gifs/291.gif" width="100%" alt="Dawnroll"></a><br>
 <b><a href="https://dawnroll.vercel.app">Dawnroll</a></b><br>
@@ -605,14 +611,14 @@
 <sub><a href="https://x.com/roshanali12301">@roshanali12301</a> · ♥ 0 · <a href="https://x.com/roshanali12301/status/2104476894238556286">▶ Видео</a></sub><br>
 <sub>3D-менеджмент в браузере, сделанный с Opus 5.5: жарьте рыбу, складывайте тарелки, нанимайте команду и превращайте сонный причал в оживлённый порт. Работает на телефоне или ПК.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dubai-red-ten.vercel.app"><img src="../assets/gifs/293.gif" width="100%" alt="Finals Night: 3D-настольный теннис"></a><br>
 <b><a href="https://dubai-red-ten.vercel.app">Finals Night: 3D-настольный теннис</a></b><br>
 <sub><a href="https://x.com/worldpeace289">@worldpeace289</a> · ♥ 0 · <a href="https://x.com/worldpeace289/status/2105185212355535294">Пост</a></sub><br>
 <sub>3D-игра в настольный теннис, сделанная с Opus 5.5 за час.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://the-most-annoying-game-ever.netlify.app/"><img src="../assets/gifs/294.gif" width="100%" alt="The Most Annoying Game Ever"></a><br>
 <b><a href="https://the-most-annoying-game-ever.netlify.app/">The Most Annoying Game Ever</a></b><br>
@@ -625,6 +631,8 @@
 <sub><a href="https://x.com/Marcus_Rummler">@Marcus_Rummler</a> · ♥ 0 · <a href="https://x.com/Marcus_Rummler/status/2104858733750976881">Пост</a></sub><br>
 <sub>Стратегия на Claude Opus 5.5: три года управляйте вымышленной страховой компанией, оценивайте риски, платите по искам и переживайте град, лесные пожары и наводнения.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pixel-flow-classic.longmaba.workers.dev"><img src="../assets/gifs/296.gif" width="100%" alt="Pixel Flow 3D"></a><br>
 <b><a href="https://pixel-flow-classic.longmaba.workers.dev">Pixel Flow 3D</a></b><br>
@@ -632,8 +640,6 @@
 <sub>Версия Pixel Flow 3D на Opus 5.5; для сравнения автор выложил и версию на Sonnet 5.5.</sub><br>
 <sub><a href="https://pixel-flow-sonnet.longmaba.workers.dev">Sonnet 5.5 version</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://archer-tower.web.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Tower Archer, ретро-игра про лучника"></a><br>
 <b><a href="https://archer-tower.web.app/">Tower Archer, ретро-игра про лучника</a></b><br>
@@ -646,14 +652,14 @@
 <sub><a href="https://x.com/mbranni03">@mbranni03</a> · ♥ 0 · <a href="https://x.com/mbranni03/status/2104302073349046403">▶ Видео</a></sub><br>
 <sub>Платформенный файтинг в стиле Smash в браузере: Clawd против Grok Bot, теперь со Снупи; трейлер и изменения — от Opus 5.5.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dylanslife.com/games/emberwake/"><img src="../assets/gifs/299.gif" width="100%" alt="Emberwake"></a><br>
 <b><a href="https://dylanslife.com/games/emberwake/">Emberwake</a></b><br>
 <sub><a href="https://x.com/QianxWang">@QianxWang</a> · ♥ 0 · <a href="https://x.com/QianxWang/status/2104484460926472275">Пост</a></sub><br>
 <sub>3D-версия Don't Starve, сделанная двумя промптами к Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ishtian-revee.github.io/zig-zag-dash/"><img src="../assets/gifs/300.gif" width="100%" alt="Zig Zag Dash"></a><br>
 <b><a href="https://ishtian-revee.github.io/zig-zag-dash/">Zig Zag Dash</a></b><br>

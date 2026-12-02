@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="Объяснение рекурсии, меняющее стиль на каждом шаге"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">Объяснение рекурсии, меняющее стиль на каждом шаге</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="История инженерии через ось вращения"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">История инженерии через ось вращения</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 479 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

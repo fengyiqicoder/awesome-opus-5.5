@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="단계마다 스타일이 바뀌는 재귀 설명"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">단계마다 스타일이 바뀌는 재귀 설명</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="회전축으로 풀어낸 공학의 역사"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">회전축으로 풀어낸 공학의 역사</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 479 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

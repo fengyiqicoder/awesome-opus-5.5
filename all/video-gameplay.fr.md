@@ -191,7 +191,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/karankendre/status/2103456630679773669"><img src="../assets/gifs/326.gif" width="100%" alt="Un jeu de tir en 3D"></a><br>
 <b><a href="https://x.com/karankendre/status/2103456630679773669">Un jeu de tir en 3D</a></b><br>
-<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 1.8k · <a href="https://x.com/karankendre/status/2103456630679773669">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/karankendre">@karankendre</a> · ♥ 1.7k · <a href="https://x.com/karankendre/status/2103456630679773669">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/KalraIshaan11/status/2105065901972173054"><img src="../assets/gifs/409.gif" width="100%" alt="Un jeu de fan de Spider-Verse"></a><br>
 <b><a href="https://x.com/KalraIshaan11/status/2105065901972173054">Un jeu de fan de Spider-Verse</a></b><br>
-<sub><a href="https://x.com/KalraIshaan11">@KalraIshaan11</a> · ♥ 590 · <a href="https://x.com/KalraIshaan11/status/2105065901972173054">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/KalraIshaan11">@KalraIshaan11</a> · ♥ 589 · <a href="https://x.com/KalraIshaan11/status/2105065901972173054">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -277,7 +277,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/didier_lopes/status/2104203064257228820"><img src="../assets/gifs/431.gif" width="100%" alt="Lancer les attaques Pokémon à la voix"></a><br>
 <b><a href="https://x.com/didier_lopes/status/2104203064257228820">Lancer les attaques Pokémon à la voix</a></b><br>
-<sub><a href="https://x.com/didier_lopes">@didier_lopes</a> · ♥ 445 · <a href="https://x.com/didier_lopes/status/2104203064257228820">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/didier_lopes">@didier_lopes</a> · ♥ 446 · <a href="https://x.com/didier_lopes/status/2104203064257228820">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

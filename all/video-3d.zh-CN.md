@@ -1,4 +1,4 @@
-# 🧊 3D 与模拟 · 全部 80 个
+# 🧊 3D 与模拟 · 全部 82 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-3d.md) · **简体中文** · [繁體中文](video-3d.zh-TW.md) · [日本語](video-3d.ja.md) · [한국어](video-3d.ko.md) · [Español](video-3d.es.md) · [Português](video-3d.pt-BR.md) · [Français](video-3d.fr.md) · [Deutsch](video-3d.de.md) · [Русский](video-3d.ru.md)
 
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="../assets/gifs/147.gif" width="100%" alt="只靠提示词在 Blender 里做的自助洗衣店"></a><br>
 <b><a href="https://x.com/hayashimon1/status/2108913484805406859">只靠提示词在 Blender 里做的自助洗衣店</a></b><br>
-<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.4k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -263,7 +263,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/manaimovie/status/2103138089790996843"><img src="../assets/gifs/390.gif" width="100%" alt="只用 Tripo 和 Opus 5.5 的 Blender 角色"></a><br>
 <b><a href="https://x.com/manaimovie/status/2103138089790996843">只用 Tripo 和 Opus 5.5 的 Blender 角色</a></b><br>
-<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 722 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 723 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -275,19 +275,25 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 681 · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="能用刀切开的果冻西瓜"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">能用刀切开的果冻西瓜</a></b><br>
 <sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2104520072014508316"><img src="../assets/gifs/403.gif" width="100%" alt="一张户型图做出的 2D/3D 装修工具"></a><br>
 <b><a href="https://x.com/akokoi1/status/2104520072014508316">一张户型图做出的 2D/3D 装修工具</a></b><br>
 <sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 641 · <a href="https://x.com/akokoi1/status/2104520072014508316">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/superalesha/status/2102779758408774104"><img src="../assets/gifs/406.gif" width="100%" alt="Blender 里的大型强子对撞机质子对撞"></a><br>
 <b><a href="https://x.com/superalesha/status/2102779758408774104">Blender 里的大型强子对撞机质子对撞</a></b><br>
@@ -300,14 +306,14 @@
 <sub><a href="https://x.com/alin_zone">@alin_zone</a> · ♥ 593 · <a href="https://x.com/alin_zone/status/2102608618751508947">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2102511304456212763"><img src="../assets/gifs/412.gif" width="100%" alt="Opus 5.5 用体素做的自己"></a><br>
 <b><a href="https://x.com/blueemi99/status/2102511304456212763">Opus 5.5 用体素做的自己</a></b><br>
 <sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 571 · <a href="https://x.com/blueemi99/status/2102511304456212763">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2102641562824135022"><img src="../assets/gifs/416.gif" width="100%" alt="3D 怪物的绑定和动画"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2102641562824135022">3D 怪物的绑定和动画</a></b><br>
@@ -317,17 +323,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/xiaohua_888/status/2103037354101629157"><img src="../assets/gifs/418.gif" width="100%" alt="3 小时 2 万行的东京 3D 城市模拟器"></a><br>
 <b><a href="https://x.com/xiaohua_888/status/2103037354101629157">3 小时 2 万行的东京 3D 城市模拟器</a></b><br>
-<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 533 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 532 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/emmanuel_2m/status/2104522746579271776"><img src="../assets/gifs/420.gif" width="100%" alt="从平面图拼出整栋乐高房子"></a><br>
 <b><a href="https://x.com/emmanuel_2m/status/2104522746579271776">从平面图拼出整栋乐高房子</a></b><br>
 <sub><a href="https://x.com/emmanuel_2m">@emmanuel_2m</a> · ♥ 511 · <a href="https://x.com/emmanuel_2m/status/2104522746579271776">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SouranyPhomhome/status/2103539410302038359"><img src="../assets/gifs/422.gif" width="100%" alt="后院锦鲤池变成日式庭园"></a><br>
 <b><a href="https://x.com/SouranyPhomhome/status/2103539410302038359">后院锦鲤池变成日式庭园</a></b><br>
@@ -340,20 +346,28 @@
 <sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 410 · <a href="https://x.com/scottstts/status/2102539904274325540">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/luta_ai/status/2126682536508367164"><img src="../assets/gifs/806.gif" width="100%" alt="不靠 Meshy 一次生成，用 Claude Code（Fable 5.2 / Opus 5.5）+ Blender 两天做出能改、能动的角色身体和衣服"></a><br>
+<b><a href="https://x.com/luta_ai/status/2126682536508367164">不靠 Meshy 一次生成，用 Claude Code（Fable 5.2 / Opus 5.5）+ Blender 两天做出能改、能动的角色身体和衣服</a></b><br>
+<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 390 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ 视频</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/KanaWorks_AI/status/2104548455414980651"><img src="../assets/gifs/445.gif" width="100%" alt="5 小时在 Unreal 里搭的赛博朋克城"></a><br>
 <b><a href="https://x.com/KanaWorks_AI/status/2104548455414980651">5 小时在 Unreal 里搭的赛博朋克城</a></b><br>
 <sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · ♥ 338 · <a href="https://x.com/KanaWorks_AI/status/2104548455414980651">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Saccc_c/status/2103778944835326223"><img src="../assets/gifs/462.gif" width="100%" alt="Blender 里的颐和园佛香阁"></a><br>
 <b><a href="https://x.com/Saccc_c/status/2103778944835326223">Blender 里的颐和园佛香阁</a></b><br>
 <sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · ♥ 238 · <a href="https://x.com/Saccc_c/status/2103778944835326223">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Izkimar/status/2102965638293827698"><img src="../assets/gifs/507.gif" width="100%" alt="重新想象的达拉然城"></a><br>
 <b><a href="https://x.com/Izkimar/status/2102965638293827698">重新想象的达拉然城</a></b><br>
@@ -366,14 +380,14 @@
 <sub><a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a> · ♥ 82 · <a href="https://x.com/Ayu_AI_0912/status/2103021748551872907">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AxtonLiu/status/2103119648271290566"><img src="../assets/gifs/518.gif" width="100%" alt="《鹈鹕骑自行车》剧场版"></a><br>
 <b><a href="https://x.com/AxtonLiu/status/2103119648271290566">《鹈鹕骑自行车》剧场版</a></b><br>
 <sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 72 · <a href="https://x.com/AxtonLiu/status/2103119648271290566">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/liu8in/status/2102528278732894667"><img src="../assets/gifs/533.gif" width="100%" alt="经典测试：鹈鹕骑车（three.js）"></a><br>
 <b><a href="https://x.com/liu8in/status/2102528278732894667">经典测试：鹈鹕骑车（three.js）</a></b><br>
@@ -386,14 +400,14 @@
 <sub><a href="https://x.com/rubenssoto_ai">@rubenssoto_ai</a> · ♥ 43 · <a href="https://x.com/rubenssoto_ai/status/2108512810774802657">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yoshifujidesign/status/2103987596301119645"><img src="../assets/gifs/545.gif" width="100%" alt="Blender 模型加 Opus 5.5 的 PV"></a><br>
 <b><a href="https://x.com/yoshifujidesign/status/2103987596301119645">Blender 模型加 Opus 5.5 的 PV</a></b><br>
 <sub><a href="https://x.com/yoshifujidesign">@yoshifujidesign</a> · ♥ 43 · <a href="https://x.com/yoshifujidesign/status/2103987596301119645">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/arixxbt/status/2108541814718292438"><img src="../assets/gifs/557.gif" width="100%" alt="能拿光标耙沙的枯山水"></a><br>
 <b><a href="https://x.com/arixxbt/status/2108541814718292438">能拿光标耙沙的枯山水</a></b><br>
@@ -406,14 +420,14 @@
 <sub><a href="https://x.com/srikanthvaluri">@srikanthvaluri</a> · ♥ 22 · <a href="https://x.com/srikanthvaluri/status/2102828216289566725">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shion_takk/status/2104590334152056983"><img src="../assets/gifs/572.gif" width="100%" alt="会走路的建筑"></a><br>
 <b><a href="https://x.com/shion_takk/status/2104590334152056983">会走路的建筑</a></b><br>
 <sub><a href="https://x.com/shion_takk">@shion_takk</a> · ♥ 20 · <a href="https://x.com/shion_takk/status/2104590334152056983">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ianneo_ai/status/2110901063482237099"><img src="../assets/gifs/574.gif" width="100%" alt="海陆空物流岛 3D 漫游"></a><br>
 <b><a href="https://x.com/ianneo_ai/status/2110901063482237099">海陆空物流岛 3D 漫游</a></b><br>
@@ -426,14 +440,14 @@
 <sub><a href="https://x.com/slipgatecentral">@slipgatecentral</a> · ♥ 18 · <a href="https://x.com/slipgatecentral/status/2104021676107407427">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/EnvolDev/status/2103989019227132364"><img src="../assets/gifs/582.gif" width="100%" alt="乐高风《星战：西斯的复仇》开场"></a><br>
 <b><a href="https://x.com/EnvolDev/status/2103989019227132364">乐高风《星战：西斯的复仇》开场</a></b><br>
 <sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · ♥ 17 · <a href="https://x.com/EnvolDev/status/2103989019227132364">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pagustafsson/status/2108936279081566609"><img src="../assets/gifs/631.gif" width="100%" alt="喀拉喀托火山的实时熔岩和烟"></a><br>
 <b><a href="https://x.com/pagustafsson/status/2108936279081566609">喀拉喀托火山的实时熔岩和烟</a></b><br>
@@ -446,14 +460,14 @@
 <sub><a href="https://x.com/cheerselflin">@cheerselflin</a> · ♥ 4 · <a href="https://x.com/cheerselflin/status/2105607558467559666">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/BuildFastWithAI/status/2103483174957597035"><img src="../assets/gifs/656.gif" width="100%" alt="一句话做出可漫游的宝塔"></a><br>
 <b><a href="https://x.com/BuildFastWithAI/status/2103483174957597035">一句话做出可漫游的宝塔</a></b><br>
 <sub><a href="https://x.com/BuildFastWithAI">@BuildFastWithAI</a> · ♥ 4 · <a href="https://x.com/BuildFastWithAI/status/2103483174957597035">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/allforbigfire/status/2104193522715029657"><img src="../assets/gifs/659.gif" width="100%" alt="三机合体变形机器人动画"></a><br>
 <b><a href="https://x.com/allforbigfire/status/2104193522715029657">三机合体变形机器人动画</a></b><br>
@@ -466,14 +480,14 @@
 <sub><a href="https://x.com/builderhelmai">@builderhelmai</a> · ♥ 4 · <a href="https://x.com/builderhelmai/status/2102740078347087940">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DrstaOne/status/2105245648723562584"><img src="../assets/gifs/679.gif" width="100%" alt="一句话做的权游世界"></a><br>
 <b><a href="https://x.com/DrstaOne/status/2105245648723562584">一句话做的权游世界</a></b><br>
 <sub><a href="https://x.com/DrstaOne">@DrstaOne</a> · ♥ 3 · <a href="https://x.com/DrstaOne/status/2105245648723562584">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Thusatharan/status/2108544807333433543"><img src="../assets/gifs/711.gif" width="100%" alt="黄昏庄园"></a><br>
 <b><a href="https://x.com/Thusatharan/status/2108544807333433543">黄昏庄园</a></b><br>
@@ -486,14 +500,14 @@
 <sub><a href="https://x.com/anirockshady">@anirockshady</a> · ♥ 1 · <a href="https://x.com/anirockshady/status/2103195903012032809">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shunshu32385143/status/2108480534254944719"><img src="../assets/gifs/725.gif" width="100%" alt="在浏览器里「画」出天坛祈年殿"></a><br>
 <b><a href="https://x.com/shunshu32385143/status/2108480534254944719">在浏览器里「画」出天坛祈年殿</a></b><br>
 <sub><a href="https://x.com/shunshu32385143">@shunshu32385143</a> · ♥ 1 · <a href="https://x.com/shunshu32385143/status/2108480534254944719">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Kwazikot/status/2104953406708175097"><img src="../assets/gifs/742.gif" width="100%" alt="Blender 里的鲁布·戈德堡机械"></a><br>
 <b><a href="https://x.com/Kwazikot/status/2104953406708175097">Blender 里的鲁布·戈德堡机械</a></b><br>
@@ -506,14 +520,14 @@
 <sub><a href="https://x.com/tonysurix">@tonysurix</a> · ♥ 1 · <a href="https://x.com/tonysurix/status/2108230699224596746">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cg_ftLab/status/2104041326539047080"><img src="../assets/gifs/759.gif" width="100%" alt="万年钟的 3D 建模"></a><br>
 <b><a href="https://x.com/cg_ftLab/status/2104041326539047080">万年钟的 3D 建模</a></b><br>
 <sub><a href="https://x.com/cg_ftLab">@cg_ftLab</a> · ♥ 0 · <a href="https://x.com/cg_ftLab/status/2104041326539047080">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aichrislee/status/2108347412636938609"><img src="../assets/gifs/761.gif" width="100%" alt="可拆解的土星五号 3D 模型"></a><br>
 <b><a href="https://x.com/aichrislee/status/2108347412636938609">可拆解的土星五号 3D 模型</a></b><br>
@@ -526,14 +540,14 @@
 <sub><a href="https://x.com/park_danie36173">@park_danie36173</a> · ♥ 0 · <a href="https://x.com/park_danie36173/status/2104037878036824375">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/theaivice/status/2103994081953386612"><img src="../assets/gifs/776.gif" width="100%" alt="Opus 5.5 加 Blender 的作品"></a><br>
 <b><a href="https://x.com/theaivice/status/2103994081953386612">Opus 5.5 加 Blender 的作品</a></b><br>
 <sub><a href="https://x.com/theaivice">@theaivice</a> · ♥ 0 · <a href="https://x.com/theaivice/status/2103994081953386612">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/arcwrightengine/status/2110914844551528754"><img src="../assets/gifs/789.gif" width="100%" alt="在自研引擎里做的车库"></a><br>
 <b><a href="https://x.com/arcwrightengine/status/2110914844551528754">在自研引擎里做的车库</a></b><br>

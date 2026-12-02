@@ -1,4 +1,4 @@
-# 🧰 Web ページとツール · 全 36 件
+# 🧰 Web ページとツール · 全 40 件
 
 [← メインリストに戻る](../README.ja.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · **日本語** · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://hackertube.org/"><img src="../assets/gifs/001.gif" width="100%" alt="HackerTube"></a><br>
 <b><a href="https://hackertube.org/">HackerTube</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.8k · <a href="https://x.com/karpathy/status/2116957135661945283">投稿</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">投稿</a></sub><br>
 <sub>20 年分・4,300 万件の Hacker News コメントから作った動画サイト。繰り返し勧められている 6,454 本に絞り込み済み。ログイン不要。作者によると Opus 5.5 で約 2 時間。</sub>
 </td>
 <td width="33%" valign="top">
@@ -98,7 +98,7 @@
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 864 · <a href="https://x.com/emollick/status/2117346417979384162">投稿</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">投稿</a></sub><br>
 <sub>全米の各都市へ向かう最速ルートを見て、アメリカで一番公平な待ち合わせ場所を探し、大都市の「分水嶺」を眺められる。Opus 5.5 製。</sub>
 </td>
 <td width="33%" valign="top">
@@ -112,13 +112,13 @@
 <td width="33%" valign="top">
 <a href="http://lettersabroad.app"><img src="../assets/gifs/051.gif" width="100%" alt="Letters Abroad"></a><br>
 <b><a href="http://lettersabroad.app">Letters Abroad</a></b><br>
-<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 710 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 712 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ 動画</a></sub><br>
 <sub>AI の文通相手と手紙をやり取りし、文脈から言葉を学ぶ語学アプリ。作者いわく 3D モデルとトランジションは Opus 5.5 が作った。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ki-math.github.io/orbital-elements-viewer/"><img src="../assets/gifs/052.gif" width="100%" alt="Orbital Elements Viewer"></a><br>
 <b><a href="https://ki-math.github.io/orbital-elements-viewer/">Orbital Elements Viewer</a></b><br>
-<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 699 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 698 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ 動画</a></sub><br>
 <sub>6 つの軌道要素を学べるインタラクティブな 3D ツール。ドラッグで好きな角度から軌道を見られる。</sub>
 </td>
 <td width="33%" valign="top">
@@ -132,7 +132,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 603 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 動画</a></sub><br>
 <sub>WHOOP をモデルにしたオープンソースの Apple Watch アプリ。リカバリー、負荷、睡眠アドバイス、端末上の AI コーチ。作者いわく Opus 5.5 で 2 時間。</sub>
 </td>
 <td width="33%" valign="top">
@@ -142,17 +142,23 @@
 <sub>空気中の酸素が細胞に届くまでを学ぶインタラクティブな 3D 生物の授業。呼吸、ガス交換、循環、細胞呼吸それぞれにデモ・演習・問題がある。Opus 5.5 と three.js で制作。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="../assets/no-preview.svg" width="100%" alt="「Some subtle art」ジェネレーター"></a><br>
-<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">「Some subtle art」ジェネレーター</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 549 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">投稿</a></sub><br>
-<sub>「make me some subtle art」という 1 行のプロンプトから Opus 5.5 が作ったジェネラティブアートのページ。Anthropic のエンジニアがリリース当日に共有。</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — パチンコ風ビジュアルのハーシュノイズ・モジュラーシンセ"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — パチンコ風ビジュアルのハーシュノイズ・モジュラーシンセ</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 動画</a></sub><br>
+<sub>ハイパーバロックな美学に触発された、揚げすぎたようなハーシュノイズのモジュラーシンセ。やりすぎなパチンコ風ビジュアル付き。自由にパッチでき、プリセットのランダム化やパンチインエフェクトも。Fable 5.2、Opus 5.5、Astra 6.2 で制作。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="../assets/gifs/067.gif" width="100%" alt="「Some subtle art」ジェネレーター"></a><br>
+<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">「Some subtle art」ジェネレーター</a></b><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 548 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">投稿</a></sub><br>
+<sub>「make me some subtle art」という 1 行のプロンプトから Opus 5.5 が作ったジェネラティブアートのページ。Anthropic のエンジニアがリリース当日に共有。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spark Pixel ダッシュボード"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Spark Pixel ダッシュボード</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 動画</a></sub><br>
 <sub>作者が以前描いたダッシュボードのデザインを、Opus 5.5 で動く Web ページにした。</sub>
 </td>
 <td width="33%" valign="top">
@@ -161,18 +167,18 @@
 <sub><a href="https://x.com/ShivaGupta4639">@ShivaGupta4639</a> · ♥ 534 · <a href="https://x.com/ShivaGupta4639/status/2103840021447110673">▶ 動画</a></sub><br>
 <sub>シヴァの第三の目から入っていく、2 時間で作った Web サイト。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61"><img src="../assets/gifs/074.gif" width="100%" alt="自転車のギアはどう動く？"></a><br>
 <b><a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61">自転車のギアはどう動く？</a></b><br>
 <sub><a href="https://x.com/harshitsatija">@harshitsatija</a> · ♥ 452 · <a href="https://x.com/harshitsatija/status/2108410208708169910">▶ 動画</a></sub><br>
 <sub>自転車のギアの仕組みを解説するインタラクティブな説明。Opus 5.5 で約 10 回の反復で制作。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://stillwet.art"><img src="../assets/gifs/079.gif" width="100%" alt="stillwet：AI モデルが描く油絵"></a><br>
 <b><a href="https://stillwet.art">stillwet：AI モデルが描く油絵</a></b><br>
-<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 390 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 397 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ 動画</a></sub><br>
 <sub>キャンバス、筆、絵の具、取り消しなし、乾燥のシミュレーションを備えた油絵エンジンと評価環境。Opus 5.5 が参考画像なしでカスパー・ダーヴィト・フリードリヒ風のオリジナルを描けるかを試す。</sub>
 </td>
 <td width="33%" valign="top">
@@ -181,14 +187,14 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 381 · <a href="https://x.com/chetaslua/status/2102370144546889735">▶ 動画</a></sub><br>
 <sub>作者が Fable の作品を Opus 5.5 に渡し、人を助けることについてのローンチ映像を頼んだら、この遊べる街のページになった。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/grmchn/dopa-drill"><img src="../assets/gifs/087.gif" width="100%" alt="Dopa Drill"></a><br>
 <b><a href="https://github.com/grmchn/dopa-drill">Dopa Drill</a></b><br>
 <sub><a href="https://x.com/grmchn4ai">@grmchn4ai</a> · ♥ 307 · <a href="https://x.com/grmchn4ai/status/2104472064883298487">▶ 動画</a></sub><br>
 <sub>正解するたびにエフェクトと音が派手になるブラウザの計算ドリル。Opus 5.5 を試すために作ったネタアプリ。ソース公開。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ghost-census.netlify.app/"><img src="../assets/gifs/090.gif" width="100%" alt="The Ghost Census"></a><br>
 <b><a href="https://ghost-census.netlify.app/">The Ghost Census</a></b><br>
@@ -198,17 +204,17 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide：Windows のリキッドグラス風サイドバー"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide：Windows のリキッドグラス風サイドバー</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 動画</a></sub><br>
 <sub>画面の端の小さなピル型 UI。クリップボード履歴、スクショと録画のボタン、最近のキャプチャ、ファイル置き場、ToDo、再生中の曲。オープンソース、Opus 5.5 製。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bosphore-1819.vercel.app"><img src="../assets/gifs/101.gif" width="100%" alt="Bosphore 1819"></a><br>
 <b><a href="https://bosphore-1819.vercel.app">Bosphore 1819</a></b><br>
 <sub><a href="https://x.com/cahidarda">@cahidarda</a> · ♥ 215 · <a href="https://x.com/cahidarda/status/2103218970115678497">▶ 動画</a></sub><br>
 <sub>200 年前のフランス製イスタンブール地図をインタラクティブに。すべての地名をフランス語・オスマン語・現代トルコ語で表示し、英訳付き。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://share.akirafunakoshi.com/tsunami-simulation/"><img src="../assets/gifs/105.gif" width="100%" alt="津波の仮想シミュレーター"></a><br>
 <b><a href="https://share.akirafunakoshi.com/tsunami-simulation/">津波の仮想シミュレーター</a></b><br>
@@ -222,14 +228,14 @@
 <sub><a href="https://x.com/petergyang">@petergyang</a> · ♥ 157 · <a href="https://x.com/petergyang/status/2102849349122470205">▶ 動画</a></sub><br>
 <sub>好きな写真をアップロードすると、Claude がモネやゴッホなどの画風で描く様子を見られる。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/ai-data-center"><img src="../assets/gifs/121.gif" width="100%" alt="分解できる AI データセンター"></a><br>
 <b><a href="https://airsup.ai/lab/ai-data-center">分解できる AI データセンター</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 102 · <a href="https://x.com/konstantinsaifo/status/2104895018683044262">▶ 動画</a></sub><br>
 <sub>ブラウザで AI データセンターを分解：72 GPU のラックを開け、冷却水を追い、トレイを引き抜き、ポンプを止めるとチップが 100 °C に達する。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/here"><img src="../assets/gifs/247.gif" width="100%" alt="Here now：地球儀に映るリアルタイム訪問者"></a><br>
 <b><a href="https://sael.net/here">Here now：地球儀に映るリアルタイム訪問者</a></b><br>
@@ -237,11 +243,33 @@
 <sub>Opus 5.5 がサイトのリアルタイム訪問者数を、眺めていたくなる地球儀に仕立てた。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — 仕事してるふりをする Agent"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — 仕事してるふりをする Agent</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">投稿</a></sub><br>
+<sub>あなたの仕事をしているように見える、忙しそうな偽の AI Agent 画面。全画面にしてランチへどうぞ。Opus 5.5 が制作。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 — スノードームのクリスマス電子カード"></a><br>
+<b><a href="http://jinianpost.com">寄念 — スノードームのクリスマス電子カード</a></b><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 動画</a></sub><br>
+<sub>写真をスノードームに入れるカード。スマホを振ると雪が降り、ゼンマイを巻くと歌い、封蝋を押すと「パチン」と音がします。相手にはゼンマイを何回巻いたかが見え、クリスマスイブには雪が金色に。コードは Opus 5.5、画像は GPT Image 2.6。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi"><img src="../assets/gifs/257.gif" width="100%" alt="雨の日に遊んでも眺めてもいいおもちゃ"></a><br>
 <b><a href="https://claude.ai/artifact/QwTN8Ywv3ZwyR3SrZSSYRi">雨の日に遊んでも眺めてもいいおもちゃ</a></b><br>
 <sub><a href="https://x.com/d_llm_kr">@d_llm_kr</a> · ♥ 21 · <a href="https://x.com/d_llm_kr/status/2104189915693269112">▶ 動画</a></sub><br>
 <sub>作者が雨音を聞きながら遊べる、あるいは眺めるだけのものを Opus 5.5 に頼んだら、この Artifact ができた。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press — 動かせる一体鋳造セル"></a><br>
+<b><a href="https://airsup.ai/lab/giga-press">Giga Press — 動かせる一体鋳造セル</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 14 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 動画</a></sub><br>
+<sub>同じ 9,000 t プレス、同じサイクルで動かせる Giga Press 風の鋳造セル。ロボットが鋳物を取り出した後の部品の流れに注目。Claude Opus 5.5 が制作。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://amirhjalali.com/mrai/art/bend"><img src="../assets/gifs/282.gif" width="100%" alt="Bend、ブラックホール"></a><br>
 <b><a href="https://amirhjalali.com/mrai/art/bend">Bend、ブラックホール</a></b><br>

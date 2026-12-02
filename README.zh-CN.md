@@ -5,9 +5,9 @@
 <h3>用 Claude Opus 5.5 做出来、能直接打开玩的东西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/可打开作品-179-6b4eff)](#-游戏)
-[![Demos](https://img.shields.io/badge/视频演示-613-ff7a59)](#-视频演示)
-[![Links checked](https://img.shields.io/badge/链接实测-2026--12--01-2ea44f)](#-投稿)
+[![Works](https://img.shields.io/badge/可打开作品-185-6b4eff)](#-游戏)
+[![Demos](https://img.shields.io/badge/视频演示-620-ff7a59)](#-视频演示)
+[![Links checked](https://img.shields.io/badge/链接实测-2026--12--02-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,13 +18,13 @@
 
 </div>
 
-179 个能直接打开的作品 + 613 个视频演示，都是用 Claude Opus 5.5 做的，链接 2026-12-01 实测过。每天更新，觉得有用就点个 ⭐。
+185 个能直接打开的作品 + 620 个视频演示，都是用 Claude Opus 5.5 做的，链接 2026-12-02 实测过。每天更新，觉得有用就点个 ⭐。
 
 
 
 ## 📑 目录
 
-[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 97 · [🌍 3D 世界与场景](#-3d-世界与场景) 38 · [🧰 网页与工具](#-网页与工具) 36 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 8 · [🎞 动效与宣传片](#-动效与宣传片) 221 · [📚 讲解与科普](#-讲解与科普) 86 · [🧊 3D 与模拟](#-3d-与模拟) 80 · [🕹 游戏实机](#-游戏实机) 76 · [🎵 音乐、MV 与短片](#-音乐mv-与短片) 150 · [🤝 投稿](#-投稿)
+[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 98 · [🌍 3D 世界与场景](#-3d-世界与场景) 39 · [🧰 网页与工具](#-网页与工具) 40 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 8 · [🎞 动效与宣传片](#-动效与宣传片) 223 · [📚 讲解与科普](#-讲解与科普) 86 · [🧊 3D 与模拟](#-3d-与模拟) 82 · [🕹 游戏实机](#-游戏实机) 76 · [🎵 音乐、MV 与短片](#-音乐mv-与短片) 153 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受欢迎
 
@@ -33,7 +33,7 @@
 <td width="33%" valign="top">
 <a href="https://hackertube.org/"><img src="assets/gifs/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
 <b><a href="https://hackertube.org/">HackerTube 用 HN 评论筛出的视频站</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.8k · <a href="https://x.com/karpathy/status/2116957135661945283">原帖</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">原帖</a></sub><br>
 <sub>把 HN 20 年里 4,300 万条评论过滤成 6,454 个反复被推荐的视频，做成不用登录的视频站；作者说用 Opus 5.5 花了约 2 小时。</sub>
 </td>
 <td width="33%" valign="top">
@@ -84,16 +84,37 @@
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors 八面体树木替身优化"></a><br>
+<b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors 八面体树木替身优化</a></b><br>
+<sub>🆕 · <a href="https://x.com/vladkrutenyuk">@vladkrutenyuk</a> · ♥ 1.2k · <a href="https://x.com/vladkrutenyuk/status/2126703284819751200">▶ 视频</a></sub><br>
+<sub>照 GTA 6 那套树木替身（impostor）优化在 three.js 上自己做了一版：远处的树用八面体贴图冒充真模型，满山树也跑得动；附教程和能在浏览器编辑器里直接打开的源码，素材是用 Claude Opus 5.5 通过 MCP 操作 Blender 做的</sub><br>
+<sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide Windows 液态玻璃侧边栏"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide Windows 液态玻璃侧边栏</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 231 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
 <sub>屏幕边上的液态玻璃风格侧边栏：剪贴板历史、截图录屏、最近截图、文件架、待办和正在播放，用 Opus 5.5 做的开源 Windows 工具</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vangok-opus.vercel.app/"><img src="assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky 梵高麦田"></a><br>
-<b><a href="https://vangok-opus.vercel.app/">Wheat Field Under the Swirling Sky 梵高麦田</a></b><br>
-<sub><a href="https://x.com/sshayahmet">@sshayahmet</a> · ♥ 149 · <a href="https://x.com/sshayahmet/status/2122778769597554693">▶ 视频</a></sub><br>
-<sub>梵高风格的高斯泼溅麦田世界，Opus 5.5 用了 53 分钟、约 $12.14</sub>
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="assets/no-preview.svg" width="100%" alt="Fake AI Agent 假装在干活的 AI 助手"></a><br>
+<b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent 假装在干活的 AI 助手</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 48 · <a href="https://x.com/jayypatel18/status/2127815825398845562">原帖</a></sub><br>
+<sub>一个假装在替你干活的 AI Agent 界面，全屏打开就能去吃午饭；Opus 5.5 做的</sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://jinianpost.com"><img src="assets/gifs/798.gif" width="100%" alt="寄念 雪花球圣诞电子贺卡"></a><br>
+<b><a href="http://jinianpost.com">寄念 雪花球圣诞电子贺卡</a></b><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 43 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 视频</a></sub><br>
+<sub>把纪念照片装进雪花球的圣诞电子贺卡：手机摇一摇会下雪、拧发条会唱歌、盖火漆有「啪」一声，对方能看到你拧了几圈发条，平安夜雪会变成金色；Opus 5.5 写代码，GPT Image 2.6 出图</sub>
 </td>
 </tr>
 </table>
@@ -199,7 +220,7 @@
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="assets/gifs/040.gif" width="100%" alt="Tidewater 海边小镇钓鱼游戏"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater 海边小镇钓鱼游戏</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 892 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 891 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 视频</a></sub><br>
 <sub>从海岸小镇演示改成的休闲钓鱼游戏：钓鱼、卖鱼、买渔具和船零件；改用原生 WebGPU，优化后从 60 帧提到 100 帧。</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">源码</a></sub>
 </td>
@@ -260,14 +281,14 @@
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/"><img src="assets/gifs/062.gif" width="100%" alt="QQ 飞车同人 3D 与穿越火线运输船"></a><br>
 <b><a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/">QQ 飞车同人 3D 与穿越火线运输船</a></b><br>
-<sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 580 · <a href="https://x.com/riba2534/status/2102657259197403463">原帖</a></sub><br>
+<sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 587 · <a href="https://x.com/riba2534/status/2102657259197403463">原帖</a></sub><br>
 <sub>三个一句提示词做的网页 3D 游戏：QQ 飞车同人、穿越火线运输船地图和鹈鹕骑车，代码和提示词都开源了</sub><br>
 <sub><a href="https://claude-opus-5-5-cf-transport-ship.pages.dev/">穿越火线</a> · <a href="https://claude-opus-5-5.riba2534.cn/">鹈鹕骑车</a> · <a href="https://github.com/riba2534/claude-opus-5-5-demo">源码</a></sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-CN.md">查看全部 97 个 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-CN.md">查看全部 98 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -310,13 +331,20 @@
 <sub><a href="https://youtu.be/uSCUkGlHY30">视频</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors 八面体树木替身优化"></a><br>
+<b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors 八面体树木替身优化</a></b><br>
+<sub>🆕 · <a href="https://x.com/vladkrutenyuk">@vladkrutenyuk</a> · ♥ 1.2k · <a href="https://x.com/vladkrutenyuk/status/2126703284819751200">▶ 视频</a></sub><br>
+<sub>照 GTA 6 那套树木替身（impostor）优化在 three.js 上自己做了一版：远处的树用八面体贴图冒充真模型，满山树也跑得动；附教程和能在浏览器编辑器里直接打开的源码，素材是用 Claude Opus 5.5 通过 MCP 操作 Blender 做的</sub><br>
+<sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">源码</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="assets/gifs/034.gif" width="100%" alt="River Voyage 龙船河上航行"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage 龙船河上航行</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.0k · <a href="https://x.com/MengTo/status/2103122947133309311">▶ 视频</a></sub><br>
 <sub>船、龙、帆和两岸建筑全部用代码雕出来；作者让 Opus 给场景每个部分打分，低于 8 分就继续改</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/3bhygX763cPdpcHQYmfrPk"><img src="assets/gifs/035.gif" width="100%" alt="玻璃盒里的小世界"></a><br>
 <b><a href="https://claude.ai/artifact/3bhygX763cPdpcHQYmfrPk">玻璃盒里的小世界</a></b><br>
@@ -329,14 +357,14 @@
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 935 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 视频</a></sub><br>
 <sub>把 3 栋 Blender 几何节点做的程序化建筑搬到网页上：节点图在 three.js 里实时运行，周围还有一圈程序化城市，带灯光和机位预设；源码和 .blend 文件一起放出</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre 新世纪福音战士主题 3D 场景"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre 新世纪福音战士主题 3D 场景</a></b><br>
 <sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 视频</a></sub><br>
 <sub>以《新世纪福音战士》为题的 Three.js / WebGL 场景，三句提示词、约 45 分钟</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="assets/gifs/042.gif" width="100%" alt="Poseidia 亚特兰蒂斯之城"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia 亚特兰蒂斯之城</a></b><br>
@@ -349,14 +377,14 @@
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 801 · <a href="https://x.com/akakuma0219/status/2103820733159981151">▶ 视频</a></sub><br>
 <sub>three.js 箱庭城市：水淹的下层街区上横着巨大高架，可切 7 台监控、跟踪居民、开无人机、坐磁悬浮，换酸雨、雾霾、停电天气；建筑、招牌文字、居民和雨光全是代码生成</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://re-presentation.jp/tool/KigumiArchitecture.html"><img src="assets/gifs/049.gif" width="100%" alt="Kigumi 日本建筑立体木组图"></a><br>
 <b><a href="https://re-presentation.jp/tool/KigumiArchitecture.html">Kigumi 日本建筑立体木组图</a></b><br>
 <sub><a href="https://x.com/yoshifujidesign">@yoshifujidesign</a> · ♥ 721 · <a href="https://x.com/yoshifujidesign/status/2105746986339283305">▶ 视频</a></sub><br>
 <sub>只用 Three.js 和 Canvas 2D 代码，搭出 5 座日本传统建筑的立体木组结构图</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://monolithwilds.vercel.app/"><img src="assets/gifs/056.gif" width="100%" alt="Monolith Wilds 一句提示词的 3D 世界"></a><br>
 <b><a href="https://monolithwilds.vercel.app/">Monolith Wilds 一句提示词的 3D 世界</a></b><br>
@@ -369,6 +397,8 @@
 <sub><a href="https://x.com/dotey">@dotey</a> · ♥ 597 · <a href="https://x.com/dotey/status/2102940980379017293">▶ 视频</a></sub><br>
 <sub>用 three.js 重做的《桃花源记》场景，反复打磨了多次，还让它自己找了免费 3D 模型；点右下角「循文入境」</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude-opus-5-5.riba2534.cn/"><img src="assets/gifs/061.gif" width="100%" alt="鹈鹕骑单车"></a><br>
 <b><a href="https://claude-opus-5-5.riba2534.cn/">鹈鹕骑单车</a></b><br>
@@ -376,8 +406,6 @@
 <sub>Opus 5.5 发布当天做的「鹈鹕骑自行车」测试页；同一作者还用它做了 QQ飞车和穿越火线运输船的 3D 还原</sub><br>
 <sub><a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/">QQ飞车 3D</a> · <a href="https://claude-opus-5-5-cf-transport-ship.pages.dev/">穿越火线运输船</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/VnZjdNrSqAGv8JQ3URwe17"><img src="assets/gifs/065.gif" width="100%" alt="热带海滩，全靠代码"></a><br>
 <b><a href="https://claude.ai/artifact/VnZjdNrSqAGv8JQ3URwe17">热带海滩，全靠代码</a></b><br>
@@ -390,14 +418,14 @@
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 视频</a></sub><br>
 <sub>可交互的 AI 数据中心 3D 剖面：让机柜过载看 GPU 降频，再跟着热量从屋顶出去；一次做成，1 小时 53 分，API 花费 $38.99。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://autumn-line.vercel.app/"><img src="assets/gifs/069.gif" width="100%" alt="Autumn Line 照片变卡通 3D 场景"></a><br>
 <b><a href="https://autumn-line.vercel.app/">Autumn Line 照片变卡通 3D 场景</a></b><br>
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 539 · <a href="https://x.com/ishuagra02/status/2102543638689460488">▶ 视频</a></sub><br>
 <sub>一句提示词：「按这张照片做一个高细节的赛璐璐卡通 3D 场景」，没超出 Claude Pro 的会话额度，折合 API 约 $38</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/XqzQjakQTaFV3Dx58GCPeT"><img src="assets/gifs/076.gif" width="100%" alt="58.5KB 的海洋"></a><br>
 <b><a href="https://claude.ai/artifact/XqzQjakQTaFV3Dx58GCPeT">58.5KB 的海洋</a></b><br>
@@ -410,14 +438,14 @@
 <sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 视频</a></sub><br>
 <sub>可以在浏览器里走的肯尼亚内罗毕国家博物馆，14 个展厅，有热点、地图，WASD 或触屏移动</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="assets/gifs/081.gif" width="100%" alt="深海鱼群 WebGPU 水下模拟"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">深海鱼群 WebGPU 水下模拟</a></b><br>
 <sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 视频</a></sub><br>
 <sub>用 three.js WebGPU 做的写实水下鱼群模拟，鱼群游动很自然</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cannon.wasmer.app/"><img src="assets/gifs/082.gif" width="100%" alt="1857 拿破仑野战炮"></a><br>
 <b><a href="https://cannon.wasmer.app/">1857 拿破仑野战炮</a></b><br>
@@ -427,19 +455,13 @@
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="assets/gifs/089.gif" width="100%" alt="Solstice 浏览器里的虚幻式光照"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice 浏览器里的虚幻式光照</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 302 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 视频</a></sub><br>
 <sub>要求用 Rust 加 WebGPU 写一套类似虚幻引擎光照和 Nanite 的底层库，Opus 5.5 Medium 一共 1 小时 20 分钟</sub>
-</td>
-<td width="33%" valign="top">
-<a href="http://sael.net/ai-museum"><img src="assets/gifs/094.gif" width="100%" alt="Model Museum AI 历史博物馆"></a><br>
-<b><a href="http://sael.net/ai-museum">Model Museum AI 历史博物馆</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 273 · <a href="https://x.com/RyanSael/status/2103021886045348073">▶ 视频</a></sub><br>
-<sub>9 年 AI 历史做成的博物馆，每个展厅都能逛；一次做成用了 1 小时 30 分、API 价 $29.78，再修几轮总共 $78.19</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 38 个 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 39 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -450,7 +472,7 @@
 <td width="33%" valign="top">
 <a href="https://hackertube.org/"><img src="assets/gifs/001.gif" width="100%" alt="HackerTube 用 HN 评论筛出的视频站"></a><br>
 <b><a href="https://hackertube.org/">HackerTube 用 HN 评论筛出的视频站</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.8k · <a href="https://x.com/karpathy/status/2116957135661945283">原帖</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 52.9k · <a href="https://x.com/karpathy/status/2116957135661945283">原帖</a></sub><br>
 <sub>把 HN 20 年里 4,300 万条评论过滤成 6,454 个反复被推荐的视频，做成不用登录的视频站；作者说用 Opus 5.5 花了约 2 小时。</sub>
 </td>
 <td width="33%" valign="top">
@@ -539,7 +561,7 @@
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="assets/gifs/043.gif" width="100%" alt="All Roads Lead To 全美最快路线地图"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To 全美最快路线地图</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 864 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
 <sub>看美国每座城市的最快进城路线、找全美最公平的见面地点、看大城市的「分水岭」，Opus 5.5 做的</sub>
 </td>
 <td width="33%" valign="top">
@@ -553,13 +575,13 @@
 <td width="33%" valign="top">
 <a href="http://lettersabroad.app"><img src="assets/gifs/051.gif" width="100%" alt="Letters Abroad 和 AI 笔友写信学外语"></a><br>
 <b><a href="http://lettersabroad.app">Letters Abroad 和 AI 笔友写信学外语</a></b><br>
-<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 710 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/anshuc">@anshuc</a> · ♥ 712 · <a href="https://x.com/anshuc/status/2102519201554690273">▶ 视频</a></sub><br>
 <sub>和 AI 笔友互相写信、在语境里学外语的 App；作者说 3D 模型和过渡动画都是 Opus 5.5 做的。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ki-math.github.io/orbital-elements-viewer/"><img src="assets/gifs/052.gif" width="100%" alt="Orbital Elements Viewer 轨道六要素"></a><br>
 <b><a href="https://ki-math.github.io/orbital-elements-viewer/">Orbital Elements Viewer 轨道六要素</a></b><br>
-<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 699 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/getBack_1969_">@getBack_1969_</a> · ♥ 698 · <a href="https://x.com/getBack_1969_/status/2105200070446751750">▶ 视频</a></sub><br>
 <sub>可以用鼠标转着看的轨道六要素 3D 教学工具，作者说比教科书上的平面图好懂得多</sub>
 </td>
 <td width="33%" valign="top">
@@ -573,7 +595,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="assets/gifs/058.gif" width="100%" alt="Pulsr 开源的 Apple Watch 恢复和睡眠教练"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr 开源的 Apple Watch 恢复和睡眠教练</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 603 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 视频</a></sub><br>
 <sub>仿 WHOOP 的开源 Apple Watch 应用：恢复度、负荷、睡眠建议和本地 AI 教练；作者说用 Opus 5.5 花了 2 小时。</sub>
 </td>
 <td width="33%" valign="top">
@@ -583,17 +605,23 @@
 <sub>讲氧气怎么从空气进到细胞的 3D 生物课：呼吸、气体交换、循环和细胞呼吸，每部分有演示、练习和小测；Opus 5.5 加 three.js。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="assets/no-preview.svg" width="100%" alt="Subtle Art 一句话生成艺术"></a><br>
-<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">Subtle Art 一句话生成艺术</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 549 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">原帖</a></sub><br>
-<sub>作者只说了一句「make me some subtle art」，Opus 5.5 做出的生成艺术页面；作者是 Anthropic 工程师，发布当天分享。</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 582 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL"><img src="assets/gifs/067.gif" width="100%" alt="Subtle Art 一句话生成艺术"></a><br>
+<b><a href="https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL">Subtle Art 一句话生成艺术</a></b><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 548 · <a href="https://x.com/felixrieseberg/status/2102444180157153368">原帖</a></sub><br>
+<sub>作者只说了一句「make me some subtle art」，Opus 5.5 做出的生成艺术页面；作者是 Anthropic 工程师，发布当天分享。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="assets/gifs/068.gif" width="100%" alt="Spark Pixel 数据仪表盘"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Spark Pixel 数据仪表盘</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 视频</a></sub><br>
 <sub>作者把以前画的仪表盘设计稿用 Opus 5.5 做成了能用的网页。</sub>
 </td>
 <td width="33%" valign="top">
@@ -602,16 +630,10 @@
 <sub><a href="https://x.com/ShivaGupta4639">@ShivaGupta4639</a> · ♥ 534 · <a href="https://x.com/ShivaGupta4639/status/2103840021447110673">▶ 视频</a></sub><br>
 <sub>两小时做出的网站，从湿婆的第三只眼进入</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61"><img src="assets/gifs/074.gif" width="100%" alt="How do bike gears work? 自行车变速原理"></a><br>
-<b><a href="https://claude.ai/artifact/Ez6BXp1sGc4fCEGihotM61">How do bike gears work? 自行车变速原理</a></b><br>
-<sub><a href="https://x.com/harshitsatija">@harshitsatija</a> · ♥ 452 · <a href="https://x.com/harshitsatija/status/2108410208708169910">▶ 视频</a></sub><br>
-<sub>讲自行车变速原理的交互页面，Opus 5.5 迭代了约 10 次</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.zh-CN.md">查看全部 36 个 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.zh-CN.md">查看全部 40 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -642,7 +664,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo"><img src="assets/gifs/072.gif" width="100%" alt="Being Claude 小太阳的自画像"></a><br>
 <b><a href="https://claude.ai/artifact/TYtedsGcNaJ9fs5vzJMFJo">Being Claude 小太阳的自画像</a></b><br>
-<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 499 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/digi_dot_exe">@digi_dot_exe</a> · ♥ 498 · <a href="https://x.com/digi_dot_exe/status/2102486204419817954">▶ 视频</a></sub><br>
 <sub>让 Opus 5.5 画「做 Claude 是什么感觉」：它把自己画成一个忙不过来、把记忆装进罐子的小太阳。</sub>
 </td>
 <td width="33%" valign="top">
@@ -662,7 +684,7 @@
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="assets/gifs/092.gif" width="100%" alt="UI Morph 彩色界面变形动画"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph 彩色界面变形动画</a></b><br>
-<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 287 · <a href="https://x.com/__morse/status/2103485566570369333">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/__morse">@__morse</a> · ♥ 288 · <a href="https://x.com/__morse/status/2103485566570369333">▶ 视频</a></sub><br>
 <sub>同一句提示词让它做得更多彩：一次做成，所有代码放在一个 index.html 里，用 Playwright 逐帧截图、ffmpeg 合成 mp4</sub>
 </td>
 <td width="33%" valign="top">
@@ -765,7 +787,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.zh-CN.md">查看全部 221 个 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.zh-CN.md">查看全部 223 个 →</a></b></p>
 
 ### 📚 讲解与科普
 
@@ -881,7 +903,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/hayashimon1/status/2108913484805406859"><img src="assets/gifs/147.gif" width="100%" alt="只靠提示词在 Blender 里做的自助洗衣店"></a><br>
 <b><a href="https://x.com/hayashimon1/status/2108913484805406859">只靠提示词在 Blender 里做的自助洗衣店</a></b><br>
-<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.2k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 5.4k · <a href="https://x.com/hayashimon1/status/2108913484805406859">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -939,7 +961,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.zh-CN.md">查看全部 80 个 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.zh-CN.md">查看全部 82 个 →</a></b></p>
 
 ### 🕹 游戏实机
 
@@ -1113,7 +1135,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.zh-CN.md">查看全部 150 个 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.zh-CN.md">查看全部 153 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -1135,6 +1157,7 @@
 
 ## 📰 更新
 
+- **2026-12-02**：新增 6 个可打开作品和 7 个视频演示。
 - **2026-12-01**：新增 179 个可打开作品和 613 个视频演示。
 - **2026-12-01**：每个作品都加上了动图预览。
 - **2026-12-01**：首版，57 个可打开作品 + 61 个视频演示。
