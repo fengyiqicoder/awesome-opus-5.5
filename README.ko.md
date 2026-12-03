@@ -5,9 +5,9 @@
 <h3>Claude Opus 5.5로 만든, 바로 열어 즐길 수 있는 작품들</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/작품-191-6b4eff)](#-게임)
+[![Works](https://img.shields.io/badge/작품-194-6b4eff)](#-게임)
 [![Demos](https://img.shields.io/badge/영상_데모-620-ff7a59)](#-영상-데모)
-[![Links checked](https://img.shields.io/badge/링크_확인-2026--12--03-2ea44f)](#-기여하기)
+[![Links checked](https://img.shields.io/badge/링크_확인-2026--12--04-2ea44f)](#-기여하기)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,13 +18,13 @@
 
 </div>
 
-Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-12-03에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.
+Claude Opus 5.5로 만든 작품 194개와 영상 데모 620개, 링크는 2026-12-04에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.
 
 
 
 ## 📑 목차
 
-[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 100 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 41 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 40 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 10 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 223 · [📚 설명과 교육](#-설명과-교육) 86 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 82 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 76 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 153 · [🤝 기여하기](#-기여하기)
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 102 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 42 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 40 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 10 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 223 · [📚 설명과 교육](#-설명과-교육) 86 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 82 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 76 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 153 · [🤝 기여하기](#-기여하기)
 
 ## ⭐ 가장 사랑받은 작품
 
@@ -39,7 +39,7 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: 전략 게임이 된 미국"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: 전략 게임이 된 미국</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 영상</a></sub><br>
 <sub>실제 데이터로 채운 문명 스타일의 미국 지도. Opus 5.5가 31개 공개 데이터(Census, BEA, BLS, NOAA, FAA 등)를 모아 25km 육각 격자 하나에 맞췄습니다. 7시간, 코드 4만 5천 줄.</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,13 +80,13 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: 전략 게임이 된 미국"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: 전략 게임이 된 미국</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 영상</a></sub><br>
 <sub>실제 데이터로 채운 문명 스타일의 미국 지도. Opus 5.5가 31개 공개 데이터(Census, BEA, BLS, NOAA, FAA 등)를 모아 25km 육각 격자 하나에 맞췄습니다. 7시간, 코드 4만 5천 줄.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
 <b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
 <sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -107,13 +107,13 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide: Windows용 리퀴드 글래스 사이드바"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: Windows용 리퀴드 글래스 사이드바</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 영상</a></sub><br>
 <sub>화면 가장자리에 붙는 작은 알약 모양 바. 클립보드 기록, 스크린샷·녹화 버튼, 최근 캡처, 파일 선반, 할 일, 재생 중인 곡을 보여 줍니다. 오픈소스, Opus 5.5로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
 <sub>해질녘부터 블루아워까지의 몽생미셸을 three.js 코드만으로 만들고 1분짜리 영상으로 오프라인 렌더링했습니다. Opus 5.5로 만들었고 소스가 공개되어 있습니다.</sub>
 </td>
 </tr>
@@ -126,7 +126,7 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: 전략 게임이 된 미국"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: 전략 게임이 된 미국</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 영상</a></sub><br>
 <sub>실제 데이터로 채운 문명 스타일의 미국 지도. Opus 5.5가 31개 공개 데이터(Census, BEA, BLS, NOAA, FAA 등)를 모아 25km 육각 격자 하나에 맞췄습니다. 7시간, 코드 4만 5천 줄.</sub>
 </td>
 <td width="33%" valign="top">
@@ -241,7 +241,7 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://databallr.com/sixrings/iso/v3/"><img src="assets/gifs/046.gif" width="100%" alt="Iso 3D: 1대1 농구"></a><br>
 <b><a href="https://databallr.com/sixrings/iso/v3/">Iso 3D: 1대1 농구</a></b><br>
-<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 807 · <a href="https://x.com/databallr/status/2103592504386101512">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 808 · <a href="https://x.com/databallr/status/2103592504386101512">▶ 영상</a></sub><br>
 <sub>조명 아래 11점 내기 1대1 농구 게임. 리더보드와 Elo 레이팅이 있으며 three.js로 만들었습니다.</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ko.md">전체 100개 보기 →</a></b></p>
+<p align="center"><b><a href="all/games.ko.md">전체 102개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -318,16 +318,16 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
+<sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="assets/gifs/020.gif" width="100%" alt="다크 소울 홀로그램 카드"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">다크 소울 홀로그램 카드</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ 영상</a></sub><br>
 <sub>레이어로 나눈 2D 아트와 깊이 맵에 검, 카드 두께 같은 3D 요소를 더한 홀로그램 카드. Opus 5.5로 만들었습니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
-<sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -368,7 +368,7 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre: 에반게리온 테마 장면"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: 에반게리온 테마 장면</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 영상</a></sub><br>
 <sub>『신세기 에반게리온』을 바탕으로 한 Three.js·WebGL 실험작. 프롬프트 세 번, 약 45분 만에 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -461,7 +461,7 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ko.md">전체 41개 보기 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ko.md">전체 42개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -690,7 +690,7 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
 <sub>해질녘부터 블루아워까지의 몽생미셸을 three.js 코드만으로 만들고 1분짜리 영상으로 오프라인 렌더링했습니다. Opus 5.5로 만들었고 소스가 공개되어 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -1165,6 +1165,7 @@ Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-
 
 ## 📰 소식
 
+- **2026-12-04**: 작품 +3, 영상 데모 +0.
 - **2026-12-03**: 작품 +2, 영상 데모 +0.
 - **2026-12-02**: 작품 +10, 영상 데모 +7.
 - **2026-12-01**: 작품 +179, 영상 데모 +613.

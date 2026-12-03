@@ -5,9 +5,9 @@
 <h3>用 Claude Opus 5.5 做出來、能直接打開玩的東西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/線上作品-191-6b4eff)](#-遊戲)
+[![Works](https://img.shields.io/badge/線上作品-194-6b4eff)](#-遊戲)
 [![Demos](https://img.shields.io/badge/影片展示-620-ff7a59)](#-影片展示)
-[![Links checked](https://img.shields.io/badge/連結實測-2026--12--03-2ea44f)](#-投稿)
+[![Links checked](https://img.shields.io/badge/連結實測-2026--12--04-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,13 +18,13 @@
 
 </div>
 
-191 個能直接打開的作品 + 620 個影片展示，都是用 Claude Opus 5.5 做的，連結 2026-12-03 實測過。每天更新，覺得有用就按個 ⭐。
+194 個能直接打開的作品 + 620 個影片展示，都是用 Claude Opus 5.5 做的，連結 2026-12-04 實測過。每天更新，覺得有用就按個 ⭐。
 
 
 
 ## 📑 目錄
 
-[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 100 · [🌍 3D 世界與場景](#-3d-世界與場景) 41 · [🧰 網頁與工具](#-網頁與工具) 40 · [🎬 動畫與短片](#-動畫與短片) 10 · [🎞 動態設計與宣傳片](#-動態設計與宣傳片) 223 · [📚 講解與科普](#-講解與科普) 86 · [🧊 3D 與模擬](#-3d-與模擬) 82 · [🕹 遊戲實機](#-遊戲實機) 76 · [🎵 音樂、MV 與短片](#-音樂mv-與短片) 153 · [🤝 投稿](#-投稿)
+[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 102 · [🌍 3D 世界與場景](#-3d-世界與場景) 42 · [🧰 網頁與工具](#-網頁與工具) 40 · [🎬 動畫與短片](#-動畫與短片) 10 · [🎞 動態設計與宣傳片](#-動態設計與宣傳片) 223 · [📚 講解與科普](#-講解與科普) 86 · [🧊 3D 與模擬](#-3d-與模擬) 82 · [🕹 遊戲實機](#-遊戲實機) 76 · [🎵 音樂、MV 與短片](#-音樂mv-與短片) 153 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受歡迎
 
@@ -39,7 +39,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv：把美國做成策略遊戲"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv：把美國做成策略遊戲</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 影片</a></sub><br>
 <sub>用真實資料填滿的《文明》風格美國地圖。Opus 5.5 花了 7 小時、寫了 4.5 萬行程式碼，把 31 個公開資料來源（Census、BEA、BLS、NOAA、FAA 等）拉進來並對齊到同一張 25 km 六角格地圖上。</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,13 +80,13 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv：把美國做成策略遊戲"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv：把美國做成策略遊戲</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 影片</a></sub><br>
 <sub>用真實資料填滿的《文明》風格美國地圖。Opus 5.5 花了 7 小時、寫了 4.5 萬行程式碼，把 31 個公開資料來源（Census、BEA、BLS、NOAA、FAA 等）拉進來並對齊到同一張 25 km 六角格地圖上。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放進你的城市 — 真實比例的巨型工廠"></a><br>
 <b><a href="https://airsup.ai/lab/terafab">Terafab 放進你的城市 — 真實比例的巨型工廠</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 影片</a></sub><br>
 <sub>按真實比例重現計畫中的地球最大建築 Terafab，可以放到曼哈頓或你自己的城市看看有多大。由 Claude Opus 5.5 製作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -107,13 +107,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide：Windows 的液態玻璃側邊欄"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide：Windows 的液態玻璃側邊欄</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 影片</a></sub><br>
 <sub>螢幕邊緣的一顆小膠囊，有剪貼簿紀錄、截圖和錄影按鈕、最近擷取、檔案架、待辦和正在播放。開源，用 Opus 5.5 做的。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 聖米歇爾山的黃昏與藍調時刻"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 聖米歇爾山的黃昏與藍調時刻</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 影片</a></sub><br>
 <sub>從黃昏到藍調時刻的聖米歇爾山，整個場景用 three.js 程式碼搭建，再離線算繪成一分鐘短片。用 Opus 5.5 製作，原始碼公開。</sub>
 </td>
 </tr>
@@ -126,7 +126,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv：把美國做成策略遊戲"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv：把美國做成策略遊戲</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 影片</a></sub><br>
 <sub>用真實資料填滿的《文明》風格美國地圖。Opus 5.5 花了 7 小時、寫了 4.5 萬行程式碼，把 31 個公開資料來源（Census、BEA、BLS、NOAA、FAA 等）拉進來並對齊到同一張 25 km 六角格地圖上。</sub>
 </td>
 <td width="33%" valign="top">
@@ -241,7 +241,7 @@
 <td width="33%" valign="top">
 <a href="https://databallr.com/sixrings/iso/v3/"><img src="assets/gifs/046.gif" width="100%" alt="Iso 3D：1 對 1 籃球"></a><br>
 <b><a href="https://databallr.com/sixrings/iso/v3/">Iso 3D：1 對 1 籃球</a></b><br>
-<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 807 · <a href="https://x.com/databallr/status/2103592504386101512">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 808 · <a href="https://x.com/databallr/status/2103592504386101512">▶ 影片</a></sub><br>
 <sub>燈光下打到 11 分的 1 對 1 籃球遊戲，有排行榜和 Elo 分數，用 three.js 做。</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-TW.md">查看全部 100 個 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-TW.md">查看全部 102 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -318,16 +318,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放進你的城市 — 真實比例的巨型工廠"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab 放進你的城市 — 真實比例的巨型工廠</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 影片</a></sub><br>
+<sub>按真實比例重現計畫中的地球最大建築 Terafab，可以放到曼哈頓或你自己的城市看看有多大。由 Claude Opus 5.5 製作。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="assets/gifs/020.gif" width="100%" alt="Dark Souls 全像卡"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">Dark Souls 全像卡</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ 影片</a></sub><br>
 <sub>全像卡片：把分層 2D 插畫和深度圖，與劍、卡片厚度等 3D 元素結合，用 Opus 5.5 做的。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放進你的城市 — 真實比例的巨型工廠"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab 放進你的城市 — 真實比例的巨型工廠</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 影片</a></sub><br>
-<sub>按真實比例重現計畫中的地球最大建築 Terafab，可以放到曼哈頓或你自己的城市看看有多大。由 Claude Opus 5.5 製作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -368,7 +368,7 @@
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre：EVA 主題場景"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre：EVA 主題場景</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 影片</a></sub><br>
 <sub>以《新世紀福音戰士》為題的 Three.js 與 WebGL 實驗，三句提示詞、約 45 分鐘做成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -461,7 +461,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 41 個 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 42 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -690,7 +690,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 聖米歇爾山的黃昏與藍調時刻"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 聖米歇爾山的黃昏與藍調時刻</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 影片</a></sub><br>
 <sub>從黃昏到藍調時刻的聖米歇爾山，整個場景用 three.js 程式碼搭建，再離線算繪成一分鐘短片。用 Opus 5.5 製作，原始碼公開。</sub>
 </td>
 <td width="33%" valign="top">
@@ -1165,6 +1165,7 @@
 
 ## 📰 更新
 
+- **2026-12-04**：新增 3 個作品和 0 個影片展示。
 - **2026-12-03**：新增 2 個作品和 0 個影片展示。
 - **2026-12-02**：新增 10 個作品和 7 個影片展示。
 - **2026-12-01**：新增 179 個作品和 613 個影片展示。

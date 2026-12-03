@@ -1,4 +1,4 @@
-# 🎮 Games · all 100
+# 🎮 Games · all 102
 
 [← Back to the main list](../README.md) · **English** · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -9,7 +9,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="../assets/gifs/002.gif" width="100%" alt="usaciv: the United States as a strategy game"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: the United States as a strategy game</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Video</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Video</a></sub><br>
 <sub>A Civilization-style map of the US filled with real data. Opus 5.5 pulled and reconciled 31 public sources (Census, BEA, BLS, NOAA, FAA and more) onto one 25 km hex grid over 7 hours and 45K lines of code.</sub>
 </td>
 <td width="33%" valign="top">
@@ -124,7 +124,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://databallr.com/sixrings/iso/v3/"><img src="../assets/gifs/046.gif" width="100%" alt="Iso 3D: 1v1 basketball"></a><br>
 <b><a href="https://databallr.com/sixrings/iso/v3/">Iso 3D: 1v1 basketball</a></b><br>
-<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 807 · <a href="https://x.com/databallr/status/2103592504386101512">▶ Video</a></sub><br>
+<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 808 · <a href="https://x.com/databallr/status/2103592504386101512">▶ Video</a></sub><br>
 <sub>A 1v1 basketball game to 11 under the lights, with leaderboards and Elo ratings, built with three.js.</sub>
 </td>
 </tr>
@@ -344,13 +344,19 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>A playable world built overnight that walks through the history of finance, memecoins and perps, with collectibles, six boss battles and a mobile UI.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://crashterra.vercel.app"><img src="../assets/gifs/813.gif" width="100%" alt="CRASHTERRA — a one-prompt alien survival shooter"></a><br>
+<b><a href="https://crashterra.vercel.app">CRASHTERRA — a one-prompt alien survival shooter</a></b><br>
+<sub>🆕 · <a href="https://x.com/iamchuck504">@iamchuck504</a> · ♥ 102 · <a href="https://x.com/iamchuck504/status/2128353925380080013">▶ Video</a></sub><br>
+<sub>An FPS where you crash on a hostile planet and defend the wreck from waves of creatures. Built from one prompt in 2 hours 40 minutes with no asset files: terrain, ship, creatures, weapons and sound are all generated in code at load. Fable 5.2 orchestrated, with Opus 5.5 and Astra 6.2 working alongside; TypeScript and three.js, runs in a desktop browser.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://mandelduck.com/vincents-cats/"><img src="../assets/gifs/245.gif" width="100%" alt="Vincent's Cats"></a><br>
 <b><a href="https://mandelduck.com/vincents-cats/">Vincent's Cats</a></b><br>
 <sub><a href="https://x.com/MandelDuck">@MandelDuck</a> · ♥ 76 · <a href="https://x.com/MandelDuck/status/2103802923465768972">▶ Video</a></sub><br>
 <sub>A 3D game from a single prompt: walk around the town of The Starry Night and spot cats hidden in Van Gogh's painting.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@chucky/spawn-legends?world=1"><img src="../assets/gifs/248.gif" width="100%" alt="Spawn Legends"></a><br>
 <b><a href="https://www.spawn.co/@chucky/spawn-legends?world=1">Spawn Legends</a></b><br>
@@ -363,19 +369,19 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 50 · <a href="https://x.com/aniketjart/status/2110902539453599928">▶ Video</a></sub><br>
 <sub>A jet game made with Opus 5.5 on Crayon after the creator watched Fleet Week in SF.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://world-domination.lol"><img src="../assets/gifs/809.gif" width="100%" alt="World Domination — a multiplayer conquest strategy game"></a><br>
-<b><a href="https://world-domination.lol">World Domination — a multiplayer conquest strategy game</a></b><br>
-<sub>🆕 · <a href="https://x.com/oak_investor">@oak_investor</a> · ♥ 42 · <a href="https://x.com/oak_investor/status/2127840879415038002">▶ Video</a></sub><br>
-<sub>A browser-based multiplayer conquest strategy game with a single-player mode, private worlds for friends and voice chat, with about 2,200 active players. Built with Claude Opus 5.5 and audited with Fable 5.2.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — a shadow-puppet action game"></a><br>
 <b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — a shadow-puppet action game</a></b><br>
-<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 35 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 47 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Video</a></sub><br>
 <sub>A 3D action game in a Chinese paper-cut shadow-puppet style, with ink-lacquer reflections, shockwave ripples, arrow parries and shield-breaking heavy slashes. Orchestrated by Fable 5.2 and executed by Opus 5.5, with models from Tripo; playable in the browser.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://world-domination.lol"><img src="../assets/gifs/809.gif" width="100%" alt="World Domination — a multiplayer conquest strategy game"></a><br>
+<b><a href="https://world-domination.lol">World Domination — a multiplayer conquest strategy game</a></b><br>
+<sub>🆕 · <a href="https://x.com/oak_investor">@oak_investor</a> · ♥ 42 · <a href="https://x.com/oak_investor/status/2127840879415038002">▶ Video</a></sub><br>
+<sub>A browser-based multiplayer conquest strategy game with a single-player mode, private worlds for friends and voice chat, with about 2,200 active players. Built with Claude Opus 5.5 and audited with Fable 5.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59"><img src="../assets/gifs/251.gif" width="100%" alt="Crayon Motors"></a><br>
@@ -383,14 +389,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 34 · <a href="https://x.com/TusharXo/status/2103996624573968748">▶ Video</a></sub><br>
 <sub>A city driving game shipped with Claude Opus 5.5 on Crayon, with story missions, a city map and on-foot exploring.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gordensun.github.io/last-firewall/"><img src="../assets/gifs/253.gif" width="100%" alt="LAST FIREWALL"></a><br>
 <b><a href="https://gordensun.github.io/last-firewall/">LAST FIREWALL</a></b><br>
 <sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 30 · <a href="https://x.com/Gorden_Sun/status/2102941966556434610">▶ Video</a></sub><br>
 <sub>A bullet-hell survival game made with Opus 5.5, playable from the first build.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="../assets/gifs/254.gif" width="100%" alt="Neon Arcade Pinball: Game Center NOVA"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova">Neon Arcade Pinball: Game Center NOVA</a></b><br>
@@ -403,14 +409,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ Video</a></sub><br>
 <sub>Play the first chapter of an adventure game that is a single 700 KB HTML file, vibe coded from scratch in 8 hours. No three.js: Opus 5.5 built its own WebGL2 engine, with Magnific MCP only for the sound.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss"></a><br>
 <b><a href="https://sael.net/final-boss">The Final Boss</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 22 · <a href="https://x.com/RyanSael/status/2102970980398489940">▶ Video</a></sub><br>
 <sub>A miniature boss arena made with Opus 5.5: one golden lightning dragon and three knocked-out rivals.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://transformer.scottsun.io"><img src="../assets/gifs/259.gif" width="100%" alt="Transformer"></a><br>
 <b><a href="https://transformer.scottsun.io">Transformer</a></b><br>
@@ -423,20 +429,28 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/lucaxyzz">@lucaxyzz</a> · ♥ 17 · <a href="https://x.com/lucaxyzz/status/2104198092845420553">▶ Video</a></sub><br>
 <sub>A God of War-style action game built with Opus 5.5 over three days: escape Tartarus across four acts with chained-blade combos, launchers and magic. The teaser was recorded in-game.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/VQ56Wm3YmqWxbQW7kdAbMy"><img src="../assets/gifs/815.gif" width="100%" alt="Latte Art — a scored latte art game"></a><br>
+<b><a href="https://claude.ai/artifact/VQ56Wm3YmqWxbQW7kdAbMy">Latte Art — a scored latte art game</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 16 · <a href="https://x.com/jayypatel18/status/2128490185780318459">Post</a></sub><br>
+<sub>A latte art game built by Opus 5.5: pour the milk, make a pattern, get a score. The author’s best is 88 and nobody has hit 100 yet.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://homie.rocks/span-nine/"><img src="../assets/gifs/261.gif" width="100%" alt="Span Nine, an online multiplayer space racer"></a><br>
 <b><a href="https://homie.rocks/span-nine/">Span Nine, an online multiplayer space racer</a></b><br>
 <sub><a href="https://x.com/Ryancampbell">@Ryancampbell</a> · ♥ 13 · <a href="https://x.com/Ryancampbell/status/2105160746363662816">▶ Video</a></sub><br>
 <sub>A kart game Opus 5.1 first turned into a space racer, which Opus 5.5 then polished and made online multiplayer. Plays in the browser on desktop, phone or TV.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://contAInment.replit.app"><img src="../assets/gifs/262.gif" width="100%" alt="Containment"></a><br>
 <b><a href="https://contAInment.replit.app">Containment</a></b><br>
 <sub><a href="https://x.com/JacobEisner4">@JacobEisner4</a> · ♥ 13 · <a href="https://x.com/JacobEisner4/status/2104348180473393318">▶ Video</a></sub><br>
 <sub>A Meta Quest horror game from one prompt on Replit with Opus 5.5: contain an AI trying to escape training. Voices, textures and animation are all generated; plays on web or VR.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://turbo-kart-gp-6e9.pages.dev/"><img src="../assets/gifs/263.gif" width="100%" alt="Turbo Kart GP"></a><br>
 <b><a href="https://turbo-kart-gp-6e9.pages.dev/">Turbo Kart GP</a></b><br>
@@ -449,14 +463,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/MQuy90">@MQuy90</a> · ♥ 12 · <a href="https://x.com/MQuy90/status/2104910127237398789">▶ Video</a></sub><br>
 <sub>A Pokémon tower-defence RPG made with Opus 5.5: story mode, a map builder and co-op for 2 to 6 players.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP"><img src="../assets/gifs/265.gif" width="100%" alt="The Kite"></a><br>
 <b><a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP">The Kite</a></b><br>
 <sub><a href="https://x.com/madebyayush">@madebyayush</a> · ♥ 10 · <a href="https://x.com/madebyayush/status/2104809870109311056">▶ Video</a></sub><br>
 <sub>A small game from one prompt: play a kid chasing a lost kite.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival"><img src="../assets/gifs/266.gif" width="100%" alt="LASTFALL"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival">LASTFALL</a></b><br>
@@ -470,14 +484,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/phildani7">@phildani7</a> · ♥ 6 · <a href="https://x.com/phildani7/status/2104426781923237926">▶ Video</a></sub><br>
 <sub>A river boat race game made with Opus 5.5, inspired by another creator's scene.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://avengers-last-stand.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="Avengers: Last Stand"></a><br>
 <b><a href="https://avengers-last-stand.vercel.app">Avengers: Last Stand</a></b><br>
 <sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 5 · <a href="https://x.com/riccoasi/status/2104950830927601769">▶ Video</a></sub><br>
 <sub>A Vampire Survivors-style game, Avengers edition: one hero against 400 enemies, you only move and weapons fire on their own. Opus 5.5 made the game and the trailer.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/breakwater-3v3-moba?play=1&mode=fullscreen"><img src="../assets/gifs/269.gif" width="100%" alt="Breakwater, a 3v3 MOBA"></a><br>
 <b><a href="https://www.aigameshare.com/games/breakwater-3v3-moba?play=1&mode=fullscreen">Breakwater, a 3v3 MOBA</a></b><br>
@@ -490,14 +504,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/clunk_games">@clunk_games</a> · ♥ 5 · <a href="https://x.com/clunk_games/status/2104406342643634376">▶ Video</a></sub><br>
 <sub>Three small block games (tower, smash, puzzle) built with Opus 5.5, playable in the browser on phone or PC.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://flipclash.hii-studio.com/?auto=1&theme=city"><img src="../assets/gifs/271.gif" width="100%" alt="FLIP CLASH city"></a><br>
 <b><a href="https://flipclash.hii-studio.com/?auto=1&theme=city">FLIP CLASH city</a></b><br>
 <sub><a href="https://x.com/hii_studio_jp">@hii_studio_jp</a> · ♥ 5 · <a href="https://x.com/hii_studio_jp/status/2104324888748236995">▶ Video</a></sub><br>
 <sub>The background of the creator's territory game was a single picture; Opus 5.5 built a whole city under the board in Three.js.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://israelfemiojo.github.io/talk-me-into-it/?x=1"><img src="../assets/gifs/272.gif" width="100%" alt="Talk Me Into It"></a><br>
 <b><a href="https://israelfemiojo.github.io/talk-me-into-it/?x=1">Talk Me Into It</a></b><br>
@@ -510,8 +524,6 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/BennettSchwartz">@BennettSchwartz</a> · ♥ 4 · <a href="https://x.com/BennettSchwartz/status/2104791643107000437">Post</a></sub><br>
 <sub>A Balatro-style hold 'em poker game made with Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://volleyball-zeta.vercel.app/"><img src="../assets/gifs/274.gif" width="100%" alt="Volley Rally, 3D volleyball"></a><br>
 <b><a href="https://volleyball-zeta.vercel.app/">Volley Rally, 3D volleyball</a></b><br>
@@ -519,6 +531,8 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>A 3D volleyball game made with Claude Opus 5.5, no download or sign-up: you and bot teammates against another bot team, from 2v2 on the beach to 6v6 in a packed arena.</sub><br>
 <sub><a href="https://claude.ai/artifact/NrALsZ2XnAbdcrHJidRpi3">Artifact version</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://otter-game-two.vercel.app/"><img src="../assets/gifs/275.gif" width="100%" alt="Devin vs. the Backlog"></a><br>
 <b><a href="https://otter-game-two.vercel.app/">Devin vs. the Backlog</a></b><br>
@@ -531,14 +545,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 3 · <a href="https://x.com/riccoasi/status/2104761613433831490">▶ Video</a></sub><br>
 <sub>An Avengers vs DC real-time strategy game Opus 5.5 built in Godot, playable in the browser: two factions, each with 12 buildings, 8 infantry, 12 vehicles and 4 aircraft. It made the trailer too.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.fierro.ai"><img src="../assets/gifs/278.gif" width="100%" alt="Fierro: a RAF dogfight over London"></a><br>
 <b><a href="https://www.fierro.ai">Fierro: a RAF dogfight over London</a></b><br>
 <sub><a href="https://x.com/hunchcapital">@hunchcapital</a> · ♥ 3 · <a href="https://x.com/hunchcapital/status/2104451132001276348">Post</a></sub><br>
 <sub>A RAF dogfight game over London the creator built over a weekend with Opus 5.5.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://marcomori.net/play/x"><img src="../assets/gifs/279.gif" width="100%" alt="Squish Club"></a><br>
 <b><a href="https://marcomori.net/play/x">Squish Club</a></b><br>
@@ -551,14 +565,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/angie_carel">@angie_carel</a> · ♥ 3 · <a href="https://x.com/angie_carel/status/2103876982819954689">▶ Video</a></sub><br>
 <sub>Meant as a test of Opus 5.5 on jelly textures (reflections, transparency, wobble), it turned into a game the creator's son played all the way home.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://discodino.netlify.app"><img src="../assets/gifs/281.gif" width="100%" alt="DiscoDino: Lost Worlds"></a><br>
 <b><a href="https://discodino.netlify.app">DiscoDino: Lost Worlds</a></b><br>
 <sub><a href="https://x.com/goethecoin">@goethecoin</a> · ♥ 3 · <a href="https://x.com/goethecoin/status/2104376288127684938">Post</a></sub><br>
 <sub>A pixel-art game built with Opus 5.5: track down and photograph 50 prehistoric creatures across 11 levels, in the browser on phone or desktop.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pelican-ride.vercel.app/"><img src="../assets/gifs/283.gif" width="100%" alt="Pelican Ride"></a><br>
 <b><a href="https://pelican-ride.vercel.app/">Pelican Ride</a></b><br>
@@ -571,14 +585,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/yelnur_k">@yelnur_k</a> · ♥ 2 · <a href="https://x.com/yelnur_k/status/2105046481136717901">▶ Video</a></sub><br>
 <sub>A detective game about AI agents going rogue and firing their boss, set on a fictional Mac desktop and built with Opus 5.5 and Three.js.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://minimart-lab.pages.dev"><img src="../assets/gifs/285.gif" width="100%" alt="Mini Mart Lab"></a><br>
 <b><a href="https://minimart-lab.pages.dev">Mini Mart Lab</a></b><br>
 <sub><a href="https://x.com/EdMo98078602">@EdMo98078602</a> · ♥ 2 · <a href="https://x.com/EdMo98078602/status/2104428535620493402">▶ Video</a></sub><br>
 <sub>A full 3D game Opus 5.5 built in one weekend, free in the browser.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://emberglade.agentcell.app"><img src="../assets/gifs/286.gif" width="100%" alt="Emberglade"></a><br>
 <b><a href="https://emberglade.agentcell.app">Emberglade</a></b><br>
@@ -591,14 +605,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/worldofray">@worldofray</a> · ♥ 1 · <a href="https://x.com/worldofray/status/2104711402867105935">▶ Video</a></sub><br>
 <sub>A hard but fun motorbike racing game inspired by the Honda RC30, made on a $20 Pro plan with about 15% of a week's usage and only one reference image of the bike.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://landslide-escape.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Landslide, an escape game"></a><br>
 <b><a href="https://landslide-escape.vercel.app/">Landslide, an escape game</a></b><br>
 <sub><a href="https://x.com/RAJKATAJJ">@RAJKATAJJ</a> · ♥ 1 · <a href="https://x.com/RAJKATAJJ/status/2104613479420498354">Post</a></sub><br>
 <sub>A landslide escape game made with Claude Opus 5.5; the creator says it took over a day and 30M tokens.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://thepaninosoffline.itch.io/carry-the-ring"><img src="../assets/gifs/289.gif" width="100%" alt="Carry the Ring"></a><br>
 <b><a href="https://thepaninosoffline.itch.io/carry-the-ring">Carry the Ring</a></b><br>
@@ -611,14 +625,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/trankhac_vy">@trankhac_vy</a> · ♥ 1 · <a href="https://x.com/trankhac_vy/status/2104530933345116651">Post</a></sub><br>
 <sub>A 3-minute package-delivery game for Vietnamese players, built with leftover Opus 5.5 usage.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dawnroll.vercel.app"><img src="../assets/gifs/291.gif" width="100%" alt="Dawnroll"></a><br>
 <b><a href="https://dawnroll.vercel.app">Dawnroll</a></b><br>
 <sub><a href="https://x.com/Nickxyzn">@Nickxyzn</a> · ♥ 1 · <a href="https://x.com/Nickxyzn/status/2102543532309270803">Post</a></sub><br>
 <sub>A browser game made with Claude Opus 5.5 in Claude Code, using three.js and Rapier.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://playgama.ai/play/xjwew3t3ze"><img src="../assets/gifs/292.gif" width="100%" alt="Harbor Chef"></a><br>
 <b><a href="https://playgama.ai/play/xjwew3t3ze">Harbor Chef</a></b><br>
@@ -631,14 +645,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/worldpeace289">@worldpeace289</a> · ♥ 0 · <a href="https://x.com/worldpeace289/status/2105185212355535294">Post</a></sub><br>
 <sub>A 3D table tennis game made with Opus 5.5 in an hour.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://the-most-annoying-game-ever.netlify.app/"><img src="../assets/gifs/294.gif" width="100%" alt="The Most Annoying Game Ever"></a><br>
 <b><a href="https://the-most-annoying-game-ever.netlify.app/">The Most Annoying Game Ever</a></b><br>
 <sub><a href="https://x.com/vdavi_d">@vdavi_d</a> · ♥ 0 · <a href="https://x.com/vdavi_d/status/2104506292601794764">Post</a></sub><br>
 <sub>A deliberately annoying little game Opus 5.5 made in one shot; best played on a computer.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://underwritten.netlify.app"><img src="../assets/gifs/295.gif" width="100%" alt="Underwritten, an insurance strategy game"></a><br>
 <b><a href="https://underwritten.netlify.app">Underwritten, an insurance strategy game</a></b><br>
@@ -652,14 +666,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>The Opus 5.5 version of Pixel Flow 3D; the creator also posted a Sonnet 5.5 version to compare.</sub><br>
 <sub><a href="https://pixel-flow-sonnet.longmaba.workers.dev">Sonnet 5.5 version</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://archer-tower.web.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Tower Archer, a retro archery game"></a><br>
 <b><a href="https://archer-tower.web.app/">Tower Archer, a retro archery game</a></b><br>
 <sub><a href="https://x.com/Fireupup">@Fireupup</a> · ♥ 0 · <a href="https://x.com/Fireupup/status/2104909575820653004">▶ Video</a></sub><br>
 <sub>A remake of a retro archery tower-defense game with Opus 5.5: draw your bow from the tower across 21 levels. Free to play.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://mbranni03.github.io/smackdown/"><img src="../assets/gifs/298.gif" width="100%" alt="Supa Smackdown"></a><br>
 <b><a href="https://mbranni03.github.io/smackdown/">Supa Smackdown</a></b><br>
@@ -672,8 +686,6 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/QianxWang">@QianxWang</a> · ♥ 0 · <a href="https://x.com/QianxWang/status/2104484460926472275">Post</a></sub><br>
 <sub>A 3D take on Don't Starve, built with two prompts to Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ishtian-revee.github.io/zig-zag-dash/"><img src="../assets/gifs/300.gif" width="100%" alt="Zig Zag Dash"></a><br>
 <b><a href="https://ishtian-revee.github.io/zig-zag-dash/">Zig Zag Dash</a></b><br>

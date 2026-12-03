@@ -169,6 +169,12 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Eine Blade-Runner-Straßenszene in Unreal Engine 5.8 mit Claude nachgebaut, samt komplettem Breakdown"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Eine Blade-Runner-Straßenszene in Unreal Engine 5.8 mit Claude nachgebaut, samt komplettem Breakdown</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/gmi_cloud/status/2102950788641501367"><img src="../assets/gifs/323.gif" width="100%" alt="Sakura Crossing in 2 Stunden"></a><br>
 <b><a href="https://x.com/gmi_cloud/status/2102950788641501367">Sakura Crossing in 2 Stunden</a></b><br>
 <sub><a href="https://x.com/gmi_cloud">@gmi_cloud</a> · ♥ 1.9k · <a href="https://x.com/gmi_cloud/status/2102950788641501367">▶ Video</a></sub><br>
@@ -180,24 +186,18 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <sub><a href="https://x.com/hectorVFX">@hectorVFX</a> · ♥ 1.9k · <a href="https://x.com/hectorVFX/status/2111435045109903540">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hajimetwi3/status/2104381179151753464"><img src="../assets/gifs/224.gif" width="100%" alt="Eine Echtzeit-Simulation einer Küstenlinie"></a><br>
 <b><a href="https://x.com/hajimetwi3/status/2104381179151753464">Eine Echtzeit-Simulation einer Küstenlinie</a></b><br>
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.8k · <a href="https://x.com/hajimetwi3/status/2104381179151753464">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ainthropos/status/2109718931409699043"><img src="../assets/gifs/225.gif" width="100%" alt="Eine 3D-Welt, in einem 24-Stunden-Lauf gebaut"></a><br>
 <b><a href="https://x.com/Ainthropos/status/2109718931409699043">Eine 3D-Welt, in einem 24-Stunden-Lauf gebaut</a></b><br>
 <sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 1.8k · <a href="https://x.com/Ainthropos/status/2109718931409699043">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Eine Blade-Runner-Straßenszene in Unreal Engine 5.8 mit Claude nachgebaut, samt komplettem Breakdown"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Eine Blade-Runner-Straßenszene in Unreal Engine 5.8 mit Claude nachgebaut, samt komplettem Breakdown</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.8k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,7 +251,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="Vom Mietgrundriss über CAD zu Blender-Renderings"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">Vom Mietgrundriss über CAD zu Blender-Renderings</a></b><br>
-<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 878 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Video</a></sub><br>
+<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 879 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="Eine Wackelpudding-Wassermelone zum Schneiden"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">Eine Wackelpudding-Wassermelone zum Schneiden</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Video</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 643 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -411,7 +411,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/arixxbt/status/2108541814718292438"><img src="../assets/gifs/557.gif" width="100%" alt="Ein Zen-Garten, den du mit dem Cursor harkst"></a><br>
 <b><a href="https://x.com/arixxbt/status/2108541814718292438">Ein Zen-Garten, den du mit dem Cursor harkst</a></b><br>
-<sub><a href="https://x.com/arixxbt">@arixxbt</a> · ♥ 27 · <a href="https://x.com/arixxbt/status/2108541814718292438">▶ Video</a></sub><br>
+<sub><a href="https://x.com/arixxbt">@arixxbt</a> · ♥ 26 · <a href="https://x.com/arixxbt/status/2108541814718292438">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

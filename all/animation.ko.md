@@ -55,7 +55,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
 <sub>해질녘부터 블루아워까지의 몽생미셸을 three.js 코드만으로 만들고 1분짜리 영상으로 오프라인 렌더링했습니다. Opus 5.5로 만들었고 소스가 공개되어 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -69,7 +69,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — 도자기 인형이 바다로 가는 Blender 단편"></a><br>
 <b><a href="https://github.com/ilkerzg/noise-blender">NOISE — 도자기 인형이 바다로 가는 Blender 단편</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 8 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 영상</a></sub><br>
 <sub>3분 30초 분량의 Blender 단편입니다. 공장에서 찍혀 나온 도자기 인형이 버려진 도형들의 구덩이에 떨어졌다가 기어 나와 평원, 폐허, 초원, 밤을 지나 새벽 바다에 이르러 사람이 됩니다. 세트, 숏, 연기, 사운드는 모두 저장소의 Python 스크립트로 만들었고 Blender MCP, Opus 5.5, fal MCP를 썼습니다.</sub>
 </td>
 </tr>

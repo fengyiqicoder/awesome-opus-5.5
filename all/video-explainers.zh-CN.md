@@ -217,7 +217,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2102583898865873225"><img src="../assets/gifs/394.gif" width="100%" alt="2 分 38 秒回顾中华上下五千年"></a><br>
 <b><a href="https://x.com/akokoi1/status/2102583898865873225">2 分 38 秒回顾中华上下五千年</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 705 · <a href="https://x.com/akokoi1/status/2102583898865873225">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 704 · <a href="https://x.com/akokoi1/status/2102583898865873225">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -231,7 +231,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="Opus 5.5 讲自己是怎么来的"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">Opus 5.5 讲自己是怎么来的</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="每段都换风格的递归讲解视频"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">每段都换风格的递归讲解视频</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="以旋转轴讲工程史的动画"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">以旋转轴讲工程史的动画</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 481 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/apoorveth/status/2104034850172985417"><img src="../assets/gifs/442.gif" width="100%" alt="以太坊简史"></a><br>
 <b><a href="https://x.com/apoorveth/status/2104034850172985417">以太坊简史</a></b><br>
-<sub><a href="https://x.com/apoorveth">@apoorveth</a> · ♥ 366 · <a href="https://x.com/apoorveth/status/2104034850172985417">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/apoorveth">@apoorveth</a> · ♥ 365 · <a href="https://x.com/apoorveth/status/2104034850172985417">▶ 视频</a></sub><br>
 
 </td>
 </tr>

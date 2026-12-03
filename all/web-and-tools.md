@@ -204,7 +204,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide: a liquid-glass sidebar for Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: a liquid-glass sidebar for Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Video</a></sub><br>
 <sub>A small pill on the edge of the screen with clipboard history, screenshot and record buttons, recent captures, a file shelf, todos and what is playing. Open source, built with Opus 5.5.</sub>
 </td>
 </tr>
@@ -253,7 +253,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="Jinian — a snow globe Christmas e-card"></a><br>
 <b><a href="http://jinianpost.com">Jinian — a snow globe Christmas e-card</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 44 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 45 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Video</a></sub><br>
 <sub>Put your photos into a snow globe card: shake the phone to make it snow, wind it up to play music and press a wax seal with a snap. The recipient sees how many turns you wound, and on Christmas Eve the snow turns gold. Coded with Opus 5.5, images by GPT Image 2.6.</sub>
 </td>
 <td width="33%" valign="top">

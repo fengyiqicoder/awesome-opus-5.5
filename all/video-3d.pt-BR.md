@@ -169,6 +169,12 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Uma rua de Blade Runner recriada no Unreal Engine 5.8 com Claude, com o making-of completo"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Uma rua de Blade Runner recriada no Unreal Engine 5.8 com Claude, com o making-of completo</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/gmi_cloud/status/2102950788641501367"><img src="../assets/gifs/323.gif" width="100%" alt="Sakura Crossing em 2 horas"></a><br>
 <b><a href="https://x.com/gmi_cloud/status/2102950788641501367">Sakura Crossing em 2 horas</a></b><br>
 <sub><a href="https://x.com/gmi_cloud">@gmi_cloud</a> · ♥ 1.9k · <a href="https://x.com/gmi_cloud/status/2102950788641501367">▶ Vídeo</a></sub><br>
@@ -180,24 +186,18 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <sub><a href="https://x.com/hectorVFX">@hectorVFX</a> · ♥ 1.9k · <a href="https://x.com/hectorVFX/status/2111435045109903540">▶ Vídeo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hajimetwi3/status/2104381179151753464"><img src="../assets/gifs/224.gif" width="100%" alt="Uma simulação de litoral em tempo real"></a><br>
 <b><a href="https://x.com/hajimetwi3/status/2104381179151753464">Uma simulação de litoral em tempo real</a></b><br>
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.8k · <a href="https://x.com/hajimetwi3/status/2104381179151753464">▶ Vídeo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ainthropos/status/2109718931409699043"><img src="../assets/gifs/225.gif" width="100%" alt="Um mundo 3D feito numa execução de 24 horas"></a><br>
 <b><a href="https://x.com/Ainthropos/status/2109718931409699043">Um mundo 3D feito numa execução de 24 horas</a></b><br>
 <sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 1.8k · <a href="https://x.com/Ainthropos/status/2109718931409699043">▶ Vídeo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Uma rua de Blade Runner recriada no Unreal Engine 5.8 com Claude, com o making-of completo"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Uma rua de Blade Runner recriada no Unreal Engine 5.8 com Claude, com o making-of completo</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.8k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,7 +251,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="Uma planta de aluguel para CAD e renders no Blender"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">Uma planta de aluguel para CAD e renders no Blender</a></b><br>
-<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 878 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 879 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="Uma melancia de gelatina que dá para fatiar"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">Uma melancia de gelatina que dá para fatiar</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 643 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
@@ -411,7 +411,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/arixxbt/status/2108541814718292438"><img src="../assets/gifs/557.gif" width="100%" alt="Um jardim zen que você rastela com o cursor"></a><br>
 <b><a href="https://x.com/arixxbt/status/2108541814718292438">Um jardim zen que você rastela com o cursor</a></b><br>
-<sub><a href="https://x.com/arixxbt">@arixxbt</a> · ♥ 27 · <a href="https://x.com/arixxbt/status/2108541814718292438">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/arixxbt">@arixxbt</a> · ♥ 26 · <a href="https://x.com/arixxbt/status/2108541814718292438">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

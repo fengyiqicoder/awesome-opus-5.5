@@ -55,7 +55,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
 <sub>黄昏到蓝调时刻的圣米歇尔山，整个场景用 three.js 代码搭出来，再离线渲染成一分钟短片；Opus 5.5 做的，源码公开</sub>
 </td>
 <td width="33%" valign="top">
@@ -69,7 +69,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE 瓷偶走向大海的 Blender 短片"></a><br>
 <b><a href="https://github.com/ilkerzg/noise-blender">NOISE 瓷偶走向大海的 Blender 短片</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 8 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 视频</a></sub><br>
 <sub>3 分半的 Blender 短片：一个瓷偶在工厂被压出来、掉进废弃形状的深坑，爬出来穿过平原、废墟、草地和黑夜，天亮走到海边时变成了人；场景、镜头、角色动作和音效全由仓库里的 Python 脚本生成，用 Blender MCP + Opus 5.5 + fal MCP 做的</sub>
 </td>
 </tr>

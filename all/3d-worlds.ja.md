@@ -1,4 +1,4 @@
-# 🌍 3D ワールドとシーン · 全 41 件
+# 🌍 3D ワールドとシーン · 全 42 件
 
 [← メインリストに戻る](../README.ja.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · **日本語** · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -28,16 +28,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab を自分の街に — 実寸大のメガファクトリー"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab を自分の街に — 実寸大のメガファクトリー</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 動画</a></sub><br>
+<sub>地球最大の建物になる予定の Terafab を実寸大で再現。マンハッタンや自分の街に置いて大きさを確かめられます。Claude Opus 5.5 製。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="../assets/gifs/020.gif" width="100%" alt="Dark Souls のホログラムカード"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">Dark Souls のホログラムカード</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ 動画</a></sub><br>
 <sub>レイヤー分けした 2D アートと深度マップに、剣やカードの厚みなどの 3D 要素を組み合わせたホログラムカード。Opus 5.5 で制作。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab を自分の街に — 実寸大のメガファクトリー"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab を自分の街に — 実寸大のメガファクトリー</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 動画</a></sub><br>
-<sub>地球最大の建物になる予定の Terafab を実寸大で再現。マンハッタンや自分の街に置いて大きさを確かめられます。Claude Opus 5.5 製。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -78,7 +78,7 @@
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre：エヴァンゲリオンがテーマのシーン"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre：エヴァンゲリオンがテーマのシーン</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 動画</a></sub><br>
 <sub>『新世紀エヴァンゲリオン』を題材にした Three.js と WebGL の実験。プロンプト 3 つ、約 45 分で制作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -173,7 +173,7 @@
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="../assets/gifs/089.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 306 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 動画</a></sub><br>
 <sub>Unreal Engine のライティングと Nanite の仕組みを参考にした Rust + WebGPU のライブラリ。ブラウザで Unreal 並みの品質を目指す。Opus 5.5 Medium、合計 1 時間 20 分。</sub>
 </td>
 <td width="33%" valign="top">
@@ -193,7 +193,7 @@
 <td width="33%" valign="top">
 <a href="https://ask.jig.com/j/mVwDz2UfKSat"><img src="../assets/gifs/103.gif" width="100%" alt="Game Boy の中身"></a><br>
 <b><a href="https://ask.jig.com/j/mVwDz2UfKSat">Game Boy の中身</a></b><br>
-<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 187 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 188 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ 動画</a></sub><br>
 <sub>1 つのプロンプトで作った完全に遊べる Game Boy。テトリスを遊び、本体の中も見られる。Opus 5.5 と Jig で制作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -277,6 +277,12 @@
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ 動画</a></sub><br>
 <sub>Opus 5.5 が光る粒子とリボン状のストロークで描き直したサンタモニカのビーチ。プロモ動画も Opus 5.5 製。</sub><br>
 <sub><a href="https://github.com/ishuagrawal/particle-beach">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — 無人クリーンルームのチップ巨大工場"></a><br>
+<b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — 無人クリーンルームのチップ巨大工場</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ 動画</a></sub><br>
+<sub>Opus 5.5 が Terafab の内部を想像し、誰もいないクリーンルームで稼働させた作品。1つのホールに720台の装置、48台の EUV 露光装置、そして壊れたモジュールを交換するために設計したロボット（部品363点）。ボトルネックはどこか当ててみてください。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D、朝のジョギング"></a><br>

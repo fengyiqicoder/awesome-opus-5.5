@@ -169,6 +169,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Claude로 Unreal Engine 5.8에서 재현한 블레이드 러너 거리 장면, 전체 제작 과정 포함"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Claude로 Unreal Engine 5.8에서 재현한 블레이드 러너 거리 장면, 전체 제작 과정 포함</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/gmi_cloud/status/2102950788641501367"><img src="../assets/gifs/323.gif" width="100%" alt="2시간 만에 만든 Sakura Crossing"></a><br>
 <b><a href="https://x.com/gmi_cloud/status/2102950788641501367">2시간 만에 만든 Sakura Crossing</a></b><br>
 <sub><a href="https://x.com/gmi_cloud">@gmi_cloud</a> · ♥ 1.9k · <a href="https://x.com/gmi_cloud/status/2102950788641501367">▶ 영상</a></sub><br>
@@ -180,24 +186,18 @@
 <sub><a href="https://x.com/hectorVFX">@hectorVFX</a> · ♥ 1.9k · <a href="https://x.com/hectorVFX/status/2111435045109903540">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hajimetwi3/status/2104381179151753464"><img src="../assets/gifs/224.gif" width="100%" alt="실시간 해안선 시뮬레이션"></a><br>
 <b><a href="https://x.com/hajimetwi3/status/2104381179151753464">실시간 해안선 시뮬레이션</a></b><br>
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.8k · <a href="https://x.com/hajimetwi3/status/2104381179151753464">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ainthropos/status/2109718931409699043"><img src="../assets/gifs/225.gif" width="100%" alt="24시간 한 번 돌려 만든 3D 세계"></a><br>
 <b><a href="https://x.com/Ainthropos/status/2109718931409699043">24시간 한 번 돌려 만든 3D 세계</a></b><br>
 <sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 1.8k · <a href="https://x.com/Ainthropos/status/2109718931409699043">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Claude로 Unreal Engine 5.8에서 재현한 블레이드 러너 거리 장면, 전체 제작 과정 포함"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Claude로 Unreal Engine 5.8에서 재현한 블레이드 러너 거리 장면, 전체 제작 과정 포함</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.8k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="임대 평면도에서 CAD, Blender 렌더까지"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">임대 평면도에서 CAD, Blender 렌더까지</a></b><br>
-<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 878 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 879 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="자를 수 있는 젤리 수박"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">자를 수 있는 젤리 수박</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 643 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -411,7 +411,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/arixxbt/status/2108541814718292438"><img src="../assets/gifs/557.gif" width="100%" alt="커서로 갈퀴질하는 젠 가든"></a><br>
 <b><a href="https://x.com/arixxbt/status/2108541814718292438">커서로 갈퀴질하는 젠 가든</a></b><br>
-<sub><a href="https://x.com/arixxbt">@arixxbt</a> · ♥ 27 · <a href="https://x.com/arixxbt/status/2108541814718292438">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/arixxbt">@arixxbt</a> · ♥ 26 · <a href="https://x.com/arixxbt/status/2108541814718292438">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

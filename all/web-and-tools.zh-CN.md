@@ -204,7 +204,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide Windows 液态玻璃侧边栏"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide Windows 液态玻璃侧边栏</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
 <sub>屏幕边上的液态玻璃风格侧边栏：剪贴板历史、截图录屏、最近截图、文件架、待办和正在播放，用 Opus 5.5 做的开源 Windows 工具</sub>
 </td>
 </tr>
@@ -253,7 +253,7 @@
 <td width="33%" valign="top">
 <a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 雪花球圣诞电子贺卡"></a><br>
 <b><a href="http://jinianpost.com">寄念 雪花球圣诞电子贺卡</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 44 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 45 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 视频</a></sub><br>
 <sub>把纪念照片装进雪花球的圣诞电子贺卡：手机摇一摇会下雪、拧发条会唱歌、盖火漆有「啪」一声，对方能看到你拧了几圈发条，平安夜雪会变成金色；Opus 5.5 写代码，GPT Image 2.6 出图</sub>
 </td>
 <td width="33%" valign="top">

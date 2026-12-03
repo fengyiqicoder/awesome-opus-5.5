@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/prasenx/status/2124137226452013553"><img src="../assets/gifs/205.gif" width="100%" alt="Claude가 아름답다고 느끼는 모든 것에 관한 영화"></a><br>
 <b><a href="https://x.com/prasenx/status/2124137226452013553">Claude가 아름답다고 느끼는 모든 것에 관한 영화</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 2.6k · <a href="https://x.com/prasenx/status/2124137226452013553">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 2.5k · <a href="https://x.com/prasenx/status/2124137226452013553">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -383,7 +383,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="모든 게 이상한 방탈출 게임 홍보 영상"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">모든 게 이상한 방탈출 게임 홍보 영상</a></b><br>
-<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 824 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 823 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -397,13 +397,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="Runaway 가사 영상"></a><br>
 <b><a href="https://x.com/blueemi99/status/2104323319365275785">Runaway 가사 영상</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 772 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="모든 프레임이 코드인 호러 단편 — Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">모든 프레임이 코드인 호러 단편 — Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 744 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 747 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -471,13 +471,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="뮤직비디오: CodeRabbit 토끼의 일생"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">뮤직비디오: CodeRabbit 토끼의 일생</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="실사 산책 vlog에 합성한 애니메이션 리포터, 영상 생성 AI 없이"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">실사 산책 vlog에 합성한 애니메이션 리포터, 영상 생성 AI 없이</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 461 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 462 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -557,7 +557,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/oozn/status/2103482545111232946"><img src="../assets/gifs/460.gif" width="100%" alt="애니메이션으로 본 스티브 잡스의 일생"></a><br>
 <b><a href="https://x.com/oozn/status/2103482545111232946">애니메이션으로 본 스티브 잡스의 일생</a></b><br>
-<sub><a href="https://x.com/oozn">@oozn</a> · ♥ 244 · <a href="https://x.com/oozn/status/2103482545111232946">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/oozn">@oozn</a> · ♥ 245 · <a href="https://x.com/oozn/status/2103482545111232946">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -643,7 +643,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Avinash25467/status/2104007585166991778"><img src="../assets/gifs/499.gif" width="100%" alt="소련 편집 영상"></a><br>
 <b><a href="https://x.com/Avinash25467/status/2104007585166991778">소련 편집 영상</a></b><br>
-<sub><a href="https://x.com/Avinash25467">@Avinash25467</a> · ♥ 124 · <a href="https://x.com/Avinash25467/status/2104007585166991778">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Avinash25467">@Avinash25467</a> · ♥ 123 · <a href="https://x.com/Avinash25467/status/2104007585166991778">▶ 영상</a></sub><br>
 
 </td>
 </tr>

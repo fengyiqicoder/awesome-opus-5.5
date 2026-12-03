@@ -217,7 +217,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2102583898865873225"><img src="../assets/gifs/394.gif" width="100%" alt="5.000 Jahre chinesische Geschichte in 2:38"></a><br>
 <b><a href="https://x.com/akokoi1/status/2102583898865873225">5.000 Jahre chinesische Geschichte in 2:38</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 705 · <a href="https://x.com/akokoi1/status/2102583898865873225">▶ Video</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 704 · <a href="https://x.com/akokoi1/status/2102583898865873225">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -231,7 +231,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="Opus 5.5 über die Geschichte seiner Entstehung"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">Opus 5.5 über die Geschichte seiner Entstehung</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="Ein Rekursions-Erklärvideo, das bei jedem Schritt den Stil wechselt"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">Ein Rekursions-Erklärvideo, das bei jedem Schritt den Stil wechselt</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="Eine Geschichte der Technik, erzählt über die Drehachse"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">Eine Geschichte der Technik, erzählt über die Drehachse</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 481 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/apoorveth/status/2104034850172985417"><img src="../assets/gifs/442.gif" width="100%" alt="Die Geschichte von Ethereum"></a><br>
 <b><a href="https://x.com/apoorveth/status/2104034850172985417">Die Geschichte von Ethereum</a></b><br>
-<sub><a href="https://x.com/apoorveth">@apoorveth</a> · ♥ 366 · <a href="https://x.com/apoorveth/status/2104034850172985417">▶ Video</a></sub><br>
+<sub><a href="https://x.com/apoorveth">@apoorveth</a> · ♥ 365 · <a href="https://x.com/apoorveth/status/2104034850172985417">▶ Video</a></sub><br>
 
 </td>
 </tr>

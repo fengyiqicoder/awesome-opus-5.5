@@ -217,7 +217,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2102583898865873225"><img src="../assets/gifs/394.gif" width="100%" alt="2분 38초로 보는 중국 5천 년 역사"></a><br>
 <b><a href="https://x.com/akokoi1/status/2102583898865873225">2분 38초로 보는 중국 5천 년 역사</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 705 · <a href="https://x.com/akokoi1/status/2102583898865873225">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 704 · <a href="https://x.com/akokoi1/status/2102583898865873225">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -231,7 +231,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="자신이 탄생한 역사를 말하는 Opus 5.5"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">자신이 탄생한 역사를 말하는 Opus 5.5</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="단계마다 스타일이 바뀌는 재귀 설명"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">단계마다 스타일이 바뀌는 재귀 설명</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="회전축으로 풀어낸 공학의 역사"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">회전축으로 풀어낸 공학의 역사</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 481 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/apoorveth/status/2104034850172985417"><img src="../assets/gifs/442.gif" width="100%" alt="이더리움의 역사"></a><br>
 <b><a href="https://x.com/apoorveth/status/2104034850172985417">이더리움의 역사</a></b><br>
-<sub><a href="https://x.com/apoorveth">@apoorveth</a> · ♥ 366 · <a href="https://x.com/apoorveth/status/2104034850172985417">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/apoorveth">@apoorveth</a> · ♥ 365 · <a href="https://x.com/apoorveth/status/2104034850172985417">▶ 영상</a></sub><br>
 
 </td>
 </tr>

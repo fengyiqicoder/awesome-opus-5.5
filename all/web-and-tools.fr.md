@@ -204,7 +204,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide : une barre latérale en verre liquide pour Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide : une barre latérale en verre liquide pour Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vidéo</a></sub><br>
 <sub>Une petite pastille au bord de l'écran avec historique du presse-papiers, boutons de capture et d'enregistrement, captures récentes, une étagère à fichiers, une liste de tâches et le morceau en cours. Open source, réalisé avec Opus 5.5.</sub>
 </td>
 </tr>
@@ -253,7 +253,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 (Jinian) — une carte de Noël boule à neige"></a><br>
 <b><a href="http://jinianpost.com">寄念 (Jinian) — une carte de Noël boule à neige</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 44 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 45 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Vidéo</a></sub><br>
 <sub>Glissez vos photos dans une boule à neige : secouez le téléphone pour faire neiger, remontez le mécanisme pour lancer la musique et apposez un cachet de cire avec un « clac ». Le destinataire voit combien de tours vous avez remontés, et le soir de Noël la neige devient dorée. Code avec Opus 5.5, images avec GPT Image 2.6.</sub>
 </td>
 <td width="33%" valign="top">

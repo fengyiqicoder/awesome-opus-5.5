@@ -55,7 +55,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel in der Dämmerung und zur blauen Stunde"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel in der Dämmerung und zur blauen Stunde</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
 <sub>Der Mont-Saint-Michel von der Dämmerung bis zur blauen Stunde, komplett in Code mit three.js gebaut und offline zu einem einminütigen Film gerendert. Mit Opus 5.5 gemacht; der Quellcode ist öffentlich.</sub>
 </td>
 <td width="33%" valign="top">
@@ -69,7 +69,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — ein Blender-Kurzfilm über eine Porzellanfigur"></a><br>
 <b><a href="https://github.com/ilkerzg/noise-blender">NOISE — ein Blender-Kurzfilm über eine Porzellanfigur</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 8 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
 <sub>Ein dreieinhalbminütiger Blender-Kurzfilm: Eine Porzellanfigur wird in einer Fabrik gepresst, fällt in eine Grube ausrangierter Formen, klettert heraus und zieht durch Ebenen, Ruinen, eine Wiese und die Nacht, bis sie im Morgengrauen als Mensch das Meer erreicht. Sets, Einstellungen, Bewegungen und Ton stammen aus den Python-Skripten im Repo, gemacht mit Blender MCP, Opus 5.5 und fal MCP.</sub>
 </td>
 </tr>

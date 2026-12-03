@@ -169,6 +169,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Улица из «Бегущего по лезвию», воссозданная в Unreal Engine 5.8 с Claude, с полным разбором"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Улица из «Бегущего по лезвию», воссозданная в Unreal Engine 5.8 с Claude, с полным разбором</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/gmi_cloud/status/2102950788641501367"><img src="../assets/gifs/323.gif" width="100%" alt="Sakura Crossing за 2 часа"></a><br>
 <b><a href="https://x.com/gmi_cloud/status/2102950788641501367">Sakura Crossing за 2 часа</a></b><br>
 <sub><a href="https://x.com/gmi_cloud">@gmi_cloud</a> · ♥ 1.9k · <a href="https://x.com/gmi_cloud/status/2102950788641501367">▶ Видео</a></sub><br>
@@ -180,24 +186,18 @@
 <sub><a href="https://x.com/hectorVFX">@hectorVFX</a> · ♥ 1.9k · <a href="https://x.com/hectorVFX/status/2111435045109903540">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hajimetwi3/status/2104381179151753464"><img src="../assets/gifs/224.gif" width="100%" alt="Симуляция береговой линии в реальном времени"></a><br>
 <b><a href="https://x.com/hajimetwi3/status/2104381179151753464">Симуляция береговой линии в реальном времени</a></b><br>
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.8k · <a href="https://x.com/hajimetwi3/status/2104381179151753464">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ainthropos/status/2109718931409699043"><img src="../assets/gifs/225.gif" width="100%" alt="3D-мир, построенный за один 24-часовой прогон"></a><br>
 <b><a href="https://x.com/Ainthropos/status/2109718931409699043">3D-мир, построенный за один 24-часовой прогон</a></b><br>
 <sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 1.8k · <a href="https://x.com/Ainthropos/status/2109718931409699043">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Улица из «Бегущего по лезвию», воссозданная в Unreal Engine 5.8 с Claude, с полным разбором"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Улица из «Бегущего по лезвию», воссозданная в Unreal Engine 5.8 с Claude, с полным разбором</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.8k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="Планировка съёмной квартиры — в CAD — в рендеры Blender"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">Планировка съёмной квартиры — в CAD — в рендеры Blender</a></b><br>
-<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 878 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 879 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="Желейный арбуз, который можно резать"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">Желейный арбуз, который можно резать</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 643 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -411,7 +411,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/arixxbt/status/2108541814718292438"><img src="../assets/gifs/557.gif" width="100%" alt="Дзен-сад, который можно разравнивать курсором"></a><br>
 <b><a href="https://x.com/arixxbt/status/2108541814718292438">Дзен-сад, который можно разравнивать курсором</a></b><br>
-<sub><a href="https://x.com/arixxbt">@arixxbt</a> · ♥ 27 · <a href="https://x.com/arixxbt/status/2108541814718292438">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/arixxbt">@arixxbt</a> · ♥ 26 · <a href="https://x.com/arixxbt/status/2108541814718292438">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

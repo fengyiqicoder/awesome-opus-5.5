@@ -291,13 +291,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/condzxyz/status/2109454493415023080"><img src="../assets/gifs/375.gif" width="100%" alt="一句提示词 30 分钟剪完的视频"></a><br>
 <b><a href="https://x.com/condzxyz/status/2109454493415023080">一句提示词 30 分钟剪完的视频</a></b><br>
-<sub><a href="https://x.com/condzxyz">@condzxyz</a> · ♥ 857 · <a href="https://x.com/condzxyz/status/2109454493415023080">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/condzxyz">@condzxyz</a> · ♥ 858 · <a href="https://x.com/condzxyz/status/2109454493415023080">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/robj3d3/status/2103875898349088830"><img src="../assets/gifs/382.gif" width="100%" alt="一次做成的 15 秒动效简历"></a><br>
 <b><a href="https://x.com/robj3d3/status/2103875898349088830">一次做成的 15 秒动效简历</a></b><br>
-<sub><a href="https://x.com/robj3d3">@robj3d3</a> · ♥ 824 · <a href="https://x.com/robj3d3/status/2103875898349088830">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/robj3d3">@robj3d3</a> · ♥ 825 · <a href="https://x.com/robj3d3/status/2103875898349088830">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -349,21 +349,21 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/yoshi_visuals/status/2127029072429830199"><img src="../assets/gifs/805.gif" width="100%" alt="Claude Opus 5.5 × three.js 做的影像作品，没用视频生成 AI，镜头和细节都能用代码改"></a><br>
+<b><a href="https://x.com/yoshi_visuals/status/2127029072429830199">Claude Opus 5.5 × three.js 做的影像作品，没用视频生成 AI，镜头和细节都能用代码改</a></b><br>
+<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 614 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/seiiiiiiiiiiru/status/2102636308707287201"><img src="../assets/gifs/407.gif" width="100%" alt="Opus 操作 After Effects 做的发布视频"></a><br>
 <b><a href="https://x.com/seiiiiiiiiiiru/status/2102636308707287201">Opus 操作 After Effects 做的发布视频</a></b><br>
 <sub><a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · ♥ 612 · <a href="https://x.com/seiiiiiiiiiiru/status/2102636308707287201">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/yoshi_visuals/status/2127029072429830199"><img src="../assets/gifs/805.gif" width="100%" alt="Claude Opus 5.5 × three.js 做的影像作品，没用视频生成 AI，镜头和细节都能用代码改"></a><br>
-<b><a href="https://x.com/yoshi_visuals/status/2127029072429830199">Claude Opus 5.5 × three.js 做的影像作品，没用视频生成 AI，镜头和细节都能用代码改</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 612 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/superalesha/status/2103578446056321426"><img src="../assets/gifs/413.gif" width="100%" alt="把作者的 X 账号做成视频"></a><br>
 <b><a href="https://x.com/superalesha/status/2103578446056321426">把作者的 X 账号做成视频</a></b><br>
-<sub><a href="https://x.com/superalesha">@superalesha</a> · ♥ 566 · <a href="https://x.com/superalesha/status/2103578446056321426">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/superalesha">@superalesha</a> · ♥ 565 · <a href="https://x.com/superalesha/status/2103578446056321426">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -431,7 +431,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/prasenx/status/2103538744695693512"><img src="../assets/gifs/468.gif" width="100%" alt="一句提示词做的动效片"></a><br>
 <b><a href="https://x.com/prasenx/status/2103538744695693512">一句提示词做的动效片</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 207 · <a href="https://x.com/prasenx/status/2103538744695693512">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 208 · <a href="https://x.com/prasenx/status/2103538744695693512">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -511,7 +511,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/melvynx/status/2103714680577638493"><img src="../assets/gifs/509.gif" width="100%" alt="10 分钟做出的 Lumail 动效片"></a><br>
 <b><a href="https://x.com/melvynx/status/2103714680577638493">10 分钟做出的 Lumail 动效片</a></b><br>
-<sub><a href="https://x.com/melvynx">@melvynx</a> · ♥ 87 · <a href="https://x.com/melvynx/status/2103714680577638493">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/melvynx">@melvynx</a> · ♥ 88 · <a href="https://x.com/melvynx/status/2103714680577638493">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -537,7 +537,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Gorden_Sun/status/2105302007896797351"><img src="../assets/gifs/517.gif" width="100%" alt="卡点 3D 球体下坠动画"></a><br>
 <b><a href="https://x.com/Gorden_Sun/status/2105302007896797351">卡点 3D 球体下坠动画</a></b><br>
-<sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 73 · <a href="https://x.com/Gorden_Sun/status/2105302007896797351">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 74 · <a href="https://x.com/Gorden_Sun/status/2105302007896797351">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -643,7 +643,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/taziku_co/status/2103996938316296469"><img src="../assets/gifs/552.gif" width="100%" alt="只给网址做出的公司动效片"></a><br>
 <b><a href="https://x.com/taziku_co/status/2103996938316296469">只给网址做出的公司动效片</a></b><br>
-<sub><a href="https://x.com/taziku_co">@taziku_co</a> · ♥ 36 · <a href="https://x.com/taziku_co/status/2103996938316296469">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/taziku_co">@taziku_co</a> · ♥ 37 · <a href="https://x.com/taziku_co/status/2103996938316296469">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -995,19 +995,25 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/heyiammallik/status/2103837803587293397"><img src="../assets/gifs/660.gif" width="100%" alt="从作品集做出的 30 秒视频"></a><br>
+<b><a href="https://x.com/heyiammallik/status/2103837803587293397">从作品集做出的 30 秒视频</a></b><br>
+<sub><a href="https://x.com/heyiammallik">@heyiammallik</a> · ♥ 5 · <a href="https://x.com/heyiammallik/status/2103837803587293397">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="../assets/gifs/707.gif" width="100%" alt="一句话做的 30 秒融资片"></a><br>
 <b><a href="https://x.com/SPEARwtf/status/2103857153308029058">一句话做的 30 秒融资片</a></b><br>
 <sub><a href="https://x.com/SPEARwtf">@SPEARwtf</a> · ♥ 5 · <a href="https://x.com/SPEARwtf/status/2103857153308029058">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sudo_kiran/status/2103486573476254201"><img src="../assets/gifs/652.gif" width="100%" alt="Distilbook 产品讲解动效"></a><br>
 <b><a href="https://x.com/sudo_kiran/status/2103486573476254201">Distilbook 产品讲解动效</a></b><br>
 <sub><a href="https://x.com/sudo_kiran">@sudo_kiran</a> · ♥ 4 · <a href="https://x.com/sudo_kiran/status/2103486573476254201">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xiaoerzhan/status/2104076374281510985"><img src="../assets/gifs/653.gif" width="100%" alt="用代码「算」出来的 Omia 演示片"></a><br>
 <b><a href="https://x.com/xiaoerzhan/status/2104076374281510985">用代码「算」出来的 Omia 演示片</a></b><br>
@@ -1020,18 +1026,12 @@
 <sub><a href="https://x.com/mafuzurrahman01">@mafuzurrahman01</a> · ♥ 4 · <a href="https://x.com/mafuzurrahman01/status/2104020131273957453">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/tonytonggg/status/2104021942638674231"><img src="../assets/gifs/657.gif" width="100%" alt="一句提示词的 15 秒动效简历"></a><br>
 <b><a href="https://x.com/tonytonggg/status/2104021942638674231">一句提示词的 15 秒动效简历</a></b><br>
 <sub><a href="https://x.com/tonytonggg">@tonytonggg</a> · ♥ 4 · <a href="https://x.com/tonytonggg/status/2104021942638674231">▶ 视频</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/heyiammallik/status/2103837803587293397"><img src="../assets/gifs/660.gif" width="100%" alt="从作品集做出的 30 秒视频"></a><br>
-<b><a href="https://x.com/heyiammallik/status/2103837803587293397">从作品集做出的 30 秒视频</a></b><br>
-<sub><a href="https://x.com/heyiammallik">@heyiammallik</a> · ♥ 4 · <a href="https://x.com/heyiammallik/status/2103837803587293397">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1221,13 +1221,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Seanshenghao/status/2104018148550717639"><img src="../assets/gifs/739.gif" width="100%" alt="产品动效视频"></a><br>
+<b><a href="https://x.com/Seanshenghao/status/2104018148550717639">产品动效视频</a></b><br>
+<sub><a href="https://x.com/Seanshenghao">@Seanshenghao</a> · ♥ 2 · <a href="https://x.com/Seanshenghao/status/2104018148550717639">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nyattta/status/2110527117859688684"><img src="../assets/gifs/712.gif" width="100%" alt="「做个苹果风发布视频」"></a><br>
 <b><a href="https://x.com/nyattta/status/2110527117859688684">「做个苹果风发布视频」</a></b><br>
 <sub><a href="https://x.com/nyattta">@nyattta</a> · ♥ 1 · <a href="https://x.com/nyattta/status/2110527117859688684">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/renkon40/status/2103996791343677860"><img src="../assets/gifs/713.gif" width="100%" alt="HTML 做的会动的幻灯片"></a><br>
 <b><a href="https://x.com/renkon40/status/2103996791343677860">HTML 做的会动的幻灯片</a></b><br>
@@ -1240,14 +1246,14 @@
 <sub><a href="https://x.com/ESYdotcom">@ESYdotcom</a> · ♥ 1 · <a href="https://x.com/ESYdotcom/status/2103992776564322377">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/iniyanai/status/2104204318085931054"><img src="../assets/gifs/715.gif" width="100%" alt="给 Kiiwi 做的 30 秒动效"></a><br>
 <b><a href="https://x.com/iniyanai/status/2104204318085931054">给 Kiiwi 做的 30 秒动效</a></b><br>
 <sub><a href="https://x.com/iniyanai">@iniyanai</a> · ♥ 1 · <a href="https://x.com/iniyanai/status/2104204318085931054">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Rushtwz/status/2104038643442835749"><img src="../assets/gifs/718.gif" width="100%" alt="Opus 5.5 high 档的动效短片"></a><br>
 <b><a href="https://x.com/Rushtwz/status/2104038643442835749">Opus 5.5 high 档的动效短片</a></b><br>
@@ -1260,14 +1266,14 @@
 <sub><a href="https://x.com/Anuragkuma50233">@Anuragkuma50233</a> · ♥ 1 · <a href="https://x.com/Anuragkuma50233/status/2104074812276748449">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lester_tyy/status/2103733819568480587"><img src="../assets/gifs/723.gif" width="100%" alt="CloudJoi 产品展示片"></a><br>
 <b><a href="https://x.com/lester_tyy/status/2103733819568480587">CloudJoi 产品展示片</a></b><br>
 <sub><a href="https://x.com/lester_tyy">@lester_tyy</a> · ♥ 1 · <a href="https://x.com/lester_tyy/status/2103733819568480587">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alonso_smb/status/2104030609802952933"><img src="../assets/gifs/727.gif" width="100%" alt="Opus 5.5 加 ElevenLabs 的动效测试"></a><br>
 <b><a href="https://x.com/alonso_smb/status/2104030609802952933">Opus 5.5 加 ElevenLabs 的动效测试</a></b><br>
@@ -1280,14 +1286,14 @@
 <sub><a href="https://x.com/fintasys">@fintasys</a> · ♥ 1 · <a href="https://x.com/fintasys/status/2104051167932355037">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DJAdkison/status/2104020177478394122"><img src="../assets/gifs/729.gif" width="100%" alt="Verde 产品动效视频"></a><br>
 <b><a href="https://x.com/DJAdkison/status/2104020177478394122">Verde 产品动效视频</a></b><br>
 <sub><a href="https://x.com/DJAdkison">@DJAdkison</a> · ♥ 1 · <a href="https://x.com/DJAdkison/status/2104020177478394122">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Halley_Zhu/status/2104033472616497200"><img src="../assets/gifs/732.gif" width="100%" alt="创业公司的 60 秒 3D 广告"></a><br>
 <b><a href="https://x.com/Halley_Zhu/status/2104033472616497200">创业公司的 60 秒 3D 广告</a></b><br>
@@ -1300,14 +1306,14 @@
 <sub><a href="https://x.com/SentientMatrix">@SentientMatrix</a> · ♥ 1 · <a href="https://x.com/SentientMatrix/status/2105011961239113761">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nolkeeg/status/2103841917603635633"><img src="../assets/gifs/734.gif" width="100%" alt="不给方向、只说要惊艳的动效"></a><br>
 <b><a href="https://x.com/nolkeeg/status/2103841917603635633">不给方向、只说要惊艳的动效</a></b><br>
 <sub><a href="https://x.com/nolkeeg">@nolkeeg</a> · ♥ 1 · <a href="https://x.com/nolkeeg/status/2103841917603635633">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/seancclabs/status/2104048833009422669"><img src="../assets/gifs/736.gif" width="100%" alt="Cortana：70 秒动态字体片"></a><br>
 <b><a href="https://x.com/seancclabs/status/2104048833009422669">Cortana：70 秒动态字体片</a></b><br>
@@ -1320,18 +1326,12 @@
 <sub><a href="https://x.com/nestorvc">@nestorvc</a> · ♥ 1 · <a href="https://x.com/nestorvc/status/2104004242319253637">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dannykkg/status/2104045374805770570"><img src="../assets/gifs/738.gif" width="100%" alt="给自己游戏做的宣传视频"></a><br>
 <b><a href="https://x.com/dannykkg/status/2104045374805770570">给自己游戏做的宣传视频</a></b><br>
 <sub><a href="https://x.com/dannykkg">@dannykkg</a> · ♥ 1 · <a href="https://x.com/dannykkg/status/2104045374805770570">▶ 视频</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Seanshenghao/status/2104018148550717639"><img src="../assets/gifs/739.gif" width="100%" alt="产品动效视频"></a><br>
-<b><a href="https://x.com/Seanshenghao/status/2104018148550717639">产品动效视频</a></b><br>
-<sub><a href="https://x.com/Seanshenghao">@Seanshenghao</a> · ♥ 1 · <a href="https://x.com/Seanshenghao/status/2104018148550717639">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

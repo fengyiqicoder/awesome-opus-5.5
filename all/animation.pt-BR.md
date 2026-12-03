@@ -55,7 +55,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel ao entardecer e na hora azul"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel ao entardecer e na hora azul</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Vídeo</a></sub><br>
 <sub>O Mont-Saint-Michel do entardecer à hora azul, construído inteiramente em código com three.js e renderizado offline em um filme de um minuto. Feito com Opus 5.5; o código é público.</sub>
 </td>
 <td width="33%" valign="top">
@@ -69,7 +69,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — um curta em Blender sobre uma figura de porcelana"></a><br>
 <b><a href="https://github.com/ilkerzg/noise-blender">NOISE — um curta em Blender sobre uma figura de porcelana</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 8 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Vídeo</a></sub><br>
 <sub>Um curta de três minutos e meio em Blender: uma figura de porcelana é estampada numa fábrica, cai num fosso de formas descartadas, sai escalando e atravessa planícies, ruínas, um prado e a noite até chegar ao mar ao amanhecer, já como homem. Cada cenário, plano, atuação e som vem dos scripts Python do repositório, feito com Blender MCP, Opus 5.5 e fal MCP.</sub>
 </td>
 </tr>

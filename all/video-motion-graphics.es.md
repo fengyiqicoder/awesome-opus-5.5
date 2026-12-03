@@ -291,13 +291,13 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/condzxyz/status/2109454493415023080"><img src="../assets/gifs/375.gif" width="100%" alt="Un vídeo editado en 30 minutos con un prompt"></a><br>
 <b><a href="https://x.com/condzxyz/status/2109454493415023080">Un vídeo editado en 30 minutos con un prompt</a></b><br>
-<sub><a href="https://x.com/condzxyz">@condzxyz</a> · ♥ 857 · <a href="https://x.com/condzxyz/status/2109454493415023080">▶ Video</a></sub><br>
+<sub><a href="https://x.com/condzxyz">@condzxyz</a> · ♥ 858 · <a href="https://x.com/condzxyz/status/2109454493415023080">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/robj3d3/status/2103875898349088830"><img src="../assets/gifs/382.gif" width="100%" alt="Un showreel de motion graphics de 15 segundos de una vez"></a><br>
 <b><a href="https://x.com/robj3d3/status/2103875898349088830">Un showreel de motion graphics de 15 segundos de una vez</a></b><br>
-<sub><a href="https://x.com/robj3d3">@robj3d3</a> · ♥ 824 · <a href="https://x.com/robj3d3/status/2103875898349088830">▶ Video</a></sub><br>
+<sub><a href="https://x.com/robj3d3">@robj3d3</a> · ♥ 825 · <a href="https://x.com/robj3d3/status/2103875898349088830">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -349,21 +349,21 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/yoshi_visuals/status/2127029072429830199"><img src="../assets/gifs/805.gif" width="100%" alt="Una pieza visual hecha con Claude Opus 5.5 × three.js, sin IA de generación de video"></a><br>
+<b><a href="https://x.com/yoshi_visuals/status/2127029072429830199">Una pieza visual hecha con Claude Opus 5.5 × three.js, sin IA de generación de video</a></b><br>
+<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 614 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/seiiiiiiiiiiru/status/2102636308707287201"><img src="../assets/gifs/407.gif" width="100%" alt="Un vídeo de lanzamiento hecho por Opus manejando After Effects"></a><br>
 <b><a href="https://x.com/seiiiiiiiiiiru/status/2102636308707287201">Un vídeo de lanzamiento hecho por Opus manejando After Effects</a></b><br>
 <sub><a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · ♥ 612 · <a href="https://x.com/seiiiiiiiiiiru/status/2102636308707287201">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/yoshi_visuals/status/2127029072429830199"><img src="../assets/gifs/805.gif" width="100%" alt="Una pieza visual hecha con Claude Opus 5.5 × three.js, sin IA de generación de video"></a><br>
-<b><a href="https://x.com/yoshi_visuals/status/2127029072429830199">Una pieza visual hecha con Claude Opus 5.5 × three.js, sin IA de generación de video</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 612 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/superalesha/status/2103578446056321426"><img src="../assets/gifs/413.gif" width="100%" alt="Un vídeo sobre la cuenta de X del autor"></a><br>
 <b><a href="https://x.com/superalesha/status/2103578446056321426">Un vídeo sobre la cuenta de X del autor</a></b><br>
-<sub><a href="https://x.com/superalesha">@superalesha</a> · ♥ 566 · <a href="https://x.com/superalesha/status/2103578446056321426">▶ Video</a></sub><br>
+<sub><a href="https://x.com/superalesha">@superalesha</a> · ♥ 565 · <a href="https://x.com/superalesha/status/2103578446056321426">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -431,7 +431,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/prasenx/status/2103538744695693512"><img src="../assets/gifs/468.gif" width="100%" alt="Motion design con un prompt"></a><br>
 <b><a href="https://x.com/prasenx/status/2103538744695693512">Motion design con un prompt</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 207 · <a href="https://x.com/prasenx/status/2103538744695693512">▶ Video</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 208 · <a href="https://x.com/prasenx/status/2103538744695693512">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -511,7 +511,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/melvynx/status/2103714680577638493"><img src="../assets/gifs/509.gif" width="100%" alt="Un vídeo de motion graphics para Lumail en 10 minutos"></a><br>
 <b><a href="https://x.com/melvynx/status/2103714680577638493">Un vídeo de motion graphics para Lumail en 10 minutos</a></b><br>
-<sub><a href="https://x.com/melvynx">@melvynx</a> · ♥ 87 · <a href="https://x.com/melvynx/status/2103714680577638493">▶ Video</a></sub><br>
+<sub><a href="https://x.com/melvynx">@melvynx</a> · ♥ 88 · <a href="https://x.com/melvynx/status/2103714680577638493">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -537,7 +537,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/Gorden_Sun/status/2105302007896797351"><img src="../assets/gifs/517.gif" width="100%" alt="Una esfera que cae sincronizada con el ritmo"></a><br>
 <b><a href="https://x.com/Gorden_Sun/status/2105302007896797351">Una esfera que cae sincronizada con el ritmo</a></b><br>
-<sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 73 · <a href="https://x.com/Gorden_Sun/status/2105302007896797351">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 74 · <a href="https://x.com/Gorden_Sun/status/2105302007896797351">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -643,7 +643,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/taziku_co/status/2103996938316296469"><img src="../assets/gifs/552.gif" width="100%" alt="Un vídeo de motion de empresa a partir de solo una URL"></a><br>
 <b><a href="https://x.com/taziku_co/status/2103996938316296469">Un vídeo de motion de empresa a partir de solo una URL</a></b><br>
-<sub><a href="https://x.com/taziku_co">@taziku_co</a> · ♥ 36 · <a href="https://x.com/taziku_co/status/2103996938316296469">▶ Video</a></sub><br>
+<sub><a href="https://x.com/taziku_co">@taziku_co</a> · ♥ 37 · <a href="https://x.com/taziku_co/status/2103996938316296469">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -995,19 +995,25 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/heyiammallik/status/2103837803587293397"><img src="../assets/gifs/660.gif" width="100%" alt="Un vídeo de 30 segundos a partir de un portafolio"></a><br>
+<b><a href="https://x.com/heyiammallik/status/2103837803587293397">Un vídeo de 30 segundos a partir de un portafolio</a></b><br>
+<sub><a href="https://x.com/heyiammallik">@heyiammallik</a> · ♥ 5 · <a href="https://x.com/heyiammallik/status/2103837803587293397">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="../assets/gifs/707.gif" width="100%" alt="Un vídeo de presentación de 30 segundos a partir de una frase"></a><br>
 <b><a href="https://x.com/SPEARwtf/status/2103857153308029058">Un vídeo de presentación de 30 segundos a partir de una frase</a></b><br>
 <sub><a href="https://x.com/SPEARwtf">@SPEARwtf</a> · ♥ 5 · <a href="https://x.com/SPEARwtf/status/2103857153308029058">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sudo_kiran/status/2103486573476254201"><img src="../assets/gifs/652.gif" width="100%" alt="Una explicación del producto Distilbook"></a><br>
 <b><a href="https://x.com/sudo_kiran/status/2103486573476254201">Una explicación del producto Distilbook</a></b><br>
 <sub><a href="https://x.com/sudo_kiran">@sudo_kiran</a> · ♥ 4 · <a href="https://x.com/sudo_kiran/status/2103486573476254201">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xiaoerzhan/status/2104076374281510985"><img src="../assets/gifs/653.gif" width="100%" alt="Una película demo de Omia calculada fotograma a fotograma"></a><br>
 <b><a href="https://x.com/xiaoerzhan/status/2104076374281510985">Una película demo de Omia calculada fotograma a fotograma</a></b><br>
@@ -1020,18 +1026,12 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <sub><a href="https://x.com/mafuzurrahman01">@mafuzurrahman01</a> · ♥ 4 · <a href="https://x.com/mafuzurrahman01/status/2104020131273957453">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/tonytonggg/status/2104021942638674231"><img src="../assets/gifs/657.gif" width="100%" alt="Un showreel de 15 segundos, un prompt"></a><br>
 <b><a href="https://x.com/tonytonggg/status/2104021942638674231">Un showreel de 15 segundos, un prompt</a></b><br>
 <sub><a href="https://x.com/tonytonggg">@tonytonggg</a> · ♥ 4 · <a href="https://x.com/tonytonggg/status/2104021942638674231">▶ Video</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/heyiammallik/status/2103837803587293397"><img src="../assets/gifs/660.gif" width="100%" alt="Un vídeo de 30 segundos a partir de un portafolio"></a><br>
-<b><a href="https://x.com/heyiammallik/status/2103837803587293397">Un vídeo de 30 segundos a partir de un portafolio</a></b><br>
-<sub><a href="https://x.com/heyiammallik">@heyiammallik</a> · ♥ 4 · <a href="https://x.com/heyiammallik/status/2103837803587293397">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1221,13 +1221,19 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Seanshenghao/status/2104018148550717639"><img src="../assets/gifs/739.gif" width="100%" alt="Un vídeo de motion de producto"></a><br>
+<b><a href="https://x.com/Seanshenghao/status/2104018148550717639">Un vídeo de motion de producto</a></b><br>
+<sub><a href="https://x.com/Seanshenghao">@Seanshenghao</a> · ♥ 2 · <a href="https://x.com/Seanshenghao/status/2104018148550717639">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nyattta/status/2110527117859688684"><img src="../assets/gifs/712.gif" width="100%" alt="Un vídeo de anuncio al estilo Apple"></a><br>
 <b><a href="https://x.com/nyattta/status/2110527117859688684">Un vídeo de anuncio al estilo Apple</a></b><br>
 <sub><a href="https://x.com/nyattta">@nyattta</a> · ♥ 1 · <a href="https://x.com/nyattta/status/2110527117859688684">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/renkon40/status/2103996791343677860"><img src="../assets/gifs/713.gif" width="100%" alt="Diapositivas animadas hechas en HTML"></a><br>
 <b><a href="https://x.com/renkon40/status/2103996791343677860">Diapositivas animadas hechas en HTML</a></b><br>
@@ -1240,14 +1246,14 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <sub><a href="https://x.com/ESYdotcom">@ESYdotcom</a> · ♥ 1 · <a href="https://x.com/ESYdotcom/status/2103992776564322377">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/iniyanai/status/2104204318085931054"><img src="../assets/gifs/715.gif" width="100%" alt="Una pieza de motion de 30 segundos para Kiiwi"></a><br>
 <b><a href="https://x.com/iniyanai/status/2104204318085931054">Una pieza de motion de 30 segundos para Kiiwi</a></b><br>
 <sub><a href="https://x.com/iniyanai">@iniyanai</a> · ♥ 1 · <a href="https://x.com/iniyanai/status/2104204318085931054">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Rushtwz/status/2104038643442835749"><img src="../assets/gifs/718.gif" width="100%" alt="Una pieza de motion en esfuerzo alto"></a><br>
 <b><a href="https://x.com/Rushtwz/status/2104038643442835749">Una pieza de motion en esfuerzo alto</a></b><br>
@@ -1260,14 +1266,14 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <sub><a href="https://x.com/Anuragkuma50233">@Anuragkuma50233</a> · ♥ 1 · <a href="https://x.com/Anuragkuma50233/status/2104074812276748449">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lester_tyy/status/2103733819568480587"><img src="../assets/gifs/723.gif" width="100%" alt="Un escaparate de producto para CloudJoi"></a><br>
 <b><a href="https://x.com/lester_tyy/status/2103733819568480587">Un escaparate de producto para CloudJoi</a></b><br>
 <sub><a href="https://x.com/lester_tyy">@lester_tyy</a> · ♥ 1 · <a href="https://x.com/lester_tyy/status/2103733819568480587">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alonso_smb/status/2104030609802952933"><img src="../assets/gifs/727.gif" width="100%" alt="Una prueba de motion con Opus 5.5 y ElevenLabs"></a><br>
 <b><a href="https://x.com/alonso_smb/status/2104030609802952933">Una prueba de motion con Opus 5.5 y ElevenLabs</a></b><br>
@@ -1280,14 +1286,14 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <sub><a href="https://x.com/fintasys">@fintasys</a> · ♥ 1 · <a href="https://x.com/fintasys/status/2104051167932355037">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DJAdkison/status/2104020177478394122"><img src="../assets/gifs/729.gif" width="100%" alt="Un vídeo de motion de producto para Verde"></a><br>
 <b><a href="https://x.com/DJAdkison/status/2104020177478394122">Un vídeo de motion de producto para Verde</a></b><br>
 <sub><a href="https://x.com/DJAdkison">@DJAdkison</a> · ♥ 1 · <a href="https://x.com/DJAdkison/status/2104020177478394122">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Halley_Zhu/status/2104033472616497200"><img src="../assets/gifs/732.gif" width="100%" alt="Un anuncio 3D de 60 segundos para una startup"></a><br>
 <b><a href="https://x.com/Halley_Zhu/status/2104033472616497200">Un anuncio 3D de 60 segundos para una startup</a></b><br>
@@ -1300,14 +1306,14 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <sub><a href="https://x.com/SentientMatrix">@SentientMatrix</a> · ♥ 1 · <a href="https://x.com/SentientMatrix/status/2105011961239113761">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nolkeeg/status/2103841917603635633"><img src="../assets/gifs/734.gif" width="100%" alt="Un vídeo de motion sin ninguna indicación"></a><br>
 <b><a href="https://x.com/nolkeeg/status/2103841917603635633">Un vídeo de motion sin ninguna indicación</a></b><br>
 <sub><a href="https://x.com/nolkeeg">@nolkeeg</a> · ♥ 1 · <a href="https://x.com/nolkeeg/status/2103841917603635633">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/seancclabs/status/2104048833009422669"><img src="../assets/gifs/736.gif" width="100%" alt="Cortana, 70 segundos de tipografía cinética"></a><br>
 <b><a href="https://x.com/seancclabs/status/2104048833009422669">Cortana, 70 segundos de tipografía cinética</a></b><br>
@@ -1320,18 +1326,12 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <sub><a href="https://x.com/nestorvc">@nestorvc</a> · ♥ 1 · <a href="https://x.com/nestorvc/status/2104004242319253637">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dannykkg/status/2104045374805770570"><img src="../assets/gifs/738.gif" width="100%" alt="Un vídeo promocional para el juego del autor"></a><br>
 <b><a href="https://x.com/dannykkg/status/2104045374805770570">Un vídeo promocional para el juego del autor</a></b><br>
 <sub><a href="https://x.com/dannykkg">@dannykkg</a> · ♥ 1 · <a href="https://x.com/dannykkg/status/2104045374805770570">▶ Video</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Seanshenghao/status/2104018148550717639"><img src="../assets/gifs/739.gif" width="100%" alt="Un vídeo de motion de producto"></a><br>
-<b><a href="https://x.com/Seanshenghao/status/2104018148550717639">Un vídeo de motion de producto</a></b><br>
-<sub><a href="https://x.com/Seanshenghao">@Seanshenghao</a> · ♥ 1 · <a href="https://x.com/Seanshenghao/status/2104018148550717639">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

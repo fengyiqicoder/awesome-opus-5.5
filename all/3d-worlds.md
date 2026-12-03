@@ -1,4 +1,4 @@
-# 🌍 3D Worlds & Scenes · all 41
+# 🌍 3D Worlds & Scenes · all 42
 
 [← Back to the main list](../README.md) · **English** · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -28,16 +28,16 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab on your city — a true-scale megafactory"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab on your city — a true-scale megafactory</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
+<sub>The planned Terafab, meant to be the largest building on Earth, at true scale: drop it on Manhattan or your own city to see how big it is. Built by Claude Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="../assets/gifs/020.gif" width="100%" alt="Dark Souls holographic card"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">Dark Souls holographic card</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ Video</a></sub><br>
 <sub>A holographic card that combines layered 2D artwork and a depth map with 3D elements like the sword and the card extrusion, made with Opus 5.5.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab on your city — a true-scale megafactory"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab on your city — a true-scale megafactory</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
-<sub>The planned Terafab, meant to be the largest building on Earth, at true scale: drop it on Manhattan or your own city to see how big it is. Built by Claude Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -78,7 +78,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: an Evangelion-themed scene"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: an Evangelion-themed scene</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
 <sub>A Three.js and WebGL experiment based on Neon Genesis Evangelion, made in about 45 minutes with three prompts.</sub>
 </td>
 <td width="33%" valign="top">
@@ -173,7 +173,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="../assets/gifs/089.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 306 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ Video</a></sub><br>
 <sub>A Rust + WebGPU library modeled on how Unreal Engine handles lighting and Nanite, aiming for Unreal quality in the browser. Opus 5.5 Medium, 1 h 20 min in total.</sub>
 </td>
 <td width="33%" valign="top">
@@ -193,7 +193,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://ask.jig.com/j/mVwDz2UfKSat"><img src="../assets/gifs/103.gif" width="100%" alt="Inside a Game Boy"></a><br>
 <b><a href="https://ask.jig.com/j/mVwDz2UfKSat">Inside a Game Boy</a></b><br>
-<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 187 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ Video</a></sub><br>
+<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 188 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ Video</a></sub><br>
 <sub>A fully playable Game Boy from one prompt: play Tetris and see inside the device. Made with Opus 5.5 and Jig.</sub>
 </td>
 <td width="33%" valign="top">
@@ -277,6 +277,12 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ Video</a></sub><br>
 <sub>Santa Monica beach reimagined in glowing particles and ribbon strokes by Opus 5.5, with a promo video it also made.</sub><br>
 <sub><a href="https://github.com/ishuagrawal/particle-beach">Source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — a chip megafab with nobody in the cleanroom"></a><br>
+<b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — a chip megafab with nobody in the cleanroom</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Video</a></sub><br>
+<sub>Opus 5.5 imagines what is inside the Terafab and runs it with no one in the cleanroom: 720 tools in one hall, 48 EUV scanners, and a robot it designed to swap broken modules (363 parts). Guess where the bottleneck is.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D, a morning jog"></a><br>

@@ -5,9 +5,9 @@
 <h3>Lo que la gente creó con Claude Opus 5.5 y que puedes abrir y jugar</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/obras-191-6b4eff)](#-juegos)
+[![Works](https://img.shields.io/badge/obras-194-6b4eff)](#-juegos)
 [![Demos](https://img.shields.io/badge/demos_en_video-620-ff7a59)](#-demos-en-video)
-[![Links checked](https://img.shields.io/badge/enlaces_revisados-2026--12--03-2ea44f)](#-contribuir)
+[![Links checked](https://img.shields.io/badge/enlaces_revisados-2026--12--04-2ea44f)](#-contribuir)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español** · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,13 +18,13 @@
 
 </div>
 
-191 obras en línea y 620 demos en video hechas con Claude Opus 5.5, enlaces revisados el 2026-12-03. Se actualiza a diario; una ⭐ ayuda.
+194 obras en línea y 620 demos en video hechas con Claude Opus 5.5, enlaces revisados el 2026-12-04. Se actualiza a diario; una ⭐ ayuda.
 
 
 
 ## 📑 Contenido
 
-[⭐ Los más queridos](#-los-más-queridos) · [🆕 Recientes](#-recientes) · [🎮 Juegos](#-juegos) 100 · [🌍 Mundos y escenas 3D](#-mundos-y-escenas-3d) 41 · [🧰 Páginas web y herramientas](#-páginas-web-y-herramientas) 40 · [🎬 Animación y cine](#-animación-y-cine) 10 · [🎞 Motion graphics y promos](#-motion-graphics-y-promos) 223 · [📚 Explicativos y educación](#-explicativos-y-educación) 86 · [🧊 3D y simulaciones](#-3d-y-simulaciones) 82 · [🕹 Gameplay en video](#-gameplay-en-video) 76 · [🎵 Música, videoclips y cortos](#-música-videoclips-y-cortos) 153 · [🤝 Contribuir](#-contribuir)
+[⭐ Los más queridos](#-los-más-queridos) · [🆕 Recientes](#-recientes) · [🎮 Juegos](#-juegos) 102 · [🌍 Mundos y escenas 3D](#-mundos-y-escenas-3d) 42 · [🧰 Páginas web y herramientas](#-páginas-web-y-herramientas) 40 · [🎬 Animación y cine](#-animación-y-cine) 10 · [🎞 Motion graphics y promos](#-motion-graphics-y-promos) 223 · [📚 Explicativos y educación](#-explicativos-y-educación) 86 · [🧊 3D y simulaciones](#-3d-y-simulaciones) 82 · [🕹 Gameplay en video](#-gameplay-en-video) 76 · [🎵 Música, videoclips y cortos](#-música-videoclips-y-cortos) 153 · [🤝 Contribuir](#-contribuir)
 
 ## ⭐ Los más queridos
 
@@ -39,7 +39,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: Estados Unidos como juego de estrategia"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: Estados Unidos como juego de estrategia</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Video</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Video</a></sub><br>
 <sub>Un mapa de EE. UU. al estilo Civilization lleno de datos reales. Opus 5.5 reunió y cuadró 31 fuentes públicas (Census, BEA, BLS, NOAA, FAA y más) en una sola cuadrícula hexagonal de 25 km, en 7 horas y 45.000 líneas de código.</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,13 +80,13 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: Estados Unidos como juego de estrategia"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: Estados Unidos como juego de estrategia</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Video</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Video</a></sub><br>
 <sub>Un mapa de EE. UU. al estilo Civilization lleno de datos reales. Opus 5.5 reunió y cuadró 31 fuentes públicas (Census, BEA, BLS, NOAA, FAA y más) en una sola cuadrícula hexagonal de 25 km, en 7 horas y 45.000 líneas de código.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab en tu ciudad — una megafábrica a escala real"></a><br>
 <b><a href="https://airsup.ai/lab/terafab">Terafab en tu ciudad — una megafábrica a escala real</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
 <sub>La Terafab planeada, que sería el edificio más grande de la Tierra, a escala real: colócala en Manhattan o en tu ciudad para ver su tamaño. Hecha con Claude Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -107,13 +107,13 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide: una barra lateral de cristal líquido para Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: una barra lateral de cristal líquido para Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Video</a></sub><br>
 <sub>Una pequeña píldora en el borde de la pantalla con historial del portapapeles, botones de captura y grabación, capturas recientes, una estantería de archivos, tareas y lo que está sonando. Código abierto, hecho con Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel al atardecer y en la hora azul"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel al atardecer y en la hora azul</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
 <sub>El Mont-Saint-Michel del atardecer a la hora azul, construido íntegramente en código con three.js y renderizado offline en un cortometraje de un minuto. Hecho con Opus 5.5; el código es público.</sub>
 </td>
 </tr>
@@ -126,7 +126,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: Estados Unidos como juego de estrategia"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: Estados Unidos como juego de estrategia</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Video</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Video</a></sub><br>
 <sub>Un mapa de EE. UU. al estilo Civilization lleno de datos reales. Opus 5.5 reunió y cuadró 31 fuentes públicas (Census, BEA, BLS, NOAA, FAA y más) en una sola cuadrícula hexagonal de 25 km, en 7 horas y 45.000 líneas de código.</sub>
 </td>
 <td width="33%" valign="top">
@@ -241,7 +241,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://databallr.com/sixrings/iso/v3/"><img src="assets/gifs/046.gif" width="100%" alt="Iso 3D: baloncesto 1 contra 1"></a><br>
 <b><a href="https://databallr.com/sixrings/iso/v3/">Iso 3D: baloncesto 1 contra 1</a></b><br>
-<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 807 · <a href="https://x.com/databallr/status/2103592504386101512">▶ Video</a></sub><br>
+<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 808 · <a href="https://x.com/databallr/status/2103592504386101512">▶ Video</a></sub><br>
 <sub>Un partido de baloncesto 1 contra 1 a 11 puntos bajo los focos, con clasificaciones y puntuación Elo, hecho con three.js.</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.es.md">Ver los 100 →</a></b></p>
+<p align="center"><b><a href="all/games.es.md">Ver los 102 →</a></b></p>
 
 <div align="right"><a href="#-contenido">↑ Volver al contenido</a></div>
 
@@ -318,16 +318,16 @@ Publicados en los últimos 14 días, por número de me gusta.
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab en tu ciudad — una megafábrica a escala real"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab en tu ciudad — una megafábrica a escala real</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
+<sub>La Terafab planeada, que sería el edificio más grande de la Tierra, a escala real: colócala en Manhattan o en tu ciudad para ver su tamaño. Hecha con Claude Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="assets/gifs/020.gif" width="100%" alt="Carta holográfica de Dark Souls"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">Carta holográfica de Dark Souls</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ Video</a></sub><br>
 <sub>Una carta holográfica que combina arte 2D por capas y un mapa de profundidad con elementos 3D como la espada y el grosor de la carta, hecha con Opus 5.5.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab en tu ciudad — una megafábrica a escala real"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab en tu ciudad — una megafábrica a escala real</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
-<sub>La Terafab planeada, que sería el edificio más grande de la Tierra, a escala real: colócala en Manhattan o en tu ciudad para ver su tamaño. Hecha con Claude Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -368,7 +368,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre: una escena inspirada en Evangelion"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: una escena inspirada en Evangelion</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
 <sub>Un experimento con Three.js y WebGL basado en Neon Genesis Evangelion, hecho en unos 45 minutos con tres prompts.</sub>
 </td>
 <td width="33%" valign="top">
@@ -461,7 +461,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.es.md">Ver los 41 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.es.md">Ver los 42 →</a></b></p>
 
 <div align="right"><a href="#-contenido">↑ Volver al contenido</a></div>
 
@@ -690,7 +690,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel al atardecer y en la hora azul"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel al atardecer y en la hora azul</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
 <sub>El Mont-Saint-Michel del atardecer a la hora azul, construido íntegramente en código con three.js y renderizado offline en un cortometraje de un minuto. Hecho con Opus 5.5; el código es público.</sub>
 </td>
 <td width="33%" valign="top">
@@ -1165,6 +1165,7 @@ Todas las obras pertenecen a sus creadores. Este repositorio solo las indexa, co
 
 ## 📰 Novedades
 
+- **2026-12-04**: +3 obras y +0 demos en video.
 - **2026-12-03**: +2 obras y +0 demos en video.
 - **2026-12-02**: +10 obras y +7 demos en video.
 - **2026-12-01**: +179 obras y +613 demos en video.

@@ -5,9 +5,9 @@
 <h3>用 Claude Opus 5.5 做出来、能直接打开玩的东西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/可打开作品-191-6b4eff)](#-游戏)
+[![Works](https://img.shields.io/badge/可打开作品-194-6b4eff)](#-游戏)
 [![Demos](https://img.shields.io/badge/视频演示-620-ff7a59)](#-视频演示)
-[![Links checked](https://img.shields.io/badge/链接实测-2026--12--03-2ea44f)](#-投稿)
+[![Links checked](https://img.shields.io/badge/链接实测-2026--12--04-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,13 +18,13 @@
 
 </div>
 
-191 个能直接打开的作品 + 620 个视频演示，都是用 Claude Opus 5.5 做的，链接 2026-12-03 实测过。每天更新，觉得有用就点个 ⭐。
+194 个能直接打开的作品 + 620 个视频演示，都是用 Claude Opus 5.5 做的，链接 2026-12-04 实测过。每天更新，觉得有用就点个 ⭐。
 
 
 
 ## 📑 目录
 
-[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 100 · [🌍 3D 世界与场景](#-3d-世界与场景) 41 · [🧰 网页与工具](#-网页与工具) 40 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 10 · [🎞 动效与宣传片](#-动效与宣传片) 223 · [📚 讲解与科普](#-讲解与科普) 86 · [🧊 3D 与模拟](#-3d-与模拟) 82 · [🕹 游戏实机](#-游戏实机) 76 · [🎵 音乐、MV 与短片](#-音乐mv-与短片) 153 · [🤝 投稿](#-投稿)
+[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 102 · [🌍 3D 世界与场景](#-3d-世界与场景) 42 · [🧰 网页与工具](#-网页与工具) 40 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 10 · [🎞 动效与宣传片](#-动效与宣传片) 223 · [📚 讲解与科普](#-讲解与科普) 86 · [🧊 3D 与模拟](#-3d-与模拟) 82 · [🕹 游戏实机](#-游戏实机) 76 · [🎵 音乐、MV 与短片](#-音乐mv-与短片) 153 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受欢迎
 
@@ -39,7 +39,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,13 +80,13 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放进你的城市 真实比例巨型工厂"></a><br>
 <b><a href="https://airsup.ai/lab/terafab">Terafab 放进你的城市 真实比例巨型工厂</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
 <sub>按真实比例做的 Terafab（计划中的地球最大建筑），可以把它放到曼哈顿或你自己的城市里看有多大；Claude Opus 5.5 做的</sub>
 </td>
 <td width="33%" valign="top">
@@ -107,13 +107,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide Windows 液态玻璃侧边栏"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide Windows 液态玻璃侧边栏</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
 <sub>屏幕边上的液态玻璃风格侧边栏：剪贴板历史、截图录屏、最近截图、文件架、待办和正在播放，用 Opus 5.5 做的开源 Windows 工具</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
 <sub>黄昏到蓝调时刻的圣米歇尔山，整个场景用 three.js 代码搭出来，再离线渲染成一分钟短片；Opus 5.5 做的，源码公开</sub>
 </td>
 </tr>
@@ -126,7 +126,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv 用真实数据做的美国文明地图"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv 用真实数据做的美国文明地图</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ 视频</a></sub><br>
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
@@ -241,7 +241,7 @@
 <td width="33%" valign="top">
 <a href="https://databallr.com/sixrings/iso/v3/"><img src="assets/gifs/046.gif" width="100%" alt="Iso 3D 1v1 篮球"></a><br>
 <b><a href="https://databallr.com/sixrings/iso/v3/">Iso 3D 1v1 篮球</a></b><br>
-<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 807 · <a href="https://x.com/databallr/status/2103592504386101512">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 808 · <a href="https://x.com/databallr/status/2103592504386101512">▶ 视频</a></sub><br>
 <sub>灯光下的 1 对 1 篮球，打到 11 分，带排行榜和 Elo 积分，用 three.js 做的</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-CN.md">查看全部 100 个 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-CN.md">查看全部 102 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -318,16 +318,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放进你的城市 真实比例巨型工厂"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab 放进你的城市 真实比例巨型工厂</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
+<sub>按真实比例做的 Terafab（计划中的地球最大建筑），可以把它放到曼哈顿或你自己的城市里看有多大；Claude Opus 5.5 做的</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="assets/gifs/020.gif" width="100%" alt="Dark Souls holo card 黑魂全息卡"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">Dark Souls holo card 黑魂全息卡</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ 视频</a></sub><br>
 <sub>把多层 2D 原画加深度图和 3D 剑、卡片挤出结合起来的全息卡片，用 Opus 5.5 做的。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放进你的城市 真实比例巨型工厂"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab 放进你的城市 真实比例巨型工厂</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
-<sub>按真实比例做的 Terafab（计划中的地球最大建筑），可以把它放到曼哈顿或你自己的城市里看有多大；Claude Opus 5.5 做的</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="assets/gifs/028.gif" width="100%" alt="Koi Pond Garden 日式锦鲤池"></a><br>
@@ -368,7 +368,7 @@
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre 新世纪福音战士主题 3D 场景"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre 新世纪福音战士主题 3D 场景</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 视频</a></sub><br>
 <sub>以《新世纪福音战士》为题的 Three.js / WebGL 场景，三句提示词、约 45 分钟</sub>
 </td>
 <td width="33%" valign="top">
@@ -461,7 +461,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 41 个 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 42 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -690,7 +690,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
 <sub>黄昏到蓝调时刻的圣米歇尔山，整个场景用 three.js 代码搭出来，再离线渲染成一分钟短片；Opus 5.5 做的，源码公开</sub>
 </td>
 <td width="33%" valign="top">
@@ -1165,6 +1165,7 @@
 
 ## 📰 更新
 
+- **2026-12-04**：新增 3 个可打开作品和 0 个视频演示。
 - **2026-12-03**：新增 2 个可打开作品和 0 个视频演示。
 - **2026-12-02**：新增 10 个可打开作品和 7 个视频演示。
 - **2026-12-01**：新增 179 个可打开作品和 613 个视频演示。

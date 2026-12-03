@@ -237,7 +237,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/jurlycat/status/2104002281641542008"><img src="../assets/gifs/378.gif" width="100%" alt="Willowmere：没有一个素材文件的 three.js 游戏"></a><br>
 <b><a href="https://x.com/jurlycat/status/2104002281641542008">Willowmere：没有一个素材文件的 three.js 游戏</a></b><br>
-<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 847 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 846 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

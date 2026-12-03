@@ -217,7 +217,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2102583898865873225"><img src="../assets/gifs/394.gif" width="100%" alt="5000 лет истории Китая за 2:38"></a><br>
 <b><a href="https://x.com/akokoi1/status/2102583898865873225">5000 лет истории Китая за 2:38</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 705 · <a href="https://x.com/akokoi1/status/2102583898865873225">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 704 · <a href="https://x.com/akokoi1/status/2102583898865873225">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -231,7 +231,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="Opus 5.5 об истории своего появления"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">Opus 5.5 об истории своего появления</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="Объяснение рекурсии, меняющее стиль на каждом шаге"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">Объяснение рекурсии, меняющее стиль на каждом шаге</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ootamato/status/2103099960069873856"><img src="../assets/gifs/425.gif" width="100%" alt="История инженерии через ось вращения"></a><br>
 <b><a href="https://x.com/ootamato/status/2103099960069873856">История инженерии через ось вращения</a></b><br>
-<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 480 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ootamato">@ootamato</a> · ♥ 481 · <a href="https://x.com/ootamato/status/2103099960069873856">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/apoorveth/status/2104034850172985417"><img src="../assets/gifs/442.gif" width="100%" alt="История Ethereum"></a><br>
 <b><a href="https://x.com/apoorveth/status/2104034850172985417">История Ethereum</a></b><br>
-<sub><a href="https://x.com/apoorveth">@apoorveth</a> · ♥ 366 · <a href="https://x.com/apoorveth/status/2104034850172985417">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/apoorveth">@apoorveth</a> · ♥ 365 · <a href="https://x.com/apoorveth/status/2104034850172985417">▶ Видео</a></sub><br>
 
 </td>
 </tr>

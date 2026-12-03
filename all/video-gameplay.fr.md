@@ -237,7 +237,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/jurlycat/status/2104002281641542008"><img src="../assets/gifs/378.gif" width="100%" alt="Willowmere, un jeu three.js sans aucun fichier d'asset"></a><br>
 <b><a href="https://x.com/jurlycat/status/2104002281641542008">Willowmere, un jeu three.js sans aucun fichier d'asset</a></b><br>
-<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 847 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 846 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

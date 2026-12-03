@@ -55,7 +55,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel au crépuscule et à l'heure bleue"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel au crépuscule et à l'heure bleue</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Vidéo</a></sub><br>
 <sub>Le Mont-Saint-Michel du crépuscule à l'heure bleue, entièrement construit en code avec three.js puis rendu hors ligne en un film d'une minute. Réalisé avec Opus 5.5 ; le code est public.</sub>
 </td>
 <td width="33%" valign="top">
@@ -69,7 +69,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — un court métrage Blender sur une figurine de porcelaine"></a><br>
 <b><a href="https://github.com/ilkerzg/noise-blender">NOISE — un court métrage Blender sur une figurine de porcelaine</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 8 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Vidéo</a></sub><br>
 <sub>Un court métrage Blender de trois minutes et demie : une figurine de porcelaine est moulée en usine, tombe dans une fosse de formes mises au rebut, en ressort et traverse plaines, ruines, prairie et nuit jusqu'à la mer à l'aube, devenue un homme. Décors, plans, jeu et son viennent tous des scripts Python du dépôt, avec Blender MCP, Opus 5.5 et fal MCP.</sub>
 </td>
 </tr>

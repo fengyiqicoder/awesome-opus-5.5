@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/prasenx/status/2124137226452013553"><img src="../assets/gifs/205.gif" width="100%" alt="Claude 眼中的美"></a><br>
 <b><a href="https://x.com/prasenx/status/2124137226452013553">Claude 眼中的美</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 2.6k · <a href="https://x.com/prasenx/status/2124137226452013553">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 2.5k · <a href="https://x.com/prasenx/status/2124137226452013553">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -383,7 +383,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="一切都不对劲的密室逃脱宣传片"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">一切都不对劲的密室逃脱宣传片</a></b><br>
-<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 824 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 823 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -397,13 +397,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="《Runaway》歌词视频"></a><br>
 <b><a href="https://x.com/blueemi99/status/2104323319365275785">《Runaway》歌词视频</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 772 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="每一帧都是代码的恐怖短片：没有摄像机、没有 Blender、没有 AI 视频，只用 Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">每一帧都是代码的恐怖短片：没有摄像机、没有 Blender、没有 AI 视频，只用 Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 744 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 747 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -471,13 +471,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="CodeRabbit 兔子的一生 MV"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">CodeRabbit 兔子的一生 MV</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 461 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 462 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -557,7 +557,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/oozn/status/2103482545111232946"><img src="../assets/gifs/460.gif" width="100%" alt="乔布斯一生的动画"></a><br>
 <b><a href="https://x.com/oozn/status/2103482545111232946">乔布斯一生的动画</a></b><br>
-<sub><a href="https://x.com/oozn">@oozn</a> · ♥ 244 · <a href="https://x.com/oozn/status/2103482545111232946">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/oozn">@oozn</a> · ♥ 245 · <a href="https://x.com/oozn/status/2103482545111232946">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -643,7 +643,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Avinash25467/status/2104007585166991778"><img src="../assets/gifs/499.gif" width="100%" alt="苏联主题混剪"></a><br>
 <b><a href="https://x.com/Avinash25467/status/2104007585166991778">苏联主题混剪</a></b><br>
-<sub><a href="https://x.com/Avinash25467">@Avinash25467</a> · ♥ 124 · <a href="https://x.com/Avinash25467/status/2104007585166991778">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Avinash25467">@Avinash25467</a> · ♥ 123 · <a href="https://x.com/Avinash25467/status/2104007585166991778">▶ 视频</a></sub><br>
 
 </td>
 </tr>

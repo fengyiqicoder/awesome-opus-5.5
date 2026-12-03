@@ -204,7 +204,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide：Windows のリキッドグラス風サイドバー"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide：Windows のリキッドグラス風サイドバー</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 動画</a></sub><br>
 <sub>画面の端の小さなピル型 UI。クリップボード履歴、スクショと録画のボタン、最近のキャプチャ、ファイル置き場、ToDo、再生中の曲。オープンソース、Opus 5.5 製。</sub>
 </td>
 </tr>
@@ -253,7 +253,7 @@
 <td width="33%" valign="top">
 <a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 — スノードームのクリスマス電子カード"></a><br>
 <b><a href="http://jinianpost.com">寄念 — スノードームのクリスマス電子カード</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 44 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 45 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ 動画</a></sub><br>
 <sub>写真をスノードームに入れるカード。スマホを振ると雪が降り、ゼンマイを巻くと歌い、封蝋を押すと「パチン」と音がします。相手にはゼンマイを何回巻いたかが見え、クリスマスイブには雪が金色に。コードは Opus 5.5、画像は GPT Image 2.6。</sub>
 </td>
 <td width="33%" valign="top">

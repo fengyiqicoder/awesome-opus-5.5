@@ -5,9 +5,9 @@
 <h3>Что люди сделали с Claude Opus 5.5 — открывай и играй</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/работы-191-6b4eff)](#-игры)
+[![Works](https://img.shields.io/badge/работы-194-6b4eff)](#-игры)
 [![Demos](https://img.shields.io/badge/видеодемо-620-ff7a59)](#-видеодемо)
-[![Links checked](https://img.shields.io/badge/ссылки_проверены-2026--12--03-2ea44f)](#-как-помочь)
+[![Links checked](https://img.shields.io/badge/ссылки_проверены-2026--12--04-2ea44f)](#-как-помочь)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Русский**
@@ -18,13 +18,13 @@
 
 </div>
 
-191 работ онлайн и 620 видеодемо на Claude Opus 5.5, все ссылки проверены 2026-12-03. Обновляется каждый день; ⭐ помогает.
+194 работ онлайн и 620 видеодемо на Claude Opus 5.5, все ссылки проверены 2026-12-04. Обновляется каждый день; ⭐ помогает.
 
 
 
 ## 📑 Содержание
 
-[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 100 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 41 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 40 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 10 · [🎞 Моушн-дизайн и промо](#-моушн-дизайн-и-промо) 223 · [📚 Объяснения и обучение](#-объяснения-и-обучение) 86 · [🧊 3D и симуляции](#-3d-и-симуляции) 82 · [🕹 Геймплей](#-геймплей) 76 · [🎵 Музыка, клипы и короткие фильмы](#-музыка-клипы-и-короткие-фильмы) 153 · [🤝 Как помочь](#-как-помочь)
+[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 102 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 42 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 40 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 10 · [🎞 Моушн-дизайн и промо](#-моушн-дизайн-и-промо) 223 · [📚 Объяснения и обучение](#-объяснения-и-обучение) 86 · [🧊 3D и симуляции](#-3d-и-симуляции) 82 · [🕹 Геймплей](#-геймплей) 76 · [🎵 Музыка, клипы и короткие фильмы](#-музыка-клипы-и-короткие-фильмы) 153 · [🤝 Как помочь](#-как-помочь)
 
 ## ⭐ Самые любимые
 
@@ -39,7 +39,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: США как стратегическая игра"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: США как стратегическая игра</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Видео</a></sub><br>
 <sub>Карта США в стиле Civilization, заполненная реальными данными. Opus 5.5 собрал и согласовал 31 открытый источник (Census, BEA, BLS, NOAA, FAA и другие) на единой гексагональной сетке 25 км за 7 часов и 45K строк кода.</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,13 +80,13 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: США как стратегическая игра"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: США как стратегическая игра</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Видео</a></sub><br>
 <sub>Карта США в стиле Civilization, заполненная реальными данными. Opus 5.5 собрал и согласовал 31 открытый источник (Census, BEA, BLS, NOAA, FAA и другие) на единой гексагональной сетке 25 км за 7 часов и 45K строк кода.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab в вашем городе — мегазавод в натуральную величину"></a><br>
 <b><a href="https://airsup.ai/lab/terafab">Terafab в вашем городе — мегазавод в натуральную величину</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Видео</a></sub><br>
 <sub>Планируемый Terafab, который станет крупнейшим зданием на Земле, в натуральную величину: поставьте его на Манхэттен или в свой город и оцените размер. Сделано с Claude Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -107,13 +107,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide: боковая панель в стиле liquid glass для Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: боковая панель в стиле liquid glass для Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Видео</a></sub><br>
 <sub>Маленькая капсула у края экрана с историей буфера обмена, кнопками скриншота и записи, последними снимками, полкой для файлов, задачами и тем, что сейчас играет. Открытый код, сделано с Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Мон-Сен-Мишель в сумерках и в синий час"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Мон-Сен-Мишель в сумерках и в синий час</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Видео</a></sub><br>
 <sub>Мон-Сен-Мишель от заката до синего часа, целиком построенный кодом на three.js и отрендеренный офлайн в минутный фильм. Сделано с Opus 5.5, исходники открыты.</sub>
 </td>
 </tr>
@@ -126,7 +126,7 @@
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="assets/gifs/002.gif" width="100%" alt="usaciv: США как стратегическая игра"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv: США как стратегическая игра</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Видео</a></sub><br>
 <sub>Карта США в стиле Civilization, заполненная реальными данными. Opus 5.5 собрал и согласовал 31 открытый источник (Census, BEA, BLS, NOAA, FAA и другие) на единой гексагональной сетке 25 км за 7 часов и 45K строк кода.</sub>
 </td>
 <td width="33%" valign="top">
@@ -241,7 +241,7 @@
 <td width="33%" valign="top">
 <a href="https://databallr.com/sixrings/iso/v3/"><img src="assets/gifs/046.gif" width="100%" alt="Iso 3D: баскетбол один на один"></a><br>
 <b><a href="https://databallr.com/sixrings/iso/v3/">Iso 3D: баскетбол один на один</a></b><br>
-<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 807 · <a href="https://x.com/databallr/status/2103592504386101512">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 808 · <a href="https://x.com/databallr/status/2103592504386101512">▶ Видео</a></sub><br>
 <sub>Баскетбол один на один до 11 очков под прожекторами, с таблицами лидеров и рейтингом Эло, сделан на three.js.</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ru.md">Смотреть все 100 →</a></b></p>
+<p align="center"><b><a href="all/games.ru.md">Смотреть все 102 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -318,16 +318,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab в вашем городе — мегазавод в натуральную величину"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab в вашем городе — мегазавод в натуральную величину</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Видео</a></sub><br>
+<sub>Планируемый Terafab, который станет крупнейшим зданием на Земле, в натуральную величину: поставьте его на Манхэттен или в свой город и оцените размер. Сделано с Claude Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="assets/gifs/020.gif" width="100%" alt="Голографическая карта Dark Souls"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">Голографическая карта Dark Souls</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ Видео</a></sub><br>
 <sub>Голографическая карта, сочетающая слоистый 2D-арт и карту глубины с 3D-элементами вроде меча и выдавленной карты, сделана с Opus 5.5.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab в вашем городе — мегазавод в натуральную величину"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab в вашем городе — мегазавод в натуральную величину</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Видео</a></sub><br>
-<sub>Планируемый Terafab, который станет крупнейшим зданием на Земле, в натуральную величину: поставьте его на Манхэттен или в свой город и оцените размер. Сделано с Claude Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -368,7 +368,7 @@
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre: сцена по мотивам Евангелиона"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: сцена по мотивам Евангелиона</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
 <sub>Эксперимент на Three.js и WebGL по Neon Genesis Evangelion, сделанный примерно за 45 минут тремя промптами.</sub>
 </td>
 <td width="33%" valign="top">
@@ -461,7 +461,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 41 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 42 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -690,7 +690,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Мон-Сен-Мишель в сумерках и в синий час"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Мон-Сен-Мишель в сумерках и в синий час</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Видео</a></sub><br>
 <sub>Мон-Сен-Мишель от заката до синего часа, целиком построенный кодом на three.js и отрендеренный офлайн в минутный фильм. Сделано с Opus 5.5, исходники открыты.</sub>
 </td>
 <td width="33%" valign="top">
@@ -1165,6 +1165,7 @@
 
 ## 📰 Новости
 
+- **2026-12-04**: +3 работ и +0 видеодемо.
 - **2026-12-03**: +2 работ и +0 видеодемо.
 - **2026-12-02**: +10 работ и +7 видеодемо.
 - **2026-12-01**: +179 работ и +613 видеодемо.

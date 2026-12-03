@@ -1,4 +1,4 @@
-# 🌍 3D 世界與場景 · 全部 41 個
+# 🌍 3D 世界與場景 · 全部 42 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · **繁體中文** · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -28,16 +28,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab 放進你的城市 — 真實比例的巨型工廠"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab 放進你的城市 — 真實比例的巨型工廠</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 影片</a></sub><br>
+<sub>按真實比例重現計畫中的地球最大建築 Terafab，可以放到曼哈頓或你自己的城市看看有多大。由 Claude Opus 5.5 製作。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="../assets/gifs/020.gif" width="100%" alt="Dark Souls 全像卡"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">Dark Souls 全像卡</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ 影片</a></sub><br>
 <sub>全像卡片：把分層 2D 插畫和深度圖，與劍、卡片厚度等 3D 元素結合，用 Opus 5.5 做的。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab 放進你的城市 — 真實比例的巨型工廠"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab 放進你的城市 — 真實比例的巨型工廠</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 影片</a></sub><br>
-<sub>按真實比例重現計畫中的地球最大建築 Terafab，可以放到曼哈頓或你自己的城市看看有多大。由 Claude Opus 5.5 製作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -78,7 +78,7 @@
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre：EVA 主題場景"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre：EVA 主題場景</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 影片</a></sub><br>
 <sub>以《新世紀福音戰士》為題的 Three.js 與 WebGL 實驗，三句提示詞、約 45 分鐘做成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -173,7 +173,7 @@
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="../assets/gifs/089.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 306 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 影片</a></sub><br>
 <sub>仿 Unreal Engine 光照與 Nanite 做法的 Rust + WebGPU 函式庫，目標是在瀏覽器裡達到 Unreal 的畫質。Opus 5.5 Medium，總共 1 小時 20 分。</sub>
 </td>
 <td width="33%" valign="top">
@@ -193,7 +193,7 @@
 <td width="33%" valign="top">
 <a href="https://ask.jig.com/j/mVwDz2UfKSat"><img src="../assets/gifs/103.gif" width="100%" alt="Game Boy 裡面長什麼樣"></a><br>
 <b><a href="https://ask.jig.com/j/mVwDz2UfKSat">Game Boy 裡面長什麼樣</a></b><br>
-<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 187 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 188 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ 影片</a></sub><br>
 <sub>一句提示詞做出完全可玩的 Game Boy：玩俄羅斯方塊，也能看機器內部。用 Opus 5.5 和 Jig 做的。</sub>
 </td>
 <td width="33%" valign="top">
@@ -277,6 +277,12 @@
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ 影片</a></sub><br>
 <sub>Opus 5.5 用發光粒子和緞帶筆觸重新想像的聖塔莫尼卡海灘，宣傳影片也是它做的。</sub><br>
 <sub><a href="https://github.com/ishuagrawal/particle-beach">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — 無人潔淨室裡的晶片巨廠"></a><br>
+<b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — 無人潔淨室裡的晶片巨廠</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ 影片</a></sub><br>
+<sub>Opus 5.5 想像 Terafab 內部的樣子，並讓它在無人的潔淨室裡運轉：一個廳裡 720 台設備、48 台 EUV 曝光機，還有它設計的換壞模組機器人（363 個零件）。猜猜瓶頸在哪。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D，晨跑"></a><br>

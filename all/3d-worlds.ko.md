@@ -1,4 +1,4 @@
-# 🌍 3D 월드와 장면 · 전체 41개
+# 🌍 3D 월드와 장면 · 전체 42개
 
 [← 메인 목록으로](../README.ko.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · **한국어** · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -28,16 +28,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
+<sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="../assets/gifs/020.gif" width="100%" alt="다크 소울 홀로그램 카드"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">다크 소울 홀로그램 카드</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ 영상</a></sub><br>
 <sub>레이어로 나눈 2D 아트와 깊이 맵에 검, 카드 두께 같은 3D 요소를 더한 홀로그램 카드. Opus 5.5로 만들었습니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
-<sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -78,7 +78,7 @@
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: 에반게리온 테마 장면"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: 에반게리온 테마 장면</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 영상</a></sub><br>
 <sub>『신세기 에반게리온』을 바탕으로 한 Three.js·WebGL 실험작. 프롬프트 세 번, 약 45분 만에 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -173,7 +173,7 @@
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="../assets/gifs/089.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 306 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ 영상</a></sub><br>
 <sub>Unreal Engine의 조명과 Nanite 방식을 본뜬 Rust + WebGPU 라이브러리로, 브라우저에서 Unreal 품질을 목표로 합니다. Opus 5.5 Medium, 총 1시간 20분.</sub>
 </td>
 <td width="33%" valign="top">
@@ -193,7 +193,7 @@
 <td width="33%" valign="top">
 <a href="https://ask.jig.com/j/mVwDz2UfKSat"><img src="../assets/gifs/103.gif" width="100%" alt="게임보이 속으로"></a><br>
 <b><a href="https://ask.jig.com/j/mVwDz2UfKSat">게임보이 속으로</a></b><br>
-<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 187 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 188 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ 영상</a></sub><br>
 <sub>프롬프트 하나로 만든 완전히 플레이 가능한 게임보이. 테트리스를 하면서 기기 내부를 볼 수 있습니다. Opus 5.5와 Jig로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -277,6 +277,12 @@
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ 영상</a></sub><br>
 <sub>Opus 5.5가 빛나는 파티클과 리본 스트로크로 다시 그린 산타모니카 해변. 홍보 영상도 직접 만들었습니다.</sub><br>
 <sub><a href="https://github.com/ishuagrawal/particle-beach">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — 무인 클린룸 속 칩 메가팹"></a><br>
+<b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — 무인 클린룸 속 칩 메가팹</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ 영상</a></sub><br>
+<sub>Opus 5.5가 Terafab 내부를 상상해 아무도 없는 클린룸에서 가동한 작품입니다. 홀 하나에 장비 720대, EUV 스캐너 48대, 그리고 고장 난 모듈을 교체하도록 직접 설계한 로봇(부품 363개). 병목이 어디인지 맞혀 보세요.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D, 아침 조깅"></a><br>

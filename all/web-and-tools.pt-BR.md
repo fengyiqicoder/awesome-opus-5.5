@@ -204,7 +204,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide: uma barra lateral de vidro líquido para Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: uma barra lateral de vidro líquido para Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vídeo</a></sub><br>
 <sub>Uma pequena pílula na borda da tela com histórico da área de transferência, botões de captura e gravação, capturas recentes, uma prateleira de arquivos, tarefas e o que está tocando. Código aberto, feito com o Opus 5.5.</sub>
 </td>
 </tr>
@@ -253,7 +253,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="http://jinianpost.com"><img src="../assets/gifs/798.gif" width="100%" alt="寄念 (Jinian) — um cartão de Natal de globo de neve"></a><br>
 <b><a href="http://jinianpost.com">寄念 (Jinian) — um cartão de Natal de globo de neve</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 44 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Gimi_min">@Gimi_min</a> · ♥ 45 · <a href="https://x.com/Gimi_min/status/2127579289675849803">▶ Vídeo</a></sub><br>
 <sub>Coloque suas fotos num globo de neve: chacoalhe o celular para nevar, dê corda para tocar música e carimbe um selo de cera com um «clac». Quem recebe vê quantas voltas de corda você deu, e na véspera de Natal a neve fica dourada. Código com Opus 5.5, imagens com GPT Image 2.6.</sub>
 </td>
 <td width="33%" valign="top">

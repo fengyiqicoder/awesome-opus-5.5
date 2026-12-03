@@ -55,7 +55,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel at dusk and blue hour"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel at dusk and blue hour</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
 <sub>Mont-Saint-Michel from dusk into blue hour, built entirely in code with three.js and rendered offline into a one-minute film. Made with Opus 5.5; the source is public.</sub>
 </td>
 <td width="33%" valign="top">
@@ -69,7 +69,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — a Blender short film about a porcelain figure"></a><br>
 <b><a href="https://github.com/ilkerzg/noise-blender">NOISE — a Blender short film about a porcelain figure</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 8 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
 <sub>A three-and-a-half-minute Blender short: a porcelain figure is stamped out in a factory, falls into a pit of discarded shapes, climbs out and walks through plains, ruins, a meadow and the night until he reaches the sea at dawn as a man. Every set, shot, performance and sound comes from the Python scripts in the repo, made with Blender MCP, Opus 5.5 and fal MCP.</sub>
 </td>
 </tr>

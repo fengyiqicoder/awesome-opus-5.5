@@ -1,4 +1,4 @@
-# 🌍 3D-Welten & Szenen · alle 41
+# 🌍 3D-Welten & Szenen · alle 42
 
 [← Zurück zur Liste](../README.de.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · **Deutsch** · [Русский](3d-worlds.ru.md)
 
@@ -28,16 +28,16 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab in deiner Stadt — eine Megafabrik in Originalgröße"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab in deiner Stadt — eine Megafabrik in Originalgröße</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
+<sub>Die geplante Terafab, das künftig größte Gebäude der Erde, in Originalgröße: Setz sie nach Manhattan oder in deine Stadt und sieh, wie groß sie ist. Gebaut mit Claude Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="../assets/gifs/020.gif" width="100%" alt="Holografische Dark-Souls-Karte"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">Holografische Dark-Souls-Karte</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ Video</a></sub><br>
 <sub>Eine holografische Karte, die geschichtete 2D-Grafik und eine Tiefenkarte mit 3D-Elementen wie dem Schwert und der Kartenextrusion verbindet, gemacht mit Opus 5.5.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab in deiner Stadt — eine Megafabrik in Originalgröße"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab in deiner Stadt — eine Megafabrik in Originalgröße</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
-<sub>Die geplante Terafab, das künftig größte Gebäude der Erde, in Originalgröße: Setz sie nach Manhattan oder in deine Stadt und sieh, wie groß sie ist. Gebaut mit Claude Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -78,7 +78,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: eine Szene im Evangelion-Stil"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: eine Szene im Evangelion-Stil</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
 <sub>Ein Three.js- und WebGL-Experiment nach Neon Genesis Evangelion, in etwa 45 Minuten mit drei Prompts entstanden.</sub>
 </td>
 <td width="33%" valign="top">
@@ -173,7 +173,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="../assets/gifs/089.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 306 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ Video</a></sub><br>
 <sub>Eine Rust- + WebGPU-Bibliothek nach dem Vorbild von Lighting und Nanite in Unreal Engine, mit dem Ziel Unreal-Qualität im Browser. Opus 5.5 Medium, 1 h 20 min insgesamt.</sub>
 </td>
 <td width="33%" valign="top">
@@ -193,7 +193,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://ask.jig.com/j/mVwDz2UfKSat"><img src="../assets/gifs/103.gif" width="100%" alt="Im Inneren eines Game Boy"></a><br>
 <b><a href="https://ask.jig.com/j/mVwDz2UfKSat">Im Inneren eines Game Boy</a></b><br>
-<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 187 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ Video</a></sub><br>
+<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 188 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ Video</a></sub><br>
 <sub>Ein voll spielbarer Game Boy aus einem Prompt: Tetris spielen und ins Innere des Geräts schauen. Gemacht mit Opus 5.5 und Jig.</sub>
 </td>
 <td width="33%" valign="top">
@@ -277,6 +277,12 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ Video</a></sub><br>
 <sub>Der Strand von Santa Monica, von Opus 5.5 neu gedacht in leuchtenden Partikeln und Bandstrichen, mit einem Promo-Video, das es ebenfalls gemacht hat.</sub><br>
 <sub><a href="https://github.com/ishuagrawal/particle-beach">Quellcode</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — eine Chip-Megafabrik mit menschenleerem Reinraum"></a><br>
+<b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — eine Chip-Megafabrik mit menschenleerem Reinraum</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Video</a></sub><br>
+<sub>Opus 5.5 stellt sich vor, wie es in der Terafab aussieht, und lässt sie ohne Menschen im Reinraum laufen: 720 Anlagen in einer Halle, 48 EUV-Scanner und ein selbst entworfener Roboter, der defekte Module tauscht (363 Teile). Rate, wo der Engpass liegt.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D, ein Morgenlauf"></a><br>

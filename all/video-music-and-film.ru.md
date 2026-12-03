@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/prasenx/status/2124137226452013553"><img src="../assets/gifs/205.gif" width="100%" alt="Фильм обо всём, что Claude считает красивым"></a><br>
 <b><a href="https://x.com/prasenx/status/2124137226452013553">Фильм обо всём, что Claude считает красивым</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 2.6k · <a href="https://x.com/prasenx/status/2124137226452013553">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 2.5k · <a href="https://x.com/prasenx/status/2124137226452013553">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -383,7 +383,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="Промо квест-комнаты, где всё не так"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">Промо квест-комнаты, где всё не так</a></b><br>
-<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 824 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 823 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -397,13 +397,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="Лирик-видео на Runaway"></a><br>
 <b><a href="https://x.com/blueemi99/status/2104323319365275785">Лирик-видео на Runaway</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 772 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="Хоррор-короткометражка, где каждый кадр — код: Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">Хоррор-короткометражка, где каждый кадр — код: Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 744 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 747 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -471,13 +471,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="Клип: жизнь кролика CodeRabbit"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">Клип: жизнь кролика CodeRabbit</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="Аниме-репортёр, вмонтированный в настоящий влог с прогулки, без ИИ-генерации видео"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">Аниме-репортёр, вмонтированный в настоящий влог с прогулки, без ИИ-генерации видео</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 461 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 462 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -557,7 +557,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/oozn/status/2103482545111232946"><img src="../assets/gifs/460.gif" width="100%" alt="Жизнь Стива Джобса в анимации"></a><br>
 <b><a href="https://x.com/oozn/status/2103482545111232946">Жизнь Стива Джобса в анимации</a></b><br>
-<sub><a href="https://x.com/oozn">@oozn</a> · ♥ 244 · <a href="https://x.com/oozn/status/2103482545111232946">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/oozn">@oozn</a> · ♥ 245 · <a href="https://x.com/oozn/status/2103482545111232946">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -643,7 +643,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Avinash25467/status/2104007585166991778"><img src="../assets/gifs/499.gif" width="100%" alt="Эдит про СССР"></a><br>
 <b><a href="https://x.com/Avinash25467/status/2104007585166991778">Эдит про СССР</a></b><br>
-<sub><a href="https://x.com/Avinash25467">@Avinash25467</a> · ♥ 124 · <a href="https://x.com/Avinash25467/status/2104007585166991778">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Avinash25467">@Avinash25467</a> · ♥ 123 · <a href="https://x.com/Avinash25467/status/2104007585166991778">▶ Видео</a></sub><br>
 
 </td>
 </tr>

@@ -1,4 +1,4 @@
-# 🌍 3D-миры и сцены · все 41
+# 🌍 3D-миры и сцены · все 42
 
 [← Назад к списку](../README.ru.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · **Русский**
 
@@ -28,16 +28,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab в вашем городе — мегазавод в натуральную величину"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab в вашем городе — мегазавод в натуральную величину</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 2.0k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Видео</a></sub><br>
+<sub>Планируемый Terafab, который станет крупнейшим зданием на Земле, в натуральную величину: поставьте его на Манхэттен или в свой город и оцените размер. Сделано с Claude Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://threeui.com/dark-souls-holo-card"><img src="../assets/gifs/020.gif" width="100%" alt="Голографическая карта Dark Souls"></a><br>
 <b><a href="http://threeui.com/dark-souls-holo-card">Голографическая карта Dark Souls</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.9k · <a href="https://x.com/MengTo/status/2104565735288938804">▶ Видео</a></sub><br>
 <sub>Голографическая карта, сочетающая слоистый 2D-арт и карту глубины с 3D-элементами вроде меча и выдавленной карты, сделана с Opus 5.5.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab в вашем городе — мегазавод в натуральную величину"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab в вашем городе — мегазавод в натуральную величину</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Видео</a></sub><br>
-<sub>Планируемый Terafab, который станет крупнейшим зданием на Земле, в натуральную величину: поставьте его на Манхэттен или в свой город и оцените размер. Сделано с Claude Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
@@ -78,7 +78,7 @@
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: сцена по мотивам Евангелиона"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: сцена по мотивам Евангелиона</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
 <sub>Эксперимент на Three.js и WebGL по Neon Genesis Evangelion, сделанный примерно за 45 минут тремя промптами.</sub>
 </td>
 <td width="33%" valign="top">
@@ -173,7 +173,7 @@
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice/"><img src="../assets/gifs/089.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://samg-coder.github.io/solstice/">Solstice</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 307 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 306 · <a href="https://x.com/SamGCoder/status/2118870207045529812">▶ Видео</a></sub><br>
 <sub>Библиотека на Rust + WebGPU по образцу освещения и Nanite в Unreal Engine с целью получить качество Unreal в браузере. Opus 5.5 Medium, всего 1 ч 20 мин.</sub>
 </td>
 <td width="33%" valign="top">
@@ -193,7 +193,7 @@
 <td width="33%" valign="top">
 <a href="https://ask.jig.com/j/mVwDz2UfKSat"><img src="../assets/gifs/103.gif" width="100%" alt="Внутри Game Boy"></a><br>
 <b><a href="https://ask.jig.com/j/mVwDz2UfKSat">Внутри Game Boy</a></b><br>
-<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 187 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/numaausaumon">@numaausaumon</a> · ♥ 188 · <a href="https://x.com/numaausaumon/status/2112186912060654023">▶ Видео</a></sub><br>
 <sub>Полностью играбельный Game Boy по одному промпту: играйте в Tetris и смотрите, что внутри устройства. Сделано с Opus 5.5 и Jig.</sub>
 </td>
 <td width="33%" valign="top">
@@ -277,6 +277,12 @@
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 19 · <a href="https://x.com/ishuagra02/status/2102920408743678129">▶ Видео</a></sub><br>
 <sub>Пляж Санта-Моники, который Opus 5.5 переосмыслил в светящихся частицах и ленточных штрихах, плюс промо-ролик, который он тоже сделал.</sub><br>
 <sub><a href="https://github.com/ishuagrawal/particle-beach">Исходный код</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — чиповая мегафабрика с пустой чистой комнатой"></a><br>
+<b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — чиповая мегафабрика с пустой чистой комнатой</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Видео</a></sub><br>
+<sub>Opus 5.5 представляет, что находится внутри Terafab, и запускает её без людей в чистой комнате: 720 установок в одном зале, 48 EUV-сканеров и спроектированный им робот для замены сломанных модулей (363 детали). Угадайте, где узкое место.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sukhna-lake.trymurmur.studio/"><img src="../assets/gifs/277.gif" width="100%" alt="Sukhna Lake 3D, утренняя пробежка"></a><br>

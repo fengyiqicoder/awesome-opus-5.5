@@ -1,4 +1,4 @@
-# 🎮 Jeux · les 100
+# 🎮 Jeux · les 102
 
 [← Retour à la liste](../README.fr.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · **Français** · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -9,7 +9,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://karpathy.ai/usaciv/"><img src="../assets/gifs/002.gif" width="100%" alt="usaciv : les États-Unis en jeu de stratégie"></a><br>
 <b><a href="https://karpathy.ai/usaciv/">usaciv : les États-Unis en jeu de stratégie</a></b><br>
-<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.5k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/karpathy">@karpathy</a> · ♥ 29.6k · <a href="https://x.com/karpathy/status/2125779541952246039">▶ Vidéo</a></sub><br>
 <sub>Une carte des États-Unis façon Civilization remplie de données réelles. Opus 5.5 a récupéré et réconcilié 31 sources publiques (Census, BEA, BLS, NOAA, FAA et d'autres) sur une seule grille hexagonale de 25 km, en 7 heures et 45 000 lignes de code.</sub>
 </td>
 <td width="33%" valign="top">
@@ -124,7 +124,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://databallr.com/sixrings/iso/v3/"><img src="../assets/gifs/046.gif" width="100%" alt="Iso 3D : basket en 1 contre 1"></a><br>
 <b><a href="https://databallr.com/sixrings/iso/v3/">Iso 3D : basket en 1 contre 1</a></b><br>
-<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 807 · <a href="https://x.com/databallr/status/2103592504386101512">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/databallr">@databallr</a> · ♥ 808 · <a href="https://x.com/databallr/status/2103592504386101512">▶ Vidéo</a></sub><br>
 <sub>Un jeu de basket en 1 contre 1 en 11 points sous les projecteurs, avec classements et score Elo, réalisé avec three.js.</sub>
 </td>
 </tr>
@@ -344,13 +344,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un monde jouable construit en une nuit qui retrace l'histoire de la finance, des memecoins et des perps, avec objets à collectionner, six combats de boss et une interface mobile.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://crashterra.vercel.app"><img src="../assets/gifs/813.gif" width="100%" alt="CRASHTERRA — un shooter de survie extraterrestre en un seul prompt"></a><br>
+<b><a href="https://crashterra.vercel.app">CRASHTERRA — un shooter de survie extraterrestre en un seul prompt</a></b><br>
+<sub>🆕 · <a href="https://x.com/iamchuck504">@iamchuck504</a> · ♥ 102 · <a href="https://x.com/iamchuck504/status/2128353925380080013">▶ Vidéo</a></sub><br>
+<sub>Un FPS où l'on s'écrase sur une planète hostile et où l'on défend l'épave contre des vagues de créatures. Créé à partir d'un seul prompt en 2 heures 40, sans aucun fichier d'asset : terrain, vaisseau, créatures, armes et sons sont générés par le code au chargement. Fable 5.2 a orchestré, avec Opus 5.5 et Astra 6.2 en renfort ; TypeScript et three.js, jouable dans un navigateur sur ordinateur.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://mandelduck.com/vincents-cats/"><img src="../assets/gifs/245.gif" width="100%" alt="Vincent's Cats"></a><br>
 <b><a href="https://mandelduck.com/vincents-cats/">Vincent's Cats</a></b><br>
 <sub><a href="https://x.com/MandelDuck">@MandelDuck</a> · ♥ 76 · <a href="https://x.com/MandelDuck/status/2103802923465768972">▶ Vidéo</a></sub><br>
 <sub>Un jeu 3D né d'un seul prompt : promenez-vous dans le village de La Nuit étoilée et repérez les chats cachés dans le tableau de Van Gogh.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@chucky/spawn-legends?world=1"><img src="../assets/gifs/248.gif" width="100%" alt="Spawn Legends"></a><br>
 <b><a href="https://www.spawn.co/@chucky/spawn-legends?world=1">Spawn Legends</a></b><br>
@@ -363,19 +369,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 50 · <a href="https://x.com/aniketjart/status/2110902539453599928">▶ Vidéo</a></sub><br>
 <sub>Un jeu d'avions de chasse fait avec Opus 5.5 sur Crayon après que le créateur a assisté à la Fleet Week de SF.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://world-domination.lol"><img src="../assets/gifs/809.gif" width="100%" alt="World Domination — un jeu de stratégie multijoueur de conquête"></a><br>
-<b><a href="https://world-domination.lol">World Domination — un jeu de stratégie multijoueur de conquête</a></b><br>
-<sub>🆕 · <a href="https://x.com/oak_investor">@oak_investor</a> · ♥ 42 · <a href="https://x.com/oak_investor/status/2127840879415038002">▶ Vidéo</a></sub><br>
-<sub>Un jeu de stratégie de conquête multijoueur dans le navigateur, avec mode solo, mondes privés entre amis et chat vocal, et environ 2 200 joueurs actifs. Construit avec Claude Opus 5.5 et audité avec Fable 5.2.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — un jeu d'action façon théâtre d'ombres"></a><br>
 <b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — un jeu d'action façon théâtre d'ombres</a></b><br>
-<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 35 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 47 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Vidéo</a></sub><br>
 <sub>Un jeu d'action 3D au style papier découpé et théâtre d'ombres chinois : reflets d'encre laquée, ondes de choc, parade des flèches et coups lourds qui brisent les boucliers. Orchestré par Fable 5.2 et exécuté par Opus 5.5, avec des modèles de Tripo ; jouable dans le navigateur.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://world-domination.lol"><img src="../assets/gifs/809.gif" width="100%" alt="World Domination — un jeu de stratégie multijoueur de conquête"></a><br>
+<b><a href="https://world-domination.lol">World Domination — un jeu de stratégie multijoueur de conquête</a></b><br>
+<sub>🆕 · <a href="https://x.com/oak_investor">@oak_investor</a> · ♥ 42 · <a href="https://x.com/oak_investor/status/2127840879415038002">▶ Vidéo</a></sub><br>
+<sub>Un jeu de stratégie de conquête multijoueur dans le navigateur, avec mode solo, mondes privés entre amis et chat vocal, et environ 2 200 joueurs actifs. Construit avec Claude Opus 5.5 et audité avec Fable 5.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59"><img src="../assets/gifs/251.gif" width="100%" alt="Crayon Motors"></a><br>
@@ -383,14 +389,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 34 · <a href="https://x.com/TusharXo/status/2103996624573968748">▶ Vidéo</a></sub><br>
 <sub>Un jeu de conduite urbaine publié avec Claude Opus 5.5 sur Crayon, avec missions scénarisées, carte de la ville et exploration à pied.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gordensun.github.io/last-firewall/"><img src="../assets/gifs/253.gif" width="100%" alt="LAST FIREWALL"></a><br>
 <b><a href="https://gordensun.github.io/last-firewall/">LAST FIREWALL</a></b><br>
 <sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 30 · <a href="https://x.com/Gorden_Sun/status/2102941966556434610">▶ Vidéo</a></sub><br>
 <sub>Un jeu de survie bullet hell fait avec Opus 5.5, jouable dès la première version.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="../assets/gifs/254.gif" width="100%" alt="Neon Arcade Pinball : Game Center NOVA"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova">Neon Arcade Pinball : Game Center NOVA</a></b><br>
@@ -403,14 +409,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ Vidéo</a></sub><br>
 <sub>Jouez au premier chapitre d'un jeu d'aventure tenant dans un seul fichier HTML de 700 Ko, vibe codé de zéro en 8 heures. Pas de three.js : Opus 5.5 a écrit son propre moteur WebGL2, et seul le son utilise Magnific MCP.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss"></a><br>
 <b><a href="https://sael.net/final-boss">The Final Boss</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 22 · <a href="https://x.com/RyanSael/status/2102970980398489940">▶ Vidéo</a></sub><br>
 <sub>Une arène de boss miniature faite avec Opus 5.5 : un dragon d'or et de foudre et trois rivaux mis K.-O.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://transformer.scottsun.io"><img src="../assets/gifs/259.gif" width="100%" alt="Transformer"></a><br>
 <b><a href="https://transformer.scottsun.io">Transformer</a></b><br>
@@ -423,20 +429,28 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/lucaxyzz">@lucaxyzz</a> · ♥ 17 · <a href="https://x.com/lucaxyzz/status/2104198092845420553">▶ Vidéo</a></sub><br>
 <sub>Un jeu d'action façon God of War fait avec Opus 5.5 en trois jours : échappez au Tartare en quatre actes avec des combos de lames enchaînées, des projections et de la magie. Le teaser a été enregistré en jeu.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/VQ56Wm3YmqWxbQW7kdAbMy"><img src="../assets/gifs/815.gif" width="100%" alt="Latte Art — un jeu de latte art noté"></a><br>
+<b><a href="https://claude.ai/artifact/VQ56Wm3YmqWxbQW7kdAbMy">Latte Art — un jeu de latte art noté</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 16 · <a href="https://x.com/jayypatel18/status/2128490185780318459">Publication</a></sub><br>
+<sub>Un jeu de latte art créé par Opus 5.5 : versez le lait, dessinez un motif et obtenez une note. Le record de l'auteur est de 88 et personne n'a encore atteint 100.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://homie.rocks/span-nine/"><img src="../assets/gifs/261.gif" width="100%" alt="Span Nine, une course spatiale multijoueur en ligne"></a><br>
 <b><a href="https://homie.rocks/span-nine/">Span Nine, une course spatiale multijoueur en ligne</a></b><br>
 <sub><a href="https://x.com/Ryancampbell">@Ryancampbell</a> · ♥ 13 · <a href="https://x.com/Ryancampbell/status/2105160746363662816">▶ Vidéo</a></sub><br>
 <sub>Un jeu de karting qu'Opus 5.1 a d'abord transformé en course spatiale, puis qu'Opus 5.5 a peaufiné et rendu multijoueur en ligne. Se joue dans le navigateur sur ordinateur, téléphone ou télé.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://contAInment.replit.app"><img src="../assets/gifs/262.gif" width="100%" alt="Containment"></a><br>
 <b><a href="https://contAInment.replit.app">Containment</a></b><br>
 <sub><a href="https://x.com/JacobEisner4">@JacobEisner4</a> · ♥ 13 · <a href="https://x.com/JacobEisner4/status/2104348180473393318">▶ Vidéo</a></sub><br>
 <sub>Un jeu d'horreur pour Meta Quest né d'un seul prompt sur Replit avec Opus 5.5 : contenez une IA qui tente de s'échapper de son entraînement. Voix, textures et animation sont toutes générées ; jouable sur le web ou en VR.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://turbo-kart-gp-6e9.pages.dev/"><img src="../assets/gifs/263.gif" width="100%" alt="Turbo Kart GP"></a><br>
 <b><a href="https://turbo-kart-gp-6e9.pages.dev/">Turbo Kart GP</a></b><br>
@@ -449,14 +463,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/MQuy90">@MQuy90</a> · ♥ 12 · <a href="https://x.com/MQuy90/status/2104910127237398789">▶ Vidéo</a></sub><br>
 <sub>Un RPG de tower defense Pokémon fait avec Opus 5.5 : mode histoire, éditeur de cartes et coopération de 2 à 6 joueurs.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP"><img src="../assets/gifs/265.gif" width="100%" alt="The Kite"></a><br>
 <b><a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP">The Kite</a></b><br>
 <sub><a href="https://x.com/madebyayush">@madebyayush</a> · ♥ 10 · <a href="https://x.com/madebyayush/status/2104809870109311056">▶ Vidéo</a></sub><br>
 <sub>Un petit jeu né d'un seul prompt : incarnez un enfant qui court après un cerf-volant perdu.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival"><img src="../assets/gifs/266.gif" width="100%" alt="LASTFALL"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival">LASTFALL</a></b><br>
@@ -470,14 +484,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/phildani7">@phildani7</a> · ♥ 6 · <a href="https://x.com/phildani7/status/2104426781923237926">▶ Vidéo</a></sub><br>
 <sub>Un jeu de course de bateaux sur une rivière fait avec Opus 5.5, inspiré de la scène d'un autre créateur.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://avengers-last-stand.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="Avengers: Last Stand"></a><br>
 <b><a href="https://avengers-last-stand.vercel.app">Avengers: Last Stand</a></b><br>
 <sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 5 · <a href="https://x.com/riccoasi/status/2104950830927601769">▶ Vidéo</a></sub><br>
 <sub>Un jeu façon Vampire Survivors, édition Avengers : un héros contre 400 ennemis, vous ne faites que bouger et les armes tirent toutes seules. Opus 5.5 a fait le jeu et la bande-annonce.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/breakwater-3v3-moba?play=1&mode=fullscreen"><img src="../assets/gifs/269.gif" width="100%" alt="Breakwater, un MOBA 3v3"></a><br>
 <b><a href="https://www.aigameshare.com/games/breakwater-3v3-moba?play=1&mode=fullscreen">Breakwater, un MOBA 3v3</a></b><br>
@@ -490,14 +504,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/clunk_games">@clunk_games</a> · ♥ 5 · <a href="https://x.com/clunk_games/status/2104406342643634376">▶ Vidéo</a></sub><br>
 <sub>Trois petits jeux de blocs (tour, casse, puzzle) faits avec Opus 5.5, jouables dans le navigateur sur téléphone ou PC.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://flipclash.hii-studio.com/?auto=1&theme=city"><img src="../assets/gifs/271.gif" width="100%" alt="La ville de FLIP CLASH"></a><br>
 <b><a href="https://flipclash.hii-studio.com/?auto=1&theme=city">La ville de FLIP CLASH</a></b><br>
 <sub><a href="https://x.com/hii_studio_jp">@hii_studio_jp</a> · ♥ 5 · <a href="https://x.com/hii_studio_jp/status/2104324888748236995">▶ Vidéo</a></sub><br>
 <sub>Le décor du jeu de territoire du créateur n'était qu'une image ; Opus 5.5 a construit toute une ville sous le plateau en Three.js.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://israelfemiojo.github.io/talk-me-into-it/?x=1"><img src="../assets/gifs/272.gif" width="100%" alt="Talk Me Into It"></a><br>
 <b><a href="https://israelfemiojo.github.io/talk-me-into-it/?x=1">Talk Me Into It</a></b><br>
@@ -510,8 +524,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/BennettSchwartz">@BennettSchwartz</a> · ♥ 4 · <a href="https://x.com/BennettSchwartz/status/2104791643107000437">Publication</a></sub><br>
 <sub>Un jeu de poker hold'em façon Balatro fait avec Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://volleyball-zeta.vercel.app/"><img src="../assets/gifs/274.gif" width="100%" alt="Volley Rally, du volley en 3D"></a><br>
 <b><a href="https://volleyball-zeta.vercel.app/">Volley Rally, du volley en 3D</a></b><br>
@@ -519,6 +531,8 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un jeu de volley en 3D fait avec Claude Opus 5.5, sans téléchargement ni inscription : vous et des coéquipiers bots contre une autre équipe de bots, du 2 contre 2 sur la plage au 6 contre 6 dans une salle comble.</sub><br>
 <sub><a href="https://claude.ai/artifact/NrALsZ2XnAbdcrHJidRpi3">Artifact version</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://otter-game-two.vercel.app/"><img src="../assets/gifs/275.gif" width="100%" alt="Devin vs. the Backlog"></a><br>
 <b><a href="https://otter-game-two.vercel.app/">Devin vs. the Backlog</a></b><br>
@@ -531,14 +545,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 3 · <a href="https://x.com/riccoasi/status/2104761613433831490">▶ Vidéo</a></sub><br>
 <sub>Un jeu de stratégie en temps réel Avengers contre DC qu'Opus 5.5 a construit sous Godot, jouable dans le navigateur : deux factions, chacune avec 12 bâtiments, 8 fantassins, 12 véhicules et 4 avions. Il a aussi fait la bande-annonce.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.fierro.ai"><img src="../assets/gifs/278.gif" width="100%" alt="Fierro : un combat aérien de la RAF au-dessus de Londres"></a><br>
 <b><a href="https://www.fierro.ai">Fierro : un combat aérien de la RAF au-dessus de Londres</a></b><br>
 <sub><a href="https://x.com/hunchcapital">@hunchcapital</a> · ♥ 3 · <a href="https://x.com/hunchcapital/status/2104451132001276348">Publication</a></sub><br>
 <sub>Un jeu de combat aérien de la RAF au-dessus de Londres que le créateur a fait en un week-end avec Opus 5.5.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://marcomori.net/play/x"><img src="../assets/gifs/279.gif" width="100%" alt="Squish Club"></a><br>
 <b><a href="https://marcomori.net/play/x">Squish Club</a></b><br>
@@ -551,14 +565,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/angie_carel">@angie_carel</a> · ♥ 3 · <a href="https://x.com/angie_carel/status/2103876982819954689">▶ Vidéo</a></sub><br>
 <sub>Au départ un test d'Opus 5.5 sur des textures de gelée (reflets, transparence, tremblement), c'est devenu un jeu auquel le fils du créateur a joué tout le trajet du retour.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://discodino.netlify.app"><img src="../assets/gifs/281.gif" width="100%" alt="DiscoDino: Lost Worlds"></a><br>
 <b><a href="https://discodino.netlify.app">DiscoDino: Lost Worlds</a></b><br>
 <sub><a href="https://x.com/goethecoin">@goethecoin</a> · ♥ 3 · <a href="https://x.com/goethecoin/status/2104376288127684938">Publication</a></sub><br>
 <sub>Un jeu en pixel art fait avec Opus 5.5 : retrouvez et photographiez 50 créatures préhistoriques sur 11 niveaux, dans le navigateur sur téléphone ou ordinateur.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pelican-ride.vercel.app/"><img src="../assets/gifs/283.gif" width="100%" alt="Pelican Ride"></a><br>
 <b><a href="https://pelican-ride.vercel.app/">Pelican Ride</a></b><br>
@@ -571,14 +585,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/yelnur_k">@yelnur_k</a> · ♥ 2 · <a href="https://x.com/yelnur_k/status/2105046481136717901">▶ Vidéo</a></sub><br>
 <sub>Un jeu d'enquête sur des Agents IA qui se rebellent et virent leur patron, situé sur un bureau Mac fictif et fait avec Opus 5.5 et Three.js.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://minimart-lab.pages.dev"><img src="../assets/gifs/285.gif" width="100%" alt="Mini Mart Lab"></a><br>
 <b><a href="https://minimart-lab.pages.dev">Mini Mart Lab</a></b><br>
 <sub><a href="https://x.com/EdMo98078602">@EdMo98078602</a> · ♥ 2 · <a href="https://x.com/EdMo98078602/status/2104428535620493402">▶ Vidéo</a></sub><br>
 <sub>Un jeu 3D complet qu'Opus 5.5 a construit en un week-end, gratuit dans le navigateur.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://emberglade.agentcell.app"><img src="../assets/gifs/286.gif" width="100%" alt="Emberglade"></a><br>
 <b><a href="https://emberglade.agentcell.app">Emberglade</a></b><br>
@@ -591,14 +605,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/worldofray">@worldofray</a> · ♥ 1 · <a href="https://x.com/worldofray/status/2104711402867105935">▶ Vidéo</a></sub><br>
 <sub>Un jeu de course de motos difficile mais amusant, inspiré de la Honda RC30, fait avec l'offre Pro à 20 $, environ 15 % de l'usage d'une semaine et une seule image de référence de la moto.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://landslide-escape.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Landslide, un jeu d'évasion"></a><br>
 <b><a href="https://landslide-escape.vercel.app/">Landslide, un jeu d'évasion</a></b><br>
 <sub><a href="https://x.com/RAJKATAJJ">@RAJKATAJJ</a> · ♥ 1 · <a href="https://x.com/RAJKATAJJ/status/2104613479420498354">Publication</a></sub><br>
 <sub>Un jeu où il faut échapper à un glissement de terrain, fait avec Claude Opus 5.5 ; le créateur dit qu'il a fallu plus d'une journée et 30M de tokens.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://thepaninosoffline.itch.io/carry-the-ring"><img src="../assets/gifs/289.gif" width="100%" alt="Carry the Ring"></a><br>
 <b><a href="https://thepaninosoffline.itch.io/carry-the-ring">Carry the Ring</a></b><br>
@@ -611,14 +625,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/trankhac_vy">@trankhac_vy</a> · ♥ 1 · <a href="https://x.com/trankhac_vy/status/2104530933345116651">Publication</a></sub><br>
 <sub>Un jeu de livraison de colis de 3 minutes pour les joueurs vietnamiens, fait avec ce qui restait de l'usage d'Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dawnroll.vercel.app"><img src="../assets/gifs/291.gif" width="100%" alt="Dawnroll"></a><br>
 <b><a href="https://dawnroll.vercel.app">Dawnroll</a></b><br>
 <sub><a href="https://x.com/Nickxyzn">@Nickxyzn</a> · ♥ 1 · <a href="https://x.com/Nickxyzn/status/2102543532309270803">Publication</a></sub><br>
 <sub>Un jeu pour navigateur fait avec Claude Opus 5.5 dans Claude Code, avec three.js et Rapier.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://playgama.ai/play/xjwew3t3ze"><img src="../assets/gifs/292.gif" width="100%" alt="Harbor Chef"></a><br>
 <b><a href="https://playgama.ai/play/xjwew3t3ze">Harbor Chef</a></b><br>
@@ -631,14 +645,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/worldpeace289">@worldpeace289</a> · ♥ 0 · <a href="https://x.com/worldpeace289/status/2105185212355535294">Publication</a></sub><br>
 <sub>Un jeu de ping-pong en 3D fait avec Opus 5.5 en une heure.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://the-most-annoying-game-ever.netlify.app/"><img src="../assets/gifs/294.gif" width="100%" alt="The Most Annoying Game Ever"></a><br>
 <b><a href="https://the-most-annoying-game-ever.netlify.app/">The Most Annoying Game Ever</a></b><br>
 <sub><a href="https://x.com/vdavi_d">@vdavi_d</a> · ♥ 0 · <a href="https://x.com/vdavi_d/status/2104506292601794764">Publication</a></sub><br>
 <sub>Un petit jeu volontairement agaçant qu'Opus 5.5 a fait en une fois ; à jouer de préférence sur ordinateur.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://underwritten.netlify.app"><img src="../assets/gifs/295.gif" width="100%" alt="Underwritten, un jeu de stratégie d'assurance"></a><br>
 <b><a href="https://underwritten.netlify.app">Underwritten, un jeu de stratégie d'assurance</a></b><br>
@@ -652,14 +666,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>La version Opus 5.5 de Pixel Flow 3D ; le créateur a aussi publié une version Sonnet 5.5 pour comparer.</sub><br>
 <sub><a href="https://pixel-flow-sonnet.longmaba.workers.dev">Sonnet 5.5 version</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://archer-tower.web.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Tower Archer, un jeu de tir à l'arc rétro"></a><br>
 <b><a href="https://archer-tower.web.app/">Tower Archer, un jeu de tir à l'arc rétro</a></b><br>
 <sub><a href="https://x.com/Fireupup">@Fireupup</a> · ♥ 0 · <a href="https://x.com/Fireupup/status/2104909575820653004">▶ Vidéo</a></sub><br>
 <sub>Un remake avec Opus 5.5 d'un tower defense rétro au tir à l'arc : bandez votre arc depuis la tour sur 21 niveaux. Gratuit.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://mbranni03.github.io/smackdown/"><img src="../assets/gifs/298.gif" width="100%" alt="Supa Smackdown"></a><br>
 <b><a href="https://mbranni03.github.io/smackdown/">Supa Smackdown</a></b><br>
@@ -672,8 +686,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/QianxWang">@QianxWang</a> · ♥ 0 · <a href="https://x.com/QianxWang/status/2104484460926472275">Publication</a></sub><br>
 <sub>Une version 3D de Don't Starve, faite en deux prompts à Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ishtian-revee.github.io/zig-zag-dash/"><img src="../assets/gifs/300.gif" width="100%" alt="Zig Zag Dash"></a><br>
 <b><a href="https://ishtian-revee.github.io/zig-zag-dash/">Zig Zag Dash</a></b><br>

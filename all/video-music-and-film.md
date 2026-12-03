@@ -191,7 +191,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/prasenx/status/2124137226452013553"><img src="../assets/gifs/205.gif" width="100%" alt="A film about everything Claude finds beautiful"></a><br>
 <b><a href="https://x.com/prasenx/status/2124137226452013553">A film about everything Claude finds beautiful</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 2.6k · <a href="https://x.com/prasenx/status/2124137226452013553">▶ Video</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 2.5k · <a href="https://x.com/prasenx/status/2124137226452013553">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -383,7 +383,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="Promo for an escape game where everything is wrong"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">Promo for an escape game where everything is wrong</a></b><br>
-<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 824 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ Video</a></sub><br>
+<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 823 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -397,13 +397,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="A Runaway lyric video"></a><br>
 <b><a href="https://x.com/blueemi99/status/2104323319365275785">A Runaway lyric video</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Video</a></sub><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 772 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="A horror short where every frame is code — Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">A horror short where every frame is code — Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 744 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 747 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -471,13 +471,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="A music video: the life of CodeRabbit's rabbit"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">A music video: the life of CodeRabbit's rabbit</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ Video</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="An anime reporter composited into a real autumn walk vlog in Germany, no video-generation AI"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">An anime reporter composited into a real autumn walk vlog in Germany, no video-generation AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 461 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 462 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -557,7 +557,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/oozn/status/2103482545111232946"><img src="../assets/gifs/460.gif" width="100%" alt="Steve Jobs' life as an animation"></a><br>
 <b><a href="https://x.com/oozn/status/2103482545111232946">Steve Jobs' life as an animation</a></b><br>
-<sub><a href="https://x.com/oozn">@oozn</a> · ♥ 244 · <a href="https://x.com/oozn/status/2103482545111232946">▶ Video</a></sub><br>
+<sub><a href="https://x.com/oozn">@oozn</a> · ♥ 245 · <a href="https://x.com/oozn/status/2103482545111232946">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -643,7 +643,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/Avinash25467/status/2104007585166991778"><img src="../assets/gifs/499.gif" width="100%" alt="A USSR edit"></a><br>
 <b><a href="https://x.com/Avinash25467/status/2104007585166991778">A USSR edit</a></b><br>
-<sub><a href="https://x.com/Avinash25467">@Avinash25467</a> · ♥ 124 · <a href="https://x.com/Avinash25467/status/2104007585166991778">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Avinash25467">@Avinash25467</a> · ♥ 123 · <a href="https://x.com/Avinash25467/status/2104007585166991778">▶ Video</a></sub><br>
 
 </td>
 </tr>
