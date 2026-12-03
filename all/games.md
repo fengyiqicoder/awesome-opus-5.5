@@ -97,7 +97,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="../assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Video</a></sub><br>
 <sub>A three.js parking practice game; the creator failed his driving test three times and wishes he had had this.</sub>
 </td>
 <td width="33%" valign="top">
@@ -185,7 +185,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="http://Karts.com"><img src="../assets/gifs/071.gif" width="100%" alt="KARTS.COM World Tour Grand Prix"></a><br>
 <b><a href="http://Karts.com">KARTS.COM World Tour Grand Prix</a></b><br>
-<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 529 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ Video</a></sub><br>
+<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 528 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ Video</a></sub><br>
 <sub>A 3D kart racer across 20 city tracks. Opus 5.5 and Blender built the tracks; characters were drawn with Nano Banana and ChatGPT and turned into 3D with Tripo3D, all brought together in Three.js.</sub>
 </td>
 </tr>
@@ -205,7 +205,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://rehan-remade.github.io/hollow-crown/"><img src="../assets/gifs/083.gif" width="100%" alt="Hollow Crown"></a><br>
 <b><a href="https://rehan-remade.github.io/hollow-crown/">Hollow Crown</a></b><br>
-<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 338 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ Video</a></sub><br>
+<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 339 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ Video</a></sub><br>
 <sub>A full game made with the Unity CLI and Opus 5.5, playable in the browser. Opus also played it with several characters and cut the demo video itself.</sub>
 </td>
 </tr>
@@ -372,6 +372,12 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — a shadow-puppet action game"></a><br>
+<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — a shadow-puppet action game</a></b><br>
+<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 35 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Video</a></sub><br>
+<sub>A 3D action game in a Chinese paper-cut shadow-puppet style, with ink-lacquer reflections, shockwave ripples, arrow parries and shield-breaking heavy slashes. Orchestrated by Fable 5.2 and executed by Opus 5.5, with models from Tripo; playable in the browser.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59"><img src="../assets/gifs/251.gif" width="100%" alt="Crayon Motors"></a><br>
 <b><a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59">Crayon Motors</a></b><br>
 <sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 34 · <a href="https://x.com/TusharXo/status/2103996624573968748">▶ Video</a></sub><br>
@@ -383,25 +389,19 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 30 · <a href="https://x.com/Gorden_Sun/status/2102941966556434610">▶ Video</a></sub><br>
 <sub>A bullet-hell survival game made with Opus 5.5, playable from the first build.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="../assets/gifs/254.gif" width="100%" alt="Neon Arcade Pinball: Game Center NOVA"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova">Neon Arcade Pinball: Game Center NOVA</a></b><br>
 <sub><a href="https://x.com/haruka_apps">@haruka_apps</a> · ♥ 29 · <a href="https://x.com/haruka_apps/status/2102703140080673090">▶ Video</a></sub><br>
 <sub>A game center with three pinball tables, made with Opus 5.5. Desktop only.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ainthropos.itch.io/nacre"><img src="../assets/gifs/795.gif" width="100%" alt="NACRE — an adventure game in one 700 KB HTML file"></a><br>
 <b><a href="https://ainthropos.itch.io/nacre">NACRE — an adventure game in one 700 KB HTML file</a></b><br>
 <sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ Video</a></sub><br>
 <sub>Play the first chapter of an adventure game that is a single 700 KB HTML file, vibe coded from scratch in 8 hours. No three.js: Opus 5.5 built its own WebGL2 engine, with Magnific MCP only for the sound.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — a shadow-puppet action game"></a><br>
-<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — a shadow-puppet action game</a></b><br>
-<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 27 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Video</a></sub><br>
-<sub>A 3D action game in a Chinese paper-cut shadow-puppet style, with ink-lacquer reflections, shockwave ripples, arrow parries and shield-breaking heavy slashes. Orchestrated by Fable 5.2 and executed by Opus 5.5, with models from Tripo; playable in the browser.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss"></a><br>

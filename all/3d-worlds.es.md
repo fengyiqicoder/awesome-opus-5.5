@@ -34,12 +34,20 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Una carta holográfica que combina arte 2D por capas y un mapa de profundidad con elementos 3D como la espada y el grosor de la carta, hecha con Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab en tu ciudad — una megafábrica a escala real"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab en tu ciudad — una megafábrica a escala real</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
+<sub>La Terafab planeada, que sería el edificio más grande de la Tierra, a escala real: colócala en Manhattan o en tu ciudad para ver su tamaño. Hecha con Claude Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
 <b><a href="https://souranyp-stack.github.io/koi-pond-garden/">Koi Pond Garden</a></b><br>
 <sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 1.3k · <a href="https://x.com/SouranyPhomhome/status/2104273690796179513">▶ Video</a></sub><br>
 <sub>Un estanque de carpas koi de jardín japonés, interactivo y en un solo archivo HTML, con un tutorial del autor.</sub><br>
 <sub><a href="https://youtu.be/uSCUkGlHY30">Video</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="../assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — la optimización de árboles de GTA 6 en three.js"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — la optimización de árboles de GTA 6 en three.js</a></b><br>
@@ -47,8 +55,6 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>La versión del autor del truco de impostores de árboles de GTA 6 en three.js: los árboles lejanos se simulan con texturas octaédricas para que todo un bosque vaya fluido. Incluye tutorial y el código completo, que se abre en el editor del navegador; los assets se hicieron en Blender con Claude Opus 5.5 vía MCP.</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">Código fuente</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="../assets/gifs/034.gif" width="100%" alt="River Voyage"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage</a></b><br>
@@ -61,18 +67,18 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 947 · <a href="https://x.com/LexnLin/status/2108159248148611292">▶ Video</a></sub><br>
 <sub>Agarra una nube para exprimirle lluvia, agita la caja para que caigan rayos, dibuja viento con un pincel y mira pasar el día, la noche y las estaciones.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Video</a></sub><br>
 <sub>Tres edificios procedurales llevados de los nodos de geometría de Blender a la web. Los grafos de nodos corren en vivo en three.js dentro de una ciudad procedural, con preajustes de luz y cámara; incluye código y archivos .blend.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: una escena inspirada en Evangelion"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: una escena inspirada en Evangelion</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
 <sub>Un experimento con Three.js y WebGL basado en Neon Genesis Evangelion, hecho en unos 45 minutos con tres prompts.</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,12 +86,6 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <b><a href="https://poseidia.vercel.app/">Poseidia: la ciudad de las puertas doradas</a></b><br>
 <sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Video</a></sub><br>
 <sub>Un recorrido en three.js por Poseidia, la última isla superviviente de la Atlántida; el tráiler también lo hizo Opus 5.5. El autor dice que le llevó unas dos horas.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab en tu ciudad — una megafábrica a escala real"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab en tu ciudad — una megafábrica a escala real</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Video</a></sub><br>
-<sub>La Terafab planeada, que sería el edificio más grande de la Tierra, a escala real: colócala en Manhattan o en tu ciudad para ver su tamaño. Hecha con Claude Opus 5.5.</sub>
 </td>
 </tr>
 <tr>
@@ -153,7 +153,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="../assets/gifs/077.gif" width="100%" alt="Museo Nacional de Nairobi, un paseo en 3D"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">Museo Nacional de Nairobi, un paseo en 3D</a></b><br>
-<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ Video</a></sub><br>
+<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 427 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ Video</a></sub><br>
 <sub>Un recorrido 3D por el Museo Nacional de Nairobi con 14 salas, puntos de interés, mapas y navegación con WASD o táctil.</sub>
 </td>
 <td width="33%" valign="top">
@@ -211,17 +211,17 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — un gemelo 3D en vivo del aeropuerto JFK"></a><br>
+<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — un gemelo 3D en vivo del aeropuerto JFK</a></b><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Video</a></sub><br>
+<sub>Cada avión es un vuelo real en JFK, en su posición y con su librea reales. Sigue cualquier vuelo o mira desde la torre de control con prismáticos, con clima en vivo y el sol real; luego se añadió Hong Kong. Hecho con Claude Opus 5.5 y Fable 5.2, funciona en el navegador.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://amirmushichge.github.io/bottle-studio/"><img src="../assets/gifs/112.gif" width="100%" alt="Bottle Studio"></a><br>
 <b><a href="https://amirmushichge.github.io/bottle-studio/">Bottle Studio</a></b><br>
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 152 · <a href="https://x.com/AmirMushich/status/2118800755595292961">▶ Video</a></sub><br>
 <sub>Un diseño de botella de whisky premium renderizado en el navegador con three.js, en un único archivo HTML de código abierto.</sub><br>
 <sub><a href="https://github.com/amirmushichge/bottle-studio">Código fuente</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — un gemelo 3D en vivo del aeropuerto JFK"></a><br>
-<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — un gemelo 3D en vivo del aeropuerto JFK</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Video</a></sub><br>
-<sub>Cada avión es un vuelo real en JFK, en su posición y con su librea reales. Sigue cualquier vuelo o mira desde la torre de control con prismáticos, con clima en vivo y el sol real; luego se añadió Hong Kong. Hecho con Claude Opus 5.5 y Fable 5.2, funciona en el navegador.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vangok-opus.vercel.app/"><img src="../assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>

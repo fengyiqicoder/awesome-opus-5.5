@@ -283,7 +283,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102449525944099320"><img src="../assets/gifs/437.gif" width="100%" alt="Un shooter griffonné fait en une fois, boss compris"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102449525944099320">Un shooter griffonné fait en une fois, boss compris</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 392 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 393 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -391,7 +391,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/jaredctate/status/2102771086542930011"><img src="../assets/gifs/537.gif" width="100%" alt="Un simulateur de vol dans le navigateur en moins d'une journée"></a><br>
 <b><a href="https://x.com/jaredctate/status/2102771086542930011">Un simulateur de vol dans le navigateur en moins d'une journée</a></b><br>
-<sub><a href="https://x.com/jaredctate">@jaredctate</a> · ♥ 53 · <a href="https://x.com/jaredctate/status/2102771086542930011">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/jaredctate">@jaredctate</a> · ♥ 52 · <a href="https://x.com/jaredctate/status/2102771086542930011">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

@@ -34,12 +34,20 @@
 <sub>レイヤー分けした 2D アートと深度マップに、剣やカードの厚みなどの 3D 要素を組み合わせたホログラムカード。Opus 5.5 で制作。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab を自分の街に — 実寸大のメガファクトリー"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab を自分の街に — 実寸大のメガファクトリー</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 動画</a></sub><br>
+<sub>地球最大の建物になる予定の Terafab を実寸大で再現。マンハッタンや自分の街に置いて大きさを確かめられます。Claude Opus 5.5 製。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
 <b><a href="https://souranyp-stack.github.io/koi-pond-garden/">Koi Pond Garden</a></b><br>
 <sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 1.3k · <a href="https://x.com/SouranyPhomhome/status/2104273690796179513">▶ 動画</a></sub><br>
 <sub>HTML ファイル 1 つで動く日本庭園の鯉の池。作者のチュートリアル付き。</sub><br>
 <sub><a href="https://youtu.be/uSCUkGlHY30">Video</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="../assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — three.js で作る GTA 6 風の木の最適化"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — three.js で作る GTA 6 風の木の最適化</a></b><br>
@@ -47,8 +55,6 @@
 <sub>GTA 6 の木のインポスター手法を three.js で自作したもの。遠くの木を八面体テクスチャで代用し、森全体でも軽く動きます。チュートリアル記事と、ブラウザのエディタでそのまま開けるソース付き。素材は Claude Opus 5.5 から MCP 経由で Blender を操作して作成。</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">ソースコード</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="../assets/gifs/034.gif" width="100%" alt="River Voyage"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage</a></b><br>
@@ -61,18 +67,18 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 947 · <a href="https://x.com/LexnLin/status/2108159248148611292">▶ 動画</a></sub><br>
 <sub>雲をつまんで雨を絞り出し、箱を揺らして雷を落とし、筆で風を描き、昼夜と季節の移り変わりを眺める。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 動画</a></sub><br>
 <sub>Blender のジオメトリノードで作った 3 棟のプロシージャル建築を Web に移植。ノードグラフはプロシージャル都市の中で three.js でリアルタイムに動き、ライトとカメラのプリセット付き。ソースと .blend ファイルも公開。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre：エヴァンゲリオンがテーマのシーン"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre：エヴァンゲリオンがテーマのシーン</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 動画</a></sub><br>
 <sub>『新世紀エヴァンゲリオン』を題材にした Three.js と WebGL の実験。プロンプト 3 つ、約 45 分で制作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,12 +86,6 @@
 <b><a href="https://poseidia.vercel.app/">Poseidia：黄金の門の都</a></b><br>
 <sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 動画</a></sub><br>
 <sub>アトランティス最後の島 Poseidia を three.js で巡る。予告編も Opus 5.5 が作った。作者いわく約 2 時間。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab を自分の街に — 実寸大のメガファクトリー"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab を自分の街に — 実寸大のメガファクトリー</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 動画</a></sub><br>
-<sub>地球最大の建物になる予定の Terafab を実寸大で再現。マンハッタンや自分の街に置いて大きさを確かめられます。Claude Opus 5.5 製。</sub>
 </td>
 </tr>
 <tr>
@@ -153,7 +153,7 @@
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="../assets/gifs/077.gif" width="100%" alt="ナイロビ国立博物館の 3D ウォーク"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">ナイロビ国立博物館の 3D ウォーク</a></b><br>
-<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 427 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 動画</a></sub><br>
 <sub>歩いて回れるナイロビ国立博物館の 3D ツアー。14 の展示室、ホットスポット、地図、WASD またはタッチで移動。</sub>
 </td>
 <td width="33%" valign="top">
@@ -211,17 +211,17 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — JFK空港のリアルタイム3Dツイン"></a><br>
+<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — JFK空港のリアルタイム3Dツイン</a></b><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 動画</a></sub><br>
+<sub>すべての機体が JFK の実際の便で、位置も塗装も本物。好きな便を追いかけたり、管制塔から双眼鏡で眺めたりでき、天気と太陽もリアルタイム。後から香港も追加。Claude Opus 5.5 と Fable 5.2 で作られ、ブラウザで動きます。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://amirmushichge.github.io/bottle-studio/"><img src="../assets/gifs/112.gif" width="100%" alt="Bottle Studio"></a><br>
 <b><a href="https://amirmushichge.github.io/bottle-studio/">Bottle Studio</a></b><br>
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 152 · <a href="https://x.com/AmirMushich/status/2118800755595292961">▶ 動画</a></sub><br>
 <sub>three.js でブラウザにレンダリングした高級ウイスキーボトルのデザイン。オープンソースの HTML ファイル 1 つ。</sub><br>
 <sub><a href="https://github.com/amirmushichge/bottle-studio">ソースコード</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — JFK空港のリアルタイム3Dツイン"></a><br>
-<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — JFK空港のリアルタイム3Dツイン</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 動画</a></sub><br>
-<sub>すべての機体が JFK の実際の便で、位置も塗装も本物。好きな便を追いかけたり、管制塔から双眼鏡で眺めたりでき、天気と太陽もリアルタイム。後から香港も追加。Claude Opus 5.5 と Fable 5.2 で作られ、ブラウザで動きます。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vangok-opus.vercel.app/"><img src="../assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>

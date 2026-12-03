@@ -97,7 +97,7 @@
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="../assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Видео</a></sub><br>
 <sub>Игра на three.js для тренировки парковки; автор трижды провалил экзамен по вождению и хотел бы, чтобы у него тогда было такое.</sub>
 </td>
 <td width="33%" valign="top">
@@ -185,7 +185,7 @@
 <td width="33%" valign="top">
 <a href="http://Karts.com"><img src="../assets/gifs/071.gif" width="100%" alt="KARTS.COM World Tour Grand Prix"></a><br>
 <b><a href="http://Karts.com">KARTS.COM World Tour Grand Prix</a></b><br>
-<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 529 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 528 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ Видео</a></sub><br>
 <sub>3D-картинг на 20 городских трассах. Трассы построили Opus 5.5 и Blender; персонажей нарисовали Nano Banana и ChatGPT и перевели в 3D с Tripo3D, всё собрано в Three.js.</sub>
 </td>
 </tr>
@@ -205,7 +205,7 @@
 <td width="33%" valign="top">
 <a href="https://rehan-remade.github.io/hollow-crown/"><img src="../assets/gifs/083.gif" width="100%" alt="Hollow Crown"></a><br>
 <b><a href="https://rehan-remade.github.io/hollow-crown/">Hollow Crown</a></b><br>
-<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 338 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 339 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ Видео</a></sub><br>
 <sub>Полноценная игра, сделанная с Unity CLI и Opus 5.5, в которую можно играть в браузере. Opus также поиграл в неё за нескольких персонажей и сам смонтировал демо-видео.</sub>
 </td>
 </tr>
@@ -372,6 +372,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — экшен в стиле театра теней"></a><br>
+<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — экшен в стиле театра теней</a></b><br>
+<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 35 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Видео</a></sub><br>
+<sub>3D-экшен в стиле китайской вырезки из бумаги и театра теней: отражения тушь-лака, ударные волны, парирование стрел и тяжёлые удары, ломающие щиты. Оркестровка — Fable 5.2, исполнение — Opus 5.5, модели из Tripo; играть можно прямо в браузере.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59"><img src="../assets/gifs/251.gif" width="100%" alt="Crayon Motors"></a><br>
 <b><a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59">Crayon Motors</a></b><br>
 <sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 34 · <a href="https://x.com/TusharXo/status/2103996624573968748">▶ Видео</a></sub><br>
@@ -383,25 +389,19 @@
 <sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 30 · <a href="https://x.com/Gorden_Sun/status/2102941966556434610">▶ Видео</a></sub><br>
 <sub>Игра на выживание в жанре bullet hell, сделанная с Opus 5.5, играбельная с первой сборки.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="../assets/gifs/254.gif" width="100%" alt="Neon Arcade Pinball: Game Center NOVA"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova">Neon Arcade Pinball: Game Center NOVA</a></b><br>
 <sub><a href="https://x.com/haruka_apps">@haruka_apps</a> · ♥ 29 · <a href="https://x.com/haruka_apps/status/2102703140080673090">▶ Видео</a></sub><br>
 <sub>Игровой центр с тремя пинбольными столами, сделанный с Opus 5.5. Только для компьютера.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ainthropos.itch.io/nacre"><img src="../assets/gifs/795.gif" width="100%" alt="NACRE — приключенческая игра в одном HTML-файле на 700 КБ"></a><br>
 <b><a href="https://ainthropos.itch.io/nacre">NACRE — приключенческая игра в одном HTML-файле на 700 КБ</a></b><br>
 <sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ Видео</a></sub><br>
 <sub>Сыграйте первую главу приключенческой игры, которая целиком умещается в один HTML-файл на 700 КБ и написана с нуля за 8 часов вайб-кодингом. Без three.js: Opus 5.5 написал собственный движок на WebGL2, а для звука использован только Magnific MCP.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — экшен в стиле театра теней"></a><br>
-<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — экшен в стиле театра теней</a></b><br>
-<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 27 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Видео</a></sub><br>
-<sub>3D-экшен в стиле китайской вырезки из бумаги и театра теней: отражения тушь-лака, ударные волны, парирование стрел и тяжёлые удары, ломающие щиты. Оркестровка — Fable 5.2, исполнение — Opus 5.5, модели из Tripo; играть можно прямо в браузере.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss"></a><br>

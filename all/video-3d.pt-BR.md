@@ -117,7 +117,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/poolio/status/2102445641205248145"><img src="../assets/gifs/314.gif" width="100%" alt="Do esboço à simulação"></a><br>
 <b><a href="https://x.com/poolio/status/2102445641205248145">Do esboço à simulação</a></b><br>
-<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.4k · <a href="https://x.com/poolio/status/2102445641205248145">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.3k · <a href="https://x.com/poolio/status/2102445641205248145">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -195,23 +195,23 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Uma rua de Blade Runner recriada no Unreal Engine 5.8 com Claude, com o making-of completo"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Uma rua de Blade Runner recriada no Unreal Engine 5.8 com Claude, com o making-of completo</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.8k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/RiadEtm/status/2116974743005913262"><img src="../assets/gifs/227.gif" width="100%" alt="Um simulador da Terra para sobrevoar"></a><br>
 <b><a href="https://x.com/RiadEtm/status/2116974743005913262">Um simulador da Terra para sobrevoar</a></b><br>
 <sub><a href="https://x.com/RiadEtm">@RiadEtm</a> · ♥ 1.7k · <a href="https://x.com/RiadEtm/status/2116974743005913262">▶ Vídeo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2119103146974957675"><img src="../assets/gifs/232.gif" width="100%" alt="Um cômodo recriado em three.js para vídeos de tutorial"></a><br>
 <b><a href="https://x.com/MengTo/status/2119103146974957675">Um cômodo recriado em three.js para vídeos de tutorial</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.6k · <a href="https://x.com/MengTo/status/2119103146974957675">▶ Vídeo</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Uma rua de Blade Runner recriada no Unreal Engine 5.8 com Claude, com o making-of completo"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Uma rua de Blade Runner recriada no Unreal Engine 5.8 com Claude, com o making-of completo</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.5k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

@@ -111,7 +111,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pleometric/status/2102572941699354900"><img src="../assets/gifs/172.gif" width="100%" alt="它想象中自己的 TikTok 首页"></a><br>
 <b><a href="https://x.com/pleometric/status/2102572941699354900">它想象中自己的 TikTok 首页</a></b><br>
-<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.8k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.7k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -321,17 +321,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="《Sweet Tooth》18 分钟一次做成的动画"></a><br>
-<b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">《Sweet Tooth》18 分钟一次做成的动画</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 视频</a></sub><br>
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 1.0k · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作"></a><br>
-<b><a href="https://x.com/nakazakifam/status/2127657602318270867">不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 972 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 视频</a></sub><br>
+<a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="《Sweet Tooth》18 分钟一次做成的动画"></a><br>
+<b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">《Sweet Tooth》18 分钟一次做成的动画</a></b><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -383,7 +383,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="一切都不对劲的密室逃脱宣传片"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">一切都不对劲的密室逃脱宣传片</a></b><br>
-<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 825 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 824 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -403,7 +403,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="每一帧都是代码的恐怖短片：没有摄像机、没有 Blender、没有 AI 视频，只用 Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">每一帧都是代码的恐怖短片：没有摄像机、没有 Blender、没有 AI 视频，只用 Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 743 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 744 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -417,7 +417,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ring_hyacinth/status/2102986085328716066"><img src="../assets/gifs/391.gif" width="100%" alt="中秋拼贴风小动画"></a><br>
 <b><a href="https://x.com/ring_hyacinth/status/2102986085328716066">中秋拼贴风小动画</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 716 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -471,13 +471,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="CodeRabbit 兔子的一生 MV"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">CodeRabbit 兔子的一生 MV</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 460 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 461 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -571,7 +571,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt="《我真的怕线性代数》MV"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">《我真的怕线性代数》MV</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 187 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -617,7 +617,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102574688769650976"><img src="../assets/gifs/490.gif" width="100%" alt="《Little Sprout》15 分钟黏土动画"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102574688769650976">《Little Sprout》15 分钟黏土动画</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 151 · <a href="https://x.com/cherry_mx_reds/status/2102574688769650976">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 152 · <a href="https://x.com/cherry_mx_reds/status/2102574688769650976">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

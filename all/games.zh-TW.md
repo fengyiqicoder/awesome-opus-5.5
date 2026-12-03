@@ -97,7 +97,7 @@
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="../assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 影片</a></sub><br>
 <sub>three.js 停車練習遊戲；作者駕照考了三次沒過，希望當時有這個。</sub>
 </td>
 <td width="33%" valign="top">
@@ -185,7 +185,7 @@
 <td width="33%" valign="top">
 <a href="http://Karts.com"><img src="../assets/gifs/071.gif" width="100%" alt="KARTS.COM World Tour Grand Prix"></a><br>
 <b><a href="http://Karts.com">KARTS.COM World Tour Grand Prix</a></b><br>
-<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 529 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 528 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ 影片</a></sub><br>
 <sub>跑遍 20 條城市賽道的 3D 卡丁車遊戲。賽道由 Opus 5.5 和 Blender 建；角色用 Nano Banana 和 ChatGPT 畫，再用 Tripo3D 轉成 3D，全部在 Three.js 裡整合。</sub>
 </td>
 </tr>
@@ -205,7 +205,7 @@
 <td width="33%" valign="top">
 <a href="https://rehan-remade.github.io/hollow-crown/"><img src="../assets/gifs/083.gif" width="100%" alt="Hollow Crown"></a><br>
 <b><a href="https://rehan-remade.github.io/hollow-crown/">Hollow Crown</a></b><br>
-<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 338 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 339 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ 影片</a></sub><br>
 <sub>用 Unity CLI 和 Opus 5.5 做的完整遊戲，可以在瀏覽器玩。Opus 也操作好幾個角色玩過，並自己剪了展示影片。</sub>
 </td>
 </tr>
@@ -372,6 +372,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — 皮影風動作遊戲"></a><br>
+<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — 皮影風動作遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 35 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ 影片</a></sub><br>
+<sub>東方剪紙皮影風格的 3D 動作遊戲，有水墨漆面倒影、衝擊波漣漪、彈反弓箭和重斬破盾。由 Fable 5.2 編排、Opus 5.5 執行，模型來自 Tripo；瀏覽器裡就能玩。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59"><img src="../assets/gifs/251.gif" width="100%" alt="Crayon Motors"></a><br>
 <b><a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59">Crayon Motors</a></b><br>
 <sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 34 · <a href="https://x.com/TusharXo/status/2103996624573968748">▶ 影片</a></sub><br>
@@ -383,25 +389,19 @@
 <sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 30 · <a href="https://x.com/Gorden_Sun/status/2102941966556434610">▶ 影片</a></sub><br>
 <sub>用 Opus 5.5 做的彈幕生存遊戲，第一版就能玩。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="../assets/gifs/254.gif" width="100%" alt="Neon Arcade Pinball：Game Center NOVA"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova">Neon Arcade Pinball：Game Center NOVA</a></b><br>
 <sub><a href="https://x.com/haruka_apps">@haruka_apps</a> · ♥ 29 · <a href="https://x.com/haruka_apps/status/2102703140080673090">▶ 影片</a></sub><br>
 <sub>用 Opus 5.5 做的遊戲中心，有三張彈珠台。只支援電腦。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ainthropos.itch.io/nacre"><img src="../assets/gifs/795.gif" width="100%" alt="NACRE — 單一 700 KB HTML 檔的冒險遊戲"></a><br>
 <b><a href="https://ainthropos.itch.io/nacre">NACRE — 單一 700 KB HTML 檔的冒險遊戲</a></b><br>
 <sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ 影片</a></sub><br>
 <sub>可以玩第一章的冒險遊戲，整個遊戲是一個 700 KB 的 HTML 檔，8 小時從零 vibe coding 做出。沒用 three.js：Opus 5.5 自己寫了一套 WebGL2 引擎，只有音效用了 Magnific MCP。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — 皮影風動作遊戲"></a><br>
-<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — 皮影風動作遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 27 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ 影片</a></sub><br>
-<sub>東方剪紙皮影風格的 3D 動作遊戲，有水墨漆面倒影、衝擊波漣漪、彈反弓箭和重斬破盾。由 Fable 5.2 編排、Opus 5.5 執行，模型來自 Tripo；瀏覽器裡就能玩。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss"></a><br>

@@ -111,7 +111,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pleometric/status/2102572941699354900"><img src="../assets/gifs/172.gif" width="100%" alt="它想像中的 TikTok 動態，做成動畫"></a><br>
 <b><a href="https://x.com/pleometric/status/2102572941699354900">它想像中的 TikTok 動態，做成動畫</a></b><br>
-<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.8k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.7k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -321,17 +321,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="Sweet Tooth，一次做成的動畫"></a><br>
-<b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">Sweet Tooth，一次做成的動畫</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 影片</a></sub><br>
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="三個角色的搞笑動畫：作畫預算一縮再縮，不用影片生成 AI"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">三個角色的搞笑動畫：作畫預算一縮再縮，不用影片生成 AI</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 1.0k · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="三個角色的搞笑動畫：作畫預算一縮再縮，不用影片生成 AI"></a><br>
-<b><a href="https://x.com/nakazakifam/status/2127657602318270867">三個角色的搞笑動畫：作畫預算一縮再縮，不用影片生成 AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 972 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 影片</a></sub><br>
+<a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="Sweet Tooth，一次做成的動畫"></a><br>
+<b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">Sweet Tooth，一次做成的動畫</a></b><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -383,7 +383,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="一切都不對勁的密室逃脫遊戲宣傳片"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">一切都不對勁的密室逃脫遊戲宣傳片</a></b><br>
-<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 825 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 824 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -403,7 +403,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="每一格都是程式碼的恐怖短片 — Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">每一格都是程式碼的恐怖短片 — Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 743 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 744 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -417,7 +417,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ring_hyacinth/status/2102986085328716066"><img src="../assets/gifs/391.gif" width="100%" alt="中秋拼貼風動畫"></a><br>
 <b><a href="https://x.com/ring_hyacinth/status/2102986085328716066">中秋拼貼風動畫</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 716 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -471,13 +471,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="MV：CodeRabbit 兔子的一生"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">MV：CodeRabbit 兔子的一生</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="把動畫記者合成進實拍散步 vlog，沒用影片生成 AI"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">把動畫記者合成進實拍散步 vlog，沒用影片生成 AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 460 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 461 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -571,7 +571,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt="「I am actually scared of linear algebra」，MV"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">「I am actually scared of linear algebra」，MV</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 187 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -617,7 +617,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102574688769650976"><img src="../assets/gifs/490.gif" width="100%" alt="Little Sprout，黏土動畫"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102574688769650976">Little Sprout，黏土動畫</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 151 · <a href="https://x.com/cherry_mx_reds/status/2102574688769650976">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 152 · <a href="https://x.com/cherry_mx_reds/status/2102574688769650976">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

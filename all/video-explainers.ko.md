@@ -231,7 +231,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="자신이 탄생한 역사를 말하는 Opus 5.5"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">자신이 탄생한 역사를 말하는 Opus 5.5</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="단계마다 스타일이 바뀌는 재귀 설명"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">단계마다 스타일이 바뀌는 재귀 설명</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -271,7 +271,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AxtonLiu/status/2102827887732932956"><img src="../assets/gifs/438.gif" width="100%" alt="토킹헤드 영상을 애니메이션 설명 영상으로"></a><br>
 <b><a href="https://x.com/AxtonLiu/status/2102827887732932956">토킹헤드 영상을 애니메이션 설명 영상으로</a></b><br>
-<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 391 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 390 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -417,7 +417,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/TrigLyceee/status/2103804459986161719"><img src="../assets/gifs/586.gif" width="100%" alt="독립 이후 모로코의 정치"></a><br>
 <b><a href="https://x.com/TrigLyceee/status/2103804459986161719">독립 이후 모로코의 정치</a></b><br>
-<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 16 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 15 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

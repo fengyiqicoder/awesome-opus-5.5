@@ -117,7 +117,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/poolio/status/2102445641205248145"><img src="../assets/gifs/314.gif" width="100%" alt="Sketch to simulation"></a><br>
 <b><a href="https://x.com/poolio/status/2102445641205248145">Sketch to simulation</a></b><br>
-<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.4k · <a href="https://x.com/poolio/status/2102445641205248145">▶ Video</a></sub><br>
+<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.3k · <a href="https://x.com/poolio/status/2102445641205248145">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -195,23 +195,23 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.8k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/RiadEtm/status/2116974743005913262"><img src="../assets/gifs/227.gif" width="100%" alt="An Earth simulator you can fly around"></a><br>
 <b><a href="https://x.com/RiadEtm/status/2116974743005913262">An Earth simulator you can fly around</a></b><br>
 <sub><a href="https://x.com/RiadEtm">@RiadEtm</a> · ♥ 1.7k · <a href="https://x.com/RiadEtm/status/2116974743005913262">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2119103146974957675"><img src="../assets/gifs/232.gif" width="100%" alt="A room rebuilt in three.js for tutorial videos"></a><br>
 <b><a href="https://x.com/MengTo/status/2119103146974957675">A room rebuilt in three.js for tutorial videos</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.6k · <a href="https://x.com/MengTo/status/2119103146974957675">▶ Video</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.5k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

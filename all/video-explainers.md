@@ -231,7 +231,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="Opus 5.5 on the history of how it came to be"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">Opus 5.5 on the history of how it came to be</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="A recursion explainer that changes style every step"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">A recursion explainer that changes style every step</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -271,7 +271,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/AxtonLiu/status/2102827887732932956"><img src="../assets/gifs/438.gif" width="100%" alt="A talking-head video turned into an animated explainer"></a><br>
 <b><a href="https://x.com/AxtonLiu/status/2102827887732932956">A talking-head video turned into an animated explainer</a></b><br>
-<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 391 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ Video</a></sub><br>
+<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 390 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -417,7 +417,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/TrigLyceee/status/2103804459986161719"><img src="../assets/gifs/586.gif" width="100%" alt="Morocco's political life since independence"></a><br>
 <b><a href="https://x.com/TrigLyceee/status/2103804459986161719">Morocco's political life since independence</a></b><br>
-<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 16 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 15 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

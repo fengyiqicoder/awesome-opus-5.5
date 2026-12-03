@@ -97,7 +97,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="../assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Video</a></sub><br>
 <sub>Un juego de three.js para practicar aparcamiento; el autor suspendió el examen de conducir tres veces y le habría gustado tener esto.</sub>
 </td>
 <td width="33%" valign="top">
@@ -185,7 +185,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="http://Karts.com"><img src="../assets/gifs/071.gif" width="100%" alt="KARTS.COM World Tour Grand Prix"></a><br>
 <b><a href="http://Karts.com">KARTS.COM World Tour Grand Prix</a></b><br>
-<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 529 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ Video</a></sub><br>
+<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 528 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ Video</a></sub><br>
 <sub>Un juego de karts en 3D por 20 circuitos urbanos. Opus 5.5 y Blender construyeron los circuitos; los personajes se dibujaron con Nano Banana y ChatGPT y se pasaron a 3D con Tripo3D, todo reunido en Three.js.</sub>
 </td>
 </tr>
@@ -205,7 +205,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://rehan-remade.github.io/hollow-crown/"><img src="../assets/gifs/083.gif" width="100%" alt="Hollow Crown"></a><br>
 <b><a href="https://rehan-remade.github.io/hollow-crown/">Hollow Crown</a></b><br>
-<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 338 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ Video</a></sub><br>
+<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 339 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ Video</a></sub><br>
 <sub>Un juego completo hecho con la CLI de Unity y Opus 5.5, jugable en el navegador. Opus también lo jugó con varios personajes y montó él mismo el vídeo de demostración.</sub>
 </td>
 </tr>
@@ -372,6 +372,12 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — un juego de acción estilo teatro de sombras"></a><br>
+<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — un juego de acción estilo teatro de sombras</a></b><br>
+<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 35 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Video</a></sub><br>
+<sub>Un juego de acción 3D con estética de papel recortado y teatro de sombras chino: reflejos de tinta y laca, ondas de choque, parada de flechas y tajos pesados que rompen escudos. Orquestado por Fable 5.2 y ejecutado por Opus 5.5, con modelos de Tripo; se juega en el navegador.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59"><img src="../assets/gifs/251.gif" width="100%" alt="Crayon Motors"></a><br>
 <b><a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59">Crayon Motors</a></b><br>
 <sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 34 · <a href="https://x.com/TusharXo/status/2103996624573968748">▶ Video</a></sub><br>
@@ -383,25 +389,19 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 30 · <a href="https://x.com/Gorden_Sun/status/2102941966556434610">▶ Video</a></sub><br>
 <sub>Un juego de supervivencia bullet hell hecho con Opus 5.5, jugable desde la primera versión.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="../assets/gifs/254.gif" width="100%" alt="Neon Arcade Pinball: Game Center NOVA"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova">Neon Arcade Pinball: Game Center NOVA</a></b><br>
 <sub><a href="https://x.com/haruka_apps">@haruka_apps</a> · ♥ 29 · <a href="https://x.com/haruka_apps/status/2102703140080673090">▶ Video</a></sub><br>
 <sub>Un salón de juegos con tres mesas de pinball, hecho con Opus 5.5. Solo escritorio.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ainthropos.itch.io/nacre"><img src="../assets/gifs/795.gif" width="100%" alt="NACRE — un juego de aventuras en un solo HTML de 700 KB"></a><br>
 <b><a href="https://ainthropos.itch.io/nacre">NACRE — un juego de aventuras en un solo HTML de 700 KB</a></b><br>
 <sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ Video</a></sub><br>
 <sub>Juega el primer capítulo de un juego de aventuras que es un único archivo HTML de 700 KB, hecho desde cero con vibe coding en 8 horas. Sin three.js: Opus 5.5 creó su propio motor WebGL2 y solo el sonido usa Magnific MCP.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon — un juego de acción estilo teatro de sombras"></a><br>
-<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — un juego de acción estilo teatro de sombras</a></b><br>
-<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 27 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ Video</a></sub><br>
-<sub>Un juego de acción 3D con estética de papel recortado y teatro de sombras chino: reflejos de tinta y laca, ondas de choque, parada de flechas y tajos pesados que rompen escudos. Orquestado por Fable 5.2 y ejecutado por Opus 5.5, con modelos de Tripo; se juega en el navegador.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss"></a><br>

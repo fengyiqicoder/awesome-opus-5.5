@@ -104,7 +104,7 @@
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 영상</a></sub><br>
 <sub>스스로 자라는 작은 정원. Opus 5.5로 만든 웹 페이지입니다.</sub>
 </td>
 </tr>
@@ -132,7 +132,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
 <sub>하이퍼바로크 미학에서 영감을 받은 과하게 튀긴 듯한 하시 노이즈 모듈러 신시사이저로, 과장된 파친코 스타일 비주얼이 붙어 있습니다. 자유롭게 패치할 수 있고 프리셋 랜덤화와 펀치인 이펙트도 지원합니다. Fable 5.2, Opus 5.5, Astra 6.2로 제작.</sub>
 </td>
 <td width="33%" valign="top">
@@ -204,7 +204,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide: Windows용 리퀴드 글래스 사이드바"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: Windows용 리퀴드 글래스 사이드바</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 영상</a></sub><br>
 <sub>화면 가장자리에 붙는 작은 알약 모양 바. 클립보드 기록, 스크린샷·녹화 버튼, 최근 캡처, 파일 선반, 할 일, 재생 중인 곡을 보여 줍니다. 오픈소스, Opus 5.5로 만들었습니다.</sub>
 </td>
 </tr>
@@ -237,9 +237,9 @@
 <sub>브라우저에서 분해해 보는 AI 데이터센터. 72-GPU 랙을 열고, 냉각수를 따라가고, 트레이를 뽑은 뒤 펌프를 끄면 칩이 100 °C에 이릅니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — 일하는 척해 주는 Agent"></a><br>
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/gifs/797.gif" width="100%" alt="Fake AI Agent — 일하는 척해 주는 Agent"></a><br>
 <b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — 일하는 척해 주는 Agent</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 69 · <a href="https://x.com/jayypatel18/status/2127815825398845562">게시물</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 75 · <a href="https://x.com/jayypatel18/status/2127815825398845562">게시물</a></sub><br>
 <sub>당신 대신 바쁘게 일하는 것처럼 보이는 가짜 AI Agent 화면입니다. 전체 화면으로 켜 두고 점심 먹으러 가세요. Opus 5.5가 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -265,7 +265,7 @@
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press — 직접 돌려 보는 일체형 주조 셀"></a><br>
 <b><a href="https://airsup.ai/lab/giga-press">Giga Press — 직접 돌려 보는 일체형 주조 셀</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 20 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 21 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 영상</a></sub><br>
 <sub>같은 9,000t 프레스, 같은 사이클로 돌아가는 Giga Press 방식 주조 셀로, 로봇이 주물을 꺼낸 뒤 부품이 어떻게 흐르는지에 초점을 맞췄습니다. Claude Opus 5.5가 만들었습니다.</sub>
 </td>
 </tr>

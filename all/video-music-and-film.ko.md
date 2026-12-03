@@ -111,7 +111,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pleometric/status/2102572941699354900"><img src="../assets/gifs/172.gif" width="100%" alt="Claude가 상상한 틱톡 피드를 애니메이션으로"></a><br>
 <b><a href="https://x.com/pleometric/status/2102572941699354900">Claude가 상상한 틱톡 피드를 애니메이션으로</a></b><br>
-<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.8k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.7k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -321,17 +321,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="Sweet Tooth, 한 번에 만든 애니메이션"></a><br>
-<b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">Sweet Tooth, 한 번에 만든 애니메이션</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 영상</a></sub><br>
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 1.0k · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이"></a><br>
-<b><a href="https://x.com/nakazakifam/status/2127657602318270867">작화 예산이 줄어드는 세 캐릭터 코미디 애니메이션, 영상 생성 AI 없이</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 972 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ 영상</a></sub><br>
+<a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="Sweet Tooth, 한 번에 만든 애니메이션"></a><br>
+<b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">Sweet Tooth, 한 번에 만든 애니메이션</a></b><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -383,7 +383,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="모든 게 이상한 방탈출 게임 홍보 영상"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">모든 게 이상한 방탈출 게임 홍보 영상</a></b><br>
-<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 825 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 824 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -403,7 +403,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="모든 프레임이 코드인 호러 단편 — Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">모든 프레임이 코드인 호러 단편 — Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 743 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 744 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -417,7 +417,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ring_hyacinth/status/2102986085328716066"><img src="../assets/gifs/391.gif" width="100%" alt="추석 콜라주 스타일 애니메이션"></a><br>
 <b><a href="https://x.com/ring_hyacinth/status/2102986085328716066">추석 콜라주 스타일 애니메이션</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 716 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -471,13 +471,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="뮤직비디오: CodeRabbit 토끼의 일생"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">뮤직비디오: CodeRabbit 토끼의 일생</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="실사 산책 vlog에 합성한 애니메이션 리포터, 영상 생성 AI 없이"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">실사 산책 vlog에 합성한 애니메이션 리포터, 영상 생성 AI 없이</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 460 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 461 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -571,7 +571,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt="「선형대수가 정말 무서워」 뮤직비디오"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">「선형대수가 정말 무서워」 뮤직비디오</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 187 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -617,7 +617,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102574688769650976"><img src="../assets/gifs/490.gif" width="100%" alt="Little Sprout, 클레이 애니메이션"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102574688769650976">Little Sprout, 클레이 애니메이션</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 151 · <a href="https://x.com/cherry_mx_reds/status/2102574688769650976">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 152 · <a href="https://x.com/cherry_mx_reds/status/2102574688769650976">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

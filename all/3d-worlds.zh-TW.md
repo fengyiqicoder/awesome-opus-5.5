@@ -34,12 +34,20 @@
 <sub>全像卡片：把分層 2D 插畫和深度圖，與劍、卡片厚度等 3D 元素結合，用 Opus 5.5 做的。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab 放進你的城市 — 真實比例的巨型工廠"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab 放進你的城市 — 真實比例的巨型工廠</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 影片</a></sub><br>
+<sub>按真實比例重現計畫中的地球最大建築 Terafab，可以放到曼哈頓或你自己的城市看看有多大。由 Claude Opus 5.5 製作。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
 <b><a href="https://souranyp-stack.github.io/koi-pond-garden/">Koi Pond Garden</a></b><br>
 <sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 1.3k · <a href="https://x.com/SouranyPhomhome/status/2104273690796179513">▶ 影片</a></sub><br>
 <sub>單一 HTML 檔裡的互動日式庭園錦鯉池，附作者的教學。</sub><br>
 <sub><a href="https://youtu.be/uSCUkGlHY30">Video</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="../assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — 在 three.js 做出 GTA 6 式的樹木優化"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — 在 three.js 做出 GTA 6 式的樹木優化</a></b><br>
@@ -47,8 +55,6 @@
 <sub>作者自己在 three.js 上實作 GTA 6 那套樹木替身（impostor）技巧：遠處的樹用八面體貼圖冒充，整片森林也跑得順。附教學文章和能在瀏覽器編輯器裡直接打開的完整原始碼；素材是用 Claude Opus 5.5 透過 MCP 操作 Blender 做的。</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">原始碼</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="../assets/gifs/034.gif" width="100%" alt="River Voyage"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage</a></b><br>
@@ -61,18 +67,18 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 947 · <a href="https://x.com/LexnLin/status/2108159248148611292">▶ 影片</a></sub><br>
 <sub>抓一朵雲擠出雨，搖晃盒子打雷，用筆刷畫風，看日夜循環和四季變化。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 影片</a></sub><br>
 <sub>把三棟程序化建築從 Blender 幾何節點移植到網頁。節點圖在 three.js 裡即時運算，放在程序化城市中，有燈光和鏡頭預設；附原始碼和 .blend 檔。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre：EVA 主題場景"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre：EVA 主題場景</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 影片</a></sub><br>
 <sub>以《新世紀福音戰士》為題的 Three.js 與 WebGL 實驗，三句提示詞、約 45 分鐘做成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,12 +86,6 @@
 <b><a href="https://poseidia.vercel.app/">Poseidia：黃金之門之城</a></b><br>
 <sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 影片</a></sub><br>
 <sub>用 three.js 遊覽亞特蘭提斯最後倖存的島嶼 Poseidia；預告片也是 Opus 5.5 做的。作者說大約花了兩小時。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab 放進你的城市 — 真實比例的巨型工廠"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab 放進你的城市 — 真實比例的巨型工廠</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 影片</a></sub><br>
-<sub>按真實比例重現計畫中的地球最大建築 Terafab，可以放到曼哈頓或你自己的城市看看有多大。由 Claude Opus 5.5 製作。</sub>
 </td>
 </tr>
 <tr>
@@ -153,7 +153,7 @@
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="../assets/gifs/077.gif" width="100%" alt="內羅畢國家博物館 3D 漫遊"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">內羅畢國家博物館 3D 漫遊</a></b><br>
-<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 427 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 影片</a></sub><br>
 <sub>可漫步的內羅畢國家博物館 3D 導覽，有 14 個展間、熱點、地圖，用 WASD 或觸控移動。</sub>
 </td>
 <td width="33%" valign="top">
@@ -211,17 +211,17 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — 甘迺迪機場即時 3D 分身"></a><br>
+<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — 甘迺迪機場即時 3D 分身</a></b><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 影片</a></sub><br>
+<sub>每架飛機都是 JFK 的真實航班，位置和塗裝都是真的。可以跟拍任一航班、在塔台用望遠鏡看，天氣和太陽也是即時的；後來還加了香港。用 Claude Opus 5.5 和 Fable 5.2 製作，瀏覽器就能開。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://amirmushichge.github.io/bottle-studio/"><img src="../assets/gifs/112.gif" width="100%" alt="Bottle Studio"></a><br>
 <b><a href="https://amirmushichge.github.io/bottle-studio/">Bottle Studio</a></b><br>
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 152 · <a href="https://x.com/AmirMushich/status/2118800755595292961">▶ 影片</a></sub><br>
 <sub>在瀏覽器裡用 three.js 算圖的高級威士忌酒瓶設計，一個開源 HTML 檔。</sub><br>
 <sub><a href="https://github.com/amirmushichge/bottle-studio">原始碼</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — 甘迺迪機場即時 3D 分身"></a><br>
-<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — 甘迺迪機場即時 3D 分身</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 影片</a></sub><br>
-<sub>每架飛機都是 JFK 的真實航班，位置和塗裝都是真的。可以跟拍任一航班、在塔台用望遠鏡看，天氣和太陽也是即時的；後來還加了香港。用 Claude Opus 5.5 和 Fable 5.2 製作，瀏覽器就能開。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vangok-opus.vercel.app/"><img src="../assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>

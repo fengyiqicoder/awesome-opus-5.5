@@ -111,7 +111,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/pleometric/status/2102572941699354900"><img src="../assets/gifs/172.gif" width="100%" alt="Its imagined TikTok feed, animated"></a><br>
 <b><a href="https://x.com/pleometric/status/2102572941699354900">Its imagined TikTok feed, animated</a></b><br>
-<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.8k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.7k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -321,17 +321,17 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="Sweet Tooth, a one-shot animation"></a><br>
-<b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">Sweet Tooth, a one-shot animation</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ Video</a></sub><br>
+<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="A three-character comedy anime about a shrinking animation budget, no video-generation AI"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2127657602318270867">A three-character comedy anime about a shrinking animation budget, no video-generation AI</a></b><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 1.0k · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/801.gif" width="100%" alt="A three-character comedy anime about a shrinking animation budget, no video-generation AI"></a><br>
-<b><a href="https://x.com/nakazakifam/status/2127657602318270867">A three-character comedy anime about a shrinking animation budget, no video-generation AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 972 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ Video</a></sub><br>
+<a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="../assets/gifs/363.gif" width="100%" alt="Sweet Tooth, a one-shot animation"></a><br>
+<b><a href="https://x.com/cherry_mx_reds/status/2102472218269900876">Sweet Tooth, a one-shot animation</a></b><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 995 · <a href="https://x.com/cherry_mx_reds/status/2102472218269900876">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -383,7 +383,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/moya_vc/status/2103681038862147977"><img src="../assets/gifs/381.gif" width="100%" alt="Promo for an escape game where everything is wrong"></a><br>
 <b><a href="https://x.com/moya_vc/status/2103681038862147977">Promo for an escape game where everything is wrong</a></b><br>
-<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 825 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ Video</a></sub><br>
+<sub><a href="https://x.com/moya_vc">@moya_vc</a> · ♥ 824 · <a href="https://x.com/moya_vc/status/2103681038862147977">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -403,7 +403,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="A horror short where every frame is code — Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">A horror short where every frame is code — Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 743 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 744 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -417,7 +417,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/ring_hyacinth/status/2102986085328716066"><img src="../assets/gifs/391.gif" width="100%" alt="A Mid-Autumn collage-style animation"></a><br>
 <b><a href="https://x.com/ring_hyacinth/status/2102986085328716066">A Mid-Autumn collage-style animation</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 716 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 715 · <a href="https://x.com/ring_hyacinth/status/2102986085328716066">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -471,13 +471,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/IndraVahan/status/2103183939745751083"><img src="../assets/gifs/427.gif" width="100%" alt="A music video: the life of CodeRabbit's rabbit"></a><br>
 <b><a href="https://x.com/IndraVahan/status/2103183939745751083">A music video: the life of CodeRabbit's rabbit</a></b><br>
-<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 471 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ Video</a></sub><br>
+<sub><a href="https://x.com/IndraVahan">@IndraVahan</a> · ♥ 470 · <a href="https://x.com/IndraVahan/status/2103183939745751083">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="An anime reporter composited into a real autumn walk vlog in Germany, no video-generation AI"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">An anime reporter composited into a real autumn walk vlog in Germany, no video-generation AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 460 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 461 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -571,7 +571,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt=""I am actually scared of linear algebra", the music video"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">"I am actually scared of linear algebra", the music video</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ Video</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 187 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -617,7 +617,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102574688769650976"><img src="../assets/gifs/490.gif" width="100%" alt="Little Sprout, a claymation"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102574688769650976">Little Sprout, a claymation</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 151 · <a href="https://x.com/cherry_mx_reds/status/2102574688769650976">▶ Video</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 152 · <a href="https://x.com/cherry_mx_reds/status/2102574688769650976">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

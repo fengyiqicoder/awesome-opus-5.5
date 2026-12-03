@@ -5,7 +5,7 @@
 <h3>Claude Opus 5.5로 만든, 바로 열어 즐길 수 있는 작품들</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/작품-189-6b4eff)](#-게임)
+[![Works](https://img.shields.io/badge/작품-191-6b4eff)](#-게임)
 [![Demos](https://img.shields.io/badge/영상_데모-620-ff7a59)](#-영상-데모)
 [![Links checked](https://img.shields.io/badge/링크_확인-2026--12--03-2ea44f)](#-기여하기)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,13 +18,13 @@
 
 </div>
 
-Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-12-03에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.
+Claude Opus 5.5로 만든 작품 191개와 영상 데모 620개, 링크는 2026-12-03에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.
 
 
 
 ## 📑 목차
 
-[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 100 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 41 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 40 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 8 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 223 · [📚 설명과 교육](#-설명과-교육) 86 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 82 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 76 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 153 · [🤝 기여하기](#-기여하기)
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 100 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 41 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 40 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 10 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 223 · [📚 설명과 교육](#-설명과-교육) 86 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 82 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 76 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 153 · [🤝 기여하기](#-기여하기)
 
 ## ⭐ 가장 사랑받은 작품
 
@@ -84,37 +84,37 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <sub>실제 데이터로 채운 문명 스타일의 미국 지도. Opus 5.5가 31개 공개 데이터(Census, BEA, BLS, NOAA, FAA 등)를 모아 25km 육각 격자 하나에 맞췄습니다. 7시간, 코드 4만 5천 줄.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
+<sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — three.js로 만든 GTA 6식 나무 최적화"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — three.js로 만든 GTA 6식 나무 최적화</a></b><br>
 <sub>🆕 · <a href="https://x.com/vladkrutenyuk">@vladkrutenyuk</a> · ♥ 1.2k · <a href="https://x.com/vladkrutenyuk/status/2126703284819751200">▶ 영상</a></sub><br>
 <sub>GTA 6의 나무 임포스터 기법을 three.js로 직접 구현한 작품입니다. 먼 나무를 팔면체 텍스처로 대신해 숲 전체도 가볍게 돌아갑니다. 튜토리얼 글과 브라우저 에디터에서 바로 열 수 있는 전체 소스 포함, 에셋은 Claude Opus 5.5가 MCP로 Blender를 다뤄 만들었습니다.</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">소스 코드</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
-<sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
 <sub>하이퍼바로크 미학에서 영감을 받은 과하게 튀긴 듯한 하시 노이즈 모듈러 신시사이저로, 과장된 파친코 스타일 비주얼이 붙어 있습니다. 자유롭게 패치할 수 있고 프리셋 랜덤화와 펀치인 이펙트도 지원합니다. Fable 5.2, Opus 5.5, Astra 6.2로 제작.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide: Windows용 리퀴드 글래스 사이드바"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: Windows용 리퀴드 글래스 사이드바</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 영상</a></sub><br>
 <sub>화면 가장자리에 붙는 작은 알약 모양 바. 클립보드 기록, 스크린샷·녹화 버튼, 최근 캡처, 파일 선반, 할 일, 재생 중인 곡을 보여 줍니다. 오픈소스, Opus 5.5로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="assets/gifs/808.gif" width="100%" alt="JFK Live 3D — JFK 공항 실시간 3D 트윈"></a><br>
-<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — JFK 공항 실시간 3D 트윈</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 영상</a></sub><br>
-<sub>모든 비행기가 JFK의 실제 항공편이며 위치와 도색도 실제입니다. 원하는 항공편을 따라가거나 관제탑에서 쌍안경으로 볼 수 있고, 날씨와 태양도 실시간입니다. 나중에 홍콩도 추가되었습니다. Claude Opus 5.5와 Fable 5.2로 만들었고 브라우저에서 실행됩니다.</sub>
+<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸"></a><br>
+<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
+<sub>해질녘부터 블루아워까지의 몽생미셸을 three.js 코드만으로 만들고 1분짜리 영상으로 오프라인 렌더링했습니다. Opus 5.5로 만들었고 소스가 공개되어 있습니다.</sub>
 </td>
 </tr>
 </table>
@@ -214,7 +214,7 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 영상</a></sub><br>
 <sub>three.js 주차 연습 게임. 운전면허 시험에 세 번 떨어진 제작자가 그때 이게 있었으면 좋았겠다고 합니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -324,12 +324,20 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <sub>레이어로 나눈 2D 아트와 깊이 맵에 검, 카드 두께 같은 3D 요소를 더한 홀로그램 카드. Opus 5.5로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
+<sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
 <b><a href="https://souranyp-stack.github.io/koi-pond-garden/">Koi Pond Garden</a></b><br>
 <sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 1.3k · <a href="https://x.com/SouranyPhomhome/status/2104273690796179513">▶ 영상</a></sub><br>
 <sub>HTML 파일 하나로 만든 인터랙티브 일본 정원 잉어 연못. 제작자의 튜토리얼이 함께 있습니다.</sub><br>
 <sub><a href="https://youtu.be/uSCUkGlHY30">Video</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — three.js로 만든 GTA 6식 나무 최적화"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — three.js로 만든 GTA 6식 나무 최적화</a></b><br>
@@ -337,8 +345,6 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <sub>GTA 6의 나무 임포스터 기법을 three.js로 직접 구현한 작품입니다. 먼 나무를 팔면체 텍스처로 대신해 숲 전체도 가볍게 돌아갑니다. 튜토리얼 글과 브라우저 에디터에서 바로 열 수 있는 전체 소스 포함, 에셋은 Claude Opus 5.5가 MCP로 Blender를 다뤄 만들었습니다.</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="assets/gifs/034.gif" width="100%" alt="River Voyage"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage</a></b><br>
@@ -351,18 +357,18 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 947 · <a href="https://x.com/LexnLin/status/2108159248148611292">▶ 영상</a></sub><br>
 <sub>구름을 잡아 짜면 비가 내리고, 상자를 흔들면 번개가 치고, 붓으로 바람을 그립니다. 낮과 밤, 계절이 바뀌는 것도 볼 수 있습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 영상</a></sub><br>
 <sub>Blender 지오메트리 노드로 만든 절차적 건물 세 채를 웹으로 옮겼습니다. 노드 그래프가 절차적 도시 안에서 three.js로 실시간 실행되고, 조명과 카메라 프리셋이 있습니다. 소스와 .blend 파일 포함.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre: 에반게리온 테마 장면"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: 에반게리온 테마 장면</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 영상</a></sub><br>
 <sub>『신세기 에반게리온』을 바탕으로 한 Three.js·WebGL 실험작. 프롬프트 세 번, 약 45분 만에 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -370,12 +376,6 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <b><a href="https://poseidia.vercel.app/">Poseidia: 황금 문의 도시</a></b><br>
 <sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 영상</a></sub><br>
 <sub>아틀란티스에서 마지막으로 살아남은 섬 포세이디아를 도는 three.js 투어. 트레일러도 Opus 5.5가 만들었습니다. 제작자는 약 두 시간 걸렸다고 합니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab을 우리 도시에 — 실제 크기의 메가팩토리"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab을 우리 도시에 — 실제 크기의 메가팩토리</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 영상</a></sub><br>
-<sub>지구에서 가장 큰 건물이 될 예정인 Terafab을 실제 크기로 재현했습니다. 맨해튼이나 내 도시에 놓고 크기를 볼 수 있습니다. Claude Opus 5.5로 만들었습니다.</sub>
 </td>
 </tr>
 <tr>
@@ -443,7 +443,7 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="assets/gifs/077.gif" width="100%" alt="나이로비 국립박물관 3D 산책"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">나이로비 국립박물관 3D 산책</a></b><br>
-<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 427 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 영상</a></sub><br>
 <sub>나이로비 국립박물관을 걸어서 둘러보는 3D 투어. 전시실 14개, 핫스폿, 지도, WASD 또는 터치 이동을 지원합니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -567,7 +567,7 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 영상</a></sub><br>
 <sub>스스로 자라는 작은 정원. Opus 5.5로 만든 웹 페이지입니다.</sub>
 </td>
 </tr>
@@ -595,7 +595,7 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
 <sub>하이퍼바로크 미학에서 영감을 받은 과하게 튀긴 듯한 하시 노이즈 모듈러 신시사이저로, 과장된 파친코 스타일 비주얼이 붙어 있습니다. 자유롭게 패치할 수 있고 프리셋 랜덤화와 펀치인 이펙트도 지원합니다. Fable 5.2, Opus 5.5, Astra 6.2로 제작.</sub>
 </td>
 <td width="33%" valign="top">
@@ -688,6 +688,12 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 <sub>코드만으로 만든 UI 모프 모션 영상. 원샷: 모든 코드는 index.html 하나에 있고, Playwright로 프레임마다 렌더링해 ffmpeg로 mp4를 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸"></a><br>
+<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
+<sub>해질녘부터 블루아워까지의 몽생미셸을 three.js 코드만으로 만들고 1분짜리 영상으로 오프라인 렌더링했습니다. Opus 5.5로 만들었고 소스가 공개되어 있습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="assets/gifs/120.gif" width="100%" alt="1분 호러"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">1분 호러</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ 영상</a></sub><br>
@@ -695,6 +701,8 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 </td>
 </tr>
 </table>
+
+<p align="center"><b><a href="all/animation.ko.md">전체 10개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -1157,6 +1165,7 @@ Claude Opus 5.5로 만든 작품 189개와 영상 데모 620개, 링크는 2026-
 
 ## 📰 소식
 
+- **2026-12-03**: 작품 +2, 영상 데모 +0.
 - **2026-12-02**: 작품 +10, 영상 데모 +7.
 - **2026-12-01**: 작품 +179, 영상 데모 +613.
 - **2026-12-01**: 첫 공개 — 작품 57개 + 영상 데모 61개, 모두 GIF 미리보기 포함.

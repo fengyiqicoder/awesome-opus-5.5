@@ -117,7 +117,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/poolio/status/2102445641205248145"><img src="../assets/gifs/314.gif" width="100%" alt="Du croquis à la simulation"></a><br>
 <b><a href="https://x.com/poolio/status/2102445641205248145">Du croquis à la simulation</a></b><br>
-<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.4k · <a href="https://x.com/poolio/status/2102445641205248145">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/poolio">@poolio</a> · ♥ 2.3k · <a href="https://x.com/poolio/status/2102445641205248145">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -195,23 +195,23 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.8k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/RiadEtm/status/2116974743005913262"><img src="../assets/gifs/227.gif" width="100%" alt="Un simulateur de la Terre à survoler"></a><br>
 <b><a href="https://x.com/RiadEtm/status/2116974743005913262">Un simulateur de la Terre à survoler</a></b><br>
 <sub><a href="https://x.com/RiadEtm">@RiadEtm</a> · ♥ 1.7k · <a href="https://x.com/RiadEtm/status/2116974743005913262">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2119103146974957675"><img src="../assets/gifs/232.gif" width="100%" alt="Une pièce recréée en three.js pour des vidéos tutoriels"></a><br>
 <b><a href="https://x.com/MengTo/status/2119103146974957675">Une pièce recréée en three.js pour des vidéos tutoriels</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.6k · <a href="https://x.com/MengTo/status/2119103146974957675">▶ Vidéo</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Une rue de Blade Runner recréée dans Unreal Engine 5.8 avec Claude, making-of complet à l'appui</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.5k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

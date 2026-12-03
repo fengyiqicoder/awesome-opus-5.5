@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102449525944099320"><img src="../assets/gifs/437.gif" width="100%" alt="Каракульный шутер с одного раза, с боссом"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102449525944099320">Каракульный шутер с одного раза, с боссом</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 392 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 393 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -391,7 +391,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/jaredctate/status/2102771086542930011"><img src="../assets/gifs/537.gif" width="100%" alt="Браузерный авиасимулятор меньше чем за день"></a><br>
 <b><a href="https://x.com/jaredctate/status/2102771086542930011">Браузерный авиасимулятор меньше чем за день</a></b><br>
-<sub><a href="https://x.com/jaredctate">@jaredctate</a> · ♥ 53 · <a href="https://x.com/jaredctate/status/2102771086542930011">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/jaredctate">@jaredctate</a> · ♥ 52 · <a href="https://x.com/jaredctate/status/2102771086542930011">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

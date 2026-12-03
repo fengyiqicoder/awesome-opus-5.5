@@ -104,7 +104,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Video</a></sub><br>
 <sub>Ein winziger Garten, der von selbst wächst, als Webseite mit Opus 5.5 gemacht.</sub>
 </td>
 </tr>
@@ -132,7 +132,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — ein Harsh-Noise-Modularsynth mit Pachinko-Optik"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — ein Harsh-Noise-Modularsynth mit Pachinko-Optik</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
 <sub>Ein völlig übersteuerter Harsh-Noise-Modularsynthesizer mit überdrehter Pachinko-Optik, inspiriert von hyperbarocker Ästhetik. Frei patchbar, mit zufälligen Presets und Punch-in-Effekten. Gebaut mit Fable 5.2, Opus 5.5 und Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
@@ -204,7 +204,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide: eine Liquid-Glass-Seitenleiste für Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: eine Liquid-Glass-Seitenleiste für Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Video</a></sub><br>
 <sub>Eine kleine Pille am Bildschirmrand mit Zwischenablage-Verlauf, Screenshot- und Aufnahmeknöpfen, letzten Aufnahmen, einem Dateiregal, To-dos und dem, was gerade läuft. Open Source, gebaut mit Opus 5.5.</sub>
 </td>
 </tr>
@@ -237,9 +237,9 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Ein KI-Rechenzentrum, das man im Browser zerlegen kann: ein 72-GPU-Rack öffnen, dem Kühlwasser folgen, ein Tray herausziehen, dann die Pumpen abschalten und zusehen, wie die Chips 100 °C erreichen.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent — ein Agent, der so tut, als würde er deine Arbeit machen"></a><br>
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/gifs/797.gif" width="100%" alt="Fake AI Agent — ein Agent, der so tut, als würde er deine Arbeit machen"></a><br>
 <b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent — ein Agent, der so tut, als würde er deine Arbeit machen</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 69 · <a href="https://x.com/jayypatel18/status/2127815825398845562">Post</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 75 · <a href="https://x.com/jayypatel18/status/2127815825398845562">Post</a></sub><br>
 <sub>Ein falscher AI-Agent-Bildschirm, der wirkt, als würde er fleißig deine Arbeit erledigen. Auf Vollbild stellen und Mittagessen gehen. Gebaut von Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -265,7 +265,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press — eine Gießzelle zum Laufenlassen"></a><br>
 <b><a href="https://airsup.ai/lab/giga-press">Giga Press — eine Gießzelle zum Laufenlassen</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 20 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 21 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ Video</a></sub><br>
 <sub>Eine lauffähige Gießzelle im Giga-Press-Stil mit derselben 9.000-t-Presse und demselben Takt, mit Fokus darauf, wie die Teile weiterlaufen, nachdem der Roboter das Gussteil entnommen hat. Gebaut von Claude Opus 5.5.</sub>
 </td>
 </tr>

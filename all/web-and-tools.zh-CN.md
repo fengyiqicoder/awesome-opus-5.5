@@ -104,7 +104,7 @@
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats 会自己长的小花园"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats 会自己长的小花园</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
 <sub>一个会自己生长的小花园网页，用 Opus 5.5 做的。</sub>
 </td>
 </tr>
@@ -132,7 +132,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
 <sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 <td width="33%" valign="top">
@@ -204,7 +204,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="../assets/gifs/099.gif" width="100%" alt="Glide Windows 液态玻璃侧边栏"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide Windows 液态玻璃侧边栏</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
 <sub>屏幕边上的液态玻璃风格侧边栏：剪贴板历史、截图录屏、最近截图、文件架、待办和正在播放，用 Opus 5.5 做的开源 Windows 工具</sub>
 </td>
 </tr>
@@ -237,9 +237,9 @@
 <sub>让 Opus 5.5 做一个能在浏览器里拆开的 AI 数据中心：打开 72 块 GPU 的机柜、顺着冷却水走、抽出托盘，再关掉水泵看芯片升到 100 °C</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/no-preview.svg" width="100%" alt="Fake AI Agent 假装在干活的 AI 助手"></a><br>
+<a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT"><img src="../assets/gifs/797.gif" width="100%" alt="Fake AI Agent 假装在干活的 AI 助手"></a><br>
 <b><a href="https://claude.ai/artifact/Pbs2VwnJN4Z7atESoFsSdT">Fake AI Agent 假装在干活的 AI 助手</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 69 · <a href="https://x.com/jayypatel18/status/2127815825398845562">原帖</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 75 · <a href="https://x.com/jayypatel18/status/2127815825398845562">原帖</a></sub><br>
 <sub>一个假装在替你干活的 AI Agent 界面，全屏打开就能去吃午饭；Opus 5.5 做的</sub>
 </td>
 <td width="33%" valign="top">
@@ -265,7 +265,7 @@
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/giga-press"><img src="../assets/gifs/796.gif" width="100%" alt="Giga Press 一体压铸单元模拟"></a><br>
 <b><a href="https://airsup.ai/lab/giga-press">Giga Press 一体压铸单元模拟</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 20 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 21 · <a href="https://x.com/konstantinsaifo/status/2127773137840541861">▶ 视频</a></sub><br>
 <sub>能实际运行的 9000 吨一体压铸单元：同样的压机、同样的节拍，重点看机械臂取出铸件之后的零件流转；Claude Opus 5.5 做的</sub>
 </td>
 </tr>

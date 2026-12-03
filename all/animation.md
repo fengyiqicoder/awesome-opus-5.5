@@ -1,4 +1,4 @@
-# 🎬 Animation & Film (with source) · all 8
+# 🎬 Animation & Film (with source) · all 10
 
 [← Back to the main list](../README.md) · **English** · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -53,10 +53,24 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>A code-only UI morph motion video. One shot: all code in one index.html, rendered frame by frame with Playwright and turned into an mp4 with ffmpeg.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel at dusk and blue hour"></a><br>
+<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel at dusk and blue hour</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
+<sub>Mont-Saint-Michel from dusk into blue hour, built entirely in code with three.js and rendered offline into a one-minute film. Made with Opus 5.5; the source is public.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="../assets/gifs/120.gif" width="100%" alt="One-minute horror"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">One-minute horror</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ Video</a></sub><br>
 <sub>A one-minute horror film in Three.js, framed as the last minute of a found videotape in handheld first person. Picture and sound are all code; the prompt is in the post.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — a Blender short film about a porcelain figure"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — a Blender short film about a porcelain figure</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 8 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
+<sub>A three-and-a-half-minute Blender short: a porcelain figure is stamped out in a factory, falls into a pit of discarded shapes, climbs out and walks through plains, ruins, a meadow and the night until he reaches the sea at dawn as a man. Every set, shot, performance and sound comes from the Python scripts in the repo, made with Blender MCP, Opus 5.5 and fal MCP.</sub>
 </td>
 </tr>
 </table>

@@ -5,7 +5,7 @@
 <h3>用 Claude Opus 5.5 做出来、能直接打开玩的东西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/可打开作品-189-6b4eff)](#-游戏)
+[![Works](https://img.shields.io/badge/可打开作品-191-6b4eff)](#-游戏)
 [![Demos](https://img.shields.io/badge/视频演示-620-ff7a59)](#-视频演示)
 [![Links checked](https://img.shields.io/badge/链接实测-2026--12--03-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,13 +18,13 @@
 
 </div>
 
-189 个能直接打开的作品 + 620 个视频演示，都是用 Claude Opus 5.5 做的，链接 2026-12-03 实测过。每天更新，觉得有用就点个 ⭐。
+191 个能直接打开的作品 + 620 个视频演示，都是用 Claude Opus 5.5 做的，链接 2026-12-03 实测过。每天更新，觉得有用就点个 ⭐。
 
 
 
 ## 📑 目录
 
-[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 100 · [🌍 3D 世界与场景](#-3d-世界与场景) 41 · [🧰 网页与工具](#-网页与工具) 40 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 8 · [🎞 动效与宣传片](#-动效与宣传片) 223 · [📚 讲解与科普](#-讲解与科普) 86 · [🧊 3D 与模拟](#-3d-与模拟) 82 · [🕹 游戏实机](#-游戏实机) 76 · [🎵 音乐、MV 与短片](#-音乐mv-与短片) 153 · [🤝 投稿](#-投稿)
+[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 100 · [🌍 3D 世界与场景](#-3d-世界与场景) 41 · [🧰 网页与工具](#-网页与工具) 40 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 10 · [🎞 动效与宣传片](#-动效与宣传片) 223 · [📚 讲解与科普](#-讲解与科普) 86 · [🧊 3D 与模拟](#-3d-与模拟) 82 · [🕹 游戏实机](#-游戏实机) 76 · [🎵 音乐、MV 与短片](#-音乐mv-与短片) 153 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受欢迎
 
@@ -84,37 +84,37 @@
 <sub>把美国做成《文明》式策略地图：Opus 5.5 下载并整理了人口普查、GDP、就业、电厂、港口等 31 个公开数据源，统一到 25 公里六边形网格上，跑了 7 小时、写了 4.5 万行代码</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放进你的城市 真实比例巨型工厂"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab 放进你的城市 真实比例巨型工厂</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
+<sub>按真实比例做的 Terafab（计划中的地球最大建筑），可以把它放到曼哈顿或你自己的城市里看有多大；Claude Opus 5.5 做的</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors 八面体树木替身优化"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors 八面体树木替身优化</a></b><br>
 <sub>🆕 · <a href="https://x.com/vladkrutenyuk">@vladkrutenyuk</a> · ♥ 1.2k · <a href="https://x.com/vladkrutenyuk/status/2126703284819751200">▶ 视频</a></sub><br>
 <sub>照 GTA 6 那套树木替身（impostor）优化在 three.js 上自己做了一版：远处的树用八面体贴图冒充真模型，满山树也跑得动；附教程和能在浏览器编辑器里直接打开的源码，素材是用 Claude Opus 5.5 通过 MCP 操作 Blender 做的</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">源码</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放进你的城市 真实比例巨型工厂"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab 放进你的城市 真实比例巨型工厂</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
-<sub>按真实比例做的 Terafab（计划中的地球最大建筑），可以把它放到曼哈顿或你自己的城市里看有多大；Claude Opus 5.5 做的</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
 <sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide Windows 液态玻璃侧边栏"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide Windows 液态玻璃侧边栏</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 视频</a></sub><br>
 <sub>屏幕边上的液态玻璃风格侧边栏：剪贴板历史、截图录屏、最近截图、文件架、待办和正在播放，用 Opus 5.5 做的开源 Windows 工具</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="assets/gifs/808.gif" width="100%" alt="JFK Live 3D 肯尼迪机场实时 3D 孪生"></a><br>
-<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D 肯尼迪机场实时 3D 孪生</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 视频</a></sub><br>
-<sub>肯尼迪机场的实时 3D 孪生：每架飞机都是真实航班、真实位置和航司涂装，可以跟拍任意航班、站在塔台用望远镜看，天气和太阳位置也是实时的，后来又加了香港机场；Claude Opus 5.5 和 Fable 5.2 做的，浏览器里能开</sub>
+<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻"></a><br>
+<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
+<sub>黄昏到蓝调时刻的圣米歇尔山，整个场景用 three.js 代码搭出来，再离线渲染成一分钟短片；Opus 5.5 做的，源码公开</sub>
 </td>
 </tr>
 </table>
@@ -214,7 +214,7 @@
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="assets/gifs/039.gif" width="100%" alt="Learn to Park 停车练习"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park 停车练习</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 视频</a></sub><br>
 <sub>用 three.js 做的停车练习游戏，作者说考驾照挂了三次，早有这个就好了</sub>
 </td>
 <td width="33%" valign="top">
@@ -324,12 +324,20 @@
 <sub>把多层 2D 原画加深度图和 3D 剑、卡片挤出结合起来的全息卡片，用 Opus 5.5 做的。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放进你的城市 真实比例巨型工厂"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab 放进你的城市 真实比例巨型工厂</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
+<sub>按真实比例做的 Terafab（计划中的地球最大建筑），可以把它放到曼哈顿或你自己的城市里看有多大；Claude Opus 5.5 做的</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="assets/gifs/028.gif" width="100%" alt="Koi Pond Garden 日式锦鲤池"></a><br>
 <b><a href="https://souranyp-stack.github.io/koi-pond-garden/">Koi Pond Garden 日式锦鲤池</a></b><br>
 <sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 1.3k · <a href="https://x.com/SouranyPhomhome/status/2104273690796179513">▶ 视频</a></sub><br>
 <sub>一个 HTML 文件做的可互动日式庭院锦鲤池，作者附了教程</sub><br>
 <sub><a href="https://youtu.be/uSCUkGlHY30">视频</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors 八面体树木替身优化"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors 八面体树木替身优化</a></b><br>
@@ -337,8 +345,6 @@
 <sub>照 GTA 6 那套树木替身（impostor）优化在 three.js 上自己做了一版：远处的树用八面体贴图冒充真模型，满山树也跑得动；附教程和能在浏览器编辑器里直接打开的源码，素材是用 Claude Opus 5.5 通过 MCP 操作 Blender 做的</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="assets/gifs/034.gif" width="100%" alt="River Voyage 龙船河上航行"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage 龙船河上航行</a></b><br>
@@ -351,18 +357,18 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 947 · <a href="https://x.com/LexnLin/status/2108159248148611292">▶ 视频</a></sub><br>
 <sub>玻璃盒里的小世界：抓一朵云挤出雨，摇一摇打雷，用风笔刷画风，还有昼夜和四季</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator 程序化建筑配置器"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator 程序化建筑配置器</a></b><br>
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 视频</a></sub><br>
 <sub>把 3 栋 Blender 几何节点做的程序化建筑搬到网页上：节点图在 three.js 里实时运行，周围还有一圈程序化城市，带灯光和机位预设；源码和 .blend 文件一起放出</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre 新世纪福音战士主题 3D 场景"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre 新世纪福音战士主题 3D 场景</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 视频</a></sub><br>
 <sub>以《新世纪福音战士》为题的 Three.js / WebGL 场景，三句提示词、约 45 分钟</sub>
 </td>
 <td width="33%" valign="top">
@@ -370,12 +376,6 @@
 <b><a href="https://poseidia.vercel.app/">Poseidia 亚特兰蒂斯之城</a></b><br>
 <sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 视频</a></sub><br>
 <sub>用 three.js 做的亚特兰蒂斯最后一座岛 Poseidia 导览，预告片也是 Opus 5.5 做的；作者说用了约两小时。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab 放进你的城市 真实比例巨型工厂"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab 放进你的城市 真实比例巨型工厂</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ 视频</a></sub><br>
-<sub>按真实比例做的 Terafab（计划中的地球最大建筑），可以把它放到曼哈顿或你自己的城市里看有多大；Claude Opus 5.5 做的</sub>
 </td>
 </tr>
 <tr>
@@ -443,7 +443,7 @@
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="assets/gifs/077.gif" width="100%" alt="Nairobi National Museum 内罗毕国家博物馆 3D 漫游"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">Nairobi National Museum 内罗毕国家博物馆 3D 漫游</a></b><br>
-<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 427 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ 视频</a></sub><br>
 <sub>可以在浏览器里走的肯尼亚内罗毕国家博物馆，14 个展厅，有热点、地图，WASD 或触屏移动</sub>
 </td>
 <td width="33%" valign="top">
@@ -567,7 +567,7 @@
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Little Habitats 会自己长的小花园"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats 会自己长的小花园</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
 <sub>一个会自己生长的小花园网页，用 Opus 5.5 做的。</sub>
 </td>
 </tr>
@@ -595,7 +595,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
 <sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 <td width="33%" valign="top">
@@ -688,6 +688,12 @@
 <sub>同一句提示词让它做得更多彩：一次做成，所有代码放在一个 index.html 里，用 Playwright 逐帧截图、ffmpeg 合成 mp4</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻"></a><br>
+<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
+<sub>黄昏到蓝调时刻的圣米歇尔山，整个场景用 three.js 代码搭出来，再离线渲染成一分钟短片；Opus 5.5 做的，源码公开</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="assets/gifs/120.gif" width="100%" alt="1分ホラー 一分钟恐怖片"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">1分ホラー 一分钟恐怖片</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ 视频</a></sub><br>
@@ -695,6 +701,8 @@
 </td>
 </tr>
 </table>
+
+<p align="center"><b><a href="all/animation.zh-CN.md">查看全部 10 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -1157,6 +1165,7 @@
 
 ## 📰 更新
 
+- **2026-12-03**：新增 2 个可打开作品和 0 个视频演示。
 - **2026-12-02**：新增 10 个可打开作品和 7 个视频演示。
 - **2026-12-01**：新增 179 个可打开作品和 613 个视频演示。
 - **2026-12-01**：每个作品都加上了动图预览。

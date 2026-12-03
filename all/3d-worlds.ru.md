@@ -34,12 +34,20 @@
 <sub>Голографическая карта, сочетающая слоистый 2D-арт и карту глубины с 3D-элементами вроде меча и выдавленной карты, сделана с Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab в вашем городе — мегазавод в натуральную величину"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab в вашем городе — мегазавод в натуральную величину</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Видео</a></sub><br>
+<sub>Планируемый Terafab, который станет крупнейшим зданием на Земле, в натуральную величину: поставьте его на Манхэттен или в свой город и оцените размер. Сделано с Claude Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="../assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
 <b><a href="https://souranyp-stack.github.io/koi-pond-garden/">Koi Pond Garden</a></b><br>
 <sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 1.3k · <a href="https://x.com/SouranyPhomhome/status/2104273690796179513">▶ Видео</a></sub><br>
 <sub>Интерактивный японский садовый пруд с карпами кои в одном HTML-файле, с туториалом от автора.</sub><br>
 <sub><a href="https://youtu.be/uSCUkGlHY30">Video</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="../assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — оптимизация деревьев как в GTA 6 на three.js"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — оптимизация деревьев как в GTA 6 на three.js</a></b><br>
@@ -47,8 +55,6 @@
 <sub>Авторская версия трюка с импостерами деревьев из GTA 6 на three.js: дальние деревья заменяются октаэдрическими текстурами, и целый лес работает плавно. Есть туториал и полный исходник, который открывается прямо в браузерном редакторе; ассеты сделаны в Blender с Claude Opus 5.5 через MCP.</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">Исходный код</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="../assets/gifs/034.gif" width="100%" alt="River Voyage"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage</a></b><br>
@@ -61,18 +67,18 @@
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 947 · <a href="https://x.com/LexnLin/status/2108159248148611292">▶ Видео</a></sub><br>
 <sub>Сожмите облако, чтобы пошёл дождь, встряхните коробку ради молнии, нарисуйте ветер кистью и наблюдайте смену дня и ночи и времён года.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Видео</a></sub><br>
 <sub>Три процедурных здания, перенесённых из Blender geometry nodes в веб. Графы узлов работают в реальном времени в three.js внутри процедурного города, с пресетами света и камеры; исходники и файлы .blend прилагаются.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: сцена по мотивам Евангелиона"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: сцена по мотивам Евангелиона</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
 <sub>Эксперимент на Three.js и WebGL по Neon Genesis Evangelion, сделанный примерно за 45 минут тремя промптами.</sub>
 </td>
 <td width="33%" valign="top">
@@ -80,12 +86,6 @@
 <b><a href="https://poseidia.vercel.app/">Poseidia: город золотых врат</a></b><br>
 <sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Видео</a></sub><br>
 <sub>Тур на three.js по Посейдии, последнему уцелевшему острову Атлантиды; трейлер тоже сделал Opus 5.5. По словам автора, ушло около двух часов.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="../assets/gifs/807.gif" width="100%" alt="Terafab в вашем городе — мегазавод в натуральную величину"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab в вашем городе — мегазавод в натуральную величину</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Видео</a></sub><br>
-<sub>Планируемый Terafab, который станет крупнейшим зданием на Земле, в натуральную величину: поставьте его на Манхэттен или в свой город и оцените размер. Сделано с Claude Opus 5.5.</sub>
 </td>
 </tr>
 <tr>
@@ -153,7 +153,7 @@
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="../assets/gifs/077.gif" width="100%" alt="Национальный музей Найроби, 3D-прогулка"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">Национальный музей Найроби, 3D-прогулка</a></b><br>
-<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 427 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ Видео</a></sub><br>
 <sub>3D-тур по Национальному музею Найроби с 14 залами, интерактивными точками, картами и навигацией через WASD или касания.</sub>
 </td>
 <td width="33%" valign="top">
@@ -211,17 +211,17 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — живой 3D-двойник аэропорта JFK"></a><br>
+<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — живой 3D-двойник аэропорта JFK</a></b><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Видео</a></sub><br>
+<sub>Каждый самолёт — реальный рейс в JFK в реальной позиции и ливрее. Можно следить за любым рейсом или смотреть с вышки в бинокль, погода и солнце настоящие; позже добавлен Гонконг. Сделано с Claude Opus 5.5 и Fable 5.2, работает в браузере.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://amirmushichge.github.io/bottle-studio/"><img src="../assets/gifs/112.gif" width="100%" alt="Bottle Studio"></a><br>
 <b><a href="https://amirmushichge.github.io/bottle-studio/">Bottle Studio</a></b><br>
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 152 · <a href="https://x.com/AmirMushich/status/2118800755595292961">▶ Видео</a></sub><br>
 <sub>Дизайн премиальной бутылки виски, отрендеренный в браузере на three.js, в одном HTML-файле с открытым кодом.</sub><br>
 <sub><a href="https://github.com/amirmushichge/bottle-studio">Исходный код</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — живой 3D-двойник аэропорта JFK"></a><br>
-<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — живой 3D-двойник аэропорта JFK</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Видео</a></sub><br>
-<sub>Каждый самолёт — реальный рейс в JFK в реальной позиции и ливрее. Можно следить за любым рейсом или смотреть с вышки в бинокль, погода и солнце настоящие; позже добавлен Гонконг. Сделано с Claude Opus 5.5 и Fable 5.2, работает в браузере.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vangok-opus.vercel.app/"><img src="../assets/gifs/111.gif" width="100%" alt="Wheat Field Under the Swirling Sky"></a><br>

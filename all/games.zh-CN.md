@@ -97,7 +97,7 @@
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="../assets/gifs/039.gif" width="100%" alt="Learn to Park 停车练习"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park 停车练习</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 视频</a></sub><br>
 <sub>用 three.js 做的停车练习游戏，作者说考驾照挂了三次，早有这个就好了</sub>
 </td>
 <td width="33%" valign="top">
@@ -185,7 +185,7 @@
 <td width="33%" valign="top">
 <a href="http://Karts.com"><img src="../assets/gifs/071.gif" width="100%" alt="KARTS.COM 世界巡回卡丁车"></a><br>
 <b><a href="http://Karts.com">KARTS.COM 世界巡回卡丁车</a></b><br>
-<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 529 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/KenLin1985">@KenLin1985</a> · ♥ 528 · <a href="https://x.com/KenLin1985/status/2103866807954399530">▶ 视频</a></sub><br>
 <sub>20 座城市赛道的 3D 卡丁车，赛道用 Opus 5.5 和 Blender 做，角色用 Nano Banana、ChatGPT 画再经 Tripo3D 转 3D，最后在 Three.js 里拼起来</sub>
 </td>
 </tr>
@@ -205,7 +205,7 @@
 <td width="33%" valign="top">
 <a href="https://rehan-remade.github.io/hollow-crown/"><img src="../assets/gifs/083.gif" width="100%" alt="Hollow Crown 浏览器动作游戏"></a><br>
 <b><a href="https://rehan-remade.github.io/hollow-crown/">Hollow Crown 浏览器动作游戏</a></b><br>
-<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 338 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 339 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ 视频</a></sub><br>
 <sub>用 Unity CLI 加 Opus 5.5 做成的完整游戏，浏览器里能玩；连演示视频也是 Opus 自己玩、自己剪的</sub>
 </td>
 </tr>
@@ -372,6 +372,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏"></a><br>
+<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏</a></b><br>
+<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 35 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ 视频</a></sub><br>
+<sub>东方剪纸皮影画风的 3D 动作游戏：水墨漆面实时倒影、冲击波涟漪、皮影幕布投影，能弹反弓箭、重斩破盾；Fable 5.2 编排、Opus 5.5 执行，模型用 Tripo 生成，浏览器里能玩</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59"><img src="../assets/gifs/251.gif" width="100%" alt="Crayon Motors 开放城市赛车"></a><br>
 <b><a href="https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59">Crayon Motors 开放城市赛车</a></b><br>
 <sub><a href="https://x.com/TusharXo">@TusharXo</a> · ♥ 34 · <a href="https://x.com/TusharXo/status/2103996624573968748">▶ 视频</a></sub><br>
@@ -383,25 +389,19 @@
 <sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 30 · <a href="https://x.com/Gorden_Sun/status/2102941966556434610">▶ 视频</a></sub><br>
 <sub>用 Opus 5.5 做的弹幕生存小游戏，一次出来就能玩。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="../assets/gifs/254.gif" width="100%" alt="Neon Arcade Pinball 三台弹珠台的游戏厅"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova">Neon Arcade Pinball 三台弹珠台的游戏厅</a></b><br>
 <sub><a href="https://x.com/haruka_apps">@haruka_apps</a> · ♥ 29 · <a href="https://x.com/haruka_apps/status/2102703140080673090">▶ 视频</a></sub><br>
 <sub>用 Opus 5.5 做的游戏厅，有三台弹珠台可以玩，只支持电脑。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ainthropos.itch.io/nacre"><img src="../assets/gifs/795.gif" width="100%" alt="NACRE 单文件 WebGL2 冒险游戏"></a><br>
 <b><a href="https://ainthropos.itch.io/nacre">NACRE 单文件 WebGL2 冒险游戏</a></b><br>
 <sub>🆕 · <a href="https://x.com/Ainthropos">@Ainthropos</a> · ♥ 29 · <a href="https://x.com/Ainthropos/status/2127159028333854824">▶ 视频</a></sub><br>
 <sub>可以玩第一章的冒险游戏，整个游戏是一个 700 KB 的 HTML 文件，8 小时从零做出；没用 three.js，Opus 5.5 自己写了一套 WebGL2 引擎，音效用 Magnific MCP</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/810.gif" width="100%" alt="Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏"></a><br>
-<b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏</a></b><br>
-<sub>🆕 · <a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 27 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ 视频</a></sub><br>
-<sub>东方剪纸皮影画风的 3D 动作游戏：水墨漆面实时倒影、冲击波涟漪、皮影幕布投影，能弹反弓箭、重斩破盾；Fable 5.2 编排、Opus 5.5 执行，模型用 Tripo 生成，浏览器里能玩</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sael.net/final-boss"><img src="../assets/gifs/256.gif" width="100%" alt="The Final Boss 金色闪电龙 Boss 擂台"></a><br>

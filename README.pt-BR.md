@@ -5,7 +5,7 @@
 <h3>O que as pessoas criaram com o Claude Opus 5.5 e que dá para abrir e jogar</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/obras-189-6b4eff)](#-jogos)
+[![Works](https://img.shields.io/badge/obras-191-6b4eff)](#-jogos)
 [![Demos](https://img.shields.io/badge/demos_em_vídeo-620-ff7a59)](#-demos-em-vídeo)
 [![Links checked](https://img.shields.io/badge/links_conferidos-2026--12--03-2ea44f)](#-contribuir)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,13 +18,13 @@
 
 </div>
 
-189 obras no ar e 620 demos em vídeo feitas com o Claude Opus 5.5, links conferidos em 2026-12-03. Atualizado todo dia; uma ⭐ ajuda.
+191 obras no ar e 620 demos em vídeo feitas com o Claude Opus 5.5, links conferidos em 2026-12-03. Atualizado todo dia; uma ⭐ ajuda.
 
 
 
 ## 📑 Conteúdo
 
-[⭐ Os mais curtidos](#-os-mais-curtidos) · [🆕 Recentes](#-recentes) · [🎮 Jogos](#-jogos) 100 · [🌍 Mundos e cenas 3D](#-mundos-e-cenas-3d) 41 · [🧰 Páginas e ferramentas](#-páginas-e-ferramentas) 40 · [🎬 Animação e filmes](#-animação-e-filmes) 8 · [🎞 Motion graphics e promos](#-motion-graphics-e-promos) 223 · [📚 Explicações e educação](#-explicações-e-educação) 86 · [🧊 3D e simulações](#-3d-e-simulações) 82 · [🕹 Gameplay em vídeo](#-gameplay-em-vídeo) 76 · [🎵 Música, clipes e curtas](#-música-clipes-e-curtas) 153 · [🤝 Contribuir](#-contribuir)
+[⭐ Os mais curtidos](#-os-mais-curtidos) · [🆕 Recentes](#-recentes) · [🎮 Jogos](#-jogos) 100 · [🌍 Mundos e cenas 3D](#-mundos-e-cenas-3d) 41 · [🧰 Páginas e ferramentas](#-páginas-e-ferramentas) 40 · [🎬 Animação e filmes](#-animação-e-filmes) 10 · [🎞 Motion graphics e promos](#-motion-graphics-e-promos) 223 · [📚 Explicações e educação](#-explicações-e-educação) 86 · [🧊 3D e simulações](#-3d-e-simulações) 82 · [🕹 Gameplay em vídeo](#-gameplay-em-vídeo) 76 · [🎵 Música, clipes e curtas](#-música-clipes-e-curtas) 153 · [🤝 Contribuir](#-contribuir)
 
 ## ⭐ Os mais curtidos
 
@@ -84,37 +84,37 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub>Um mapa dos EUA no estilo Civilization, cheio de dados reais. O Opus 5.5 reuniu e conciliou 31 fontes públicas (Census, BEA, BLS, NOAA, FAA e outras) numa única grade hexagonal de 25 km, em 7 horas e 45 mil linhas de código.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab na sua cidade — uma megafábrica em escala real"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab na sua cidade — uma megafábrica em escala real</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Vídeo</a></sub><br>
+<sub>A Terafab planejada, que seria o maior prédio da Terra, em escala real: coloque-a em Manhattan ou na sua cidade para ver o tamanho. Feita com Claude Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — a otimização de árvores do GTA 6 em three.js"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — a otimização de árvores do GTA 6 em three.js</a></b><br>
 <sub>🆕 · <a href="https://x.com/vladkrutenyuk">@vladkrutenyuk</a> · ♥ 1.2k · <a href="https://x.com/vladkrutenyuk/status/2126703284819751200">▶ Vídeo</a></sub><br>
 <sub>A versão do autor do truque de impostores de árvores do GTA 6 em three.js: árvores distantes são simuladas com texturas octaédricas para a floresta inteira rodar leve. Vem com tutorial e o código completo, que abre no editor do navegador; os assets foram feitos no Blender com Claude Opus 5.5 via MCP.</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">Código-fonte</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab na sua cidade — uma megafábrica em escala real"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab na sua cidade — uma megafábrica em escala real</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Vídeo</a></sub><br>
-<sub>A Terafab planejada, que seria o maior prédio da Terra, em escala real: coloque-a em Manhattan ou na sua cidade para ver o tamanho. Feita com Claude Opus 5.5.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vídeo</a></sub><br>
 <sub>Um sintetizador modular de harsh noise levado ao extremo, com visuais exagerados no estilo pachinko e inspirado na estética hiperbarroca. Totalmente patcheável, com presets aleatórios e efeitos punch-in. Feito com Fable 5.2, Opus 5.5 e Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide: uma barra lateral de vidro líquido para Windows"></a><br>
 <b><a href="https://github.com/Leonxlnx/glide">Glide: uma barra lateral de vidro líquido para Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 233 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Vídeo</a></sub><br>
 <sub>Uma pequena pílula na borda da tela com histórico da área de transferência, botões de captura e gravação, capturas recentes, uma prateleira de arquivos, tarefas e o que está tocando. Código aberto, feito com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="assets/gifs/808.gif" width="100%" alt="JFK Live 3D — um gêmeo 3D ao vivo do aeroporto JFK"></a><br>
-<b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — um gêmeo 3D ao vivo do aeroporto JFK</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 152 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Vídeo</a></sub><br>
-<sub>Cada avião é um voo real no JFK, na posição e com a pintura reais. Siga qualquer voo ou olhe da torre de controle com binóculos, com clima ao vivo e o sol real; depois Hong Kong foi adicionado. Feito com Claude Opus 5.5 e Fable 5.2, roda no navegador.</sub>
+<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel ao entardecer e na hora azul"></a><br>
+<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel ao entardecer e na hora azul</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Vídeo</a></sub><br>
+<sub>O Mont-Saint-Michel do entardecer à hora azul, construído inteiramente em código com three.js e renderizado offline em um filme de um minuto. Feito com Opus 5.5; o código é público.</sub>
 </td>
 </tr>
 </table>
@@ -214,7 +214,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Vídeo</a></sub><br>
 <sub>Um jogo de treino de baliza em three.js; o autor reprovou três vezes no exame de direção e queria ter tido isto.</sub>
 </td>
 <td width="33%" valign="top">
@@ -324,12 +324,20 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub>Uma carta holográfica que combina arte 2D em camadas e um mapa de profundidade com elementos 3D, como a espada e a extrusão da carta, feita com o Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab na sua cidade — uma megafábrica em escala real"></a><br>
+<b><a href="https://airsup.ai/lab/terafab">Terafab na sua cidade — uma megafábrica em escala real</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 1.6k · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Vídeo</a></sub><br>
+<sub>A Terafab planejada, que seria o maior prédio da Terra, em escala real: coloque-a em Manhattan ou na sua cidade para ver o tamanho. Feita com Claude Opus 5.5.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://souranyp-stack.github.io/koi-pond-garden/"><img src="assets/gifs/028.gif" width="100%" alt="Koi Pond Garden"></a><br>
 <b><a href="https://souranyp-stack.github.io/koi-pond-garden/">Koi Pond Garden</a></b><br>
 <sub><a href="https://x.com/SouranyPhomhome">@SouranyPhomhome</a> · ♥ 1.3k · <a href="https://x.com/SouranyPhomhome/status/2104273690796179513">▶ Vídeo</a></sub><br>
 <sub>Um lago de carpas interativo de jardim japonês num único arquivo HTML, com tutorial do autor.</sub><br>
 <sub><a href="https://youtu.be/uSCUkGlHY30">Video</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kvyverse.com/octahedral-tree-impostors"><img src="assets/gifs/794.gif" width="100%" alt="Octahedral Tree Impostors — a otimização de árvores do GTA 6 em three.js"></a><br>
 <b><a href="https://kvyverse.com/octahedral-tree-impostors">Octahedral Tree Impostors — a otimização de árvores do GTA 6 em three.js</a></b><br>
@@ -337,8 +345,6 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub>A versão do autor do truque de impostores de árvores do GTA 6 em three.js: árvores distantes são simuladas com texturas octaédricas para a floresta inteira rodar leve. Vem com tutorial e o código completo, que abre no editor do navegador; os assets foram feitos no Blender com Claude Opus 5.5 via MCP.</sub><br>
 <sub><a href="https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://ship.mengto.here.now"><img src="assets/gifs/034.gif" width="100%" alt="River Voyage"></a><br>
 <b><a href="http://ship.mengto.here.now">River Voyage</a></b><br>
@@ -351,18 +357,18 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 947 · <a href="https://x.com/LexnLin/status/2108159248148611292">▶ Vídeo</a></sub><br>
 <sub>Pegue uma nuvem e esprema a chuva, sacuda a caixa para fazer raios, desenhe o vento com um pincel e acompanhe o ciclo de dia e noite e as estações.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
 <sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Vídeo</a></sub><br>
 <sub>Três prédios procedurais levados dos geometry nodes do Blender para a web. Os grafos de nós rodam ao vivo em three.js dentro de uma cidade procedural, com presets de luz e câmera; código-fonte e arquivos .blend incluídos.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre: uma cena com tema de Evangelion"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: uma cena com tema de Evangelion</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 925 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Vídeo</a></sub><br>
 <sub>Um experimento em Three.js e WebGL baseado em Neon Genesis Evangelion, feito em cerca de 45 minutos com três prompts.</sub>
 </td>
 <td width="33%" valign="top">
@@ -370,12 +376,6 @@ Publicados nos últimos 14 dias, por curtidas.
 <b><a href="https://poseidia.vercel.app/">Poseidia: a cidade dos portões dourados</a></b><br>
 <sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Vídeo</a></sub><br>
 <sub>Um passeio em three.js por Poseidia, a última ilha sobrevivente da Atlântida; o trailer também foi feito pelo Opus 5.5. O autor diz que levou cerca de duas horas.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://airsup.ai/lab/terafab"><img src="assets/gifs/807.gif" width="100%" alt="Terafab na sua cidade — uma megafábrica em escala real"></a><br>
-<b><a href="https://airsup.ai/lab/terafab">Terafab na sua cidade — uma megafábrica em escala real</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 808 · <a href="https://x.com/konstantinsaifo/status/2128031229119443229">▶ Vídeo</a></sub><br>
-<sub>A Terafab planejada, que seria o maior prédio da Terra, em escala real: coloque-a em Manhattan ou na sua cidade para ver o tamanho. Feita com Claude Opus 5.5.</sub>
 </td>
 </tr>
 <tr>
@@ -443,7 +443,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://museum-of-kenya.vercel.app/"><img src="assets/gifs/077.gif" width="100%" alt="Museu Nacional de Nairóbi, um passeio em 3D"></a><br>
 <b><a href="https://museum-of-kenya.vercel.app/">Museu Nacional de Nairóbi, um passeio em 3D</a></b><br>
-<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 428 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/mohamedbakuly">@mohamedbakuly</a> · ♥ 427 · <a href="https://x.com/mohamedbakuly/status/2102746374450094323">▶ Vídeo</a></sub><br>
 <sub>Um passeio 3D pelo Museu Nacional de Nairóbi com 14 salas, pontos de interesse, mapas e navegação por WASD ou toque.</sub>
 </td>
 <td width="33%" valign="top">
@@ -567,7 +567,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Vídeo</a></sub><br>
 <sub>Um jardinzinho que cresce sozinho, como página web feita com o Opus 5.5.</sub>
 </td>
 </tr>
@@ -595,7 +595,7 @@ Publicados nos últimos 14 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — um sintetizador modular de harsh noise com visual de pachinko</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 615 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vídeo</a></sub><br>
 <sub>Um sintetizador modular de harsh noise levado ao extremo, com visuais exagerados no estilo pachinko e inspirado na estética hiperbarroca. Totalmente patcheável, com presets aleatórios e efeitos punch-in. Feito com Fable 5.2, Opus 5.5 e Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
@@ -688,6 +688,12 @@ Publicados nos últimos 14 dias, por curtidas.
 <sub>Um vídeo de motion de morph de interface só em código. One shot: todo o código num index.html, renderizado quadro a quadro com Playwright e transformado em mp4 com ffmpeg.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel ao entardecer e na hora azul"></a><br>
+<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel ao entardecer e na hora azul</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Vídeo</a></sub><br>
+<sub>O Mont-Saint-Michel do entardecer à hora azul, construído inteiramente em código com three.js e renderizado offline em um filme de um minuto. Feito com Opus 5.5; o código é público.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="assets/gifs/120.gif" width="100%" alt="Terror de um minuto"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">Terror de um minuto</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ Vídeo</a></sub><br>
@@ -695,6 +701,8 @@ Publicados nos últimos 14 dias, por curtidas.
 </td>
 </tr>
 </table>
+
+<p align="center"><b><a href="all/animation.pt-BR.md">Ver todos os 10 →</a></b></p>
 
 <div align="right"><a href="#-conteúdo">↑ Voltar ao conteúdo</a></div>
 
@@ -1157,6 +1165,7 @@ Todas as obras pertencem aos criadores. Este repositório só as indexa, com pr�
 
 ## 📰 Novidades
 
+- **2026-12-03**: +2 obras e +0 demos em vídeo.
 - **2026-12-02**: +10 obras e +7 demos em vídeo.
 - **2026-12-01**: +179 obras e +613 demos em vídeo.
 - **2026-12-01**: Primeira versão: 57 obras + 61 demos em vídeo, cada uma com prévia em GIF.

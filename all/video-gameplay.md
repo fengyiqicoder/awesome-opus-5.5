@@ -283,7 +283,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102449525944099320"><img src="../assets/gifs/437.gif" width="100%" alt="A one-shot doodle shooter, boss included"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102449525944099320">A one-shot doodle shooter, boss included</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 392 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Video</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 393 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -391,7 +391,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/jaredctate/status/2102771086542930011"><img src="../assets/gifs/537.gif" width="100%" alt="A browser flight sim in under a day"></a><br>
 <b><a href="https://x.com/jaredctate/status/2102771086542930011">A browser flight sim in under a day</a></b><br>
-<sub><a href="https://x.com/jaredctate">@jaredctate</a> · ♥ 53 · <a href="https://x.com/jaredctate/status/2102771086542930011">▶ Video</a></sub><br>
+<sub><a href="https://x.com/jaredctate">@jaredctate</a> · ♥ 52 · <a href="https://x.com/jaredctate/status/2102771086542930011">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102449525944099320"><img src="../assets/gifs/437.gif" width="100%" alt="一発で作った落書きシューティング、ボス付き"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102449525944099320">一発で作った落書きシューティング、ボス付き</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 392 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 393 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -391,7 +391,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/jaredctate/status/2102771086542930011"><img src="../assets/gifs/537.gif" width="100%" alt="1 日足らずで作ったブラウザのフライトシミュレーター"></a><br>
 <b><a href="https://x.com/jaredctate/status/2102771086542930011">1 日足らずで作ったブラウザのフライトシミュレーター</a></b><br>
-<sub><a href="https://x.com/jaredctate">@jaredctate</a> · ♥ 53 · <a href="https://x.com/jaredctate/status/2102771086542930011">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/jaredctate">@jaredctate</a> · ♥ 52 · <a href="https://x.com/jaredctate/status/2102771086542930011">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

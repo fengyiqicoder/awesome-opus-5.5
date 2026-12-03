@@ -1,4 +1,4 @@
-# 🎬 Animação e filmes · todos os 8
+# 🎬 Animação e filmes · todos os 10
 
 [← Voltar à lista](../README.pt-BR.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · **Português** · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -53,10 +53,24 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um vídeo de motion de morph de interface só em código. One shot: todo o código num index.html, renderizado quadro a quadro com Playwright e transformado em mp4 com ffmpeg.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel ao entardecer e na hora azul"></a><br>
+<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel ao entardecer e na hora azul</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 156 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Vídeo</a></sub><br>
+<sub>O Mont-Saint-Michel do entardecer à hora azul, construído inteiramente em código com three.js e renderizado offline em um filme de um minuto. Feito com Opus 5.5; o código é público.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="../assets/gifs/120.gif" width="100%" alt="Terror de um minuto"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">Terror de um minuto</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ Vídeo</a></sub><br>
 <sub>Um filme de terror de um minuto em Three.js, apresentado como o último minuto de uma fita encontrada, em primeira pessoa com câmera na mão. Imagem e som são todos código; o prompt está no post.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — um curta em Blender sobre uma figura de porcelana"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — um curta em Blender sobre uma figura de porcelana</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 8 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Vídeo</a></sub><br>
+<sub>Um curta de três minutos e meio em Blender: uma figura de porcelana é estampada numa fábrica, cai num fosso de formas descartadas, sai escalando e atravessa planícies, ruínas, um prado e a noite até chegar ao mar ao amanhecer, já como homem. Cada cenário, plano, atuação e som vem dos scripts Python do repositório, feito com Blender MCP, Opus 5.5 e fal MCP.</sub>
 </td>
 </tr>
 </table>
