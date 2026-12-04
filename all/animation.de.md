@@ -39,13 +39,19 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Eine Pixel-Animation in einer 470-zeiligen HTML-Datei. Alle Sprites sind Punkt-Arrays im Code; ein Schwarm aus 54 Fischen und etwa 15 Arten bewegt sich selbstständig mit Boids und Zustandsautomaten, in 30 Farben bei 320×180.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — ein Blender-Kurzfilm über eine Porzellanfigur"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — ein Blender-Kurzfilm über eine Porzellanfigur</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
+<sub>Ein dreieinhalbminütiger Blender-Kurzfilm: Eine Porzellanfigur wird in einer Fabrik gepresst, fällt in eine Grube ausrangierter Formen, klettert heraus und zieht durch Ebenen, Ruinen, eine Wiese und die Nacht, bis sie im Morgengrauen als Mensch das Meer erreicht. Sets, Einstellungen, Bewegungen und Ton stammen aus den Python-Skripten im Repo, gemacht mit Blender MCP, Opus 5.5 und fal MCP.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="../assets/gifs/091.gif" width="100%" alt="SwiftUI Agent Thinking Text Animations"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent Thinking Text Animations</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ Video</a></sub><br>
 <sub>184 SwiftUI-Textanimationen, gemacht mit Opus 5.5 für iOS, macOS, visionOS und watchOS, mit dem Xcode-Projekt.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph, bunt"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, bunt</a></b><br>
@@ -55,22 +61,16 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel in der Dämmerung und zur blauen Stunde"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel in der Dämmerung und zur blauen Stunde</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
 <sub>Der Mont-Saint-Michel von der Dämmerung bis zur blauen Stunde, komplett in Code mit three.js gebaut und offline zu einem einminütigen Film gerendert. Mit Opus 5.5 gemacht; der Quellcode ist öffentlich.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="../assets/gifs/120.gif" width="100%" alt="Eine Minute Horror"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">Eine Minute Horror</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ Video</a></sub><br>
 <sub>Ein einminütiger Horrorfilm in Three.js, inszeniert als letzte Minute eines gefundenen Videobands aus der Handkamera-Ich-Perspektive. Bild und Ton sind alles Code; der Prompt steht im Beitrag.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — ein Blender-Kurzfilm über eine Porzellanfigur"></a><br>
-<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — ein Blender-Kurzfilm über eine Porzellanfigur</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
-<sub>Ein dreieinhalbminütiger Blender-Kurzfilm: Eine Porzellanfigur wird in einer Fabrik gepresst, fällt in eine Grube ausrangierter Formen, klettert heraus und zieht durch Ebenen, Ruinen, eine Wiese und die Nacht, bis sie im Morgengrauen als Mensch das Meer erreicht. Sets, Einstellungen, Bewegungen und Ton stammen aus den Python-Skripten im Repo, gemacht mit Blender MCP, Opus 5.5 und fal MCP.</sub>
 </td>
 </tr>
 </table>

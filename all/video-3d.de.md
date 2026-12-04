@@ -155,23 +155,23 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Eine Blade-Runner-Straßenszene in Unreal Engine 5.8 mit Claude nachgebaut, samt komplettem Breakdown"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Eine Blade-Runner-Straßenszene in Unreal Engine 5.8 mit Claude nachgebaut, samt komplettem Breakdown</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/addyosmani/status/2102436416437580159"><img src="../assets/gifs/320.gif" width="100%" alt="Ein Pelikan auf dem Fahrrad zum Launch, in Three.js"></a><br>
 <b><a href="https://x.com/addyosmani/status/2102436416437580159">Ein Pelikan auf dem Fahrrad zum Launch, in Three.js</a></b><br>
 <sub><a href="https://x.com/addyosmani">@addyosmani</a> · ♥ 2.0k · <a href="https://x.com/addyosmani/status/2102436416437580159">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/wesbos/status/2102450119975277027"><img src="../assets/gifs/322.gif" width="100%" alt="Ein Fitnessstudio-Baukasten mit 500 modellierten Geräten"></a><br>
 <b><a href="https://x.com/wesbos/status/2102450119975277027">Ein Fitnessstudio-Baukasten mit 500 modellierten Geräten</a></b><br>
 <sub><a href="https://x.com/wesbos">@wesbos</a> · ♥ 2.0k · <a href="https://x.com/wesbos/status/2102450119975277027">▶ Video</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Eine Blade-Runner-Straßenszene in Unreal Engine 5.8 mit Claude nachgebaut, samt komplettem Breakdown"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Eine Blade-Runner-Straßenszene in Unreal Engine 5.8 mit Claude nachgebaut, samt komplettem Breakdown</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,7 +251,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="Vom Mietgrundriss über CAD zu Blender-Renderings"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">Vom Mietgrundriss über CAD zu Blender-Renderings</a></b><br>
-<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 879 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Video</a></sub><br>
+<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 880 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -271,7 +271,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/manaimovie/status/2103138089790996843"><img src="../assets/gifs/390.gif" width="100%" alt="Eine Blender-Figur nur mit Tripo und Opus 5.5"></a><br>
 <b><a href="https://x.com/manaimovie/status/2103138089790996843">Eine Blender-Figur nur mit Tripo und Opus 5.5</a></b><br>
-<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 723 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ Video</a></sub><br>
+<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 724 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="Eine Wackelpudding-Wassermelone zum Schneiden"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">Eine Wackelpudding-Wassermelone zum Schneiden</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 643 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Video</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -323,7 +323,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/xiaohua_888/status/2103037354101629157"><img src="../assets/gifs/418.gif" width="100%" alt="Ein 3D-Stadtsimulator von Tokio, 20.000 Zeilen in 3 Stunden"></a><br>
 <b><a href="https://x.com/xiaohua_888/status/2103037354101629157">Ein 3D-Stadtsimulator von Tokio, 20.000 Zeilen in 3 Stunden</a></b><br>
-<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 534 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 533 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -351,7 +351,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/luta_ai/status/2126682536508367164"><img src="../assets/gifs/806.gif" width="100%" alt="Bearbeitbarer, animierbarer Charakterkörper samt Outfit mit Claude Code + Blender in zwei Tagen"></a><br>
 <b><a href="https://x.com/luta_ai/status/2126682536508367164">Bearbeitbarer, animierbarer Charakterkörper samt Outfit mit Claude Code + Blender in zwei Tagen</a></b><br>
-<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 391 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 407 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

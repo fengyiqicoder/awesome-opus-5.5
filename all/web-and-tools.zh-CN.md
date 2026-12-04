@@ -91,20 +91,20 @@
 <td width="33%" valign="top">
 <a href="http://sunset-tutorial.mengto.here.now"><img src="../assets/gifs/038.gif" width="100%" alt="Sunset 落地页（附提示词）"></a><br>
 <b><a href="http://sunset-tutorial.mengto.here.now">Sunset 落地页（附提示词）</a></b><br>
-<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 898 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 897 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ 视频</a></sub><br>
 <sub>作者 47 分钟教程里现场做的落地页，Opus 5.5 用 Mobbin MCP 找参考，把 three.js 场景和多个版块拼成风格统一的整页，页面里附了提示词</sub><br>
 <sub><a href="http://sunset.mengto.here.now">正式版</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To 全美最快路线地图"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To 全美最快路线地图</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">原帖</a></sub><br>
 <sub>看美国每座城市的最快进城路线、找全美最公平的见面地点、看大城市的「分水岭」，Opus 5.5 做的</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats 会自己长的小花园"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats 会自己长的小花园</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 视频</a></sub><br>
 <sub>一个会自己生长的小花园网页，用 Opus 5.5 做的。</sub>
 </td>
 </tr>
@@ -124,7 +124,7 @@
 <td width="33%" valign="top">
 <a href="https://blackhole.voxyz.ai"><img src="../assets/gifs/053.gif" width="100%" alt="Black Hole Lensing Lab 黑洞引力透镜"></a><br>
 <b><a href="https://blackhole.voxyz.ai">Black Hole Lensing Lab 黑洞引力透镜</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 683 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 682 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ 视频</a></sub><br>
 <sub>拖动黑洞，背后的星空会弯成弧线、对齐时合成光环；一句提示词出第一版，再让 3 个 Agent 一组自动打磨三轮，共 5 小时 28 分、API 价约 $90</sub>
 </td>
 </tr>
@@ -132,13 +132,13 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
 <sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr 开源的 Apple Watch 恢复和睡眠教练"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr 开源的 Apple Watch 恢复和睡眠教练</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 608 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 视频</a></sub><br>
 <sub>仿 WHOOP 的开源 Apple Watch 应用：恢复度、负荷、睡眠建议和本地 AI 教练；作者说用 Opus 5.5 花了 2 小时。</sub>
 </td>
 <td width="33%" valign="top">
@@ -158,7 +158,7 @@
 <td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spark Pixel 数据仪表盘"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Spark Pixel 数据仪表盘</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 视频</a></sub><br>
 <sub>作者把以前画的仪表盘设计稿用 Opus 5.5 做成了能用的网页。</sub>
 </td>
 <td width="33%" valign="top">
@@ -178,7 +178,7 @@
 <td width="33%" valign="top">
 <a href="https://stillwet.art"><img src="../assets/gifs/079.gif" width="100%" alt="stillwet 油画引擎"></a><br>
 <b><a href="https://stillwet.art">stillwet 油画引擎</a></b><br>
-<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 397 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 398 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ 视频</a></sub><br>
 <sub>作者做了一套油画引擎：画布、笔刷、颜料、不能撤销、模拟干燥，让 Opus 5.5 不看参考图画出卡斯帕·大卫·弗里德里希风格的原创画</sub>
 </td>
 <td width="33%" valign="top">
@@ -198,7 +198,7 @@
 <td width="33%" valign="top">
 <a href="https://ghost-census.netlify.app/"><img src="../assets/gifs/090.gif" width="100%" alt="The Ghost Census 幽灵人口普查"></a><br>
 <b><a href="https://ghost-census.netlify.app/">The Ghost Census 幽灵人口普查</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 297 · <a href="https://x.com/emollick/status/2116537058433081669">原帖</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 296 · <a href="https://x.com/emollick/status/2116537058433081669">原帖</a></sub><br>
 <sub>万圣节项目，点子是 Opus 5.5 自己提的：选一个地点，看历史上到一百年前为止有多少人死在它 100 米以内</sub>
 </td>
 <td width="33%" valign="top">

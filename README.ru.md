@@ -5,8 +5,8 @@
 <h3>Что люди сделали с Claude Opus 5.5 — открывай и играй</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/работы-194-6b4eff)](#-игры)
-[![Demos](https://img.shields.io/badge/видеодемо-620-ff7a59)](#-видеодемо)
+[![Works](https://img.shields.io/badge/работы-195-6b4eff)](#-игры)
+[![Demos](https://img.shields.io/badge/видеодемо-621-ff7a59)](#-видеодемо)
 [![Links checked](https://img.shields.io/badge/ссылки_проверены-2026--12--04-2ea44f)](#-как-помочь)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -18,13 +18,13 @@
 
 </div>
 
-194 работ онлайн и 620 видеодемо на Claude Opus 5.5, все ссылки проверены 2026-12-04. Обновляется каждый день; ⭐ помогает.
+195 работ онлайн и 621 видеодемо на Claude Opus 5.5, все ссылки проверены 2026-12-04. Обновляется каждый день; ⭐ помогает.
 
 
 
 ## 📑 Содержание
 
-[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 102 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 42 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 40 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 10 · [🎞 Моушн-дизайн и промо](#-моушн-дизайн-и-промо) 223 · [📚 Объяснения и обучение](#-объяснения-и-обучение) 86 · [🧊 3D и симуляции](#-3d-и-симуляции) 82 · [🕹 Геймплей](#-геймплей) 76 · [🎵 Музыка, клипы и короткие фильмы](#-музыка-клипы-и-короткие-фильмы) 153 · [🤝 Как помочь](#-как-помочь)
+[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 103 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 42 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 40 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 10 · [🎞 Моушн-дизайн и промо](#-моушн-дизайн-и-промо) 224 · [📚 Объяснения и обучение](#-объяснения-и-обучение) 86 · [🧊 3D и симуляции](#-3d-и-симуляции) 82 · [🕹 Геймплей](#-геймплей) 76 · [🎵 Музыка, клипы и короткие фильмы](#-музыка-клипы-и-короткие-фильмы) 153 · [🤝 Как помочь](#-как-помочь)
 
 ## ⭐ Самые любимые
 
@@ -101,20 +101,20 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
 <sub>Модульный синтезатор harsh noise на пределе, с нарочито избыточным визуалом в стиле пачинко, вдохновлённый гипербарочной эстетикой. Полностью патчится, есть случайные пресеты и punch-in-эффекты. Сделан с Fable 5.2, Opus 5.5 и Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide: боковая панель в стиле liquid glass для Windows"></a><br>
-<b><a href="https://github.com/Leonxlnx/glide">Glide: боковая панель в стиле liquid glass для Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Видео</a></sub><br>
-<sub>Маленькая капсула у края экрана с историей буфера обмена, кнопками скриншота и записи, последними снимками, полкой для файлов, задачами и тем, что сейчас играет. Открытый код, сделано с Opus 5.5.</sub>
+<a href="https://github.com/ilkerzg/noise-blender"><img src="assets/gifs/812.gif" width="100%" alt="NOISE — короткометражка в Blender о фарфоровой фигурке"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — короткометражка в Blender о фарфоровой фигурке</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Видео</a></sub><br>
+<sub>Короткометражка в Blender на три с половиной минуты: фарфоровую фигурку штампуют на фабрике, она падает в яму с выброшенными формами, выбирается и идёт через равнины, руины, луг и ночь, пока на рассвете не выходит к морю уже человеком. Декорации, кадры, движения и звук создаются Python-скриптами из репозитория, сделано с Blender MCP, Opus 5.5 и fal MCP.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Мон-Сен-Мишель в сумерках и в синий час"></a><br>
-<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Мон-Сен-Мишель в сумерках и в синий час</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Видео</a></sub><br>
-<sub>Мон-Сен-Мишель от заката до синего часа, целиком построенный кодом на three.js и отрендеренный офлайн в минутный фильм. Сделано с Opus 5.5, исходники открыты.</sub>
+<a href="https://crashterra.vercel.app"><img src="assets/gifs/813.gif" width="100%" alt="CRASHTERRA — инопланетный шутер на выживание из одного промпта"></a><br>
+<b><a href="https://crashterra.vercel.app">CRASHTERRA — инопланетный шутер на выживание из одного промпта</a></b><br>
+<sub>🆕 · <a href="https://x.com/iamchuck504">@iamchuck504</a> · ♥ 385 · <a href="https://x.com/iamchuck504/status/2128353925380080013">▶ Видео</a></sub><br>
+<sub>FPS, в котором вы терпите крушение на враждебной планете и защищаете обломки от волн существ. Сделан по одному промпту за 2 часа 40 минут, без файлов ассетов: ландшафт, корабль, существа, оружие и звуки генерируются кодом при загрузке. Оркестровал Fable 5.2, вместе с ним работали Opus 5.5 и Astra 6.2; TypeScript и three.js, работает в браузере на компьютере.</sub>
 </td>
 </tr>
 </table>
@@ -214,13 +214,13 @@
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Видео</a></sub><br>
 <sub>Игра на three.js для тренировки парковки; автор трижды провалил экзамен по вождению и хотел бы, чтобы у него тогда было такое.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="assets/gifs/040.gif" width="100%" alt="Tidewater"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 893 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 892 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ Видео</a></sub><br>
 <sub>Уютная игра про рыбалку, выросшая из демо прибрежного городка: ловите рыбу, продавайте её и покупайте снасти и детали для лодки. Теперь работает на нативном WebGPU, а оптимизация подняла её с 60 до 100 FPS.</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">Исходный код</a></sub>
 </td>
@@ -229,7 +229,7 @@
 <td width="33%" valign="top">
 <a href="https://vice.pplx.app/"><img src="assets/gifs/041.gif" width="100%" alt="Coral City: браузерная игра с открытым миром"></a><br>
 <b><a href="https://vice.pplx.app/">Coral City: браузерная игра с открытым миром</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 889 · <a href="https://x.com/AravSrinivas/status/2104941391272956125">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 887 · <a href="https://x.com/AravSrinivas/status/2104941391272956125">▶ Видео</a></sub><br>
 <sub>Perplexity Computer на Opus 5.5 сам арендовал GPU, запускал Blender без интерфейса, делал процедурный дизайн, скачивал ассеты и создал звук для этой браузерной игры с открытым миром. Около $2,000 кредитов.</sub>
 </td>
 <td width="33%" valign="top">
@@ -249,7 +249,7 @@
 <td width="33%" valign="top">
 <a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/"><img src="assets/gifs/048.gif" width="100%" alt="Pixel Shanghai: Lane Radio"></a><br>
 <b><a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/">Pixel Shanghai: Lane Radio</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 754 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 753 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ Видео</a></sub><br>
 <sub>Автор отдал Opus 5.5 старый пиксельный короткометражный фильм, и тот превратил его в игру: соберите по городу 42 воспоминания о Шанхае. Персонажи и карта через Nano Banana Pro, музыка и звук синтезируются прямо на странице. One shot.</sub>
 </td>
 <td width="33%" valign="top">
@@ -261,7 +261,7 @@
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/b42413e5-669e-4fb3-87d3-a3285567736c"><img src="assets/gifs/054.gif" width="100%" alt="Silt & Signal"></a><br>
 <b><a href="https://app.usecrayon.ai/play/b42413e5-669e-4fb3-87d3-a3285567736c">Silt & Signal</a></b><br>
-<sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 665 · <a href="https://x.com/aniketjart/status/2104373368883662850">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 664 · <a href="https://x.com/aniketjart/status/2104373368883662850">▶ Видео</a></sub><br>
 <sub>Фэнтезийно-научно-фантастическая игра с открытым миром, полной цепочкой квестов, 7–8 уровнями и сюжетом, ещё в разработке. Сделана с Opus 5.5, Crayon и three.js.</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ru.md">Смотреть все 102 →</a></b></p>
+<p align="center"><b><a href="all/games.ru.md">Смотреть все 103 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -362,19 +362,19 @@
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 936 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Видео</a></sub><br>
 <sub>Три процедурных здания, перенесённых из Blender geometry nodes в веб. Графы узлов работают в реальном времени в three.js внутри процедурного города, с пресетами света и камеры; исходники и файлы .blend прилагаются.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre: сцена по мотивам Евангелиона"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: сцена по мотивам Евангелиона</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
 <sub>Эксперимент на Three.js и WebGL по Neon Genesis Evangelion, сделанный примерно за 45 минут тремя промптами.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="assets/gifs/042.gif" width="100%" alt="Poseidia: город золотых врат"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia: город золотых врат</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 869 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Видео</a></sub><br>
 <sub>Тур на three.js по Посейдии, последнему уцелевшему острову Атлантиды; трейлер тоже сделал Opus 5.5. По словам автора, ушло около двух часов.</sub>
 </td>
 </tr>
@@ -423,7 +423,7 @@
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Видео</a></sub><br>
 <sub>Полностью интерактивный 3D-взгляд внутрь ИИ-дата-центра: перегрузите стойку и смотрите, как GPU сбрасывают частоты, затем проследите тепло до крыши. One shot, 1 ч 53 мин, $38.99 за API.</sub>
 </td>
 <td width="33%" valign="top">
@@ -449,7 +449,7 @@
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="assets/gifs/081.gif" width="100%" alt="Глубоководная стая рыб (WebGPU)"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">Глубоководная стая рыб (WebGPU)</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Видео</a></sub><br>
 <sub>Реалистичная подводная симуляция стаи рыб на three.js WebGPU с естественным стайным движением.</sub>
 </td>
 <td width="33%" valign="top">
@@ -554,20 +554,20 @@
 <td width="33%" valign="top">
 <a href="http://sunset-tutorial.mengto.here.now"><img src="assets/gifs/038.gif" width="100%" alt="Лендинг Sunset (с промптами)"></a><br>
 <b><a href="http://sunset-tutorial.mengto.here.now">Лендинг Sunset (с промптами)</a></b><br>
-<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 898 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 897 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ Видео</a></sub><br>
 <sub>Лендинг, собранный вживую в 47-минутном туториале: Opus 5.5 подтягивает референсы через Mobbin MCP и объединяет сцены three.js в цельную страницу из нескольких секций. Промпты прилагаются.</sub><br>
 <sub><a href="http://sunset.mengto.here.now">Full version</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">Пост</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">Пост</a></sub><br>
 <sub>Самые быстрые маршруты в каждый город США, самое справедливое место для встречи в Америке и «водоразделы» крупнейших городов. Сделано Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Видео</a></sub><br>
 <sub>Крошечный сад, который растёт сам, в виде веб-страницы, сделанной с Opus 5.5.</sub>
 </td>
 </tr>
@@ -587,7 +587,7 @@
 <td width="33%" valign="top">
 <a href="https://blackhole.voxyz.ai"><img src="assets/gifs/053.gif" width="100%" alt="Black Hole Lensing Lab"></a><br>
 <b><a href="https://blackhole.voxyz.ai">Black Hole Lensing Lab</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 683 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 682 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ Видео</a></sub><br>
 <sub>Перетащите чёрную дыру — и небо за ней изгибается в дуги и полное кольцо. Один промпт на первую версию, затем три раунда доводки командами из 3 Agent: 5 ч 28 мин от начала до конца, около $90 по ценам API.</sub>
 </td>
 </tr>
@@ -595,13 +595,13 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
 <sub>Модульный синтезатор harsh noise на пределе, с нарочито избыточным визуалом в стиле пачинко, вдохновлённый гипербарочной эстетикой. Полностью патчится, есть случайные пресеты и punch-in-эффекты. Сделан с Fable 5.2, Opus 5.5 и Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 608 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Видео</a></sub><br>
 <sub>Приложение для Apple Watch с открытым кодом по образцу WHOOP: восстановление, нагрузка, советы по сну и ИИ-тренер на устройстве. По словам автора, с Opus 5.5 ушло 2 часа.</sub>
 </td>
 <td width="33%" valign="top">
@@ -621,7 +621,7 @@
 <td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="assets/gifs/068.gif" width="100%" alt="Дашборд Spark Pixel"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Дашборд Spark Pixel</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Видео</a></sub><br>
 <sub>Дизайн дашборда, который автор нарисовал раньше, воплощённый с Opus 5.5 в работающую веб-страницу.</sub>
 </td>
 <td width="33%" valign="top">
@@ -674,13 +674,19 @@
 <sub>Пиксельная анимация в одном HTML-файле на 470 строк. Все спрайты — массивы точек в коде; стая из 54 рыб примерно 15 видов движется сама с помощью boids и конечных автоматов, в 30 цветах при 320×180.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="assets/gifs/812.gif" width="100%" alt="NOISE — короткометражка в Blender о фарфоровой фигурке"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — короткометражка в Blender о фарфоровой фигурке</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Видео</a></sub><br>
+<sub>Короткометражка в Blender на три с половиной минуты: фарфоровую фигурку штампуют на фабрике, она падает в яму с выброшенными формами, выбирается и идёт через равнины, руины, луг и ночь, пока на рассвете не выходит к морю уже человеком. Декорации, кадры, движения и звук создаются Python-скриптами из репозитория, сделано с Blender MCP, Opus 5.5 и fal MCP.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="assets/gifs/091.gif" width="100%" alt="SwiftUI Agent Thinking Text Animations"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent Thinking Text Animations</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ Видео</a></sub><br>
 <sub>184 текстовые анимации на SwiftUI, сделанные с Opus 5.5 для iOS, macOS, visionOS и watchOS, с проектом Xcode.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="assets/gifs/092.gif" width="100%" alt="UI Morph, цветной"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, цветной</a></b><br>
@@ -690,9 +696,11 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Мон-Сен-Мишель в сумерках и в синий час"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Мон-Сен-Мишель в сумерках и в синий час</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Видео</a></sub><br>
 <sub>Мон-Сен-Мишель от заката до синего часа, целиком построенный кодом на three.js и отрендеренный офлайн в минутный фильм. Сделано с Opus 5.5, исходники открыты.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="assets/gifs/120.gif" width="100%" alt="Минутный хоррор"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">Минутный хоррор</a></b><br>
@@ -701,8 +709,6 @@
 </td>
 </tr>
 </table>
-
-<p align="center"><b><a href="all/animation.ru.md">Смотреть все 10 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -795,7 +801,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.ru.md">Смотреть все 223 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.ru.md">Смотреть все 224 →</a></b></p>
 
 ### 📚 Объяснения и обучение
 
@@ -1165,7 +1171,7 @@
 
 ## 📰 Новости
 
-- **2026-12-04**: +3 работ и +0 видеодемо.
+- **2026-12-04**: +4 работ и +1 видеодемо.
 - **2026-12-03**: +2 работ и +0 видеодемо.
 - **2026-12-02**: +10 работ и +7 видеодемо.
 - **2026-12-01**: +179 работ и +613 видеодемо.

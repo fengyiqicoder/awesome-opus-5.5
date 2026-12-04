@@ -111,7 +111,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/pleometric/status/2102572941699354900"><img src="../assets/gifs/172.gif" width="100%" alt="Su feed imaginario de TikTok, animado"></a><br>
 <b><a href="https://x.com/pleometric/status/2102572941699354900">Su feed imaginario de TikTok, animado</a></b><br>
-<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.7k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.8k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -371,7 +371,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/nickwalton00/status/2102774951434695083"><img src="../assets/gifs/374.gif" width="100%" alt="Una historia de AI Dungeon, animada"></a><br>
 <b><a href="https://x.com/nickwalton00/status/2102774951434695083">Una historia de AI Dungeon, animada</a></b><br>
-<sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 867 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ Video</a></sub><br>
+<sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 866 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -397,13 +397,13 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="Un vídeo con letra de Runaway"></a><br>
 <b><a href="https://x.com/blueemi99/status/2104323319365275785">Un vídeo con letra de Runaway</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 772 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Video</a></sub><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="Un corto de terror donde cada fotograma es código — Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">Un corto de terror donde cada fotograma es código — Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 747 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 748 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -437,7 +437,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/Hesamation/status/2103535326325055843"><img src="../assets/gifs/397.gif" width="100%" alt="Una partitura para violín con animación"></a><br>
 <b><a href="https://x.com/Hesamation/status/2103535326325055843">Una partitura para violín con animación</a></b><br>
-<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 685 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 686 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -451,7 +451,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102717699600368045"><img src="../assets/gifs/411.gif" width="100%" alt="Claude's Plan"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102717699600368045">Claude's Plan</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 576 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 577 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -463,7 +463,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="Una animación estilo dibujos de los 90 en 8 horas"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">Una animación estilo dibujos de los 90 en 8 horas</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 491 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Video</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -477,7 +477,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="Una reportera anime compuesta en un vlog de paseo real, sin IA de generación de vídeo"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">Una reportera anime compuesta en un vlog de paseo real, sin IA de generación de vídeo</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 462 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 463 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -523,7 +523,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/goodside/status/2102884238576296179"><img src="../assets/gifs/446.gif" width="100%" alt="Metraje encontrado en los Backrooms del mal arte con IA"></a><br>
 <b><a href="https://x.com/goodside/status/2102884238576296179">Metraje encontrado en los Backrooms del mal arte con IA</a></b><br>
-<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 332 · <a href="https://x.com/goodside/status/2102884238576296179">▶ Video</a></sub><br>
+<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 331 · <a href="https://x.com/goodside/status/2102884238576296179">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -551,7 +551,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/thoughtcrime___/status/2104231930120249410"><img src="../assets/gifs/458.gif" width="100%" alt="Un videoclip sobre la Voyager 1"></a><br>
 <b><a href="https://x.com/thoughtcrime___/status/2104231930120249410">Un videoclip sobre la Voyager 1</a></b><br>
-<sub><a href="https://x.com/thoughtcrime___">@thoughtcrime___</a> · ♥ 253 · <a href="https://x.com/thoughtcrime___/status/2104231930120249410">▶ Video</a></sub><br>
+<sub><a href="https://x.com/thoughtcrime___">@thoughtcrime___</a> · ♥ 254 · <a href="https://x.com/thoughtcrime___/status/2104231930120249410">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -571,7 +571,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt="&quot;I am actually scared of linear algebra&quot;, el videoclip"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">"I am actually scared of linear algebra", el videoclip</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 187 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ Video</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -603,7 +603,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/gandamu_ml/status/2103116003689550013"><img src="../assets/gifs/483.gif" width="100%" alt="Una demo en pixel art para Nightcall"></a><br>
 <b><a href="https://x.com/gandamu_ml/status/2103116003689550013">Una demo en pixel art para Nightcall</a></b><br>
-<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 165 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 164 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -683,7 +683,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/jackfriks/status/2103525576912855363"><img src="../assets/gifs/519.gif" width="100%" alt="Una minipelícula en 20 minutos con Max"></a><br>
 <b><a href="https://x.com/jackfriks/status/2103525576912855363">Una minipelícula en 20 minutos con Max</a></b><br>
-<sub><a href="https://x.com/jackfriks">@jackfriks</a> · ♥ 71 · <a href="https://x.com/jackfriks/status/2103525576912855363">▶ Video</a></sub><br>
+<sub><a href="https://x.com/jackfriks">@jackfriks</a> · ♥ 69 · <a href="https://x.com/jackfriks/status/2103525576912855363">▶ Video</a></sub><br>
 
 </td>
 </tr>

@@ -231,7 +231,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="Opus 5.5 über die Geschichte seiner Entstehung"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">Opus 5.5 über die Geschichte seiner Entstehung</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="Ein Rekursions-Erklärvideo, das bei jedem Schritt den Stil wechselt"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">Ein Rekursions-Erklärvideo, das bei jedem Schritt den Stil wechselt</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -271,7 +271,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/AxtonLiu/status/2102827887732932956"><img src="../assets/gifs/438.gif" width="100%" alt="Ein Talking-Head-Video als animiertes Erklärvideo"></a><br>
 <b><a href="https://x.com/AxtonLiu/status/2102827887732932956">Ein Talking-Head-Video als animiertes Erklärvideo</a></b><br>
-<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 390 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ Video</a></sub><br>
+<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 391 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -377,7 +377,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/egeberkina/status/2105029713445949521"><img src="../assets/gifs/555.gif" width="100%" alt="Wie ein Erdbeben entsteht, im Plattentektonik-Sandkasten"></a><br>
 <b><a href="https://x.com/egeberkina/status/2105029713445949521">Wie ein Erdbeben entsteht, im Plattentektonik-Sandkasten</a></b><br>
-<sub><a href="https://x.com/egeberkina">@egeberkina</a> · ♥ 30 · <a href="https://x.com/egeberkina/status/2105029713445949521">▶ Video</a></sub><br>
+<sub><a href="https://x.com/egeberkina">@egeberkina</a> · ♥ 29 · <a href="https://x.com/egeberkina/status/2105029713445949521">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -417,7 +417,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/TrigLyceee/status/2103804459986161719"><img src="../assets/gifs/586.gif" width="100%" alt="Marokkos politisches Leben seit der Unabhängigkeit"></a><br>
 <b><a href="https://x.com/TrigLyceee/status/2103804459986161719">Marokkos politisches Leben seit der Unabhängigkeit</a></b><br>
-<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 15 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 16 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

@@ -231,13 +231,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/smart_poly/status/2104271354904387905"><img src="../assets/gifs/377.gif" width="100%" alt="24시간 만에 Unreal Engine 5로 만든 ARK"></a><br>
 <b><a href="https://x.com/smart_poly/status/2104271354904387905">24시간 만에 Unreal Engine 5로 만든 ARK</a></b><br>
-<sub><a href="https://x.com/smart_poly">@smart_poly</a> · ♥ 850 · <a href="https://x.com/smart_poly/status/2104271354904387905">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/smart_poly">@smart_poly</a> · ♥ 849 · <a href="https://x.com/smart_poly/status/2104271354904387905">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jurlycat/status/2104002281641542008"><img src="../assets/gifs/378.gif" width="100%" alt="Willowmere, 에셋 파일 없는 three.js 게임"></a><br>
 <b><a href="https://x.com/jurlycat/status/2104002281641542008">Willowmere, 에셋 파일 없는 three.js 게임</a></b><br>
-<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 846 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 845 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102449525944099320"><img src="../assets/gifs/437.gif" width="100%" alt="한 번에 만든 낙서 슈팅 게임, 보스 포함"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102449525944099320">한 번에 만든 낙서 슈팅 게임, 보스 포함</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 393 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 392 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ 영상</a></sub><br>
 
 </td>
 </tr>

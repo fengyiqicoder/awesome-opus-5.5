@@ -231,7 +231,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="Opus 5.5 sobre la historia de cómo llegó a existir"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">Opus 5.5 sobre la historia de cómo llegó a existir</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="Una explicación de la recursión que cambia de estilo en cada paso"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">Una explicación de la recursión que cambia de estilo en cada paso</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -271,7 +271,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/AxtonLiu/status/2102827887732932956"><img src="../assets/gifs/438.gif" width="100%" alt="Un vídeo de cabeza parlante convertido en explicación animada"></a><br>
 <b><a href="https://x.com/AxtonLiu/status/2102827887732932956">Un vídeo de cabeza parlante convertido en explicación animada</a></b><br>
-<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 390 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ Video</a></sub><br>
+<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 391 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -377,7 +377,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/egeberkina/status/2105029713445949521"><img src="../assets/gifs/555.gif" width="100%" alt="Cómo ocurre un terremoto, en un sandbox tectónico"></a><br>
 <b><a href="https://x.com/egeberkina/status/2105029713445949521">Cómo ocurre un terremoto, en un sandbox tectónico</a></b><br>
-<sub><a href="https://x.com/egeberkina">@egeberkina</a> · ♥ 30 · <a href="https://x.com/egeberkina/status/2105029713445949521">▶ Video</a></sub><br>
+<sub><a href="https://x.com/egeberkina">@egeberkina</a> · ♥ 29 · <a href="https://x.com/egeberkina/status/2105029713445949521">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -417,7 +417,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/TrigLyceee/status/2103804459986161719"><img src="../assets/gifs/586.gif" width="100%" alt="La vida política de Marruecos desde la independencia"></a><br>
 <b><a href="https://x.com/TrigLyceee/status/2103804459986161719">La vida política de Marruecos desde la independencia</a></b><br>
-<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 15 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 16 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

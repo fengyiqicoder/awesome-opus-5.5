@@ -72,19 +72,19 @@
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 936 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 動画</a></sub><br>
 <sub>Blender のジオメトリノードで作った 3 棟のプロシージャル建築を Web に移植。ノードグラフはプロシージャル都市の中で three.js でリアルタイムに動き、ライトとカメラのプリセット付き。ソースと .blend ファイルも公開。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre：エヴァンゲリオンがテーマのシーン"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre：エヴァンゲリオンがテーマのシーン</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 動画</a></sub><br>
 <sub>『新世紀エヴァンゲリオン』を題材にした Three.js と WebGL の実験。プロンプト 3 つ、約 45 分で制作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="../assets/gifs/042.gif" width="100%" alt="Poseidia：黄金の門の都"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia：黄金の門の都</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 869 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 動画</a></sub><br>
 <sub>アトランティス最後の島 Poseidia を three.js で巡る。予告編も Opus 5.5 が作った。作者いわく約 2 時間。</sub>
 </td>
 </tr>
@@ -133,7 +133,7 @@
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="../assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 動画</a></sub><br>
 <sub>完全にインタラクティブな AI データセンターの 3D 内部。ラックを過負荷にして GPU がスロットリングする様子を見て、熱が屋根から抜けるまで追える。ワンショット、1 時間 53 分、API 費用 $38.99。</sub>
 </td>
 <td width="33%" valign="top">
@@ -159,7 +159,7 @@
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="../assets/gifs/081.gif" width="100%" alt="深海の魚群（WebGPU）"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">深海の魚群（WebGPU）</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 動画</a></sub><br>
 <sub>three.js WebGPU で作ったリアルな水中の魚群シミュレーション。群れの動きが自然。</sub>
 </td>
 <td width="33%" valign="top">
@@ -213,7 +213,7 @@
 <td width="33%" valign="top">
 <a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — JFK空港のリアルタイム3Dツイン"></a><br>
 <b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — JFK空港のリアルタイム3Dツイン</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 155 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 動画</a></sub><br>
 <sub>すべての機体が JFK の実際の便で、位置も塗装も本物。好きな便を追いかけたり、管制塔から双眼鏡で眺めたりでき、天気と太陽もリアルタイム。後から香港も追加。Claude Opus 5.5 と Fable 5.2 で作られ、ブラウザで動きます。</sub>
 </td>
 <td width="33%" valign="top">
@@ -281,7 +281,7 @@
 <td width="33%" valign="top">
 <a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — 無人クリーンルームのチップ巨大工場"></a><br>
 <b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — 無人クリーンルームのチップ巨大工場</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 17 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ 動画</a></sub><br>
 <sub>Opus 5.5 が Terafab の内部を想像し、誰もいないクリーンルームで稼働させた作品。1つのホールに720台の装置、48台の EUV 露光装置、そして壊れたモジュールを交換するために設計したロボット（部品363点）。ボトルネックはどこか当ててみてください。</sub>
 </td>
 <td width="33%" valign="top">

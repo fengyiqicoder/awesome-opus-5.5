@@ -111,7 +111,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pleometric/status/2102572941699354900"><img src="../assets/gifs/172.gif" width="100%" alt="它想像中的 TikTok 動態，做成動畫"></a><br>
 <b><a href="https://x.com/pleometric/status/2102572941699354900">它想像中的 TikTok 動態，做成動畫</a></b><br>
-<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.7k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.8k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -371,7 +371,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nickwalton00/status/2102774951434695083"><img src="../assets/gifs/374.gif" width="100%" alt="AI Dungeon 的故事，做成動畫"></a><br>
 <b><a href="https://x.com/nickwalton00/status/2102774951434695083">AI Dungeon 的故事，做成動畫</a></b><br>
-<sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 867 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 866 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -397,13 +397,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="Runaway 的歌詞影片"></a><br>
 <b><a href="https://x.com/blueemi99/status/2104323319365275785">Runaway 的歌詞影片</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 772 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="每一格都是程式碼的恐怖短片 — Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">每一格都是程式碼的恐怖短片 — Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 747 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 748 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -437,7 +437,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Hesamation/status/2103535326325055843"><img src="../assets/gifs/397.gif" width="100%" alt="附動畫的小提琴樂譜"></a><br>
 <b><a href="https://x.com/Hesamation/status/2103535326325055843">附動畫的小提琴樂譜</a></b><br>
-<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 685 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 686 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -451,7 +451,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102717699600368045"><img src="../assets/gifs/411.gif" width="100%" alt="Claude's Plan"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102717699600368045">Claude's Plan</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 576 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 577 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -463,7 +463,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="8 小時做的 90 年代卡通風動畫"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">8 小時做的 90 年代卡通風動畫</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 491 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -477,7 +477,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="把動畫記者合成進實拍散步 vlog，沒用影片生成 AI"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">把動畫記者合成進實拍散步 vlog，沒用影片生成 AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 462 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 463 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -523,7 +523,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/goodside/status/2102884238576296179"><img src="../assets/gifs/446.gif" width="100%" alt="爛 AI 畫的後室實拍影片"></a><br>
 <b><a href="https://x.com/goodside/status/2102884238576296179">爛 AI 畫的後室實拍影片</a></b><br>
-<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 332 · <a href="https://x.com/goodside/status/2102884238576296179">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 331 · <a href="https://x.com/goodside/status/2102884238576296179">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -551,7 +551,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/thoughtcrime___/status/2104231930120249410"><img src="../assets/gifs/458.gif" width="100%" alt="關於航海家 1 號的 MV"></a><br>
 <b><a href="https://x.com/thoughtcrime___/status/2104231930120249410">關於航海家 1 號的 MV</a></b><br>
-<sub><a href="https://x.com/thoughtcrime___">@thoughtcrime___</a> · ♥ 253 · <a href="https://x.com/thoughtcrime___/status/2104231930120249410">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/thoughtcrime___">@thoughtcrime___</a> · ♥ 254 · <a href="https://x.com/thoughtcrime___/status/2104231930120249410">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -571,7 +571,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt="「I am actually scared of linear algebra」，MV"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">「I am actually scared of linear algebra」，MV</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 187 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -603,7 +603,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gandamu_ml/status/2103116003689550013"><img src="../assets/gifs/483.gif" width="100%" alt="Nightcall 的像素 Demo"></a><br>
 <b><a href="https://x.com/gandamu_ml/status/2103116003689550013">Nightcall 的像素 Demo</a></b><br>
-<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 165 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 164 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -683,7 +683,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/jackfriks/status/2103525576912855363"><img src="../assets/gifs/519.gif" width="100%" alt="用 Max 20 分鐘做的迷你電影"></a><br>
 <b><a href="https://x.com/jackfriks/status/2103525576912855363">用 Max 20 分鐘做的迷你電影</a></b><br>
-<sub><a href="https://x.com/jackfriks">@jackfriks</a> · ♥ 71 · <a href="https://x.com/jackfriks/status/2103525576912855363">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/jackfriks">@jackfriks</a> · ♥ 69 · <a href="https://x.com/jackfriks/status/2103525576912855363">▶ 影片</a></sub><br>
 
 </td>
 </tr>

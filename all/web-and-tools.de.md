@@ -91,20 +91,20 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="http://sunset-tutorial.mengto.here.now"><img src="../assets/gifs/038.gif" width="100%" alt="Sunset-Landingpage (mit Prompts)"></a><br>
 <b><a href="http://sunset-tutorial.mengto.here.now">Sunset-Landingpage (mit Prompts)</a></b><br>
-<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 898 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ Video</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 897 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ Video</a></sub><br>
 <sub>Eine Landingpage, live in einem 47-minütigen Tutorial gebaut: Opus 5.5 holt Referenzen über Mobbin MCP und fügt three.js-Szenen zu einer stimmigen mehrteiligen Seite zusammen. Prompts inklusive.</sub><br>
 <sub><a href="http://sunset.mengto.here.now">Full version</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">Post</a></sub><br>
 <sub>Sieh die schnellsten Routen in jede US-Stadt, finde den fairsten Treffpunkt in Amerika und betrachte die „Wasserscheiden“ der größten Städte. Gemacht von Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Video</a></sub><br>
 <sub>Ein winziger Garten, der von selbst wächst, als Webseite mit Opus 5.5 gemacht.</sub>
 </td>
 </tr>
@@ -124,7 +124,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://blackhole.voxyz.ai"><img src="../assets/gifs/053.gif" width="100%" alt="Black Hole Lensing Lab"></a><br>
 <b><a href="https://blackhole.voxyz.ai">Black Hole Lensing Lab</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 683 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 682 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ Video</a></sub><br>
 <sub>Zieh das Schwarze Loch, und der Himmel dahinter krümmt sich zu Bögen und einem vollen Ring. Ein Prompt für die erste Version, dann drei Feinschliff-Runden durch Teams aus 3 Agents: 5 h 28 min insgesamt, etwa $90 zu API-Preisen.</sub>
 </td>
 </tr>
@@ -132,13 +132,13 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — ein Harsh-Noise-Modularsynth mit Pachinko-Optik"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — ein Harsh-Noise-Modularsynth mit Pachinko-Optik</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
 <sub>Ein völlig übersteuerter Harsh-Noise-Modularsynthesizer mit überdrehter Pachinko-Optik, inspiriert von hyperbarocker Ästhetik. Frei patchbar, mit zufälligen Presets und Punch-in-Effekten. Gebaut mit Fable 5.2, Opus 5.5 und Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Video</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 608 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Video</a></sub><br>
 <sub>Eine Open-Source-App für die Apple Watch nach dem Vorbild von WHOOP: Erholung, Belastung, Schlaftipps und ein KI-Coach auf dem Gerät. Laut Urheber hat es mit Opus 5.5 2 Stunden gedauert.</sub>
 </td>
 <td width="33%" valign="top">
@@ -158,7 +158,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spark Pixel Dashboard"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Spark Pixel Dashboard</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Video</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Video</a></sub><br>
 <sub>Ein Dashboard-Entwurf, den der Urheber früher gezeichnet hatte, mit Opus 5.5 als funktionierende Webseite umgesetzt.</sub>
 </td>
 <td width="33%" valign="top">
@@ -178,7 +178,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://stillwet.art"><img src="../assets/gifs/079.gif" width="100%" alt="stillwet: Gemälde von KI-Modellen"></a><br>
 <b><a href="https://stillwet.art">stillwet: Gemälde von KI-Modellen</a></b><br>
-<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 397 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ Video</a></sub><br>
+<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 398 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ Video</a></sub><br>
 <sub>Eine Ölmal-Engine samt Testumgebung mit Leinwand, Pinseln, Farbe, ohne Rückgängig und mit simuliertem Trocknen, um zu sehen, ob Opus 5.5 ohne Referenzbilder Originale im Stil von Caspar David Friedrich malen kann.</sub>
 </td>
 <td width="33%" valign="top">
@@ -198,7 +198,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://ghost-census.netlify.app/"><img src="../assets/gifs/090.gif" width="100%" alt="The Ghost Census"></a><br>
 <b><a href="https://ghost-census.netlify.app/">The Ghost Census</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 297 · <a href="https://x.com/emollick/status/2116537058433081669">Post</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 296 · <a href="https://x.com/emollick/status/2116537058433081669">Post</a></sub><br>
 <sub>Ein Halloween-Projekt, das Opus 5.5 selbst vorgeschlagen hat: Wähle einen Ort und sieh, wie viele Menschen im Lauf der Geschichte bis vor einem Jahrhundert im Umkreis von 100 Metern gestorben sind.</sub>
 </td>
 <td width="33%" valign="top">

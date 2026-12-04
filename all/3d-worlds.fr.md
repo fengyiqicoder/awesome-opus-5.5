@@ -72,19 +72,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 936 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Vidéo</a></sub><br>
 <sub>Trois bâtiments procéduraux portés des geometry nodes de Blender vers le web. Les graphes de nœuds tournent en direct dans three.js au sein d'une ville procédurale, avec préréglages de lumière et de caméra ; sources et fichiers .blend fournis.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre : une scène sur le thème d'Evangelion"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre : une scène sur le thème d'Evangelion</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Vidéo</a></sub><br>
 <sub>Une expérience Three.js et WebGL inspirée de Neon Genesis Evangelion, réalisée en environ 45 minutes avec trois prompts.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="../assets/gifs/042.gif" width="100%" alt="Poseidia : la cité aux portes d'or"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia : la cité aux portes d'or</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 869 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Vidéo</a></sub><br>
 <sub>Une visite en three.js de Poseidia, dernière île survivante de l'Atlantide ; la bande-annonce a aussi été faite par Opus 5.5. Le créateur dit avoir mis environ deux heures.</sub>
 </td>
 </tr>
@@ -133,7 +133,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="../assets/gifs/066.gif" width="100%" alt="À l'intérieur d'un data center IA"></a><br>
 <b><a href="https://datacenter.lab.sael.net">À l'intérieur d'un data center IA</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Vidéo</a></sub><br>
 <sub>Une visite 3D entièrement interactive d'un data center IA : surchargez une baie pour voir ses GPU ralentir, puis suivez la chaleur jusqu'au toit. En un seul essai, 1 h 53 min, 38,99 $ de coût d'API.</sub>
 </td>
 <td width="33%" valign="top">
@@ -159,7 +159,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="../assets/gifs/081.gif" width="100%" alt="Banc de poissons des grands fonds (WebGPU)"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">Banc de poissons des grands fonds (WebGPU)</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Vidéo</a></sub><br>
 <sub>Une simulation réaliste de banc de poissons sous-marin en three.js WebGPU, avec un mouvement de banc naturel.</sub>
 </td>
 <td width="33%" valign="top">
@@ -213,7 +213,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — un jumeau 3D en direct de l'aéroport JFK"></a><br>
 <b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — un jumeau 3D en direct de l'aéroport JFK</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 155 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Vidéo</a></sub><br>
 <sub>Chaque avion est un vrai vol à JFK, à sa vraie position et avec sa vraie livrée. Suivez n'importe quel vol ou regardez depuis la tour de contrôle aux jumelles, avec météo en direct et vrai soleil ; Hong Kong a été ajouté ensuite. Fait avec Claude Opus 5.5 et Fable 5.2, tourne dans le navigateur.</sub>
 </td>
 <td width="33%" valign="top">
@@ -281,7 +281,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — une méga-usine de puces à la salle blanche déserte"></a><br>
 <b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — une méga-usine de puces à la salle blanche déserte</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 17 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Vidéo</a></sub><br>
 <sub>Opus 5.5 imagine l'intérieur de la Terafab et la fait tourner sans personne dans la salle blanche : 720 machines dans un seul hall, 48 scanners EUV et un robot qu'il a conçu pour remplacer les modules en panne (363 pièces). À vous de deviner où se trouve le goulot d'étranglement.</sub>
 </td>
 <td width="33%" valign="top">

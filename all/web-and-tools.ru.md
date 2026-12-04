@@ -91,20 +91,20 @@
 <td width="33%" valign="top">
 <a href="http://sunset-tutorial.mengto.here.now"><img src="../assets/gifs/038.gif" width="100%" alt="Лендинг Sunset (с промптами)"></a><br>
 <b><a href="http://sunset-tutorial.mengto.here.now">Лендинг Sunset (с промптами)</a></b><br>
-<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 898 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 897 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ Видео</a></sub><br>
 <sub>Лендинг, собранный вживую в 47-минутном туториале: Opus 5.5 подтягивает референсы через Mobbin MCP и объединяет сцены three.js в цельную страницу из нескольких секций. Промпты прилагаются.</sub><br>
 <sub><a href="http://sunset.mengto.here.now">Full version</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">Пост</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">Пост</a></sub><br>
 <sub>Самые быстрые маршруты в каждый город США, самое справедливое место для встречи в Америке и «водоразделы» крупнейших городов. Сделано Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Видео</a></sub><br>
 <sub>Крошечный сад, который растёт сам, в виде веб-страницы, сделанной с Opus 5.5.</sub>
 </td>
 </tr>
@@ -124,7 +124,7 @@
 <td width="33%" valign="top">
 <a href="https://blackhole.voxyz.ai"><img src="../assets/gifs/053.gif" width="100%" alt="Black Hole Lensing Lab"></a><br>
 <b><a href="https://blackhole.voxyz.ai">Black Hole Lensing Lab</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 683 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 682 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ Видео</a></sub><br>
 <sub>Перетащите чёрную дыру — и небо за ней изгибается в дуги и полное кольцо. Один промпт на первую версию, затем три раунда доводки командами из 3 Agent: 5 ч 28 мин от начала до конца, около $90 по ценам API.</sub>
 </td>
 </tr>
@@ -132,13 +132,13 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
 <sub>Модульный синтезатор harsh noise на пределе, с нарочито избыточным визуалом в стиле пачинко, вдохновлённый гипербарочной эстетикой. Полностью патчится, есть случайные пресеты и punch-in-эффекты. Сделан с Fable 5.2, Opus 5.5 и Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 608 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Видео</a></sub><br>
 <sub>Приложение для Apple Watch с открытым кодом по образцу WHOOP: восстановление, нагрузка, советы по сну и ИИ-тренер на устройстве. По словам автора, с Opus 5.5 ушло 2 часа.</sub>
 </td>
 <td width="33%" valign="top">
@@ -158,7 +158,7 @@
 <td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Дашборд Spark Pixel"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Дашборд Spark Pixel</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Видео</a></sub><br>
 <sub>Дизайн дашборда, который автор нарисовал раньше, воплощённый с Opus 5.5 в работающую веб-страницу.</sub>
 </td>
 <td width="33%" valign="top">
@@ -178,7 +178,7 @@
 <td width="33%" valign="top">
 <a href="https://stillwet.art"><img src="../assets/gifs/079.gif" width="100%" alt="stillwet: картины ИИ-моделей"></a><br>
 <b><a href="https://stillwet.art">stillwet: картины ИИ-моделей</a></b><br>
-<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 397 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 398 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ Видео</a></sub><br>
 <sub>Движок масляной живописи и тестовая среда с холстом, кистями, красками, без отмены и с имитацией высыхания, чтобы проверить, может ли Opus 5.5 писать оригинальные картины в стиле Каспара Давида Фридриха без референсов.</sub>
 </td>
 <td width="33%" valign="top">
@@ -198,7 +198,7 @@
 <td width="33%" valign="top">
 <a href="https://ghost-census.netlify.app/"><img src="../assets/gifs/090.gif" width="100%" alt="The Ghost Census"></a><br>
 <b><a href="https://ghost-census.netlify.app/">The Ghost Census</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 297 · <a href="https://x.com/emollick/status/2116537058433081669">Пост</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 296 · <a href="https://x.com/emollick/status/2116537058433081669">Пост</a></sub><br>
 <sub>Хэллоуинский проект, который Opus 5.5 предложил сам: выберите место и узнайте, сколько людей умерло в радиусе 100 метров за всю историю, вплоть до века назад.</sub>
 </td>
 <td width="33%" valign="top">

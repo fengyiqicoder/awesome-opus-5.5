@@ -231,7 +231,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/SkyeSharkie/status/2103167053737980177"><img src="../assets/gifs/402.gif" width="100%" alt="Opus 5.5 講自己的誕生史"></a><br>
 <b><a href="https://x.com/SkyeSharkie/status/2103167053737980177">Opus 5.5 講自己的誕生史</a></b><br>
-<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 641 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/SkyeSharkie">@SkyeSharkie</a> · ♥ 642 · <a href="https://x.com/SkyeSharkie/status/2103167053737980177">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="../assets/gifs/415.gif" width="100%" alt="每一步都換風格的遞迴講解"></a><br>
 <b><a href="https://x.com/emollick/status/2103688362960019567">每一步都換風格的遞迴講解</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 558 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 559 · <a href="https://x.com/emollick/status/2103688362960019567">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -271,7 +271,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AxtonLiu/status/2102827887732932956"><img src="../assets/gifs/438.gif" width="100%" alt="把真人講話影片變成動畫講解"></a><br>
 <b><a href="https://x.com/AxtonLiu/status/2102827887732932956">把真人講話影片變成動畫講解</a></b><br>
-<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 390 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AxtonLiu">@AxtonLiu</a> · ♥ 391 · <a href="https://x.com/AxtonLiu/status/2102827887732932956">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -377,7 +377,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/egeberkina/status/2105029713445949521"><img src="../assets/gifs/555.gif" width="100%" alt="在板塊沙盒裡看地震怎麼發生"></a><br>
 <b><a href="https://x.com/egeberkina/status/2105029713445949521">在板塊沙盒裡看地震怎麼發生</a></b><br>
-<sub><a href="https://x.com/egeberkina">@egeberkina</a> · ♥ 30 · <a href="https://x.com/egeberkina/status/2105029713445949521">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/egeberkina">@egeberkina</a> · ♥ 29 · <a href="https://x.com/egeberkina/status/2105029713445949521">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -417,7 +417,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/TrigLyceee/status/2103804459986161719"><img src="../assets/gifs/586.gif" width="100%" alt="摩洛哥獨立以來的政治生活"></a><br>
 <b><a href="https://x.com/TrigLyceee/status/2103804459986161719">摩洛哥獨立以來的政治生活</a></b><br>
-<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 15 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/TrigLyceee">@TrigLyceee</a> · ♥ 16 · <a href="https://x.com/TrigLyceee/status/2103804459986161719">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

@@ -39,13 +39,19 @@
 <sub>单个 470 行 HTML 的像素动画，精灵全是代码里的点阵；54 条鱼群和约 15 种生物靠群集和状态机自己动，30 色、320×180。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE 瓷偶走向大海的 Blender 短片"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE 瓷偶走向大海的 Blender 短片</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 视频</a></sub><br>
+<sub>3 分半的 Blender 短片：一个瓷偶在工厂被压出来、掉进废弃形状的深坑，爬出来穿过平原、废墟、草地和黑夜，天亮走到海边时变成了人；场景、镜头、角色动作和音效全由仓库里的 Python 脚本生成，用 Blender MCP + Opus 5.5 + fal MCP 做的</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="../assets/gifs/091.gif" width="100%" alt="SwiftUI Agent Thinking Text Animations 184 个文字动画"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent Thinking Text Animations 184 个文字动画</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ 视频</a></sub><br>
 <sub>用 Opus 5.5 做的 184 个 SwiftUI 文字动画，iOS、macOS、visionOS、watchOS 都能用，附 Xcode 项目。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph 彩色界面变形动画"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph 彩色界面变形动画</a></b><br>
@@ -55,22 +61,16 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel 圣米歇尔山的黄昏与蓝调时刻</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 视频</a></sub><br>
 <sub>黄昏到蓝调时刻的圣米歇尔山，整个场景用 three.js 代码搭出来，再离线渲染成一分钟短片；Opus 5.5 做的，源码公开</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="../assets/gifs/120.gif" width="100%" alt="1分ホラー 一分钟恐怖片"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">1分ホラー 一分钟恐怖片</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ 视频</a></sub><br>
 <sub>用 Three.js 做的一分钟恐怖短片，设定是捡到的录像带最后一分钟、手持主观镜头；画面和声音全是代码，提示词在帖子里。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE 瓷偶走向大海的 Blender 短片"></a><br>
-<b><a href="https://github.com/ilkerzg/noise-blender">NOISE 瓷偶走向大海的 Blender 短片</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 视频</a></sub><br>
-<sub>3 分半的 Blender 短片：一个瓷偶在工厂被压出来、掉进废弃形状的深坑，爬出来穿过平原、废墟、草地和黑夜，天亮走到海边时变成了人；场景、镜头、角色动作和音效全由仓库里的 Python 脚本生成，用 Blender MCP + Opus 5.5 + fal MCP 做的</sub>
 </td>
 </tr>
 </table>

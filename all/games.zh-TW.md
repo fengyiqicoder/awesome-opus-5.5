@@ -1,4 +1,4 @@
-# 🎮 遊戲 · 全部 102 個
+# 🎮 遊戲 · 全部 103 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](games.md) · [简体中文](games.zh-CN.md) · **繁體中文** · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -97,13 +97,13 @@
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="../assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 影片</a></sub><br>
 <sub>three.js 停車練習遊戲；作者駕照考了三次沒過，希望當時有這個。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="../assets/gifs/040.gif" width="100%" alt="Tidewater"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 893 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 892 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 影片</a></sub><br>
 <sub>從海岸小鎮展示演變而來的療癒釣魚遊戲：釣魚、賣魚、買漁具和船的零件。現在改用原生 WebGPU，一輪最佳化把 60 FPS 拉到 100 FPS。</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">原始碼</a></sub>
 </td>
@@ -112,7 +112,7 @@
 <td width="33%" valign="top">
 <a href="https://vice.pplx.app/"><img src="../assets/gifs/041.gif" width="100%" alt="Coral City：開放世界瀏覽器遊戲"></a><br>
 <b><a href="https://vice.pplx.app/">Coral City：開放世界瀏覽器遊戲</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 889 · <a href="https://x.com/AravSrinivas/status/2104941391272956125">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 887 · <a href="https://x.com/AravSrinivas/status/2104941391272956125">▶ 影片</a></sub><br>
 <sub>跑著 Opus 5.5 的 Perplexity Computer 自己租 GPU、跑無頭 Blender、做程序化設計、下載素材、做音效，做出這款開放世界瀏覽器遊戲。約花了 $2,000 點數。</sub>
 </td>
 <td width="33%" valign="top">
@@ -132,7 +132,7 @@
 <td width="33%" valign="top">
 <a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/"><img src="../assets/gifs/048.gif" width="100%" alt="Pixel Shanghai：Lane Radio"></a><br>
 <b><a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/">Pixel Shanghai：Lane Radio</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 754 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 753 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ 影片</a></sub><br>
 <sub>作者把一支舊的像素短片交給 Opus 5.5，它做成了遊戲：在城市裡收集 42 段上海回憶。角色和地圖用 Nano Banana Pro，音樂和音效在頁面裡即時合成。一次完成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -144,7 +144,7 @@
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/b42413e5-669e-4fb3-87d3-a3285567736c"><img src="../assets/gifs/054.gif" width="100%" alt="Silt & Signal"></a><br>
 <b><a href="https://app.usecrayon.ai/play/b42413e5-669e-4fb3-87d3-a3285567736c">Silt & Signal</a></b><br>
-<sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 665 · <a href="https://x.com/aniketjart/status/2104373368883662850">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 664 · <a href="https://x.com/aniketjart/status/2104373368883662850">▶ 影片</a></sub><br>
 <sub>開放世界的奇幻科幻遊戲，有完整任務線、7–8 個關卡和劇情，仍在製作中。用 Opus 5.5、Crayon 和 three.js 做的。</sub>
 </td>
 </tr>
@@ -203,13 +203,19 @@
 <sub>Tesla Roadster 翻轉特技遊戲，有新地圖、更好的推進和更多特技，用 Opus 5.5、Crayon 和 three.js 做的。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://rehan-remade.github.io/hollow-crown/"><img src="../assets/gifs/083.gif" width="100%" alt="Hollow Crown"></a><br>
-<b><a href="https://rehan-remade.github.io/hollow-crown/">Hollow Crown</a></b><br>
-<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 339 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ 影片</a></sub><br>
-<sub>用 Unity CLI 和 Opus 5.5 做的完整遊戲，可以在瀏覽器玩。Opus 也操作好幾個角色玩過，並自己剪了展示影片。</sub>
+<a href="https://crashterra.vercel.app"><img src="../assets/gifs/813.gif" width="100%" alt="CRASHTERRA — 一句提示詞做出的外星生存射擊"></a><br>
+<b><a href="https://crashterra.vercel.app">CRASHTERRA — 一句提示詞做出的外星生存射擊</a></b><br>
+<sub>🆕 · <a href="https://x.com/iamchuck504">@iamchuck504</a> · ♥ 385 · <a href="https://x.com/iamchuck504/status/2128353925380080013">▶ 影片</a></sub><br>
+<sub>墜毀在敵對星球上，守住殘骸抵擋一波波怪物的 FPS。一句提示詞花 2 小時 40 分鐘做成，沒有任何素材檔：地形、飛船、怪物、武器和音效都在載入時用程式碼生成。由 Fable 5.2 編排，Opus 5.5 和 Astra 6.2 一起協作；TypeScript 加 three.js，可在電腦瀏覽器上玩。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://rehan-remade.github.io/hollow-crown/"><img src="../assets/gifs/083.gif" width="100%" alt="Hollow Crown"></a><br>
+<b><a href="https://rehan-remade.github.io/hollow-crown/">Hollow Crown</a></b><br>
+<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 338 · <a href="https://x.com/rehan_shei/status/2103755997533839416">▶ 影片</a></sub><br>
+<sub>用 Unity CLI 和 Opus 5.5 做的完整遊戲，可以在瀏覽器玩。Opus 也操作好幾個角色玩過，並自己剪了展示影片。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/vinilana/browser-game-engine"><img src="../assets/gifs/084.gif" width="100%" alt="不用函式庫、一次做成的瀏覽器遊戲"></a><br>
 <b><a href="https://github.com/vinilana/browser-game-engine">不用函式庫、一次做成的瀏覽器遊戲</a></b><br>
@@ -222,14 +228,14 @@
 <sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 323 · <a href="https://x.com/scheemunai/status/2104475552660824147">▶ 影片</a></sub><br>
 <sub>Opus 5.5 一次就重建了作者高中時玩的 1996 年 Williams 彈珠台，接著做了致敬網站，有可玩的遊戲、機台 3D 模型和重建的故事。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://brant-airster.wasmer.app/"><img src="../assets/gifs/086.gif" width="100%" alt="Brant Airster"></a><br>
 <b><a href="https://brant-airster.wasmer.app/">Brant Airster</a></b><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 319 · <a href="https://x.com/thebuggeddev/status/2114377433369739331">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 320 · <a href="https://x.com/thebuggeddev/status/2114377433369739331">▶ 影片</a></sub><br>
 <sub>受 Tesla Roadster 啟發：能在路上跑、又能起飛的車，全用程式碼，駕駛和飛行之間切換流暢。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.roblox.com/games/104522368023866/Crossroads-Uprez"><img src="../assets/gifs/088.gif" width="100%" alt="Crossroads RTX ON"></a><br>
 <b><a href="https://www.roblox.com/games/104522368023866/Crossroads-Uprez">Crossroads RTX ON</a></b><br>
@@ -242,14 +248,14 @@
 <sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · ♥ 279 · <a href="https://x.com/hayashimon1/status/2102737051057832358">▶ 影片</a></sub><br>
 <sub>在清澈溪流裡釣看得見的鱒魚。用 Three.js 不到一天做成。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/R6cDTuysyhJez7s1KTYQ1E"><img src="../assets/gifs/095.gif" width="100%" alt="手遊廣告裡的那款遊戲"></a><br>
 <b><a href="https://claude.ai/artifact/R6cDTuysyhJez7s1KTYQ1E">手遊廣告裡的那款遊戲</a></b><br>
 <sub><a href="https://x.com/rsensui">@rsensui</a> · ♥ 266 · <a href="https://x.com/rsensui/status/2102796039468253230">▶ 影片</a></sub><br>
 <sub>作者要「廣告裡那款遊戲」，Opus 5.5 一次就做出來。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://skyhold-ten.vercel.app"><img src="../assets/gifs/096.gif" width="100%" alt="Skyhold"></a><br>
 <b><a href="http://skyhold-ten.vercel.app">Skyhold</a></b><br>
@@ -259,17 +265,17 @@
 <td width="33%" valign="top">
 <a href="https://dystopia-noir.netlify.app"><img src="../assets/gifs/097.gif" width="100%" alt="DYSTOPIA"></a><br>
 <b><a href="https://dystopia-noir.netlify.app">DYSTOPIA</a></b><br>
-<sub><a href="https://x.com/cryptomanavan">@cryptomanavan</a> · ♥ 238 · <a href="https://x.com/cryptomanavan/status/2109107708192284923">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/cryptomanavan">@cryptomanavan</a> · ♥ 239 · <a href="https://x.com/cryptomanavan/status/2109107708192284923">▶ 影片</a></sub><br>
 <sub>在瀏覽器裡用 WebGPU 跑的雨夜黑色賽博城市。駕駛飛行車，放出無人機掃描車輛和建築；程序化城市橫跨 4 km，有八個區。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tidebreaker.vercel.app"><img src="../assets/gifs/098.gif" width="100%" alt="Tidebreaker"></a><br>
 <b><a href="https://tidebreaker.vercel.app">Tidebreaker</a></b><br>
 <sub><a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 238 · <a href="https://x.com/chongdashu/status/2109278486015914364">▶ 影片</a></sub><br>
 <sub>氛圍受《聖靈之光》啟發的平台遊戲，有巨大頭目追逐的大場面。網頁和手機都能玩。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://merge-conflict-delta.vercel.app/"><img src="../assets/gifs/100.gif" width="100%" alt="Merge Conflict：Clawd 對 Codex"></a><br>
 <b><a href="https://merge-conflict-delta.vercel.app/">Merge Conflict：Clawd 對 Codex</a></b><br>
@@ -279,17 +285,17 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Vos8wdB8Jenz9FopZWeRMb"><img src="../assets/gifs/104.gif" width="100%" alt="DOUBLE FEATURE"></a><br>
 <b><a href="https://claude.ai/artifact/Vos8wdB8Jenz9FopZWeRMb">DOUBLE FEATURE</a></b><br>
-<sub><a href="https://x.com/SestinaTW">@SestinaTW</a> · ♥ 187 · <a href="https://x.com/SestinaTW/status/2104045641706189192">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/SestinaTW">@SestinaTW</a> · ♥ 186 · <a href="https://x.com/SestinaTW/status/2104045641706189192">▶ 影片</a></sub><br>
 <sub>受《Cuphead》啟發的小遊戲，用 Claude Opus 5.5 做，主打卡通造型和音效。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/bda1b910-b840-48cb-bb4c-28d0cde29107"><img src="../assets/gifs/106.gif" width="100%" alt="Last Train to the Sea"></a><br>
 <b><a href="https://app.usecrayon.ai/play/bda1b910-b840-48cb-bb4c-28d0cde29107">Last Train to the Sea</a></b><br>
 <sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 182 · <a href="https://x.com/aniketjart/status/2102546641253478674">▶ 影片</a></sub><br>
 <sub>吉卜力主題的水下列車模擬，用 Opus 5.5、Crayon 和 three.js 製作與更新。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tesana.com/play/f33375ce-1be8-446e-bcfe-cfb001410a9f"><img src="../assets/gifs/108.gif" width="100%" alt="Rainbow Rush"></a><br>
 <b><a href="https://tesana.com/play/f33375ce-1be8-446e-bcfe-cfb001410a9f">Rainbow Rush</a></b><br>
@@ -302,14 +308,14 @@
 <sub><a href="https://x.com/AndreiProvkin">@AndreiProvkin</a> · ♥ 130 · <a href="https://x.com/AndreiProvkin/status/2106449409978626416">▶ 影片</a></sub><br>
 <sub>一張參考圖做出的可駕駛展示：開 GT 跑車下綠色火星的山坡。車、地形、樹、建築和引擎聲都是程式碼；42 個對話、23 小時 42 分，以 API 價格約 $259。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://scortch-podracer.netlify.app"><img src="../assets/gifs/116.gif" width="100%" alt="SCORCH：沙漠飛梭賽車"></a><br>
 <b><a href="https://scortch-podracer.netlify.app">SCORCH：沙漠飛梭賽車</a></b><br>
 <sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 124 · <a href="https://x.com/Aurelien_Gz/status/2103570538115527143">▶ 影片</a></sub><br>
 <sub>在瀏覽器裡跑的飛梭賽車，幾小時做成；作者說畫面、音效和音樂都是 Opus 5.5 負責。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://snakeboard.wasmer.app/"><img src="../assets/gifs/117.gif" width="100%" alt="Snakeboard"></a><br>
 <b><a href="https://snakeboard.wasmer.app/">Snakeboard</a></b><br>
@@ -322,14 +328,14 @@
 <sub><a href="https://x.com/koomen">@koomen</a> · ♥ 114 · <a href="https://x.com/koomen/status/2106877267255423338">原文</a></sub><br>
 <sub>Opus 5.5 把 Bungie 的老遊戲 Myth 移植到 WebAssembly。理論上支援完整單人戰役和 PvP 多人對戰。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kylebrussell.github.io/magic-gathering-gb/"><img src="../assets/gifs/119.gif" width="100%" alt="Magic: The Gathering GB"></a><br>
 <b><a href="https://kylebrussell.github.io/magic-gathering-gb/">Magic: The Gathering GB</a></b><br>
 <sub><a href="https://x.com/kylebrussell">@kylebrussell</a> · ♥ 103 · <a href="https://x.com/kylebrussell/status/2118874479862419640">▶ 影片</a></sub><br>
 <sub>2023 年 Reddit 上把《魔法風雲會》做成 Game Boy 遊戲的概念影片，用 Opus 5.5 做成真的：早期規則、約 158 張經典卡牌，還能開補充包。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://globehunt.aehyok.uk"><img src="../assets/gifs/123.gif" width="100%" alt="GlobeHunt"></a><br>
 <b><a href="https://globehunt.aehyok.uk">GlobeHunt</a></b><br>
@@ -342,12 +348,6 @@
 <b><a href="http://DegenU.fun">Degen U：邊玩邊學加密貨幣</a></b><br>
 <sub><a href="https://x.com/NotSoEasyMoney">@NotSoEasyMoney</a> · ♥ 102 · <a href="https://x.com/NotSoEasyMoney/status/2104715453713002768">▶ 影片</a></sub><br>
 <sub>一夜做成的可玩世界，帶你走過金融史、迷因幣和永續合約，有收集品、六場頭目戰和手機介面。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://crashterra.vercel.app"><img src="../assets/gifs/813.gif" width="100%" alt="CRASHTERRA — 一句提示詞做出的外星生存射擊"></a><br>
-<b><a href="https://crashterra.vercel.app">CRASHTERRA — 一句提示詞做出的外星生存射擊</a></b><br>
-<sub>🆕 · <a href="https://x.com/iamchuck504">@iamchuck504</a> · ♥ 102 · <a href="https://x.com/iamchuck504/status/2128353925380080013">▶ 影片</a></sub><br>
-<sub>墜毀在敵對星球上，守住殘骸抵擋一波波怪物的 FPS。一句提示詞花 2 小時 40 分鐘做成，沒有任何素材檔：地形、飛船、怪物、武器和音效都在載入時用程式碼生成。由 Fable 5.2 編排，Opus 5.5 和 Astra 6.2 一起協作；TypeScript 加 three.js，可在電腦瀏覽器上玩。</sub>
 </td>
 </tr>
 <tr>
@@ -418,24 +418,24 @@
 <sub>用 Opus 5.5 做的迷你 Boss 競技場：一條金色雷龍，加上三個被打倒的對手。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://claude.ai/artifact/VQ56Wm3YmqWxbQW7kdAbMy"><img src="../assets/gifs/815.gif" width="100%" alt="Latte Art — 拉花打分小遊戲"></a><br>
+<b><a href="https://claude.ai/artifact/VQ56Wm3YmqWxbQW7kdAbMy">Latte Art — 拉花打分小遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 18 · <a href="https://x.com/jayypatel18/status/2128490185780318459">原文</a></sub><br>
+<sub>Opus 5.5 做的拉花小遊戲：倒奶、拉出圖案、拿分數。作者最好成績 88 分，還沒人拿到 100。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://transformer.scottsun.io"><img src="../assets/gifs/259.gif" width="100%" alt="Transformer"></a><br>
 <b><a href="https://transformer.scottsun.io">Transformer</a></b><br>
 <sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 17 · <a href="https://x.com/scottstts/status/2104207936155447618">▶ 影片</a></sub><br>
 <sub>用 Opus 5.5 做的變形金剛風 three.js 動作遊戲；作者說這是自己做過第一個有 3A 感的遊戲，目前還在開發中。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://game.vantis.sh/game-04"><img src="../assets/gifs/260.gif" width="100%" alt="Spartan Unbound，戰神風遊戲"></a><br>
 <b><a href="https://game.vantis.sh/game-04">Spartan Unbound，戰神風遊戲</a></b><br>
 <sub><a href="https://x.com/lucaxyzz">@lucaxyzz</a> · ♥ 17 · <a href="https://x.com/lucaxyzz/status/2104198092845420553">▶ 影片</a></sub><br>
 <sub>用 Opus 5.5 花三天做的戰神風動作遊戲：分四幕逃出塔爾塔羅斯，有鎖鏈刀連擊、挑空技和魔法。預告片是遊戲內錄製的。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/VQ56Wm3YmqWxbQW7kdAbMy"><img src="../assets/gifs/815.gif" width="100%" alt="Latte Art — 拉花打分小遊戲"></a><br>
-<b><a href="https://claude.ai/artifact/VQ56Wm3YmqWxbQW7kdAbMy">Latte Art — 拉花打分小遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/jayypatel18">@jayypatel18</a> · ♥ 16 · <a href="https://x.com/jayypatel18/status/2128490185780318459">原文</a></sub><br>
-<sub>Opus 5.5 做的拉花小遊戲：倒奶、拉出圖案、拿分數。作者最好成績 88 分，還沒人拿到 100。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://homie.rocks/span-nine/"><img src="../assets/gifs/261.gif" width="100%" alt="Span Nine，線上多人太空賽車"></a><br>
@@ -464,13 +464,19 @@
 <sub>用 Opus 5.5 做的寶可夢塔防 RPG：有劇情模式、地圖編輯器，支援 2 到 6 人合作。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://paperplane.varunest.com"><img src="../assets/gifs/816.gif" width="100%" alt="Paper Plane — 乘風飛越城市"></a><br>
+<b><a href="https://paperplane.varunest.com">Paper Plane — 乘風飛越城市</a></b><br>
+<sub>🆕 · <a href="https://x.com/varunest">@varunest</a> · ♥ 12 · <a href="https://x.com/varunest/status/2128700985010954388">▶ 影片</a></sub><br>
+<sub>一款安靜、慢節奏的瀏覽器遊戲：駕著紙飛機飛越城市、乘風而行。沒有模型、貼圖或音訊檔，連音樂都是程式碼。作者描述想法，Opus 5.5（中等推理）用 three.js 花約 3.5 小時做出來。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP"><img src="../assets/gifs/265.gif" width="100%" alt="The Kite"></a><br>
 <b><a href="https://claude.ai/artifact/8Q3pvhD7dFxYG7DdmzmdEP">The Kite</a></b><br>
 <sub><a href="https://x.com/madebyayush">@madebyayush</a> · ♥ 10 · <a href="https://x.com/madebyayush/status/2104809870109311056">▶ 影片</a></sub><br>
 <sub>一句提示詞做出的小遊戲：扮演一個追著走失風箏的孩子。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival"><img src="../assets/gifs/266.gif" width="100%" alt="LASTFALL"></a><br>
 <b><a href="https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival">LASTFALL</a></b><br>
@@ -484,14 +490,14 @@
 <sub><a href="https://x.com/phildani7">@phildani7</a> · ♥ 6 · <a href="https://x.com/phildani7/status/2104426781923237926">▶ 影片</a></sub><br>
 <sub>用 Opus 5.5 做的河上賽船遊戲，靈感來自另一位作者的場景。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://avengers-last-stand.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="Avengers: Last Stand"></a><br>
 <b><a href="https://avengers-last-stand.vercel.app">Avengers: Last Stand</a></b><br>
 <sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 5 · <a href="https://x.com/riccoasi/status/2104950830927601769">▶ 影片</a></sub><br>
 <sub>復仇者版的吸血鬼倖存者風遊戲：一名英雄對上 400 個敵人，你只管移動，武器會自己開火。遊戲和預告片都是 Opus 5.5 做的。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/breakwater-3v3-moba?play=1&mode=fullscreen"><img src="../assets/gifs/269.gif" width="100%" alt="Breakwater，3v3 MOBA"></a><br>
 <b><a href="https://www.aigameshare.com/games/breakwater-3v3-moba?play=1&mode=fullscreen">Breakwater，3v3 MOBA</a></b><br>
@@ -504,14 +510,14 @@
 <sub><a href="https://x.com/clunk_games">@clunk_games</a> · ♥ 5 · <a href="https://x.com/clunk_games/status/2104406342643634376">▶ 影片</a></sub><br>
 <sub>用 Opus 5.5 做的三款積木小遊戲（疊塔、破壞、解謎），手機或電腦的瀏覽器都能玩。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://flipclash.hii-studio.com/?auto=1&theme=city"><img src="../assets/gifs/271.gif" width="100%" alt="FLIP CLASH 城市"></a><br>
 <b><a href="https://flipclash.hii-studio.com/?auto=1&theme=city">FLIP CLASH 城市</a></b><br>
 <sub><a href="https://x.com/hii_studio_jp">@hii_studio_jp</a> · ♥ 5 · <a href="https://x.com/hii_studio_jp/status/2104324888748236995">▶ 影片</a></sub><br>
 <sub>作者的領地遊戲原本只有一張背景圖；Opus 5.5 用 Three.js 在棋盤底下蓋出一整座城市。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://israelfemiojo.github.io/talk-me-into-it/?x=1"><img src="../assets/gifs/272.gif" width="100%" alt="Talk Me Into It"></a><br>
 <b><a href="https://israelfemiojo.github.io/talk-me-into-it/?x=1">Talk Me Into It</a></b><br>
@@ -524,6 +530,8 @@
 <sub><a href="https://x.com/BennettSchwartz">@BennettSchwartz</a> · ♥ 4 · <a href="https://x.com/BennettSchwartz/status/2104791643107000437">原文</a></sub><br>
 <sub>用 Opus 5.5 做的小丑牌風德州撲克遊戲。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://volleyball-zeta.vercel.app/"><img src="../assets/gifs/274.gif" width="100%" alt="Volley Rally，3D 排球"></a><br>
 <b><a href="https://volleyball-zeta.vercel.app/">Volley Rally，3D 排球</a></b><br>
@@ -531,8 +539,6 @@
 <sub>用 Claude Opus 5.5 做的 3D 排球遊戲，不用下載也不用註冊：你和電腦隊友對戰另一支電腦隊伍，從沙灘 2v2 到爆滿場館 6v6。</sub><br>
 <sub><a href="https://claude.ai/artifact/NrALsZ2XnAbdcrHJidRpi3">Artifact version</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://otter-game-two.vercel.app/"><img src="../assets/gifs/275.gif" width="100%" alt="Devin vs. the Backlog"></a><br>
 <b><a href="https://otter-game-two.vercel.app/">Devin vs. the Backlog</a></b><br>
@@ -545,14 +551,14 @@
 <sub><a href="https://x.com/riccoasi">@riccoasi</a> · ♥ 3 · <a href="https://x.com/riccoasi/status/2104761613433831490">▶ 影片</a></sub><br>
 <sub>Opus 5.5 用 Godot 做的復仇者對 DC 即時戰略遊戲，可在瀏覽器裡玩：兩個陣營各有 12 種建築、8 種步兵、12 種載具和 4 種飛機。預告片也是它做的。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.fierro.ai"><img src="../assets/gifs/278.gif" width="100%" alt="Fierro：倫敦上空的皇家空軍空戰"></a><br>
 <b><a href="https://www.fierro.ai">Fierro：倫敦上空的皇家空軍空戰</a></b><br>
 <sub><a href="https://x.com/hunchcapital">@hunchcapital</a> · ♥ 3 · <a href="https://x.com/hunchcapital/status/2104451132001276348">原文</a></sub><br>
 <sub>作者用 Opus 5.5 花一個週末做的倫敦上空皇家空軍空戰遊戲。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://marcomori.net/play/x"><img src="../assets/gifs/279.gif" width="100%" alt="Squish Club"></a><br>
 <b><a href="https://marcomori.net/play/x">Squish Club</a></b><br>
@@ -565,14 +571,14 @@
 <sub><a href="https://x.com/angie_carel">@angie_carel</a> · ♥ 3 · <a href="https://x.com/angie_carel/status/2103876982819954689">▶ 影片</a></sub><br>
 <sub>本來是要測 Opus 5.5 做果凍質感（反光、透明、晃動），結果變成作者兒子一路玩到回家的遊戲。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://discodino.netlify.app"><img src="../assets/gifs/281.gif" width="100%" alt="DiscoDino: Lost Worlds"></a><br>
 <b><a href="https://discodino.netlify.app">DiscoDino: Lost Worlds</a></b><br>
 <sub><a href="https://x.com/goethecoin">@goethecoin</a> · ♥ 3 · <a href="https://x.com/goethecoin/status/2104376288127684938">原文</a></sub><br>
 <sub>用 Opus 5.5 做的像素遊戲：在 11 個關卡裡找出並拍下 50 種史前生物，手機或電腦瀏覽器都能玩。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pelican-ride.vercel.app/"><img src="../assets/gifs/283.gif" width="100%" alt="Pelican Ride"></a><br>
 <b><a href="https://pelican-ride.vercel.app/">Pelican Ride</a></b><br>
@@ -585,14 +591,14 @@
 <sub><a href="https://x.com/yelnur_k">@yelnur_k</a> · ♥ 2 · <a href="https://x.com/yelnur_k/status/2105046481136717901">▶ 影片</a></sub><br>
 <sub>一款關於 AI Agent 失控、把老闆開除的偵探遊戲，舞台是虛構的 Mac 桌面，用 Opus 5.5 和 Three.js 做的。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://minimart-lab.pages.dev"><img src="../assets/gifs/285.gif" width="100%" alt="Mini Mart Lab"></a><br>
 <b><a href="https://minimart-lab.pages.dev">Mini Mart Lab</a></b><br>
 <sub><a href="https://x.com/EdMo98078602">@EdMo98078602</a> · ♥ 2 · <a href="https://x.com/EdMo98078602/status/2104428535620493402">▶ 影片</a></sub><br>
 <sub>Opus 5.5 一個週末做完的完整 3D 遊戲，瀏覽器裡免費玩。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://emberglade.agentcell.app"><img src="../assets/gifs/286.gif" width="100%" alt="Emberglade"></a><br>
 <b><a href="https://emberglade.agentcell.app">Emberglade</a></b><br>
@@ -605,14 +611,14 @@
 <sub><a href="https://x.com/worldofray">@worldofray</a> · ♥ 1 · <a href="https://x.com/worldofray/status/2104711402867105935">▶ 影片</a></sub><br>
 <sub>受 Honda RC30 啟發、難但好玩的機車賽車遊戲，用 $20 的 Pro 方案、約一週用量的 15%，只給了一張機車參考圖。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://landslide-escape.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Landslide，逃生遊戲"></a><br>
 <b><a href="https://landslide-escape.vercel.app/">Landslide，逃生遊戲</a></b><br>
 <sub><a href="https://x.com/RAJKATAJJ">@RAJKATAJJ</a> · ♥ 1 · <a href="https://x.com/RAJKATAJJ/status/2104613479420498354">原文</a></sub><br>
 <sub>用 Claude Opus 5.5 做的山崩逃生遊戲；作者說花了一天多、3,000 萬 token。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://thepaninosoffline.itch.io/carry-the-ring"><img src="../assets/gifs/289.gif" width="100%" alt="Carry the Ring"></a><br>
 <b><a href="https://thepaninosoffline.itch.io/carry-the-ring">Carry the Ring</a></b><br>
@@ -625,14 +631,14 @@
 <sub><a href="https://x.com/trankhac_vy">@trankhac_vy</a> · ♥ 1 · <a href="https://x.com/trankhac_vy/status/2104530933345116651">原文</a></sub><br>
 <sub>做給越南玩家的 3 分鐘送包裹遊戲，用剩下的 Opus 5.5 用量做的。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dawnroll.vercel.app"><img src="../assets/gifs/291.gif" width="100%" alt="Dawnroll"></a><br>
 <b><a href="https://dawnroll.vercel.app">Dawnroll</a></b><br>
 <sub><a href="https://x.com/Nickxyzn">@Nickxyzn</a> · ♥ 1 · <a href="https://x.com/Nickxyzn/status/2102543532309270803">原文</a></sub><br>
 <sub>用 Claude Opus 5.5 在 Claude Code 裡做的網頁遊戲，用了 three.js 和 Rapier。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://playgama.ai/play/xjwew3t3ze"><img src="../assets/gifs/292.gif" width="100%" alt="Harbor Chef"></a><br>
 <b><a href="https://playgama.ai/play/xjwew3t3ze">Harbor Chef</a></b><br>
@@ -645,14 +651,14 @@
 <sub><a href="https://x.com/worldpeace289">@worldpeace289</a> · ♥ 0 · <a href="https://x.com/worldpeace289/status/2105185212355535294">原文</a></sub><br>
 <sub>用 Opus 5.5 一小時做出的 3D 桌球遊戲。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://the-most-annoying-game-ever.netlify.app/"><img src="../assets/gifs/294.gif" width="100%" alt="The Most Annoying Game Ever"></a><br>
 <b><a href="https://the-most-annoying-game-ever.netlify.app/">The Most Annoying Game Ever</a></b><br>
 <sub><a href="https://x.com/vdavi_d">@vdavi_d</a> · ♥ 0 · <a href="https://x.com/vdavi_d/status/2104506292601794764">原文</a></sub><br>
 <sub>Opus 5.5 一次做成、故意惹人煩的小遊戲；建議用電腦玩。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://underwritten.netlify.app"><img src="../assets/gifs/295.gif" width="100%" alt="Underwritten，保險經營策略遊戲"></a><br>
 <b><a href="https://underwritten.netlify.app">Underwritten，保險經營策略遊戲</a></b><br>
@@ -666,14 +672,14 @@
 <sub>Pixel Flow 3D 的 Opus 5.5 版；作者也發了 Sonnet 5.5 版來比較。</sub><br>
 <sub><a href="https://pixel-flow-sonnet.longmaba.workers.dev">Sonnet 5.5 version</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://archer-tower.web.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Tower Archer，復古射箭遊戲"></a><br>
 <b><a href="https://archer-tower.web.app/">Tower Archer，復古射箭遊戲</a></b><br>
 <sub><a href="https://x.com/Fireupup">@Fireupup</a> · ♥ 0 · <a href="https://x.com/Fireupup/status/2104909575820653004">▶ 影片</a></sub><br>
 <sub>用 Opus 5.5 重製的復古射箭塔防遊戲：在塔上拉弓，共 21 關。免費玩。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mbranni03.github.io/smackdown/"><img src="../assets/gifs/298.gif" width="100%" alt="Supa Smackdown"></a><br>
 <b><a href="https://mbranni03.github.io/smackdown/">Supa Smackdown</a></b><br>
@@ -686,6 +692,8 @@
 <sub><a href="https://x.com/QianxWang">@QianxWang</a> · ♥ 0 · <a href="https://x.com/QianxWang/status/2104484460926472275">原文</a></sub><br>
 <sub>3D 版的《饑荒》，用兩句提示詞讓 Opus 5.5 做出來。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ishtian-revee.github.io/zig-zag-dash/"><img src="../assets/gifs/300.gif" width="100%" alt="Zig Zag Dash"></a><br>
 <b><a href="https://ishtian-revee.github.io/zig-zag-dash/">Zig Zag Dash</a></b><br>

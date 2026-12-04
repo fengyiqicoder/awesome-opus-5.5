@@ -155,23 +155,23 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/addyosmani/status/2102436416437580159"><img src="../assets/gifs/320.gif" width="100%" alt="发布日用 Three.js 画的鹈鹕骑车"></a><br>
 <b><a href="https://x.com/addyosmani/status/2102436416437580159">发布日用 Three.js 画的鹈鹕骑车</a></b><br>
 <sub><a href="https://x.com/addyosmani">@addyosmani</a> · ♥ 2.0k · <a href="https://x.com/addyosmani/status/2102436416437580159">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/wesbos/status/2102450119975277027"><img src="../assets/gifs/322.gif" width="100%" alt="500 件健身器材建模的健身房搭建器"></a><br>
 <b><a href="https://x.com/wesbos/status/2102450119975277027">500 件健身器材建模的健身房搭建器</a></b><br>
 <sub><a href="https://x.com/wesbos">@wesbos</a> · ♥ 2.0k · <a href="https://x.com/wesbos/status/2102450119975277027">▶ 视频</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="租房平面图一路做到 Blender 效果图"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">租房平面图一路做到 Blender 效果图</a></b><br>
-<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 879 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 880 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -271,7 +271,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/manaimovie/status/2103138089790996843"><img src="../assets/gifs/390.gif" width="100%" alt="只用 Tripo 和 Opus 5.5 的 Blender 角色"></a><br>
 <b><a href="https://x.com/manaimovie/status/2103138089790996843">只用 Tripo 和 Opus 5.5 的 Blender 角色</a></b><br>
-<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 723 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 724 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="能用刀切开的果冻西瓜"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">能用刀切开的果冻西瓜</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 643 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -323,7 +323,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/xiaohua_888/status/2103037354101629157"><img src="../assets/gifs/418.gif" width="100%" alt="3 小时 2 万行的东京 3D 城市模拟器"></a><br>
 <b><a href="https://x.com/xiaohua_888/status/2103037354101629157">3 小时 2 万行的东京 3D 城市模拟器</a></b><br>
-<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 534 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 533 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -351,7 +351,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/luta_ai/status/2126682536508367164"><img src="../assets/gifs/806.gif" width="100%" alt="不靠 Meshy 一次生成，用 Claude Code（Fable 5.2 / Opus 5.5）+ Blender 两天做出能改、能动的角色身体和衣服"></a><br>
 <b><a href="https://x.com/luta_ai/status/2126682536508367164">不靠 Meshy 一次生成，用 Claude Code（Fable 5.2 / Opus 5.5）+ Blender 两天做出能改、能动的角色身体和衣服</a></b><br>
-<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 391 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 407 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

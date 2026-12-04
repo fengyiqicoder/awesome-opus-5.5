@@ -155,23 +155,23 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/addyosmani/status/2102436416437580159"><img src="../assets/gifs/320.gif" width="100%" alt="A launch-day pelican on a bike in Three.js"></a><br>
 <b><a href="https://x.com/addyosmani/status/2102436416437580159">A launch-day pelican on a bike in Three.js</a></b><br>
 <sub><a href="https://x.com/addyosmani">@addyosmani</a> · ♥ 2.0k · <a href="https://x.com/addyosmani/status/2102436416437580159">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/wesbos/status/2102450119975277027"><img src="../assets/gifs/322.gif" width="100%" alt="A gym builder with 500 modeled machines"></a><br>
 <b><a href="https://x.com/wesbos/status/2102450119975277027">A gym builder with 500 modeled machines</a></b><br>
 <sub><a href="https://x.com/wesbos">@wesbos</a> · ♥ 2.0k · <a href="https://x.com/wesbos/status/2102450119975277027">▶ Video</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,7 +251,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="A rental floor plan to CAD to Blender renders"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">A rental floor plan to CAD to Blender renders</a></b><br>
-<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 879 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Video</a></sub><br>
+<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 880 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -271,7 +271,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/manaimovie/status/2103138089790996843"><img src="../assets/gifs/390.gif" width="100%" alt="A Blender character with only Tripo and Opus 5.5"></a><br>
 <b><a href="https://x.com/manaimovie/status/2103138089790996843">A Blender character with only Tripo and Opus 5.5</a></b><br>
-<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 723 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ Video</a></sub><br>
+<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 724 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="A jelly watermelon you can slice"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">A jelly watermelon you can slice</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 643 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Video</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -323,7 +323,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/xiaohua_888/status/2103037354101629157"><img src="../assets/gifs/418.gif" width="100%" alt="A Tokyo 3D city simulator, 20,000 lines in 3 hours"></a><br>
 <b><a href="https://x.com/xiaohua_888/status/2103037354101629157">A Tokyo 3D city simulator, 20,000 lines in 3 hours</a></b><br>
-<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 534 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 533 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -351,7 +351,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/luta_ai/status/2126682536508367164"><img src="../assets/gifs/806.gif" width="100%" alt="Building an editable, riggable character body and outfit with Claude Code + Blender in two days"></a><br>
 <b><a href="https://x.com/luta_ai/status/2126682536508367164">Building an editable, riggable character body and outfit with Claude Code + Blender in two days</a></b><br>
-<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 391 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 407 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

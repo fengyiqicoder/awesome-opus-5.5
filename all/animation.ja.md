@@ -39,13 +39,19 @@
 <sub>470 行の HTML ファイル 1 つのピクセルアニメーション。スプライトはすべてコード内のドット配列。54 匹の魚群と約 15 種が boids とステートマシンで自律的に泳ぐ。30 色、320×180。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — 陶器の人形が海を目指す Blender 短編"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — 陶器の人形が海を目指す Blender 短編</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 動画</a></sub><br>
+<sub>3分半の Blender 短編。工場で型抜きされた陶器の人形が廃棄された形の穴に落ち、這い上がって平原、廃墟、草原、夜を越え、夜明けの海で人間になります。セット、ショット、演技、音響はすべてリポジトリ内の Python スクリプトから生成。Blender MCP、Opus 5.5、fal MCP で制作。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="../assets/gifs/091.gif" width="100%" alt="SwiftUI Agent の思考テキストアニメーション"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent の思考テキストアニメーション</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で作った SwiftUI のテキストアニメーション 184 種。iOS、macOS、visionOS、watchOS 対応、Xcode プロジェクト付き。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph、カラフル版"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph、カラフル版</a></b><br>
@@ -55,22 +61,16 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 夕暮れとブルーアワーのモン・サン＝ミシェル"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 夕暮れとブルーアワーのモン・サン＝ミシェル</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 動画</a></sub><br>
 <sub>夕暮れからブルーアワーへ移り変わるモン・サン＝ミシェルを three.js のコードだけで構築し、1分の映像にオフラインレンダリングしました。Opus 5.5 製で、ソースは公開されています。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="../assets/gifs/120.gif" width="100%" alt="1 分間のホラー"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">1 分間のホラー</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ 動画</a></sub><br>
 <sub>Three.js で作った 1 分のホラー映画。拾ったビデオテープの最後の 1 分という設定の手持ち一人称。映像も音もすべてコード。プロンプトは投稿に。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — 陶器の人形が海を目指す Blender 短編"></a><br>
-<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — 陶器の人形が海を目指す Blender 短編</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 動画</a></sub><br>
-<sub>3分半の Blender 短編。工場で型抜きされた陶器の人形が廃棄された形の穴に落ち、這い上がって平原、廃墟、草原、夜を越え、夜明けの海で人間になります。セット、ショット、演技、音響はすべてリポジトリ内の Python スクリプトから生成。Blender MCP、Opus 5.5、fal MCP で制作。</sub>
 </td>
 </tr>
 </table>

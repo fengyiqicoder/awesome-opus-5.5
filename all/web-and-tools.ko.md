@@ -91,20 +91,20 @@
 <td width="33%" valign="top">
 <a href="http://sunset-tutorial.mengto.here.now"><img src="../assets/gifs/038.gif" width="100%" alt="Sunset 랜딩 페이지 (프롬프트 포함)"></a><br>
 <b><a href="http://sunset-tutorial.mengto.here.now">Sunset 랜딩 페이지 (프롬프트 포함)</a></b><br>
-<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 898 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 897 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ 영상</a></sub><br>
 <sub>47분짜리 튜토리얼에서 실시간으로 만든 랜딩 페이지. Opus 5.5가 Mobbin MCP로 레퍼런스를 가져오고 three.js 장면들을 하나의 일관된 다중 섹션 페이지로 엮습니다. 프롬프트 포함.</sub><br>
 <sub><a href="http://sunset.mengto.here.now">Full version</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="../assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">게시물</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">게시물</a></sub><br>
 <sub>미국 모든 도시로 들어가는 가장 빠른 경로를 보고, 미국에서 가장 공평하게 만날 장소를 찾고, 대도시들의 '분수령'을 확인할 수 있습니다. Opus 5.5가 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 영상</a></sub><br>
 <sub>스스로 자라는 작은 정원. Opus 5.5로 만든 웹 페이지입니다.</sub>
 </td>
 </tr>
@@ -124,7 +124,7 @@
 <td width="33%" valign="top">
 <a href="https://blackhole.voxyz.ai"><img src="../assets/gifs/053.gif" width="100%" alt="Black Hole Lensing Lab"></a><br>
 <b><a href="https://blackhole.voxyz.ai">Black Hole Lensing Lab</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 683 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 682 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ 영상</a></sub><br>
 <sub>블랙홀을 끌면 뒤쪽 하늘이 호와 완전한 고리로 휘어집니다. 첫 버전은 프롬프트 하나, 이후 Agent 3개 팀이 세 차례 다듬었습니다. 전체 5시간 28분, API 가격으로 약 $90.</sub>
 </td>
 </tr>
@@ -132,13 +132,13 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
 <sub>하이퍼바로크 미학에서 영감을 받은 과하게 튀긴 듯한 하시 노이즈 모듈러 신시사이저로, 과장된 파친코 스타일 비주얼이 붙어 있습니다. 자유롭게 패치할 수 있고 프리셋 랜덤화와 펀치인 이펙트도 지원합니다. Fable 5.2, Opus 5.5, Astra 6.2로 제작.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="../assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 608 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 영상</a></sub><br>
 <sub>WHOOP을 본뜬 오픈소스 Apple Watch 앱. 회복, 부하, 수면 조언, 기기 내 AI 코치가 있습니다. 제작자는 Opus 5.5로 2시간 걸렸다고 합니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -158,7 +158,7 @@
 <td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="../assets/gifs/068.gif" width="100%" alt="Spark Pixel 대시보드"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Spark Pixel 대시보드</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 영상</a></sub><br>
 <sub>제작자가 예전에 그려 둔 대시보드 디자인을 Opus 5.5로 실제 작동하는 웹 페이지로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -178,7 +178,7 @@
 <td width="33%" valign="top">
 <a href="https://stillwet.art"><img src="../assets/gifs/079.gif" width="100%" alt="stillwet: AI 모델이 그린 그림"></a><br>
 <b><a href="https://stillwet.art">stillwet: AI 모델이 그린 그림</a></b><br>
-<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 397 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · ♥ 398 · <a href="https://x.com/aliceisplaying/status/2104672235093119196">▶ 영상</a></sub><br>
 <sub>캔버스, 붓, 물감, 되돌리기 없음, 건조 시뮬레이션까지 갖춘 유화 엔진과 실험 환경. Opus 5.5가 참고 이미지 없이 카스파르 다비트 프리드리히 화풍의 원작을 그릴 수 있는지 시험했습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -198,7 +198,7 @@
 <td width="33%" valign="top">
 <a href="https://ghost-census.netlify.app/"><img src="../assets/gifs/090.gif" width="100%" alt="The Ghost Census"></a><br>
 <b><a href="https://ghost-census.netlify.app/">The Ghost Census</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 297 · <a href="https://x.com/emollick/status/2116537058433081669">게시물</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 296 · <a href="https://x.com/emollick/status/2116537058433081669">게시물</a></sub><br>
 <sub>Opus 5.5가 직접 제안한 핼러윈 프로젝트. 장소를 고르면 100년 전까지 역사상 그 반경 100m 안에서 몇 명이 죽었는지 보여 줍니다.</sub>
 </td>
 <td width="33%" valign="top">

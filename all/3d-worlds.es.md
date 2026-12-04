@@ -72,19 +72,19 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 936 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Video</a></sub><br>
 <sub>Tres edificios procedurales llevados de los nodos de geometría de Blender a la web. Los grafos de nodos corren en vivo en three.js dentro de una ciudad procedural, con preajustes de luz y cámara; incluye código y archivos .blend.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: una escena inspirada en Evangelion"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: una escena inspirada en Evangelion</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
 <sub>Un experimento con Three.js y WebGL basado en Neon Genesis Evangelion, hecho en unos 45 minutos con tres prompts.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="../assets/gifs/042.gif" width="100%" alt="Poseidia: la ciudad de las puertas doradas"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia: la ciudad de las puertas doradas</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 869 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Video</a></sub><br>
 <sub>Un recorrido en three.js por Poseidia, la última isla superviviente de la Atlántida; el tráiler también lo hizo Opus 5.5. El autor dice que le llevó unas dos horas.</sub>
 </td>
 </tr>
@@ -133,7 +133,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="../assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Video</a></sub><br>
 <sub>Un recorrido 3D totalmente interactivo por dentro de un centro de datos de IA: sobrecarga un rack para ver cómo sus GPU reducen velocidad y sigue el calor hasta el techo. De una sola vez, 1 h 53 min, $38.99 de coste de API.</sub>
 </td>
 <td width="33%" valign="top">
@@ -159,7 +159,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="../assets/gifs/081.gif" width="100%" alt="Banco de peces de profundidad (WebGPU)"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">Banco de peces de profundidad (WebGPU)</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Video</a></sub><br>
 <sub>Una simulación realista de un banco de peces bajo el agua con three.js WebGPU, con movimiento de cardumen natural.</sub>
 </td>
 <td width="33%" valign="top">
@@ -213,7 +213,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — un gemelo 3D en vivo del aeropuerto JFK"></a><br>
 <b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — un gemelo 3D en vivo del aeropuerto JFK</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 155 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Video</a></sub><br>
 <sub>Cada avión es un vuelo real en JFK, en su posición y con su librea reales. Sigue cualquier vuelo o mira desde la torre de control con prismáticos, con clima en vivo y el sol real; luego se añadió Hong Kong. Hecho con Claude Opus 5.5 y Fable 5.2, funciona en el navegador.</sub>
 </td>
 <td width="33%" valign="top">
@@ -281,7 +281,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — una megafábrica de chips con la sala limpia vacía"></a><br>
 <b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — una megafábrica de chips con la sala limpia vacía</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 17 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Video</a></sub><br>
 <sub>Opus 5.5 imagina cómo es el interior de la Terafab y la pone a funcionar sin nadie en la sala limpia: 720 equipos en una nave, 48 escáneres EUV y un robot que diseñó para cambiar módulos averiados (363 piezas). Adivina dónde está el cuello de botella.</sub>
 </td>
 <td width="33%" valign="top">

@@ -231,13 +231,13 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/smart_poly/status/2104271354904387905"><img src="../assets/gifs/377.gif" width="100%" alt="ARK no Unreal Engine 5, em 24 horas"></a><br>
 <b><a href="https://x.com/smart_poly/status/2104271354904387905">ARK no Unreal Engine 5, em 24 horas</a></b><br>
-<sub><a href="https://x.com/smart_poly">@smart_poly</a> · ♥ 850 · <a href="https://x.com/smart_poly/status/2104271354904387905">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/smart_poly">@smart_poly</a> · ♥ 849 · <a href="https://x.com/smart_poly/status/2104271354904387905">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jurlycat/status/2104002281641542008"><img src="../assets/gifs/378.gif" width="100%" alt="Willowmere, um jogo em three.js sem arquivos de assets"></a><br>
 <b><a href="https://x.com/jurlycat/status/2104002281641542008">Willowmere, um jogo em three.js sem arquivos de assets</a></b><br>
-<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 846 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 845 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102449525944099320"><img src="../assets/gifs/437.gif" width="100%" alt="Um jogo de tiro de rabiscos de uma vez, com chefe"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102449525944099320">Um jogo de tiro de rabiscos de uma vez, com chefe</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 393 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 392 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>

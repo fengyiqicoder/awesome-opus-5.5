@@ -231,13 +231,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/smart_poly/status/2104271354904387905"><img src="../assets/gifs/377.gif" width="100%" alt="ARK в Unreal Engine 5 за 24 часа"></a><br>
 <b><a href="https://x.com/smart_poly/status/2104271354904387905">ARK в Unreal Engine 5 за 24 часа</a></b><br>
-<sub><a href="https://x.com/smart_poly">@smart_poly</a> · ♥ 850 · <a href="https://x.com/smart_poly/status/2104271354904387905">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/smart_poly">@smart_poly</a> · ♥ 849 · <a href="https://x.com/smart_poly/status/2104271354904387905">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jurlycat/status/2104002281641542008"><img src="../assets/gifs/378.gif" width="100%" alt="Willowmere, игра на three.js без файлов ассетов"></a><br>
 <b><a href="https://x.com/jurlycat/status/2104002281641542008">Willowmere, игра на three.js без файлов ассетов</a></b><br>
-<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 846 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/jurlycat">@jurlycat</a> · ♥ 845 · <a href="https://x.com/jurlycat/status/2104002281641542008">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cherry_mx_reds/status/2102449525944099320"><img src="../assets/gifs/437.gif" width="100%" alt="Каракульный шутер с одного раза, с боссом"></a><br>
 <b><a href="https://x.com/cherry_mx_reds/status/2102449525944099320">Каракульный шутер с одного раза, с боссом</a></b><br>
-<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 393 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/cherry_mx_reds">@cherry_mx_reds</a> · ♥ 392 · <a href="https://x.com/cherry_mx_reds/status/2102449525944099320">▶ Видео</a></sub><br>
 
 </td>
 </tr>

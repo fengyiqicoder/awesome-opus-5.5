@@ -5,8 +5,8 @@
 <h3>Claude Opus 5.5 で作られた、実際に開いて遊べる作品</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/公開作品-194-6b4eff)](#-ゲーム)
-[![Demos](https://img.shields.io/badge/動画デモ-620-ff7a59)](#-動画デモ)
+[![Works](https://img.shields.io/badge/公開作品-195-6b4eff)](#-ゲーム)
+[![Demos](https://img.shields.io/badge/動画デモ-621-ff7a59)](#-動画デモ)
 [![Links checked](https://img.shields.io/badge/リンク確認-2026--12--04-2ea44f)](#-投稿貢献)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -18,13 +18,13 @@
 
 </div>
 
-Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リンクは 2026-12-04 に確認済み。毎日更新、役立ったら ⭐ を。
+Claude Opus 5.5 で作られた公開作品 195 件と動画デモ 621 件。リンクは 2026-12-04 に確認済み。毎日更新、役立ったら ⭐ を。
 
 
 
 ## 📑 目次
 
-[⭐ 人気の作品](#-人気の作品) · [🆕 新着](#-新着) · [🎮 ゲーム](#-ゲーム) 102 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 42 · [🧰 Web ページとツール](#-web-ページとツール) 40 · [🎬 アニメーションと映像](#-アニメーションと映像) 10 · [🎞 モーショングラフィックスと PV](#-モーショングラフィックスと-pv) 223 · [📚 解説と教育](#-解説と教育) 86 · [🧊 3D とシミュレーション](#-3d-とシミュレーション) 82 · [🕹 ゲームプレイ動画](#-ゲームプレイ動画) 76 · [🎵 音楽・MV・短編](#-音楽mv短編) 153 · [🤝 投稿・貢献](#-投稿貢献)
+[⭐ 人気の作品](#-人気の作品) · [🆕 新着](#-新着) · [🎮 ゲーム](#-ゲーム) 103 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 42 · [🧰 Web ページとツール](#-web-ページとツール) 40 · [🎬 アニメーションと映像](#-アニメーションと映像) 10 · [🎞 モーショングラフィックスと PV](#-モーショングラフィックスと-pv) 224 · [📚 解説と教育](#-解説と教育) 86 · [🧊 3D とシミュレーション](#-3d-とシミュレーション) 82 · [🕹 ゲームプレイ動画](#-ゲームプレイ動画) 76 · [🎵 音楽・MV・短編](#-音楽mv短編) 153 · [🤝 投稿・貢献](#-投稿貢献)
 
 ## ⭐ 人気の作品
 
@@ -101,20 +101,20 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — パチンコ風ビジュアルのハーシュノイズ・モジュラーシンセ"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — パチンコ風ビジュアルのハーシュノイズ・モジュラーシンセ</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 動画</a></sub><br>
 <sub>ハイパーバロックな美学に触発された、揚げすぎたようなハーシュノイズのモジュラーシンセ。やりすぎなパチンコ風ビジュアル付き。自由にパッチでき、プリセットのランダム化やパンチインエフェクトも。Fable 5.2、Opus 5.5、Astra 6.2 で制作。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide：Windows のリキッドグラス風サイドバー"></a><br>
-<b><a href="https://github.com/Leonxlnx/glide">Glide：Windows のリキッドグラス風サイドバー</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ 動画</a></sub><br>
-<sub>画面の端の小さなピル型 UI。クリップボード履歴、スクショと録画のボタン、最近のキャプチャ、ファイル置き場、ToDo、再生中の曲。オープンソース、Opus 5.5 製。</sub>
+<a href="https://github.com/ilkerzg/noise-blender"><img src="assets/gifs/812.gif" width="100%" alt="NOISE — 陶器の人形が海を目指す Blender 短編"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — 陶器の人形が海を目指す Blender 短編</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 動画</a></sub><br>
+<sub>3分半の Blender 短編。工場で型抜きされた陶器の人形が廃棄された形の穴に落ち、這い上がって平原、廃墟、草原、夜を越え、夜明けの海で人間になります。セット、ショット、演技、音響はすべてリポジトリ内の Python スクリプトから生成。Blender MCP、Opus 5.5、fal MCP で制作。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 夕暮れとブルーアワーのモン・サン＝ミシェル"></a><br>
-<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 夕暮れとブルーアワーのモン・サン＝ミシェル</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 動画</a></sub><br>
-<sub>夕暮れからブルーアワーへ移り変わるモン・サン＝ミシェルを three.js のコードだけで構築し、1分の映像にオフラインレンダリングしました。Opus 5.5 製で、ソースは公開されています。</sub>
+<a href="https://crashterra.vercel.app"><img src="assets/gifs/813.gif" width="100%" alt="CRASHTERRA — プロンプト1つで作った異星サバイバルシューター"></a><br>
+<b><a href="https://crashterra.vercel.app">CRASHTERRA — プロンプト1つで作った異星サバイバルシューター</a></b><br>
+<sub>🆕 · <a href="https://x.com/iamchuck504">@iamchuck504</a> · ♥ 385 · <a href="https://x.com/iamchuck504/status/2128353925380080013">▶ 動画</a></sub><br>
+<sub>敵対的な惑星に墜落し、残骸を守って押し寄せるクリーチャーと戦う FPS。プロンプト1つで2時間40分かけて作られ、アセットファイルはなし。地形、宇宙船、クリーチャー、武器、効果音はすべて読み込み時にコードで生成されます。Fable 5.2 が全体を指揮し、Opus 5.5 と Astra 6.2 が並行して作業。TypeScript と three.js 製で、PCのブラウザで動きます。</sub>
 </td>
 </tr>
 </table>
@@ -214,13 +214,13 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ 動画</a></sub><br>
 <sub>three.js の駐車練習ゲーム。運転免許の試験に 3 回落ちた作者が、当時これがあればと思って作った。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="assets/gifs/040.gif" width="100%" alt="Tidewater"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 893 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 892 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ 動画</a></sub><br>
 <sub>海辺の町のデモから育ったまったり釣りゲーム。魚を釣って売り、釣り具や船のパーツを買う。ネイティブ WebGPU に移行し、最適化で 60 FPS から 100 FPS に。</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">ソースコード</a></sub>
 </td>
@@ -229,7 +229,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://vice.pplx.app/"><img src="assets/gifs/041.gif" width="100%" alt="Coral City：オープンワールドのブラウザゲーム"></a><br>
 <b><a href="https://vice.pplx.app/">Coral City：オープンワールドのブラウザゲーム</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 889 · <a href="https://x.com/AravSrinivas/status/2104941391272956125">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 887 · <a href="https://x.com/AravSrinivas/status/2104941391272956125">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で動く Perplexity Computer が、自分で GPU を借り、ヘッドレスの Blender を回し、プロシージャル設計、素材のダウンロード、音作りまでして作ったオープンワールドのブラウザゲーム。クレジット約 $2,000。</sub>
 </td>
 <td width="33%" valign="top">
@@ -249,7 +249,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/"><img src="assets/gifs/048.gif" width="100%" alt="Pixel Shanghai：Lane Radio"></a><br>
 <b><a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/">Pixel Shanghai：Lane Radio</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 754 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 753 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ 動画</a></sub><br>
 <sub>作者が古いドット絵の短編を Opus 5.5 に渡すとゲームになった。街を回って上海の思い出を 42 個集める。キャラクターと地図は Nano Banana Pro、音楽と効果音はページ内でリアルタイム合成。ワンショット。</sub>
 </td>
 <td width="33%" valign="top">
@@ -261,7 +261,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/b42413e5-669e-4fb3-87d3-a3285567736c"><img src="assets/gifs/054.gif" width="100%" alt="Silt & Signal"></a><br>
 <b><a href="https://app.usecrayon.ai/play/b42413e5-669e-4fb3-87d3-a3285567736c">Silt & Signal</a></b><br>
-<sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 665 · <a href="https://x.com/aniketjart/status/2104373368883662850">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 664 · <a href="https://x.com/aniketjart/status/2104373368883662850">▶ 動画</a></sub><br>
 <sub>クエストライン、7〜8 のレベル、ストーリーを備えたオープンワールドのファンタジー SF ゲーム。制作中。Opus 5.5、Crayon、three.js で制作。</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ja.md">すべて見る（102）→</a></b></p>
+<p align="center"><b><a href="all/games.ja.md">すべて見る（103）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -362,19 +362,19 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 936 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 動画</a></sub><br>
 <sub>Blender のジオメトリノードで作った 3 棟のプロシージャル建築を Web に移植。ノードグラフはプロシージャル都市の中で three.js でリアルタイムに動き、ライトとカメラのプリセット付き。ソースと .blend ファイルも公開。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre：エヴァンゲリオンがテーマのシーン"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre：エヴァンゲリオンがテーマのシーン</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 動画</a></sub><br>
 <sub>『新世紀エヴァンゲリオン』を題材にした Three.js と WebGL の実験。プロンプト 3 つ、約 45 分で制作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="assets/gifs/042.gif" width="100%" alt="Poseidia：黄金の門の都"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia：黄金の門の都</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 869 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 動画</a></sub><br>
 <sub>アトランティス最後の島 Poseidia を three.js で巡る。予告編も Opus 5.5 が作った。作者いわく約 2 時間。</sub>
 </td>
 </tr>
@@ -423,7 +423,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 動画</a></sub><br>
 <sub>完全にインタラクティブな AI データセンターの 3D 内部。ラックを過負荷にして GPU がスロットリングする様子を見て、熱が屋根から抜けるまで追える。ワンショット、1 時間 53 分、API 費用 $38.99。</sub>
 </td>
 <td width="33%" valign="top">
@@ -449,7 +449,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="assets/gifs/081.gif" width="100%" alt="深海の魚群（WebGPU）"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">深海の魚群（WebGPU）</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 動画</a></sub><br>
 <sub>three.js WebGPU で作ったリアルな水中の魚群シミュレーション。群れの動きが自然。</sub>
 </td>
 <td width="33%" valign="top">
@@ -554,20 +554,20 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="http://sunset-tutorial.mengto.here.now"><img src="assets/gifs/038.gif" width="100%" alt="Sunset ランディングページ（プロンプト付き）"></a><br>
 <b><a href="http://sunset-tutorial.mengto.here.now">Sunset ランディングページ（プロンプト付き）</a></b><br>
-<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 898 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 897 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ 動画</a></sub><br>
 <sub>47 分のチュートリアルでその場で作ったランディングページ。Opus 5.5 が Mobbin MCP で参考を集め、three.js のシーンを統一感のある複数セクションのページにまとめた。プロンプト付き。</sub><br>
 <sub><a href="http://sunset.mengto.here.now">Full version</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">投稿</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">投稿</a></sub><br>
 <sub>全米の各都市へ向かう最速ルートを見て、アメリカで一番公平な待ち合わせ場所を探し、大都市の「分水嶺」を眺められる。Opus 5.5 製。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ 動画</a></sub><br>
 <sub>ひとりでに育つ小さな庭。Opus 5.5 で作った Web ページ。</sub>
 </td>
 </tr>
@@ -587,7 +587,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://blackhole.voxyz.ai"><img src="assets/gifs/053.gif" width="100%" alt="Black Hole Lensing Lab"></a><br>
 <b><a href="https://blackhole.voxyz.ai">Black Hole Lensing Lab</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 683 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 682 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ 動画</a></sub><br>
 <sub>ブラックホールをドラッグすると、背後の空が弧や完全なリングに曲がる。最初の版は 1 プロンプト、その後 3 人の Agent チームで 3 回磨き上げた。全体で 5 時間 28 分、API 価格で約 $90。</sub>
 </td>
 </tr>
@@ -595,13 +595,13 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — パチンコ風ビジュアルのハーシュノイズ・モジュラーシンセ"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — パチンコ風ビジュアルのハーシュノイズ・モジュラーシンセ</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 動画</a></sub><br>
 <sub>ハイパーバロックな美学に触発された、揚げすぎたようなハーシュノイズのモジュラーシンセ。やりすぎなパチンコ風ビジュアル付き。自由にパッチでき、プリセットのランダム化やパンチインエフェクトも。Fable 5.2、Opus 5.5、Astra 6.2 で制作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 608 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ 動画</a></sub><br>
 <sub>WHOOP をモデルにしたオープンソースの Apple Watch アプリ。リカバリー、負荷、睡眠アドバイス、端末上の AI コーチ。作者いわく Opus 5.5 で 2 時間。</sub>
 </td>
 <td width="33%" valign="top">
@@ -621,7 +621,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="assets/gifs/068.gif" width="100%" alt="Spark Pixel ダッシュボード"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Spark Pixel ダッシュボード</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ 動画</a></sub><br>
 <sub>作者が以前描いたダッシュボードのデザインを、Opus 5.5 で動く Web ページにした。</sub>
 </td>
 <td width="33%" valign="top">
@@ -674,13 +674,19 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <sub>470 行の HTML ファイル 1 つのピクセルアニメーション。スプライトはすべてコード内のドット配列。54 匹の魚群と約 15 種が boids とステートマシンで自律的に泳ぐ。30 色、320×180。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="assets/gifs/812.gif" width="100%" alt="NOISE — 陶器の人形が海を目指す Blender 短編"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — 陶器の人形が海を目指す Blender 短編</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 動画</a></sub><br>
+<sub>3分半の Blender 短編。工場で型抜きされた陶器の人形が廃棄された形の穴に落ち、這い上がって平原、廃墟、草原、夜を越え、夜明けの海で人間になります。セット、ショット、演技、音響はすべてリポジトリ内の Python スクリプトから生成。Blender MCP、Opus 5.5、fal MCP で制作。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="assets/gifs/091.gif" width="100%" alt="SwiftUI Agent の思考テキストアニメーション"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent の思考テキストアニメーション</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ 動画</a></sub><br>
 <sub>Opus 5.5 で作った SwiftUI のテキストアニメーション 184 種。iOS、macOS、visionOS、watchOS 対応、Xcode プロジェクト付き。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="assets/gifs/092.gif" width="100%" alt="UI Morph、カラフル版"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph、カラフル版</a></b><br>
@@ -690,9 +696,11 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 夕暮れとブルーアワーのモン・サン＝ミシェル"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 夕暮れとブルーアワーのモン・サン＝ミシェル</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 動画</a></sub><br>
 <sub>夕暮れからブルーアワーへ移り変わるモン・サン＝ミシェルを three.js のコードだけで構築し、1分の映像にオフラインレンダリングしました。Opus 5.5 製で、ソースは公開されています。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="assets/gifs/120.gif" width="100%" alt="1 分間のホラー"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">1 分間のホラー</a></b><br>
@@ -701,8 +709,6 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 </td>
 </tr>
 </table>
-
-<p align="center"><b><a href="all/animation.ja.md">すべて見る（10）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -795,7 +801,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.ja.md">すべて見る（223）→</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.ja.md">すべて見る（224）→</a></b></p>
 
 ### 📚 解説と教育
 
@@ -1165,7 +1171,7 @@ Claude Opus 5.5 で作られた公開作品 194 件と動画デモ 620 件。リ
 
 ## 📰 更新情報
 
-- **2026-12-04**：公開作品 +3、動画デモ +0。
+- **2026-12-04**：公開作品 +4、動画デモ +1。
 - **2026-12-03**：公開作品 +2、動画デモ +0。
 - **2026-12-02**：公開作品 +10、動画デモ +7。
 - **2026-12-01**：公開作品 +179、動画デモ +613。

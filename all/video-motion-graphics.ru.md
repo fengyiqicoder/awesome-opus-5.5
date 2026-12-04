@@ -1,4 +1,4 @@
-# 🎞 Моушн-дизайн и промо · все 223
+# 🎞 Моушн-дизайн и промо · все 224
 
 [← Назад к списку](../README.ru.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · **Русский**
 
@@ -291,19 +291,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/condzxyz/status/2109454493415023080"><img src="../assets/gifs/375.gif" width="100%" alt="Видео, смонтированное за 30 минут из одного промпта"></a><br>
 <b><a href="https://x.com/condzxyz/status/2109454493415023080">Видео, смонтированное за 30 минут из одного промпта</a></b><br>
-<sub><a href="https://x.com/condzxyz">@condzxyz</a> · ♥ 858 · <a href="https://x.com/condzxyz/status/2109454493415023080">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/condzxyz">@condzxyz</a> · ♥ 857 · <a href="https://x.com/condzxyz/status/2109454493415023080">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/robj3d3/status/2103875898349088830"><img src="../assets/gifs/382.gif" width="100%" alt="15-секундный шоурил моушн-графики с одного раза"></a><br>
 <b><a href="https://x.com/robj3d3/status/2103875898349088830">15-секундный шоурил моушн-графики с одного раза</a></b><br>
-<sub><a href="https://x.com/robj3d3">@robj3d3</a> · ♥ 825 · <a href="https://x.com/robj3d3/status/2103875898349088830">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/robj3d3">@robj3d3</a> · ♥ 824 · <a href="https://x.com/robj3d3/status/2103875898349088830">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/vikktorrrre/status/2103829638799618407"><img src="../assets/gifs/383.gif" width="100%" alt="Моушн-дизайн за 15 минут"></a><br>
 <b><a href="https://x.com/vikktorrrre/status/2103829638799618407">Моушн-дизайн за 15 минут</a></b><br>
-<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · ♥ 811 · <a href="https://x.com/vikktorrrre/status/2103829638799618407">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/vikktorrrre">@vikktorrrre</a> · ♥ 810 · <a href="https://x.com/vikktorrrre/status/2103829638799618407">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -317,7 +317,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/adomicael/status/2103188137220427958"><img src="../assets/gifs/387.gif" width="100%" alt="CRM из одного промпта и шести субагентов"></a><br>
 <b><a href="https://x.com/adomicael/status/2103188137220427958">CRM из одного промпта и шести субагентов</a></b><br>
-<sub><a href="https://x.com/adomicael">@adomicael</a> · ♥ 743 · <a href="https://x.com/adomicael/status/2103188137220427958">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/adomicael">@adomicael</a> · ♥ 742 · <a href="https://x.com/adomicael/status/2103188137220427958">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -351,7 +351,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/yoshi_visuals/status/2127029072429830199"><img src="../assets/gifs/805.gif" width="100%" alt="Видеоработа на Claude Opus 5.5 × three.js без ИИ для генерации видео"></a><br>
 <b><a href="https://x.com/yoshi_visuals/status/2127029072429830199">Видеоработа на Claude Opus 5.5 × three.js без ИИ для генерации видео</a></b><br>
-<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 614 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yoshi_visuals">@yoshi_visuals</a> · ♥ 616 · <a href="https://x.com/yoshi_visuals/status/2127029072429830199">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -391,7 +391,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Aykutuces/status/2110019799342260630"><img src="../assets/gifs/440.gif" width="100%" alt="Видео, которое автор ни разу не монтировал руками"></a><br>
 <b><a href="https://x.com/Aykutuces/status/2110019799342260630">Видео, которое автор ни разу не монтировал руками</a></b><br>
-<sub><a href="https://x.com/Aykutuces">@Aykutuces</a> · ♥ 383 · <a href="https://x.com/Aykutuces/status/2110019799342260630">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Aykutuces">@Aykutuces</a> · ♥ 382 · <a href="https://x.com/Aykutuces/status/2110019799342260630">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/egebese/status/2128501624524157120"><img src="../assets/gifs/817.gif" width="100%" alt="Перерисовка освещения видео в реальном времени без перегенерации кадров"></a><br>
+<b><a href="https://x.com/egebese/status/2128501624524157120">Перерисовка освещения видео в реальном времени без перегенерации кадров</a></b><br>
+<sub>🆕 · <a href="https://x.com/egebese">@egebese</a> · ♥ 323 · <a href="https://x.com/egebese/status/2128501624524157120">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -400,14 +406,14 @@
 <sub><a href="https://x.com/berryxia">@berryxia</a> · ♥ 312 · <a href="https://x.com/berryxia/status/2103391717894566368">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DavidKPiano/status/2103555549929566323"><img src="../assets/gifs/450.gif" width="100%" alt="Воссозданная анимация Apple «Wonderful Tools»"></a><br>
 <b><a href="https://x.com/DavidKPiano/status/2103555549929566323">Воссозданная анимация Apple «Wonderful Tools»</a></b><br>
 <sub><a href="https://x.com/DavidKPiano">@DavidKPiano</a> · ♥ 308 · <a href="https://x.com/DavidKPiano/status/2103555549929566323">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sab8a/status/2103144778481475686"><img src="../assets/gifs/451.gif" width="100%" alt="Сырой клип с говорящей головой, смонтированный в динамичный ролик"></a><br>
 <b><a href="https://x.com/sab8a/status/2103144778481475686">Сырой клип с говорящей головой, смонтированный в динамичный ролик</a></b><br>
@@ -420,18 +426,18 @@
 <sub><a href="https://x.com/aiwarts">@aiwarts</a> · ♥ 278 · <a href="https://x.com/aiwarts/status/2103419586964316483">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/verbove/status/2103483957266268381"><img src="../assets/gifs/459.gif" width="100%" alt="MakerMap в одной меняющейся фигуре"></a><br>
 <b><a href="https://x.com/verbove/status/2103483957266268381">MakerMap в одной меняющейся фигуре</a></b><br>
 <sub><a href="https://x.com/verbove">@verbove</a> · ♥ 245 · <a href="https://x.com/verbove/status/2103483957266268381">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/prasenx/status/2103538744695693512"><img src="../assets/gifs/468.gif" width="100%" alt="Моушн-дизайн из одного промпта"></a><br>
 <b><a href="https://x.com/prasenx/status/2103538744695693512">Моушн-дизайн из одного промпта</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 208 · <a href="https://x.com/prasenx/status/2103538744695693512">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 207 · <a href="https://x.com/prasenx/status/2103538744695693512">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -440,14 +446,14 @@
 <sub><a href="https://x.com/Codex_jisen">@Codex_jisen</a> · ♥ 184 · <a href="https://x.com/Codex_jisen/status/2103441866717073637">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jackfriks/status/2103132260589338762"><img src="../assets/gifs/481.gif" width="100%" alt="Короткометражка для приложения с одного раза"></a><br>
 <b><a href="https://x.com/jackfriks/status/2103132260589338762">Короткометражка для приложения с одного раза</a></b><br>
 <sub><a href="https://x.com/jackfriks">@jackfriks</a> · ♥ 166 · <a href="https://x.com/jackfriks/status/2103132260589338762">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AndyL5cc/status/2104060535415476361"><img src="../assets/gifs/480.gif" width="100%" alt="Видео из одной строки, всё на коде"></a><br>
 <b><a href="https://x.com/AndyL5cc/status/2104060535415476361">Видео из одной строки, всё на коде</a></b><br>
@@ -460,14 +466,14 @@
 <sub><a href="https://x.com/okooo5km">@okooo5km</a> · ♥ 165 · <a href="https://x.com/okooo5km/status/2104068955853967700">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/HO_BA/status/2103845264649761062"><img src="../assets/gifs/484.gif" width="100%" alt="30-секундное видео с моушн-графикой для mdfor.dev"></a><br>
 <b><a href="https://x.com/HO_BA/status/2103845264649761062">30-секундное видео с моушн-графикой для mdfor.dev</a></b><br>
 <sub><a href="https://x.com/HO_BA">@HO_BA</a> · ♥ 161 · <a href="https://x.com/HO_BA/status/2103845264649761062">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/austnstuff/status/2104020914413441103"><img src="../assets/gifs/489.gif" width="100%" alt="15-секундное промо из одного промпта"></a><br>
 <b><a href="https://x.com/austnstuff/status/2104020914413441103">15-секундное промо из одного промпта</a></b><br>
@@ -480,14 +486,14 @@
 <sub><a href="https://x.com/hajipion">@hajipion</a> · ♥ 129 · <a href="https://x.com/hajipion/status/2103766842024362220">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/icreatelife/status/2103193149879246906"><img src="../assets/gifs/500.gif" width="100%" alt="Системы частиц в After Effects"></a><br>
 <b><a href="https://x.com/icreatelife/status/2103193149879246906">Системы частиц в After Effects</a></b><br>
-<sub><a href="https://x.com/icreatelife">@icreatelife</a> · ♥ 120 · <a href="https://x.com/icreatelife/status/2103193149879246906">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/icreatelife">@icreatelife</a> · ♥ 121 · <a href="https://x.com/icreatelife/status/2103193149879246906">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sreeramkannan/status/2104027910004949132"><img src="../assets/gifs/501.gif" width="100%" alt="История Yukon Research"></a><br>
 <b><a href="https://x.com/sreeramkannan/status/2104027910004949132">История Yukon Research</a></b><br>
@@ -500,14 +506,14 @@
 <sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 111 · <a href="https://x.com/viktoroddy/status/2103802280617402509">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kloss_xyz/status/2103557735086428547"><img src="../assets/gifs/506.gif" width="100%" alt="90-секундное демо моушна и звука"></a><br>
 <b><a href="https://x.com/kloss_xyz/status/2103557735086428547">90-секундное демо моушна и звука</a></b><br>
 <sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · ♥ 109 · <a href="https://x.com/kloss_xyz/status/2103557735086428547">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/melvynx/status/2103714680577638493"><img src="../assets/gifs/509.gif" width="100%" alt="Видео с моушн-графикой для Lumail за 10 минут"></a><br>
 <b><a href="https://x.com/melvynx/status/2103714680577638493">Видео с моушн-графикой для Lumail за 10 минут</a></b><br>
@@ -520,14 +526,14 @@
 <sub><a href="https://x.com/gouthamjay8">@gouthamjay8</a> · ♥ 86 · <a href="https://x.com/gouthamjay8/status/2103816261339910269">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AbhinavXJ/status/2104066000131862727"><img src="../assets/gifs/514.gif" width="100%" alt="Ролик о выходе на рынок для Muse by Meta"></a><br>
 <b><a href="https://x.com/AbhinavXJ/status/2104066000131862727">Ролик о выходе на рынок для Muse by Meta</a></b><br>
 <sub><a href="https://x.com/AbhinavXJ">@AbhinavXJ</a> · ♥ 82 · <a href="https://x.com/AbhinavXJ/status/2104066000131862727">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lukasersil/status/2103742861971726495"><img src="../assets/gifs/516.gif" width="100%" alt="Моушн-шоурил на максимальном уровне"></a><br>
 <b><a href="https://x.com/lukasersil/status/2103742861971726495">Моушн-шоурил на максимальном уровне</a></b><br>
@@ -540,14 +546,14 @@
 <sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 74 · <a href="https://x.com/Gorden_Sun/status/2105302007896797351">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gizakdag/status/2103566030916239768"><img src="../assets/gifs/520.gif" width="100%" alt="«Overthinking», моушн-ролик"></a><br>
 <b><a href="https://x.com/gizakdag/status/2103566030916239768">«Overthinking», моушн-ролик</a></b><br>
 <sub><a href="https://x.com/gizakdag">@gizakdag</a> · ♥ 70 · <a href="https://x.com/gizakdag/status/2103566030916239768">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ponzponz15/status/2104049880222294226"><img src="../assets/gifs/522.gif" width="100%" alt="Модный постер в моушне, версия Claude"></a><br>
 <b><a href="https://x.com/ponzponz15/status/2104049880222294226">Модный постер в моушне, версия Claude</a></b><br>
@@ -560,14 +566,14 @@
 <sub><a href="https://x.com/DentalAkimoto">@DentalAkimoto</a> · ♥ 66 · <a href="https://x.com/DentalAkimoto/status/2103417432757166200">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChatGptAstra/status/2103834787647807540"><img src="../assets/gifs/524.gif" width="100%" alt="15-секундная моушн-графика из одного промпта"></a><br>
 <b><a href="https://x.com/ChatGptAstra/status/2103834787647807540">15-секундная моушн-графика из одного промпта</a></b><br>
 <sub><a href="https://x.com/ChatGptAstra">@ChatGptAstra</a> · ♥ 63 · <a href="https://x.com/ChatGptAstra/status/2103834787647807540">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ajith_io/status/2103800569584562538"><img src="../assets/gifs/526.gif" width="100%" alt="Distilbook под музыку в духе «Оппенгеймера»"></a><br>
 <b><a href="https://x.com/ajith_io/status/2103800569584562538">Distilbook под музыку в духе «Оппенгеймера»</a></b><br>
@@ -580,14 +586,14 @@
 <sub><a href="https://x.com/mikhwams">@mikhwams</a> · ♥ 62 · <a href="https://x.com/mikhwams/status/2104013046683439562">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ajith_io/status/2103541149709615243"><img src="../assets/gifs/528.gif" width="100%" alt="Моушн-ролик Distilbook в стиле референса"></a><br>
 <b><a href="https://x.com/ajith_io/status/2103541149709615243">Моушн-ролик Distilbook в стиле референса</a></b><br>
 <sub><a href="https://x.com/ajith_io">@ajith_io</a> · ♥ 61 · <a href="https://x.com/ajith_io/status/2103541149709615243">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hiro19_k/status/2104471436039803295"><img src="../assets/gifs/529.gif" width="100%" alt="15-секундный 3D hero-ролик"></a><br>
 <b><a href="https://x.com/hiro19_k/status/2104471436039803295">15-секундный 3D hero-ролик</a></b><br>
@@ -600,14 +606,14 @@
 <sub><a href="https://x.com/monokern">@monokern</a> · ♥ 58 · <a href="https://x.com/monokern/status/2103563538828832979">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/1littlecoder/status/2103746736980378066"><img src="../assets/gifs/536.gif" width="100%" alt="Реклама Opus 5.5 в стиле «1984»"></a><br>
 <b><a href="https://x.com/1littlecoder/status/2103746736980378066">Реклама Opus 5.5 в стиле «1984»</a></b><br>
 <sub><a href="https://x.com/1littlecoder">@1littlecoder</a> · ♥ 56 · <a href="https://x.com/1littlecoder/status/2103746736980378066">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Capybara_Stock/status/2103627768521281672"><img src="../assets/gifs/539.gif" width="100%" alt="Промо фондового рынка США"></a><br>
 <b><a href="https://x.com/Capybara_Stock/status/2103627768521281672">Промо фондового рынка США</a></b><br>
@@ -620,14 +626,14 @@
 <sub><a href="https://x.com/brainextends">@brainextends</a> · ♥ 45 · <a href="https://x.com/brainextends/status/2103801834930606193">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ikuma_uchida18/status/2103615719787405451"><img src="../assets/gifs/546.gif" width="100%" alt="Вступительное видео для allclip"></a><br>
 <b><a href="https://x.com/ikuma_uchida18/status/2103615719787405451">Вступительное видео для allclip</a></b><br>
 <sub><a href="https://x.com/ikuma_uchida18">@ikuma_uchida18</a> · ♥ 42 · <a href="https://x.com/ikuma_uchida18/status/2103615719787405451">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pankajkumar_dev/status/2103502614134718609"><img src="../assets/gifs/548.gif" width="100%" alt="Постер, вырывающийся из рамки"></a><br>
 <b><a href="https://x.com/pankajkumar_dev/status/2103502614134718609">Постер, вырывающийся из рамки</a></b><br>
@@ -640,14 +646,14 @@
 <sub><a href="https://x.com/elie2222">@elie2222</a> · ♥ 38 · <a href="https://x.com/elie2222/status/2104037812119150735">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/taziku_co/status/2103996938316296469"><img src="../assets/gifs/552.gif" width="100%" alt="Моушн-видео компании только по URL"></a><br>
 <b><a href="https://x.com/taziku_co/status/2103996938316296469">Моушн-видео компании только по URL</a></b><br>
 <sub><a href="https://x.com/taziku_co">@taziku_co</a> · ♥ 37 · <a href="https://x.com/taziku_co/status/2103996938316296469">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0xValure/status/2103603025579331584"><img src="../assets/gifs/553.gif" width="100%" alt="Моушн-ролик PayBox только по логотипу"></a><br>
 <b><a href="https://x.com/0xValure/status/2103603025579331584">Моушн-ролик PayBox только по логотипу</a></b><br>
@@ -660,14 +666,14 @@
 <sub><a href="https://x.com/LinearUncle">@LinearUncle</a> · ♥ 33 · <a href="https://x.com/LinearUncle/status/2103705625075331442">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RatheeJaisal/status/2103774864742154698"><img src="../assets/gifs/556.gif" width="100%" alt="Ролик к запуску founder.page"></a><br>
 <b><a href="https://x.com/RatheeJaisal/status/2103774864742154698">Ролик к запуску founder.page</a></b><br>
 <sub><a href="https://x.com/RatheeJaisal">@RatheeJaisal</a> · ♥ 29 · <a href="https://x.com/RatheeJaisal/status/2103774864742154698">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/notdwd/status/2103995183255998633"><img src="../assets/gifs/558.gif" width="100%" alt="55-секундный имиджевый фильм"></a><br>
 <b><a href="https://x.com/notdwd/status/2103995183255998633">55-секундный имиджевый фильм</a></b><br>
@@ -680,14 +686,14 @@
 <sub><a href="https://x.com/HowDevelop">@HowDevelop</a> · ♥ 25 · <a href="https://x.com/HowDevelop/status/2103840883812733090">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sankenainai/status/2103340873773916491"><img src="../assets/gifs/560.gif" width="100%" alt="Промо сайта из нескольких предложений"></a><br>
 <b><a href="https://x.com/sankenainai/status/2103340873773916491">Промо сайта из нескольких предложений</a></b><br>
 <sub><a href="https://x.com/sankenainai">@sankenainai</a> · ♥ 25 · <a href="https://x.com/sankenainai/status/2103340873773916491">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/prasad_pilla/status/2103728953785496049"><img src="../assets/gifs/562.gif" width="100%" alt="Моушн-ролик AlanAI, собранный по сайту"></a><br>
 <b><a href="https://x.com/prasad_pilla/status/2103728953785496049">Моушн-ролик AlanAI, собранный по сайту</a></b><br>
@@ -700,14 +706,14 @@
 <sub><a href="https://x.com/zheke">@zheke</a> · ♥ 23 · <a href="https://x.com/zheke/status/2103418664854622583">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dale_vaz/status/2103290592679879074"><img src="../assets/gifs/564.gif" width="100%" alt="Анимация для Sahi Trading Terminal"></a><br>
 <b><a href="https://x.com/dale_vaz/status/2103290592679879074">Анимация для Sahi Trading Terminal</a></b><br>
 <sub><a href="https://x.com/dale_vaz">@dale_vaz</a> · ♥ 23 · <a href="https://x.com/dale_vaz/status/2103290592679879074">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/haru_jp_teacher/status/2103756206485508185"><img src="../assets/gifs/565.gif" width="100%" alt="Презентация компании из её материалов"></a><br>
 <b><a href="https://x.com/haru_jp_teacher/status/2103756206485508185">Презентация компании из её материалов</a></b><br>
@@ -720,14 +726,14 @@
 <sub><a href="https://x.com/Andriy_shkinder">@Andriy_shkinder</a> · ♥ 22 · <a href="https://x.com/Andriy_shkinder/status/2103998593421959395">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ezshine/status/2103501705698750731"><img src="../assets/gifs/569.gif" width="100%" alt="Промо AI Game Arena из одного промпта"></a><br>
 <b><a href="https://x.com/ezshine/status/2103501705698750731">Промо AI Game Arena из одного промпта</a></b><br>
 <sub><a href="https://x.com/ezshine">@ezshine</a> · ♥ 21 · <a href="https://x.com/ezshine/status/2103501705698750731">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/BuildFastWithAI/status/2108403445304844291"><img src="../assets/gifs/573.gif" width="100%" alt="Видео, где каждый кадр — функция на Rust"></a><br>
 <b><a href="https://x.com/BuildFastWithAI/status/2108403445304844291">Видео, где каждый кадр — функция на Rust</a></b><br>
@@ -740,14 +746,14 @@
 <sub><a href="https://x.com/astroboysoup">@astroboysoup</a> · ♥ 16 · <a href="https://x.com/astroboysoup/status/2104063140371861770">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/flxrnc/status/2108242454105251921"><img src="../assets/gifs/587.gif" width="100%" alt="14-секундный бесшовный UI-цикл"></a><br>
 <b><a href="https://x.com/flxrnc/status/2108242454105251921">14-секундный бесшовный UI-цикл</a></b><br>
 <sub><a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 16 · <a href="https://x.com/flxrnc/status/2108242454105251921">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sudo_kiran/status/2103761658745335993"><img src="../assets/gifs/590.gif" width="100%" alt="Видео с демо продукта"></a><br>
 <b><a href="https://x.com/sudo_kiran/status/2103761658745335993">Видео с демо продукта</a></b><br>
@@ -760,14 +766,14 @@
 <sub><a href="https://x.com/suna_gaku">@suna_gaku</a> · ♥ 14 · <a href="https://x.com/suna_gaku/status/2104026462974255167">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/otsukaroom/status/2104064557216149982"><img src="../assets/gifs/592.gif" width="100%" alt="Вертикальное видео годичной давности, перемонтированное"></a><br>
 <b><a href="https://x.com/otsukaroom/status/2104064557216149982">Вертикальное видео годичной давности, перемонтированное</a></b><br>
 <sub><a href="https://x.com/otsukaroom">@otsukaroom</a> · ♥ 14 · <a href="https://x.com/otsukaroom/status/2104064557216149982">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ystknsh/status/2102766871007436993"><img src="../assets/gifs/593.gif" width="100%" alt="Неофициальный фан-ролик BLVCKOUT"></a><br>
 <b><a href="https://x.com/ystknsh/status/2102766871007436993">Неофициальный фан-ролик BLVCKOUT</a></b><br>
@@ -780,14 +786,14 @@
 <sub><a href="https://x.com/berryxia">@berryxia</a> · ♥ 13 · <a href="https://x.com/berryxia/status/2103419787565216023">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gigabit_million/status/2104068536041959719"><img src="../assets/gifs/595.gif" width="100%" alt="Ежедневные новости о новинках Steam"></a><br>
 <b><a href="https://x.com/gigabit_million/status/2104068536041959719">Ежедневные новости о новинках Steam</a></b><br>
 <sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · ♥ 13 · <a href="https://x.com/gigabit_million/status/2104068536041959719">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/BThreeAgency/status/2103739079745827092"><img src="../assets/gifs/596.gif" width="100%" alt="Анимация разблокировки значка с одного раза"></a><br>
 <b><a href="https://x.com/BThreeAgency/status/2103739079745827092">Анимация разблокировки значка с одного раза</a></b><br>
@@ -800,14 +806,14 @@
 <sub><a href="https://x.com/babaohuang">@babaohuang</a> · ♥ 12 · <a href="https://x.com/babaohuang/status/2104052615168643461">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AISuperDomain/status/2104050789241270486"><img src="../assets/gifs/601.gif" width="100%" alt="15-секундное интро канала"></a><br>
 <b><a href="https://x.com/AISuperDomain/status/2104050789241270486">15-секундное интро канала</a></b><br>
 <sub><a href="https://x.com/AISuperDomain">@AISuperDomain</a> · ♥ 12 · <a href="https://x.com/AISuperDomain/status/2104050789241270486">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sachaarbonel/status/2103614797501673648"><img src="../assets/gifs/602.gif" width="100%" alt="Ролик к запуску продукта за два промпта"></a><br>
 <b><a href="https://x.com/sachaarbonel/status/2103614797501673648">Ролик к запуску продукта за два промпта</a></b><br>
@@ -820,14 +826,14 @@
 <sub><a href="https://x.com/VikingMango">@VikingMango</a> · ♥ 12 · <a href="https://x.com/VikingMango/status/2104011850027544802">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_trungpv/status/2104074256237932623"><img src="../assets/gifs/605.gif" width="100%" alt="Промо-ролик Mailflare"></a><br>
 <b><a href="https://x.com/_trungpv/status/2104074256237932623">Промо-ролик Mailflare</a></b><br>
 <sub><a href="https://x.com/_trungpv">@_trungpv</a> · ♥ 10 · <a href="https://x.com/_trungpv/status/2104074256237932623">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yash_mittal_dev/status/2104070199683235943"><img src="../assets/gifs/606.gif" width="100%" alt="Ролик к запуску Me As Agent"></a><br>
 <b><a href="https://x.com/yash_mittal_dev/status/2104070199683235943">Ролик к запуску Me As Agent</a></b><br>
@@ -840,14 +846,14 @@
 <sub><a href="https://x.com/iroai_ai_x">@iroai_ai_x</a> · ♥ 10 · <a href="https://x.com/iroai_ai_x/status/2104046930699718718">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/OneHung/status/2104013351521333527"><img src="../assets/gifs/608.gif" width="100%" alt="Шейдер демосцены на Shadertoy"></a><br>
 <b><a href="https://x.com/OneHung/status/2104013351521333527">Шейдер демосцены на Shadertoy</a></b><br>
 <sub><a href="https://x.com/OneHung">@OneHung</a> · ♥ 10 · <a href="https://x.com/OneHung/status/2104013351521333527">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/whatswrongbruhh/status/2104054763956695416"><img src="../assets/gifs/610.gif" width="100%" alt="2D-цикл ходьбы в After Effects"></a><br>
 <b><a href="https://x.com/whatswrongbruhh/status/2104054763956695416">2D-цикл ходьбы в After Effects</a></b><br>
@@ -860,14 +866,14 @@
 <sub><a href="https://x.com/Studio_Tora_lab">@Studio_Tora_lab</a> · ♥ 9 · <a href="https://x.com/Studio_Tora_lab/status/2104000632428302694">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0xfemyn/status/2103796337041137833"><img src="../assets/gifs/612.gif" width="100%" alt="Моушн-видео для AIsa из одного промпта"></a><br>
 <b><a href="https://x.com/0xfemyn/status/2103796337041137833">Моушн-видео для AIsa из одного промпта</a></b><br>
 <sub><a href="https://x.com/0xfemyn">@0xfemyn</a> · ♥ 9 · <a href="https://x.com/0xfemyn/status/2103796337041137833">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/en______ra/status/2104035188061986980"><img src="../assets/gifs/615.gif" width="100%" alt="Моушн-шоурил RedSeed AI"></a><br>
 <b><a href="https://x.com/en______ra/status/2104035188061986980">Моушн-шоурил RedSeed AI</a></b><br>
@@ -880,14 +886,14 @@
 <sub><a href="https://x.com/rickjcra">@rickjcra</a> · ♥ 8 · <a href="https://x.com/rickjcra/status/2104031187245392074">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/BogdanDragomir/status/2104045641538412658"><img src="../assets/gifs/618.gif" width="100%" alt="Интро для myfolio"></a><br>
 <b><a href="https://x.com/BogdanDragomir/status/2104045641538412658">Интро для myfolio</a></b><br>
 <sub><a href="https://x.com/BogdanDragomir">@BogdanDragomir</a> · ♥ 8 · <a href="https://x.com/BogdanDragomir/status/2104045641538412658">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/wani_shola/status/2103769906638459278"><img src="../assets/gifs/613.gif" width="100%" alt="Шоурил портфолио в Remotion"></a><br>
 <b><a href="https://x.com/wani_shola/status/2103769906638459278">Шоурил портфолио в Remotion</a></b><br>
@@ -900,14 +906,14 @@
 <sub><a href="https://x.com/macrohou">@macrohou</a> · ♥ 7 · <a href="https://x.com/macrohou/status/2103545787875733862">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bizibeast/status/2103696876130505124"><img src="../assets/gifs/623.gif" width="100%" alt="Продуктовое видео для Bento.surf"></a><br>
 <b><a href="https://x.com/bizibeast/status/2103696876130505124">Продуктовое видео для Bento.surf</a></b><br>
 <sub><a href="https://x.com/bizibeast">@bizibeast</a> · ♥ 7 · <a href="https://x.com/bizibeast/status/2103696876130505124">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/manuelogomigo/status/2103614667038052364"><img src="../assets/gifs/625.gif" width="100%" alt="15-секундный шоурил для flowdrive"></a><br>
 <b><a href="https://x.com/manuelogomigo/status/2103614667038052364">15-секундный шоурил для flowdrive</a></b><br>
@@ -920,14 +926,14 @@
 <sub><a href="https://x.com/iamdemetrius_">@iamdemetrius_</a> · ♥ 7 · <a href="https://x.com/iamdemetrius_/status/2103988008072745447">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kaif9998/status/2104064930345628076"><img src="../assets/gifs/633.gif" width="100%" alt="Ролик к запуску ещё не вышедшего продукта"></a><br>
 <b><a href="https://x.com/kaif9998/status/2104064930345628076">Ролик к запуску ещё не вышедшего продукта</a></b><br>
 <sub><a href="https://x.com/kaif9998">@kaif9998</a> · ♥ 6 · <a href="https://x.com/kaif9998/status/2104064930345628076">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/erina_dev_/status/2104036100016894141"><img src="../assets/gifs/634.gif" width="100%" alt="Объяснение в стиле меню à la carte"></a><br>
 <b><a href="https://x.com/erina_dev_/status/2104036100016894141">Объяснение в стиле меню à la carte</a></b><br>
@@ -940,14 +946,14 @@
 <sub><a href="https://x.com/hx831126">@hx831126</a> · ♥ 6 · <a href="https://x.com/hx831126/status/2104061687527575568">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/marklaunches/status/2103811146411041046"><img src="../assets/gifs/636.gif" width="100%" alt="Эмоциональное видео приложения из одного промпта"></a><br>
 <b><a href="https://x.com/marklaunches/status/2103811146411041046">Эмоциональное видео приложения из одного промпта</a></b><br>
 <sub><a href="https://x.com/marklaunches">@marklaunches</a> · ♥ 5 · <a href="https://x.com/marklaunches/status/2103811146411041046">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/idyeahstudio/status/2104052371039175107"><img src="../assets/gifs/638.gif" width="100%" alt="Шоурил Opus 5.5 xHigh"></a><br>
 <b><a href="https://x.com/idyeahstudio/status/2104052371039175107">Шоурил Opus 5.5 xHigh</a></b><br>
@@ -960,14 +966,14 @@
 <sub><a href="https://x.com/design_oyaji">@design_oyaji</a> · ♥ 5 · <a href="https://x.com/design_oyaji/status/2103992348535595425">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rwdaigle/status/2110908453988237507"><img src="../assets/gifs/644.gif" width="100%" alt="Видеореклама Ember"></a><br>
 <b><a href="https://x.com/rwdaigle/status/2110908453988237507">Видеореклама Ember</a></b><br>
 <sub><a href="https://x.com/rwdaigle">@rwdaigle</a> · ♥ 5 · <a href="https://x.com/rwdaigle/status/2110908453988237507">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/loicRambo/status/2103428454355980558"><img src="../assets/gifs/647.gif" width="100%" alt="Круговорот жизни в моушн-графике"></a><br>
 <b><a href="https://x.com/loicRambo/status/2103428454355980558">Круговорот жизни в моушн-графике</a></b><br>
@@ -980,14 +986,14 @@
 <sub><a href="https://x.com/DustinDavis">@DustinDavis</a> · ♥ 5 · <a href="https://x.com/DustinDavis/status/2104075537228644806">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Toarukanshiin/status/2104070145622896729"><img src="../assets/gifs/650.gif" width="100%" alt="Представление вымышленных участников в After Effects"></a><br>
 <b><a href="https://x.com/Toarukanshiin/status/2104070145622896729">Представление вымышленных участников в After Effects</a></b><br>
 <sub><a href="https://x.com/Toarukanshiin">@Toarukanshiin</a> · ♥ 5 · <a href="https://x.com/Toarukanshiin/status/2104070145622896729">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/tanabe_fragm/status/2103991501651071457"><img src="../assets/gifs/651.gif" width="100%" alt="Минутное видео о Японии для туристов"></a><br>
 <b><a href="https://x.com/tanabe_fragm/status/2103991501651071457">Минутное видео о Японии для туристов</a></b><br>
@@ -1000,14 +1006,14 @@
 <sub><a href="https://x.com/heyiammallik">@heyiammallik</a> · ♥ 5 · <a href="https://x.com/heyiammallik/status/2103837803587293397">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="../assets/gifs/707.gif" width="100%" alt="30-секундный питч-ролик из одного предложения"></a><br>
 <b><a href="https://x.com/SPEARwtf/status/2103857153308029058">30-секундный питч-ролик из одного предложения</a></b><br>
 <sub><a href="https://x.com/SPEARwtf">@SPEARwtf</a> · ♥ 5 · <a href="https://x.com/SPEARwtf/status/2103857153308029058">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sudo_kiran/status/2103486573476254201"><img src="../assets/gifs/652.gif" width="100%" alt="Объяснение продукта Distilbook"></a><br>
 <b><a href="https://x.com/sudo_kiran/status/2103486573476254201">Объяснение продукта Distilbook</a></b><br>
@@ -1020,14 +1026,14 @@
 <sub><a href="https://x.com/xiaoerzhan">@xiaoerzhan</a> · ♥ 4 · <a href="https://x.com/xiaoerzhan/status/2104076374281510985">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mafuzurrahman01/status/2104020131273957453"><img src="../assets/gifs/654.gif" width="100%" alt="Интро про автора"></a><br>
 <b><a href="https://x.com/mafuzurrahman01/status/2104020131273957453">Интро про автора</a></b><br>
 <sub><a href="https://x.com/mafuzurrahman01">@mafuzurrahman01</a> · ♥ 4 · <a href="https://x.com/mafuzurrahman01/status/2104020131273957453">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/tonytonggg/status/2104021942638674231"><img src="../assets/gifs/657.gif" width="100%" alt="15-секундный шоурил, один промпт"></a><br>
 <b><a href="https://x.com/tonytonggg/status/2104021942638674231">15-секундный шоурил, один промпт</a></b><br>
@@ -1040,14 +1046,14 @@
 <sub><a href="https://x.com/adrianduta96">@adrianduta96</a> · ♥ 4 · <a href="https://x.com/adrianduta96/status/2109187815195992248">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_Gillex/status/2104077550720798756"><img src="../assets/gifs/662.gif" width="100%" alt="Демо HookLab после «сделай лучше»"></a><br>
 <b><a href="https://x.com/_Gillex/status/2104077550720798756">Демо HookLab после «сделай лучше»</a></b><br>
 <sub><a href="https://x.com/_Gillex">@_Gillex</a> · ♥ 4 · <a href="https://x.com/_Gillex/status/2104077550720798756">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/miskinho_/status/2103847584531956105"><img src="../assets/gifs/665.gif" width="100%" alt="15-секундный шоурил для Quetzal"></a><br>
 <b><a href="https://x.com/miskinho_/status/2103847584531956105">15-секундный шоурил для Quetzal</a></b><br>
@@ -1060,14 +1066,14 @@
 <sub><a href="https://x.com/aiRobertDaily">@aiRobertDaily</a> · ♥ 4 · <a href="https://x.com/aiRobertDaily/status/2108596616756416945">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/meheret55/status/2104070201058676975"><img src="../assets/gifs/667.gif" width="100%" alt="Промо, в котором Opus сам пользовался приложением"></a><br>
 <b><a href="https://x.com/meheret55/status/2104070201058676975">Промо, в котором Opus сам пользовался приложением</a></b><br>
 <sub><a href="https://x.com/meheret55">@meheret55</a> · ♥ 4 · <a href="https://x.com/meheret55/status/2104070201058676975">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gautam_mer1/status/2103703336780530003"><img src="../assets/gifs/669.gif" width="100%" alt="30-секундное видео приложения в стиле Apple"></a><br>
 <b><a href="https://x.com/gautam_mer1/status/2103703336780530003">30-секундное видео приложения в стиле Apple</a></b><br>
@@ -1080,14 +1086,14 @@
 <sub><a href="https://x.com/hieuwu99">@hieuwu99</a> · ♥ 4 · <a href="https://x.com/hieuwu99/status/2104058977978098002">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KmAsiff/status/2103810247131549880"><img src="../assets/gifs/673.gif" width="100%" alt="Видео в стиле SaaS для сервиса проверки email"></a><br>
 <b><a href="https://x.com/KmAsiff/status/2103810247131549880">Видео в стиле SaaS для сервиса проверки email</a></b><br>
 <sub><a href="https://x.com/KmAsiff">@KmAsiff</a> · ♥ 3 · <a href="https://x.com/KmAsiff/status/2103810247131549880">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Negocios_Arg/status/2104047316370067508"><img src="../assets/gifs/675.gif" width="100%" alt="PNG сайта, превращённый в анимацию"></a><br>
 <b><a href="https://x.com/Negocios_Arg/status/2104047316370067508">PNG сайта, превращённый в анимацию</a></b><br>
@@ -1100,14 +1106,14 @@
 <sub><a href="https://x.com/rammanq">@rammanq</a> · ♥ 3 · <a href="https://x.com/rammanq/status/2103788796022034553">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chrisjdimarco/status/2103606498928808196"><img src="../assets/gifs/680.gif" width="100%" alt="Моушн-видео на тему, важную для автора"></a><br>
 <b><a href="https://x.com/chrisjdimarco/status/2103606498928808196">Моушн-видео на тему, важную для автора</a></b><br>
 <sub><a href="https://x.com/chrisjdimarco">@chrisjdimarco</a> · ♥ 3 · <a href="https://x.com/chrisjdimarco/status/2103606498928808196">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/feiflow/status/2104039666093572362"><img src="../assets/gifs/682.gif" width="100%" alt="Промо deckuse"></a><br>
 <b><a href="https://x.com/feiflow/status/2104039666093572362">Промо deckuse</a></b><br>
@@ -1120,14 +1126,14 @@
 <sub><a href="https://x.com/iamjankoch">@iamjankoch</a> · ♥ 3 · <a href="https://x.com/iamjankoch/status/2104050387888087093">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/motodachi_navi/status/2104005600975974659"><img src="../assets/gifs/685.gif" width="100%" alt="Моушн-интро для Motodachi"></a><br>
 <b><a href="https://x.com/motodachi_navi/status/2104005600975974659">Моушн-интро для Motodachi</a></b><br>
 <sub><a href="https://x.com/motodachi_navi">@motodachi_navi</a> · ♥ 3 · <a href="https://x.com/motodachi_navi/status/2104005600975974659">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ishaaqahamed/status/2103837917538107563"><img src="../assets/gifs/687.gif" width="100%" alt="Почему он хорош в моушн-дизайне — в движении"></a><br>
 <b><a href="https://x.com/Ishaaqahamed/status/2103837917538107563">Почему он хорош в моушн-дизайне — в движении</a></b><br>
@@ -1140,14 +1146,14 @@
 <sub><a href="https://x.com/VaibhavSurge">@VaibhavSurge</a> · ♥ 3 · <a href="https://x.com/VaibhavSurge/status/2104047729341342098">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/illi_gg/status/2103992612051095920"><img src="../assets/gifs/690.gif" width="100%" alt="Видео о линейке продуктов 2026 года"></a><br>
 <b><a href="https://x.com/illi_gg/status/2103992612051095920">Видео о линейке продуктов 2026 года</a></b><br>
 <sub><a href="https://x.com/illi_gg">@illi_gg</a> · ♥ 3 · <a href="https://x.com/illi_gg/status/2103992612051095920">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Mounnna/status/2103802871934497266"><img src="../assets/gifs/692.gif" width="100%" alt="Появление разбитого логотипа для PaymentForm.io"></a><br>
 <b><a href="https://x.com/Mounnna/status/2103802871934497266">Появление разбитого логотипа для PaymentForm.io</a></b><br>
@@ -1160,14 +1166,14 @@
 <sub><a href="https://x.com/xadahiya">@xadahiya</a> · ♥ 2 · <a href="https://x.com/xadahiya/status/2104051471377633400">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ito_jo/status/2104045451989454910"><img src="../assets/gifs/696.gif" width="100%" alt="Вертикальная моушн-графика под рэп"></a><br>
 <b><a href="https://x.com/ito_jo/status/2104045451989454910">Вертикальная моушн-графика под рэп</a></b><br>
 <sub><a href="https://x.com/ito_jo">@ito_jo</a> · ♥ 2 · <a href="https://x.com/ito_jo/status/2104045451989454910">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/midasavocado/status/2104019705917018536"><img src="../assets/gifs/697.gif" width="100%" alt="Видео из собственного кода"></a><br>
 <b><a href="https://x.com/midasavocado/status/2104019705917018536">Видео из собственного кода</a></b><br>
@@ -1180,14 +1186,14 @@
 <sub><a href="https://x.com/robvjourney">@robvjourney</a> · ♥ 2 · <a href="https://x.com/robvjourney/status/2103768390322237474">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DoylePatri9902/status/2104010718601191702"><img src="../assets/gifs/700.gif" width="100%" alt="Шоурил последних дизайнов"></a><br>
 <b><a href="https://x.com/DoylePatri9902/status/2104010718601191702">Шоурил последних дизайнов</a></b><br>
 <sub><a href="https://x.com/DoylePatri9902">@DoylePatri9902</a> · ♥ 2 · <a href="https://x.com/DoylePatri9902/status/2104010718601191702">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/WoCStreet/status/2104009930412019774"><img src="../assets/gifs/701.gif" width="100%" alt="Объясняющее видео для RankControl"></a><br>
 <b><a href="https://x.com/WoCStreet/status/2104009930412019774">Объясняющее видео для RankControl</a></b><br>
@@ -1200,14 +1206,14 @@
 <sub><a href="https://x.com/pensezavous">@pensezavous</a> · ♥ 2 · <a href="https://x.com/pensezavous/status/2104002680343724047">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/LorenzoElijah/status/2103987979685384385"><img src="../assets/gifs/706.gif" width="100%" alt="Демо софта в стиле самого сайта"></a><br>
 <b><a href="https://x.com/LorenzoElijah/status/2103987979685384385">Демо софта в стиле самого сайта</a></b><br>
 <sub><a href="https://x.com/LorenzoElijah">@LorenzoElijah</a> · ♥ 2 · <a href="https://x.com/LorenzoElijah/status/2103987979685384385">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sachingmt/status/2104077647206821899"><img src="../assets/gifs/708.gif" width="100%" alt="Футуристическая моушн-графика об эволюции камер"></a><br>
 <b><a href="https://x.com/sachingmt/status/2104077647206821899">Футуристическая моушн-графика об эволюции камер</a></b><br>
@@ -1220,14 +1226,14 @@
 <sub><a href="https://x.com/RiverRoadLabs">@RiverRoadLabs</a> · ♥ 2 · <a href="https://x.com/RiverRoadLabs/status/2104001423281201432">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Seanshenghao/status/2104018148550717639"><img src="../assets/gifs/739.gif" width="100%" alt="Продуктовое моушн-видео"></a><br>
 <b><a href="https://x.com/Seanshenghao/status/2104018148550717639">Продуктовое моушн-видео</a></b><br>
 <sub><a href="https://x.com/Seanshenghao">@Seanshenghao</a> · ♥ 2 · <a href="https://x.com/Seanshenghao/status/2104018148550717639">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nyattta/status/2110527117859688684"><img src="../assets/gifs/712.gif" width="100%" alt="Видео-анонс в стиле Apple"></a><br>
 <b><a href="https://x.com/nyattta/status/2110527117859688684">Видео-анонс в стиле Apple</a></b><br>
@@ -1240,14 +1246,14 @@
 <sub><a href="https://x.com/renkon40">@renkon40</a> · ♥ 1 · <a href="https://x.com/renkon40/status/2103996791343677860">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ESYdotcom/status/2103992776564322377"><img src="../assets/gifs/714.gif" width="100%" alt="Видеореклама и обложки за 30 минут"></a><br>
 <b><a href="https://x.com/ESYdotcom/status/2103992776564322377">Видеореклама и обложки за 30 минут</a></b><br>
 <sub><a href="https://x.com/ESYdotcom">@ESYdotcom</a> · ♥ 1 · <a href="https://x.com/ESYdotcom/status/2103992776564322377">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/iniyanai/status/2104204318085931054"><img src="../assets/gifs/715.gif" width="100%" alt="30-секундный моушн-ролик для Kiiwi"></a><br>
 <b><a href="https://x.com/iniyanai/status/2104204318085931054">30-секундный моушн-ролик для Kiiwi</a></b><br>
@@ -1260,14 +1266,14 @@
 <sub><a href="https://x.com/Rushtwz">@Rushtwz</a> · ♥ 1 · <a href="https://x.com/Rushtwz/status/2104038643442835749">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Anuragkuma50233/status/2104074812276748449"><img src="../assets/gifs/719.gif" width="100%" alt="Реклама Truvad"></a><br>
 <b><a href="https://x.com/Anuragkuma50233/status/2104074812276748449">Реклама Truvad</a></b><br>
 <sub><a href="https://x.com/Anuragkuma50233">@Anuragkuma50233</a> · ♥ 1 · <a href="https://x.com/Anuragkuma50233/status/2104074812276748449">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lester_tyy/status/2103733819568480587"><img src="../assets/gifs/723.gif" width="100%" alt="Витрина продукта CloudJoi"></a><br>
 <b><a href="https://x.com/lester_tyy/status/2103733819568480587">Витрина продукта CloudJoi</a></b><br>
@@ -1280,14 +1286,14 @@
 <sub><a href="https://x.com/alonso_smb">@alonso_smb</a> · ♥ 1 · <a href="https://x.com/alonso_smb/status/2104030609802952933">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/fintasys/status/2104051167932355037"><img src="../assets/gifs/728.gif" width="100%" alt="Моушн-графика о функции Weddy"></a><br>
 <b><a href="https://x.com/fintasys/status/2104051167932355037">Моушн-графика о функции Weddy</a></b><br>
 <sub><a href="https://x.com/fintasys">@fintasys</a> · ♥ 1 · <a href="https://x.com/fintasys/status/2104051167932355037">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DJAdkison/status/2104020177478394122"><img src="../assets/gifs/729.gif" width="100%" alt="Продуктовое моушн-видео для Verde"></a><br>
 <b><a href="https://x.com/DJAdkison/status/2104020177478394122">Продуктовое моушн-видео для Verde</a></b><br>
@@ -1300,14 +1306,14 @@
 <sub><a href="https://x.com/Halley_Zhu">@Halley_Zhu</a> · ♥ 1 · <a href="https://x.com/Halley_Zhu/status/2104033472616497200">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SentientMatrix/status/2105011961239113761"><img src="../assets/gifs/733.gif" width="100%" alt="Промо-ролик игры про Октоберфест"></a><br>
 <b><a href="https://x.com/SentientMatrix/status/2105011961239113761">Промо-ролик игры про Октоберфест</a></b><br>
 <sub><a href="https://x.com/SentientMatrix">@SentientMatrix</a> · ♥ 1 · <a href="https://x.com/SentientMatrix/status/2105011961239113761">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nolkeeg/status/2103841917603635633"><img src="../assets/gifs/734.gif" width="100%" alt="Моушн-видео без всяких указаний"></a><br>
 <b><a href="https://x.com/nolkeeg/status/2103841917603635633">Моушн-видео без всяких указаний</a></b><br>
@@ -1320,14 +1326,14 @@
 <sub><a href="https://x.com/seancclabs">@seancclabs</a> · ♥ 1 · <a href="https://x.com/seancclabs/status/2104048833009422669">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nestorvc/status/2104004242319253637"><img src="../assets/gifs/737.gif" width="100%" alt="Моушн-видео из одного промпта"></a><br>
 <b><a href="https://x.com/nestorvc/status/2104004242319253637">Моушн-видео из одного промпта</a></b><br>
 <sub><a href="https://x.com/nestorvc">@nestorvc</a> · ♥ 1 · <a href="https://x.com/nestorvc/status/2104004242319253637">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dannykkg/status/2104045374805770570"><img src="../assets/gifs/738.gif" width="100%" alt="Промо-ролик игры автора"></a><br>
 <b><a href="https://x.com/dannykkg/status/2104045374805770570">Промо-ролик игры автора</a></b><br>
@@ -1340,14 +1346,14 @@
 <sub><a href="https://x.com/khoahd96">@khoahd96</a> · ♥ 1 · <a href="https://x.com/khoahd96/status/2104045609879777538">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hercodeio/status/2103997372342947864"><img src="../assets/gifs/747.gif" width="100%" alt="Моушн-ролик Noddis из одного промпта"></a><br>
 <b><a href="https://x.com/hercodeio/status/2103997372342947864">Моушн-ролик Noddis из одного промпта</a></b><br>
 <sub><a href="https://x.com/hercodeio">@hercodeio</a> · ♥ 1 · <a href="https://x.com/hercodeio/status/2103997372342947864">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/tonytonggg/status/2104040744743026973"><img src="../assets/gifs/748.gif" width="100%" alt="Ролик для The Modern Shrine"></a><br>
 <b><a href="https://x.com/tonytonggg/status/2104040744743026973">Ролик для The Modern Shrine</a></b><br>
@@ -1360,14 +1366,14 @@
 <sub><a href="https://x.com/singhjp006">@singhjp006</a> · ♥ 1 · <a href="https://x.com/singhjp006/status/2104004606552682624">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Bilimfili1/status/2103743617848459762"><img src="../assets/gifs/735.gif" width="100%" alt="Моушн-видео для Motoseyir"></a><br>
 <b><a href="https://x.com/Bilimfili1/status/2103743617848459762">Моушн-видео для Motoseyir</a></b><br>
 <sub><a href="https://x.com/Bilimfili1">@Bilimfili1</a> · ♥ 0 · <a href="https://x.com/Bilimfili1/status/2103743617848459762">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/iamMXFSCHR/status/2103619221296955831"><img src="../assets/gifs/753.gif" width="100%" alt="Ролик к запуску в стиле Anthropic"></a><br>
 <b><a href="https://x.com/iamMXFSCHR/status/2103619221296955831">Ролик к запуску в стиле Anthropic</a></b><br>
@@ -1380,14 +1386,14 @@
 <sub><a href="https://x.com/DoylePatri9902">@DoylePatri9902</a> · ♥ 0 · <a href="https://x.com/DoylePatri9902/status/2103995127358214631">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SteeveDor7/status/2104027894217572848"><img src="../assets/gifs/756.gif" width="100%" alt="Ролик к запуску pixieboo"></a><br>
 <b><a href="https://x.com/SteeveDor7/status/2104027894217572848">Ролик к запуску pixieboo</a></b><br>
 <sub><a href="https://x.com/SteeveDor7">@SteeveDor7</a> · ♥ 0 · <a href="https://x.com/SteeveDor7/status/2104027894217572848">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AmitSingha89/status/2103737604277780553"><img src="../assets/gifs/760.gif" width="100%" alt="Объясняющее видео для Anuprerna"></a><br>
 <b><a href="https://x.com/AmitSingha89/status/2103737604277780553">Объясняющее видео для Anuprerna</a></b><br>
@@ -1400,14 +1406,14 @@
 <sub><a href="https://x.com/codeandrewford">@codeandrewford</a> · ♥ 0 · <a href="https://x.com/codeandrewford/status/2103992729139368157">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/vaxjc_/status/2104015930837930075"><img src="../assets/gifs/765.gif" width="100%" alt="Моушн-графика для стартапа"></a><br>
 <b><a href="https://x.com/vaxjc_/status/2104015930837930075">Моушн-графика для стартапа</a></b><br>
 <sub><a href="https://x.com/vaxjc_">@vaxjc_</a> · ♥ 0 · <a href="https://x.com/vaxjc_/status/2104015930837930075">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MajorBaguette/status/2103849602826834228"><img src="../assets/gifs/768.gif" width="100%" alt="30-секундное презентационное видео для Brieform"></a><br>
 <b><a href="https://x.com/MajorBaguette/status/2103849602826834228">30-секундное презентационное видео для Brieform</a></b><br>
@@ -1420,14 +1426,14 @@
 <sub><a href="https://x.com/vsv1020">@vsv1020</a> · ♥ 0 · <a href="https://x.com/vsv1020/status/2110550293511590243">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Mikunzit/status/2104064305360744590"><img src="../assets/gifs/772.gif" width="100%" alt="Промо-ролик GroomBoard"></a><br>
 <b><a href="https://x.com/Mikunzit/status/2104064305360744590">Промо-ролик GroomBoard</a></b><br>
 <sub><a href="https://x.com/Mikunzit">@Mikunzit</a> · ♥ 0 · <a href="https://x.com/Mikunzit/status/2104064305360744590">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mr_igor_sanz/status/2104000986981486650"><img src="../assets/gifs/773.gif" width="100%" alt="Анимация логотипа GLEA"></a><br>
 <b><a href="https://x.com/mr_igor_sanz/status/2104000986981486650">Анимация логотипа GLEA</a></b><br>
@@ -1440,14 +1446,14 @@
 <sub><a href="https://x.com/souravbhar871">@souravbhar871</a> · ♥ 0 · <a href="https://x.com/souravbhar871/status/2103711849703477361">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rhrshk/status/2104036481748947270"><img src="../assets/gifs/780.gif" width="100%" alt="Obsolescence, титульная карточка"></a><br>
 <b><a href="https://x.com/rhrshk/status/2104036481748947270">Obsolescence, титульная карточка</a></b><br>
 <sub><a href="https://x.com/rhrshk">@rhrshk</a> · ♥ 0 · <a href="https://x.com/rhrshk/status/2104036481748947270">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/juanpfgomes8/status/2104057509887553949"><img src="../assets/gifs/781.gif" width="100%" alt="Промо Locus"></a><br>
 <b><a href="https://x.com/juanpfgomes8/status/2104057509887553949">Промо Locus</a></b><br>
@@ -1460,14 +1466,14 @@
 <sub><a href="https://x.com/hercilioln">@hercilioln</a> · ♥ 0 · <a href="https://x.com/hercilioln/status/2103989762746880158">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/brunozaneli/status/2104020572460265958"><img src="../assets/gifs/783.gif" width="100%" alt="Анимация из одного промпта без правок"></a><br>
 <b><a href="https://x.com/brunozaneli/status/2104020572460265958">Анимация из одного промпта без правок</a></b><br>
 <sub><a href="https://x.com/brunozaneli">@brunozaneli</a> · ♥ 0 · <a href="https://x.com/brunozaneli/status/2104020572460265958">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Nikkio_Nepenthe/status/2104235308749627732"><img src="../assets/gifs/786.gif" width="100%" alt="Трейлер кубикового рогалита"></a><br>
 <b><a href="https://x.com/Nikkio_Nepenthe/status/2104235308749627732">Трейлер кубикового рогалита</a></b><br>
@@ -1480,14 +1486,14 @@
 <sub><a href="https://x.com/ceowinkz">@ceowinkz</a> · ♥ 0 · <a href="https://x.com/ceowinkz/status/2103647124126683602">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/toshimaru_e/status/2104018908718174258"><img src="../assets/gifs/790.gif" width="100%" alt="Стильное видео с моушн-графикой"></a><br>
 <b><a href="https://x.com/toshimaru_e/status/2104018908718174258">Стильное видео с моушн-графикой</a></b><br>
 <sub><a href="https://x.com/toshimaru_e">@toshimaru_e</a> · ♥ 0 · <a href="https://x.com/toshimaru_e/status/2104018908718174258">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/juanpfgomes8/status/2104054840649261335"><img src="../assets/gifs/791.gif" width="100%" alt="20-секундное видео о спортзале"></a><br>
 <b><a href="https://x.com/juanpfgomes8/status/2104054840649261335">20-секундное видео о спортзале</a></b><br>

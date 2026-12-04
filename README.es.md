@@ -5,8 +5,8 @@
 <h3>Lo que la gente creó con Claude Opus 5.5 y que puedes abrir y jugar</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/obras-194-6b4eff)](#-juegos)
-[![Demos](https://img.shields.io/badge/demos_en_video-620-ff7a59)](#-demos-en-video)
+[![Works](https://img.shields.io/badge/obras-195-6b4eff)](#-juegos)
+[![Demos](https://img.shields.io/badge/demos_en_video-621-ff7a59)](#-demos-en-video)
 [![Links checked](https://img.shields.io/badge/enlaces_revisados-2026--12--04-2ea44f)](#-contribuir)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -18,13 +18,13 @@
 
 </div>
 
-194 obras en línea y 620 demos en video hechas con Claude Opus 5.5, enlaces revisados el 2026-12-04. Se actualiza a diario; una ⭐ ayuda.
+195 obras en línea y 621 demos en video hechas con Claude Opus 5.5, enlaces revisados el 2026-12-04. Se actualiza a diario; una ⭐ ayuda.
 
 
 
 ## 📑 Contenido
 
-[⭐ Los más queridos](#-los-más-queridos) · [🆕 Recientes](#-recientes) · [🎮 Juegos](#-juegos) 102 · [🌍 Mundos y escenas 3D](#-mundos-y-escenas-3d) 42 · [🧰 Páginas web y herramientas](#-páginas-web-y-herramientas) 40 · [🎬 Animación y cine](#-animación-y-cine) 10 · [🎞 Motion graphics y promos](#-motion-graphics-y-promos) 223 · [📚 Explicativos y educación](#-explicativos-y-educación) 86 · [🧊 3D y simulaciones](#-3d-y-simulaciones) 82 · [🕹 Gameplay en video](#-gameplay-en-video) 76 · [🎵 Música, videoclips y cortos](#-música-videoclips-y-cortos) 153 · [🤝 Contribuir](#-contribuir)
+[⭐ Los más queridos](#-los-más-queridos) · [🆕 Recientes](#-recientes) · [🎮 Juegos](#-juegos) 103 · [🌍 Mundos y escenas 3D](#-mundos-y-escenas-3d) 42 · [🧰 Páginas web y herramientas](#-páginas-web-y-herramientas) 40 · [🎬 Animación y cine](#-animación-y-cine) 10 · [🎞 Motion graphics y promos](#-motion-graphics-y-promos) 224 · [📚 Explicativos y educación](#-explicativos-y-educación) 86 · [🧊 3D y simulaciones](#-3d-y-simulaciones) 82 · [🕹 Gameplay en video](#-gameplay-en-video) 76 · [🎵 Música, videoclips y cortos](#-música-videoclips-y-cortos) 153 · [🤝 Contribuir](#-contribuir)
 
 ## ⭐ Los más queridos
 
@@ -101,20 +101,20 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
 <sub>Un sintetizador modular de harsh noise llevado al extremo, con visuales exagerados al estilo pachinko e inspirado en la estética hiperbarroca. Totalmente parcheable, con presets aleatorizables y efectos punch-in. Hecho con Fable 5.2, Opus 5.5 y Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/glide"><img src="assets/gifs/099.gif" width="100%" alt="Glide: una barra lateral de cristal líquido para Windows"></a><br>
-<b><a href="https://github.com/Leonxlnx/glide">Glide: una barra lateral de cristal líquido para Windows</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 232 · <a href="https://x.com/LexnLin/status/2126434150089736588">▶ Video</a></sub><br>
-<sub>Una pequeña píldora en el borde de la pantalla con historial del portapapeles, botones de captura y grabación, capturas recientes, una estantería de archivos, tareas y lo que está sonando. Código abierto, hecho con Opus 5.5.</sub>
+<a href="https://github.com/ilkerzg/noise-blender"><img src="assets/gifs/812.gif" width="100%" alt="NOISE — un corto en Blender sobre una figura de porcelana"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — un corto en Blender sobre una figura de porcelana</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
+<sub>Un corto de tres minutos y medio en Blender: una figura de porcelana sale de una fábrica, cae en un foso de formas desechadas, sale trepando y cruza llanuras, ruinas, un prado y la noche hasta llegar al mar al amanecer, ya convertida en hombre. Cada decorado, plano, actuación y sonido sale de los scripts de Python del repositorio, hecho con Blender MCP, Opus 5.5 y fal MCP.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel al atardecer y en la hora azul"></a><br>
-<b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel al atardecer y en la hora azul</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
-<sub>El Mont-Saint-Michel del atardecer a la hora azul, construido íntegramente en código con three.js y renderizado offline en un cortometraje de un minuto. Hecho con Opus 5.5; el código es público.</sub>
+<a href="https://crashterra.vercel.app"><img src="assets/gifs/813.gif" width="100%" alt="CRASHTERRA — un shooter de supervivencia alienígena hecho con un solo prompt"></a><br>
+<b><a href="https://crashterra.vercel.app">CRASHTERRA — un shooter de supervivencia alienígena hecho con un solo prompt</a></b><br>
+<sub>🆕 · <a href="https://x.com/iamchuck504">@iamchuck504</a> · ♥ 385 · <a href="https://x.com/iamchuck504/status/2128353925380080013">▶ Video</a></sub><br>
+<sub>Un FPS en el que te estrellas en un planeta hostil y defiendes los restos de oleadas de criaturas. Hecho con un solo prompt en 2 horas y 40 minutos y sin archivos de recursos: terreno, nave, criaturas, armas y sonido se generan con código al cargar. Fable 5.2 orquestó, con Opus 5.5 y Astra 6.2 trabajando a su lado; TypeScript y three.js, funciona en el navegador de escritorio.</sub>
 </td>
 </tr>
 </table>
@@ -214,13 +214,13 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://sael.net/parking"><img src="assets/gifs/039.gif" width="100%" alt="Learn to Park"></a><br>
 <b><a href="https://sael.net/parking">Learn to Park</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 897 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 896 · <a href="https://x.com/RyanSael/status/2113306254647120334">▶ Video</a></sub><br>
 <sub>Un juego de three.js para practicar aparcamiento; el autor suspendió el examen de conducir tres veces y le habría gustado tener esto.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://dgreenheck.github.io/tidewater/"><img src="assets/gifs/040.gif" width="100%" alt="Tidewater"></a><br>
 <b><a href="https://dgreenheck.github.io/tidewater/">Tidewater</a></b><br>
-<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 893 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ Video</a></sub><br>
+<sub><a href="https://x.com/dangreenheck">@dangreenheck</a> · ♥ 892 · <a href="https://x.com/dangreenheck/status/2103004432786993341">▶ Video</a></sub><br>
 <sub>Un acogedor juego de pesca que nació de una demo de pueblo costero: pesca, vende y compra aparejos y piezas para el barco. Ahora usa WebGPU nativo y una pasada de optimización lo llevó de 60 a 100 FPS.</sub><br>
 <sub><a href="https://github.com/dgreenheck/tidewater">Código fuente</a></sub>
 </td>
@@ -229,7 +229,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://vice.pplx.app/"><img src="assets/gifs/041.gif" width="100%" alt="Coral City: un juego de mundo abierto en el navegador"></a><br>
 <b><a href="https://vice.pplx.app/">Coral City: un juego de mundo abierto en el navegador</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 889 · <a href="https://x.com/AravSrinivas/status/2104941391272956125">▶ Video</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 887 · <a href="https://x.com/AravSrinivas/status/2104941391272956125">▶ Video</a></sub><br>
 <sub>Perplexity Computer, con Opus 5.5, alquiló sus propias GPU, ejecutó Blender sin interfaz, hizo diseño procedural, descargó recursos y creó el audio de este juego de mundo abierto en el navegador. Unos $2,000 en créditos.</sub>
 </td>
 <td width="33%" valign="top">
@@ -249,7 +249,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/"><img src="assets/gifs/048.gif" width="100%" alt="Pixel Shanghai: Lane Radio"></a><br>
 <b><a href="https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/">Pixel Shanghai: Lane Radio</a></b><br>
-<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 754 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · ♥ 753 · <a href="https://x.com/ring_hyacinth/status/2102865595675050010">▶ Video</a></sub><br>
 <sub>El autor le dio a Opus 5.5 un viejo corto en pixel art y lo convirtió en un juego: reúne 42 recuerdos de Shanghái por la ciudad. Personajes y mapa con Nano Banana Pro, música y sonido sintetizados en vivo en la página. De una sola vez.</sub>
 </td>
 <td width="33%" valign="top">
@@ -261,7 +261,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/b42413e5-669e-4fb3-87d3-a3285567736c"><img src="assets/gifs/054.gif" width="100%" alt="Silt & Signal"></a><br>
 <b><a href="https://app.usecrayon.ai/play/b42413e5-669e-4fb3-87d3-a3285567736c">Silt & Signal</a></b><br>
-<sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 665 · <a href="https://x.com/aniketjart/status/2104373368883662850">▶ Video</a></sub><br>
+<sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 664 · <a href="https://x.com/aniketjart/status/2104373368883662850">▶ Video</a></sub><br>
 <sub>Un juego de mundo abierto de fantasía y ciencia ficción con una línea de misiones completa, 7–8 niveles e historia, aún en desarrollo. Hecho con Opus 5.5, Crayon y three.js.</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.es.md">Ver los 102 →</a></b></p>
+<p align="center"><b><a href="all/games.es.md">Ver los 103 →</a></b></p>
 
 <div align="right"><a href="#-contenido">↑ Volver al contenido</a></div>
 
@@ -362,19 +362,19 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 936 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Video</a></sub><br>
 <sub>Tres edificios procedurales llevados de los nodos de geometría de Blender a la web. Los grafos de nodos corren en vivo en three.js dentro de una ciudad procedural, con preajustes de luz y cámara; incluye código y archivos .blend.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="assets/gifs/037.gif" width="100%" alt="Theatre: una escena inspirada en Evangelion"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: una escena inspirada en Evangelion</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
 <sub>Un experimento con Three.js y WebGL basado en Neon Genesis Evangelion, hecho en unos 45 minutos con tres prompts.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="assets/gifs/042.gif" width="100%" alt="Poseidia: la ciudad de las puertas doradas"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia: la ciudad de las puertas doradas</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 869 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Video</a></sub><br>
 <sub>Un recorrido en three.js por Poseidia, la última isla superviviente de la Atlántida; el tráiler también lo hizo Opus 5.5. El autor dice que le llevó unas dos horas.</sub>
 </td>
 </tr>
@@ -423,7 +423,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Video</a></sub><br>
 <sub>Un recorrido 3D totalmente interactivo por dentro de un centro de datos de IA: sobrecarga un rack para ver cómo sus GPU reducen velocidad y sigue el calor hasta el techo. De una sola vez, 1 h 53 min, $38.99 de coste de API.</sub>
 </td>
 <td width="33%" valign="top">
@@ -449,7 +449,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="assets/gifs/081.gif" width="100%" alt="Banco de peces de profundidad (WebGPU)"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">Banco de peces de profundidad (WebGPU)</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Video</a></sub><br>
 <sub>Una simulación realista de un banco de peces bajo el agua con three.js WebGPU, con movimiento de cardumen natural.</sub>
 </td>
 <td width="33%" valign="top">
@@ -554,20 +554,20 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="http://sunset-tutorial.mengto.here.now"><img src="assets/gifs/038.gif" width="100%" alt="Landing page Sunset (con prompts)"></a><br>
 <b><a href="http://sunset-tutorial.mengto.here.now">Landing page Sunset (con prompts)</a></b><br>
-<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 898 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ Video</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 897 · <a href="https://x.com/MengTo/status/2103491024287084744">▶ Video</a></sub><br>
 <sub>Una landing page construida en directo en un tutorial de 47 minutos: Opus 5.5 trae referencias con Mobbin MCP y combina escenas de three.js en una página coherente de varias secciones. Incluye los prompts.</sub><br>
 <sub><a href="http://sunset.mengto.here.now">Full version</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://all-roads-lead-to.netlify.app"><img src="assets/gifs/043.gif" width="100%" alt="All Roads Lead To"></a><br>
 <b><a href="https://all-roads-lead-to.netlify.app">All Roads Lead To</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 866 · <a href="https://x.com/emollick/status/2117346417979384162">Publicación</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 865 · <a href="https://x.com/emollick/status/2117346417979384162">Publicación</a></sub><br>
 <sub>Mira las rutas más rápidas hacia cada ciudad de EE. UU., encuentra el lugar más justo del país para quedar y observa las «cuencas» de las ciudades más grandes. Hecho por Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://little-habitats.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Little Habitats"></a><br>
 <b><a href="https://little-habitats.vercel.app/">Little Habitats</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 823 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 824 · <a href="https://x.com/DannyLimanseta/status/2103493389778125083">▶ Video</a></sub><br>
 <sub>Un jardín diminuto que crece solo, como página web hecha con Opus 5.5.</sub>
 </td>
 </tr>
@@ -587,7 +587,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://blackhole.voxyz.ai"><img src="assets/gifs/053.gif" width="100%" alt="Black Hole Lensing Lab"></a><br>
 <b><a href="https://blackhole.voxyz.ai">Black Hole Lensing Lab</a></b><br>
-<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 683 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · ♥ 682 · <a href="https://x.com/Voxyz_ai/status/2103117246860345550">▶ Video</a></sub><br>
 <sub>Arrastra el agujero negro y el cielo de detrás se curva en arcos y en un anillo completo. Un prompt para la primera versión y luego tres rondas de pulido con equipos de 3 Agents: 5 h 28 min de principio a fin, unos $90 a precios de API.</sub>
 </td>
 </tr>
@@ -595,13 +595,13 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/799.gif" width="100%" alt="Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
 <sub>Un sintetizador modular de harsh noise llevado al extremo, con visuales exagerados al estilo pachinko e inspirado en la estética hiperbarroca. Totalmente parcheable, con presets aleatorizables y efectos punch-in. Hecho con Fable 5.2, Opus 5.5 y Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/pulsr"><img src="assets/gifs/058.gif" width="100%" alt="Pulsr"></a><br>
 <b><a href="https://github.com/0xCodez/pulsr">Pulsr</a></b><br>
-<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 607 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Video</a></sub><br>
+<sub><a href="https://x.com/0xCodez">@0xCodez</a> · ♥ 608 · <a href="https://x.com/0xCodez/status/2117329233110507981">▶ Video</a></sub><br>
 <sub>Una app de código abierto para Apple Watch inspirada en WHOOP: recuperación, esfuerzo, consejos de sueño y un coach de IA en el dispositivo. El autor dice que le llevó 2 horas con Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -621,7 +621,7 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://metrix-dashboard-rho.vercel.app/"><img src="assets/gifs/068.gif" width="100%" alt="Panel Spark Pixel"></a><br>
 <b><a href="https://metrix-dashboard-rho.vercel.app/">Panel Spark Pixel</a></b><br>
-<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 544 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Video</a></sub><br>
+<sub><a href="https://x.com/salungprastyo">@salungprastyo</a> · ♥ 545 · <a href="https://x.com/salungprastyo/status/2103015120104525942">▶ Video</a></sub><br>
 <sub>Un diseño de panel que el autor había dibujado antes, convertido en una página web funcional con Opus 5.5.</sub>
 </td>
 <td width="33%" valign="top">
@@ -674,13 +674,19 @@ Publicados en los últimos 14 días, por número de me gusta.
 <sub>Una animación pixel art en un único HTML de 470 líneas. Todos los sprites son arrays de puntos en el código; un banco de 54 peces y unas 15 especies se mueven solos con boids y máquinas de estados, en 30 colores a 320×180.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="assets/gifs/812.gif" width="100%" alt="NOISE — un corto en Blender sobre una figura de porcelana"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — un corto en Blender sobre una figura de porcelana</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
+<sub>Un corto de tres minutos y medio en Blender: una figura de porcelana sale de una fábrica, cae en un foso de formas desechadas, sale trepando y cruza llanuras, ruinas, un prado y la noche hasta llegar al mar al amanecer, ya convertida en hombre. Cada decorado, plano, actuación y sonido sale de los scripts de Python del repositorio, hecho con Blender MCP, Opus 5.5 y fal MCP.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="assets/gifs/091.gif" width="100%" alt="SwiftUI Agent Thinking Text Animations"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent Thinking Text Animations</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ Video</a></sub><br>
 <sub>184 animaciones de texto en SwiftUI hechas con Opus 5.5 para iOS, macOS, visionOS y watchOS, con el proyecto de Xcode.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="assets/gifs/092.gif" width="100%" alt="UI Morph, colorido"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, colorido</a></b><br>
@@ -690,9 +696,11 @@ Publicados en los últimos 14 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel al atardecer y en la hora azul"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel al atardecer y en la hora azul</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
 <sub>El Mont-Saint-Michel del atardecer a la hora azul, construido íntegramente en código con three.js y renderizado offline en un cortometraje de un minuto. Hecho con Opus 5.5; el código es público.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="assets/gifs/120.gif" width="100%" alt="Terror de un minuto"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">Terror de un minuto</a></b><br>
@@ -701,8 +709,6 @@ Publicados en los últimos 14 días, por número de me gusta.
 </td>
 </tr>
 </table>
-
-<p align="center"><b><a href="all/animation.es.md">Ver los 10 →</a></b></p>
 
 <div align="right"><a href="#-contenido">↑ Volver al contenido</a></div>
 
@@ -795,7 +801,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.es.md">Ver los 223 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.es.md">Ver los 224 →</a></b></p>
 
 ### 📚 Explicativos y educación
 
@@ -1165,7 +1171,7 @@ Todas las obras pertenecen a sus creadores. Este repositorio solo las indexa, co
 
 ## 📰 Novedades
 
-- **2026-12-04**: +3 obras y +0 demos en video.
+- **2026-12-04**: +4 obras y +1 demos en video.
 - **2026-12-03**: +2 obras y +0 demos en video.
 - **2026-12-02**: +10 obras y +7 demos en video.
 - **2026-12-01**: +179 obras y +613 demos en video.

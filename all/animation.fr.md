@@ -39,13 +39,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Une animation en pixel art dans un seul fichier HTML de 470 lignes. Tous les sprites sont des tableaux de points dans le code ; un banc de 54 poissons et environ 15 espèces bougent seuls grâce aux boids et à des machines à états, en 30 couleurs à 320×180.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — un court métrage Blender sur une figurine de porcelaine"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — un court métrage Blender sur une figurine de porcelaine</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Vidéo</a></sub><br>
+<sub>Un court métrage Blender de trois minutes et demie : une figurine de porcelaine est moulée en usine, tombe dans une fosse de formes mises au rebut, en ressort et traverse plaines, ruines, prairie et nuit jusqu'à la mer à l'aube, devenue un homme. Décors, plans, jeu et son viennent tous des scripts Python du dépôt, avec Blender MCP, Opus 5.5 et fal MCP.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="../assets/gifs/091.gif" width="100%" alt="SwiftUI Agent Thinking Text Animations"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent Thinking Text Animations</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ Vidéo</a></sub><br>
 <sub>184 animations de texte SwiftUI réalisées avec Opus 5.5 pour iOS, macOS, visionOS et watchOS, avec le projet Xcode.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph, en couleurs"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, en couleurs</a></b><br>
@@ -55,22 +61,16 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel au crépuscule et à l'heure bleue"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel au crépuscule et à l'heure bleue</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Vidéo</a></sub><br>
 <sub>Le Mont-Saint-Michel du crépuscule à l'heure bleue, entièrement construit en code avec three.js puis rendu hors ligne en un film d'une minute. Réalisé avec Opus 5.5 ; le code est public.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="../assets/gifs/120.gif" width="100%" alt="Horreur en une minute"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">Horreur en une minute</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ Vidéo</a></sub><br>
 <sub>Un film d'horreur d'une minute en Three.js, présenté comme la dernière minute d'une cassette retrouvée, en vue subjective caméra à l'épaule. Image et son sont tout en code ; le prompt est dans le post.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — un court métrage Blender sur une figurine de porcelaine"></a><br>
-<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — un court métrage Blender sur une figurine de porcelaine</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Vidéo</a></sub><br>
-<sub>Un court métrage Blender de trois minutes et demie : une figurine de porcelaine est moulée en usine, tombe dans une fosse de formes mises au rebut, en ressort et traverse plaines, ruines, prairie et nuit jusqu'à la mer à l'aube, devenue un homme. Décors, plans, jeu et son viennent tous des scripts Python du dépôt, avec Blender MCP, Opus 5.5 et fal MCP.</sub>
 </td>
 </tr>
 </table>

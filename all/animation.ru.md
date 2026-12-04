@@ -39,13 +39,19 @@
 <sub>Пиксельная анимация в одном HTML-файле на 470 строк. Все спрайты — массивы точек в коде; стая из 54 рыб примерно 15 видов движется сама с помощью boids и конечных автоматов, в 30 цветах при 320×180.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — короткометражка в Blender о фарфоровой фигурке"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — короткометражка в Blender о фарфоровой фигурке</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Видео</a></sub><br>
+<sub>Короткометражка в Blender на три с половиной минуты: фарфоровую фигурку штампуют на фабрике, она падает в яму с выброшенными формами, выбирается и идёт через равнины, руины, луг и ночь, пока на рассвете не выходит к морю уже человеком. Декорации, кадры, движения и звук создаются Python-скриптами из репозитория, сделано с Blender MCP, Opus 5.5 и fal MCP.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="../assets/gifs/091.gif" width="100%" alt="SwiftUI Agent Thinking Text Animations"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent Thinking Text Animations</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ Видео</a></sub><br>
 <sub>184 текстовые анимации на SwiftUI, сделанные с Opus 5.5 для iOS, macOS, visionOS и watchOS, с проектом Xcode.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph, цветной"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, цветной</a></b><br>
@@ -55,22 +61,16 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Мон-Сен-Мишель в сумерках и в синий час"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Мон-Сен-Мишель в сумерках и в синий час</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Видео</a></sub><br>
 <sub>Мон-Сен-Мишель от заката до синего часа, целиком построенный кодом на three.js и отрендеренный офлайн в минутный фильм. Сделано с Opus 5.5, исходники открыты.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="../assets/gifs/120.gif" width="100%" alt="Минутный хоррор"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">Минутный хоррор</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ Видео</a></sub><br>
 <sub>Минутный фильм ужасов на Three.js, оформленный как последняя минута найденной видеокассеты с ручной камерой от первого лица. Картинка и звук — всё код; промпт в посте.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — короткометражка в Blender о фарфоровой фигурке"></a><br>
-<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — короткометражка в Blender о фарфоровой фигурке</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Видео</a></sub><br>
-<sub>Короткометражка в Blender на три с половиной минуты: фарфоровую фигурку штампуют на фабрике, она падает в яму с выброшенными формами, выбирается и идёт через равнины, руины, луг и ночь, пока на рассвете не выходит к морю уже человеком. Декорации, кадры, движения и звук создаются Python-скриптами из репозитория, сделано с Blender MCP, Opus 5.5 и fal MCP.</sub>
 </td>
 </tr>
 </table>

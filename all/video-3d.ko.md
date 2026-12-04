@@ -155,23 +155,23 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Claude로 Unreal Engine 5.8에서 재현한 블레이드 러너 거리 장면, 전체 제작 과정 포함"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Claude로 Unreal Engine 5.8에서 재현한 블레이드 러너 거리 장면, 전체 제작 과정 포함</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/addyosmani/status/2102436416437580159"><img src="../assets/gifs/320.gif" width="100%" alt="출시일의 자전거 탄 펠리컨, Three.js"></a><br>
 <b><a href="https://x.com/addyosmani/status/2102436416437580159">출시일의 자전거 탄 펠리컨, Three.js</a></b><br>
 <sub><a href="https://x.com/addyosmani">@addyosmani</a> · ♥ 2.0k · <a href="https://x.com/addyosmani/status/2102436416437580159">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/wesbos/status/2102450119975277027"><img src="../assets/gifs/322.gif" width="100%" alt="기구 500개를 모델링한 헬스장 빌더"></a><br>
 <b><a href="https://x.com/wesbos/status/2102450119975277027">기구 500개를 모델링한 헬스장 빌더</a></b><br>
 <sub><a href="https://x.com/wesbos">@wesbos</a> · ♥ 2.0k · <a href="https://x.com/wesbos/status/2102450119975277027">▶ 영상</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/804.gif" width="100%" alt="Claude로 Unreal Engine 5.8에서 재현한 블레이드 러너 거리 장면, 전체 제작 과정 포함"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Claude로 Unreal Engine 5.8에서 재현한 블레이드 러너 거리 장면, 전체 제작 과정 포함</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/hashimoto_no14/status/2104199889207038132"><img src="../assets/gifs/370.gif" width="100%" alt="임대 평면도에서 CAD, Blender 렌더까지"></a><br>
 <b><a href="https://x.com/hashimoto_no14/status/2104199889207038132">임대 평면도에서 CAD, Blender 렌더까지</a></b><br>
-<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 879 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/hashimoto_no14">@hashimoto_no14</a> · ♥ 880 · <a href="https://x.com/hashimoto_no14/status/2104199889207038132">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -271,7 +271,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/manaimovie/status/2103138089790996843"><img src="../assets/gifs/390.gif" width="100%" alt="Tripo와 Opus 5.5만으로 만든 Blender 캐릭터"></a><br>
 <b><a href="https://x.com/manaimovie/status/2103138089790996843">Tripo와 Opus 5.5만으로 만든 Blender 캐릭터</a></b><br>
-<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 723 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/manaimovie">@manaimovie</a> · ♥ 724 · <a href="https://x.com/manaimovie/status/2103138089790996843">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2104285370951012504"><img src="../assets/gifs/400.gif" width="100%" alt="자를 수 있는 젤리 수박"></a><br>
 <b><a href="https://x.com/vib3coded/status/2104285370951012504">자를 수 있는 젤리 수박</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 643 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 644 · <a href="https://x.com/vib3coded/status/2104285370951012504">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -323,7 +323,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/xiaohua_888/status/2103037354101629157"><img src="../assets/gifs/418.gif" width="100%" alt="3시간에 2만 줄, 도쿄 3D 도시 시뮬레이터"></a><br>
 <b><a href="https://x.com/xiaohua_888/status/2103037354101629157">3시간에 2만 줄, 도쿄 3D 도시 시뮬레이터</a></b><br>
-<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 534 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/xiaohua_888">@xiaohua_888</a> · ♥ 533 · <a href="https://x.com/xiaohua_888/status/2103037354101629157">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -351,7 +351,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/luta_ai/status/2126682536508367164"><img src="../assets/gifs/806.gif" width="100%" alt="Claude Code + Blender로 이틀 만에 수정·애니메이션 가능한 캐릭터 몸과 옷 만들기"></a><br>
 <b><a href="https://x.com/luta_ai/status/2126682536508367164">Claude Code + Blender로 이틀 만에 수정·애니메이션 가능한 캐릭터 몸과 옷 만들기</a></b><br>
-<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 391 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/luta_ai">@luta_ai</a> · ♥ 407 · <a href="https://x.com/luta_ai/status/2126682536508367164">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

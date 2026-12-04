@@ -72,19 +72,19 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 936 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Video</a></sub><br>
 <sub>Drei prozedurale Gebäude, von Blender Geometry Nodes ins Web portiert. Die Node-Graphen laufen live in three.js in einer prozeduralen Stadt, mit Licht- und Kamera-Presets; Quellcode und .blend-Dateien inklusive.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: eine Szene im Evangelion-Stil"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: eine Szene im Evangelion-Stil</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Video</a></sub><br>
 <sub>Ein Three.js- und WebGL-Experiment nach Neon Genesis Evangelion, in etwa 45 Minuten mit drei Prompts entstanden.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="../assets/gifs/042.gif" width="100%" alt="Poseidia: die Stadt der goldenen Tore"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia: die Stadt der goldenen Tore</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 869 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Video</a></sub><br>
 <sub>Eine three.js-Tour durch Poseidia, die letzte erhaltene Insel von Atlantis; auch der Trailer stammt von Opus 5.5. Laut Urheber hat es etwa zwei Stunden gedauert.</sub>
 </td>
 </tr>
@@ -133,7 +133,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="../assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Video</a></sub><br>
 <sub>Ein voll interaktiver 3D-Blick in ein KI-Rechenzentrum: ein Rack überlasten und zusehen, wie die GPUs drosseln, dann der Wärme bis aufs Dach folgen. One Shot, 1 h 53 min, $38.99 API-Kosten.</sub>
 </td>
 <td width="33%" valign="top">
@@ -159,7 +159,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="../assets/gifs/081.gif" width="100%" alt="Tiefseefischschwarm (WebGPU)"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">Tiefseefischschwarm (WebGPU)</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Video</a></sub><br>
 <sub>Eine realistische Unterwasser-Simulation eines Fischschwarms in three.js WebGPU, mit natürlichem Schwarmverhalten.</sub>
 </td>
 <td width="33%" valign="top">
@@ -213,7 +213,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — ein Live-3D-Zwilling des Flughafens JFK"></a><br>
 <b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — ein Live-3D-Zwilling des Flughafens JFK</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 155 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Video</a></sub><br>
 <sub>Jedes Flugzeug ist ein echter Flug am JFK, an seiner echten Position und in echter Lackierung. Folge jedem Flug oder beobachte vom Tower aus mit dem Fernglas, mit Live-Wetter und echter Sonne; später kam Hongkong dazu. Gebaut mit Claude Opus 5.5 und Fable 5.2, läuft im Browser.</sub>
 </td>
 <td width="33%" valign="top">
@@ -281,7 +281,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — eine Chip-Megafabrik mit menschenleerem Reinraum"></a><br>
 <b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — eine Chip-Megafabrik mit menschenleerem Reinraum</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 17 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Video</a></sub><br>
 <sub>Opus 5.5 stellt sich vor, wie es in der Terafab aussieht, und lässt sie ohne Menschen im Reinraum laufen: 720 Anlagen in einer Halle, 48 EUV-Scanner und ein selbst entworfener Roboter, der defekte Module tauscht (363 Teile). Rate, wo der Engpass liegt.</sub>
 </td>
 <td width="33%" valign="top">

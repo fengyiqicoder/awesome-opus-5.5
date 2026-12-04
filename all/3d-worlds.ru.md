@@ -72,19 +72,19 @@
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 936 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ Видео</a></sub><br>
 <sub>Три процедурных здания, перенесённых из Blender geometry nodes в веб. Графы узлов работают в реальном времени в three.js внутри процедурного города, с пресетами света и камеры; исходники и файлы .blend прилагаются.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre: сцена по мотивам Евангелиона"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre: сцена по мотивам Евангелиона</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ Видео</a></sub><br>
 <sub>Эксперимент на Three.js и WebGL по Neon Genesis Evangelion, сделанный примерно за 45 минут тремя промптами.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="../assets/gifs/042.gif" width="100%" alt="Poseidia: город золотых врат"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia: город золотых врат</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 869 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ Видео</a></sub><br>
 <sub>Тур на three.js по Посейдии, последнему уцелевшему острову Атлантиды; трейлер тоже сделал Opus 5.5. По словам автора, ушло около двух часов.</sub>
 </td>
 </tr>
@@ -133,7 +133,7 @@
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="../assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ Видео</a></sub><br>
 <sub>Полностью интерактивный 3D-взгляд внутрь ИИ-дата-центра: перегрузите стойку и смотрите, как GPU сбрасывают частоты, затем проследите тепло до крыши. One shot, 1 ч 53 мин, $38.99 за API.</sub>
 </td>
 <td width="33%" valign="top">
@@ -159,7 +159,7 @@
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="../assets/gifs/081.gif" width="100%" alt="Глубоководная стая рыб (WebGPU)"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">Глубоководная стая рыб (WebGPU)</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ Видео</a></sub><br>
 <sub>Реалистичная подводная симуляция стаи рыб на three.js WebGPU с естественным стайным движением.</sub>
 </td>
 <td width="33%" valign="top">
@@ -213,7 +213,7 @@
 <td width="33%" valign="top">
 <a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — живой 3D-двойник аэропорта JFK"></a><br>
 <b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — живой 3D-двойник аэропорта JFK</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 155 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ Видео</a></sub><br>
 <sub>Каждый самолёт — реальный рейс в JFK в реальной позиции и ливрее. Можно следить за любым рейсом или смотреть с вышки в бинокль, погода и солнце настоящие; позже добавлен Гонконг. Сделано с Claude Opus 5.5 и Fable 5.2, работает в браузере.</sub>
 </td>
 <td width="33%" valign="top">
@@ -281,7 +281,7 @@
 <td width="33%" valign="top">
 <a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — чиповая мегафабрика с пустой чистой комнатой"></a><br>
 <b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — чиповая мегафабрика с пустой чистой комнатой</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 17 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ Видео</a></sub><br>
 <sub>Opus 5.5 представляет, что находится внутри Terafab, и запускает её без людей в чистой комнате: 720 установок в одном зале, 48 EUV-сканеров и спроектированный им робот для замены сломанных модулей (363 детали). Угадайте, где узкое место.</sub>
 </td>
 <td width="33%" valign="top">

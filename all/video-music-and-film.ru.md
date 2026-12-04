@@ -111,7 +111,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pleometric/status/2102572941699354900"><img src="../assets/gifs/172.gif" width="100%" alt="Его воображаемая лента TikTok, анимированная"></a><br>
 <b><a href="https://x.com/pleometric/status/2102572941699354900">Его воображаемая лента TikTok, анимированная</a></b><br>
-<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.7k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.8k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -371,7 +371,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nickwalton00/status/2102774951434695083"><img src="../assets/gifs/374.gif" width="100%" alt="История из AI Dungeon, анимированная"></a><br>
 <b><a href="https://x.com/nickwalton00/status/2102774951434695083">История из AI Dungeon, анимированная</a></b><br>
-<sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 867 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 866 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -397,13 +397,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="Лирик-видео на Runaway"></a><br>
 <b><a href="https://x.com/blueemi99/status/2104323319365275785">Лирик-видео на Runaway</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 772 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="Хоррор-короткометражка, где каждый кадр — код: Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">Хоррор-короткометражка, где каждый кадр — код: Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 747 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 748 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -437,7 +437,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Hesamation/status/2103535326325055843"><img src="../assets/gifs/397.gif" width="100%" alt="Партитура для скрипки с анимацией"></a><br>
 <b><a href="https://x.com/Hesamation/status/2103535326325055843">Партитура для скрипки с анимацией</a></b><br>
-<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 685 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 686 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -451,7 +451,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102717699600368045"><img src="../assets/gifs/411.gif" width="100%" alt="Claude's Plan"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102717699600368045">Claude's Plan</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 576 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 577 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -463,7 +463,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="Анимация в стиле мультфильмов 90-х за 8 часов"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">Анимация в стиле мультфильмов 90-х за 8 часов</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 491 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -477,7 +477,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="Аниме-репортёр, вмонтированный в настоящий влог с прогулки, без ИИ-генерации видео"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">Аниме-репортёр, вмонтированный в настоящий влог с прогулки, без ИИ-генерации видео</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 462 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 463 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -523,7 +523,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/goodside/status/2102884238576296179"><img src="../assets/gifs/446.gif" width="100%" alt="Найденные записи из Закулисья плохого ИИ-арта"></a><br>
 <b><a href="https://x.com/goodside/status/2102884238576296179">Найденные записи из Закулисья плохого ИИ-арта</a></b><br>
-<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 332 · <a href="https://x.com/goodside/status/2102884238576296179">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 331 · <a href="https://x.com/goodside/status/2102884238576296179">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -551,7 +551,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/thoughtcrime___/status/2104231930120249410"><img src="../assets/gifs/458.gif" width="100%" alt="Клип о «Вояджере-1»"></a><br>
 <b><a href="https://x.com/thoughtcrime___/status/2104231930120249410">Клип о «Вояджере-1»</a></b><br>
-<sub><a href="https://x.com/thoughtcrime___">@thoughtcrime___</a> · ♥ 253 · <a href="https://x.com/thoughtcrime___/status/2104231930120249410">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/thoughtcrime___">@thoughtcrime___</a> · ♥ 254 · <a href="https://x.com/thoughtcrime___/status/2104231930120249410">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -571,7 +571,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt="«I am actually scared of linear algebra», музыкальный клип"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">«I am actually scared of linear algebra», музыкальный клип</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 187 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -603,7 +603,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gandamu_ml/status/2103116003689550013"><img src="../assets/gifs/483.gif" width="100%" alt="Пиксельное демо для Nightcall"></a><br>
 <b><a href="https://x.com/gandamu_ml/status/2103116003689550013">Пиксельное демо для Nightcall</a></b><br>
-<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 165 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 164 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -683,7 +683,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/jackfriks/status/2103525576912855363"><img src="../assets/gifs/519.gif" width="100%" alt="Мини-фильм за 20 минут на Max"></a><br>
 <b><a href="https://x.com/jackfriks/status/2103525576912855363">Мини-фильм за 20 минут на Max</a></b><br>
-<sub><a href="https://x.com/jackfriks">@jackfriks</a> · ♥ 71 · <a href="https://x.com/jackfriks/status/2103525576912855363">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/jackfriks">@jackfriks</a> · ♥ 69 · <a href="https://x.com/jackfriks/status/2103525576912855363">▶ Видео</a></sub><br>
 
 </td>
 </tr>

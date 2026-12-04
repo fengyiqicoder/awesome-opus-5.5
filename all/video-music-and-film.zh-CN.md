@@ -111,7 +111,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pleometric/status/2102572941699354900"><img src="../assets/gifs/172.gif" width="100%" alt="它想象中自己的 TikTok 首页"></a><br>
 <b><a href="https://x.com/pleometric/status/2102572941699354900">它想象中自己的 TikTok 首页</a></b><br>
-<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.7k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 3.8k · <a href="https://x.com/pleometric/status/2102572941699354900">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -371,7 +371,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nickwalton00/status/2102774951434695083"><img src="../assets/gifs/374.gif" width="100%" alt="把 AI Dungeon 故事做成动画"></a><br>
 <b><a href="https://x.com/nickwalton00/status/2102774951434695083">把 AI Dungeon 故事做成动画</a></b><br>
-<sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 867 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/nickwalton00">@nickwalton00</a> · ♥ 866 · <a href="https://x.com/nickwalton00/status/2102774951434695083">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -397,13 +397,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/blueemi99/status/2104323319365275785"><img src="../assets/gifs/385.gif" width="100%" alt="《Runaway》歌词视频"></a><br>
 <b><a href="https://x.com/blueemi99/status/2104323319365275785">《Runaway》歌词视频</a></b><br>
-<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 772 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/blueemi99">@blueemi99</a> · ♥ 773 · <a href="https://x.com/blueemi99/status/2104323319365275785">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aygramm_/status/2127077001861406746"><img src="../assets/gifs/803.gif" width="100%" alt="每一帧都是代码的恐怖短片：没有摄像机、没有 Blender、没有 AI 视频，只用 Opus 5.5 × three.js"></a><br>
 <b><a href="https://x.com/Aygramm_/status/2127077001861406746">每一帧都是代码的恐怖短片：没有摄像机、没有 Blender、没有 AI 视频，只用 Opus 5.5 × three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 747 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aygramm_">@Aygramm_</a> · ♥ 748 · <a href="https://x.com/Aygramm_/status/2127077001861406746">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -437,7 +437,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Hesamation/status/2103535326325055843"><img src="../assets/gifs/397.gif" width="100%" alt="它作的小提琴曲和配套动画"></a><br>
 <b><a href="https://x.com/Hesamation/status/2103535326325055843">它作的小提琴曲和配套动画</a></b><br>
-<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 685 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Hesamation">@Hesamation</a> · ♥ 686 · <a href="https://x.com/Hesamation/status/2103535326325055843">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -451,7 +451,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2102717699600368045"><img src="../assets/gifs/411.gif" width="100%" alt="《Claude's Plan》一次做成的短片"></a><br>
 <b><a href="https://x.com/chetaslua/status/2102717699600368045">《Claude's Plan》一次做成的短片</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 576 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 577 · <a href="https://x.com/chetaslua/status/2102717699600368045">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -463,7 +463,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/scheemunai/status/2102788223835463902"><img src="../assets/gifs/423.gif" width="100%" alt="8 小时做的 90 年代卡通动画"></a><br>
 <b><a href="https://x.com/scheemunai/status/2102788223835463902">8 小时做的 90 年代卡通动画</a></b><br>
-<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 491 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/scheemunai">@scheemunai</a> · ♥ 490 · <a href="https://x.com/scheemunai/status/2102788223835463902">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -477,7 +477,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/802.gif" width="100%" alt="把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 462 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 463 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -523,7 +523,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/goodside/status/2102884238576296179"><img src="../assets/gifs/446.gif" width="100%" alt="后室里的失败 AI 测试图"></a><br>
 <b><a href="https://x.com/goodside/status/2102884238576296179">后室里的失败 AI 测试图</a></b><br>
-<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 332 · <a href="https://x.com/goodside/status/2102884238576296179">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 331 · <a href="https://x.com/goodside/status/2102884238576296179">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -551,7 +551,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/thoughtcrime___/status/2104231930120249410"><img src="../assets/gifs/458.gif" width="100%" alt="旅行者 1 号的 MV"></a><br>
 <b><a href="https://x.com/thoughtcrime___/status/2104231930120249410">旅行者 1 号的 MV</a></b><br>
-<sub><a href="https://x.com/thoughtcrime___">@thoughtcrime___</a> · ♥ 253 · <a href="https://x.com/thoughtcrime___/status/2104231930120249410">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/thoughtcrime___">@thoughtcrime___</a> · ♥ 254 · <a href="https://x.com/thoughtcrime___/status/2104231930120249410">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -571,7 +571,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="../assets/gifs/472.gif" width="100%" alt="《我真的怕线性代数》MV"></a><br>
 <b><a href="https://x.com/doubleunplussed/status/2103697580421181894">《我真的怕线性代数》MV</a></b><br>
-<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 187 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/doubleunplussed">@doubleunplussed</a> · ♥ 188 · <a href="https://x.com/doubleunplussed/status/2103697580421181894">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -603,7 +603,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gandamu_ml/status/2103116003689550013"><img src="../assets/gifs/483.gif" width="100%" alt="给《Nightcall》配的像素实时演示"></a><br>
 <b><a href="https://x.com/gandamu_ml/status/2103116003689550013">给《Nightcall》配的像素实时演示</a></b><br>
-<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 165 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gandamu_ml">@gandamu_ml</a> · ♥ 164 · <a href="https://x.com/gandamu_ml/status/2103116003689550013">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -683,7 +683,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/jackfriks/status/2103525576912855363"><img src="../assets/gifs/519.gif" width="100%" alt="Max 档 20 分钟做的迷你短片"></a><br>
 <b><a href="https://x.com/jackfriks/status/2103525576912855363">Max 档 20 分钟做的迷你短片</a></b><br>
-<sub><a href="https://x.com/jackfriks">@jackfriks</a> · ♥ 71 · <a href="https://x.com/jackfriks/status/2103525576912855363">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/jackfriks">@jackfriks</a> · ♥ 69 · <a href="https://x.com/jackfriks/status/2103525576912855363">▶ 视频</a></sub><br>
 
 </td>
 </tr>

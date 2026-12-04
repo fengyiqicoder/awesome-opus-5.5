@@ -72,19 +72,19 @@
 <td width="33%" valign="top">
 <a href="https://proceduralbuildings.chirostudio.xyz/"><img src="../assets/gifs/036.gif" width="100%" alt="Procedural Building Configurator"></a><br>
 <b><a href="https://proceduralbuildings.chirostudio.xyz/">Procedural Building Configurator</a></b><br>
-<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 937 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/chirovisuals">@chirovisuals</a> · ♥ 936 · <a href="https://x.com/chirovisuals/status/2104548658171834749">▶ 影片</a></sub><br>
 <sub>把三棟程序化建築從 Blender 幾何節點移植到網頁。節點圖在 three.js 裡即時運算，放在程序化城市中，有燈光和鏡頭預設；附原始碼和 .blend 檔。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://theatre-fawn.vercel.app/"><img src="../assets/gifs/037.gif" width="100%" alt="Theatre：EVA 主題場景"></a><br>
 <b><a href="https://theatre-fawn.vercel.app/">Theatre：EVA 主題場景</a></b><br>
-<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 927 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LuisBizarro">@LuisBizarro</a> · ♥ 926 · <a href="https://x.com/LuisBizarro/status/2104780688113455342">▶ 影片</a></sub><br>
 <sub>以《新世紀福音戰士》為題的 Three.js 與 WebGL 實驗，三句提示詞、約 45 分鐘做成。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://poseidia.vercel.app/"><img src="../assets/gifs/042.gif" width="100%" alt="Poseidia：黃金之門之城"></a><br>
 <b><a href="https://poseidia.vercel.app/">Poseidia：黃金之門之城</a></b><br>
-<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 870 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 869 · <a href="https://x.com/DannyLimanseta/status/2103169095034400772">▶ 影片</a></sub><br>
 <sub>用 three.js 遊覽亞特蘭提斯最後倖存的島嶼 Poseidia；預告片也是 Opus 5.5 做的。作者說大約花了兩小時。</sub>
 </td>
 </tr>
@@ -133,7 +133,7 @@
 <td width="33%" valign="top">
 <a href="https://datacenter.lab.sael.net"><img src="../assets/gifs/066.gif" width="100%" alt="Inside an AI Data Center"></a><br>
 <b><a href="https://datacenter.lab.sael.net">Inside an AI Data Center</a></b><br>
-<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 556 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 555 · <a href="https://x.com/RyanSael/status/2102740041621762166">▶ 影片</a></sub><br>
 <sub>完全可互動的 AI 資料中心 3D 內部：讓機櫃過載，看 GPU 降頻，再跟著熱氣從屋頂散出。一次完成，1 小時 53 分，API 費用 $38.99。</sub>
 </td>
 <td width="33%" valign="top">
@@ -159,7 +159,7 @@
 <td width="33%" valign="top">
 <a href="https://threejs-fish.vercel.app/"><img src="../assets/gifs/081.gif" width="100%" alt="深海魚群（WebGPU）"></a><br>
 <b><a href="https://threejs-fish.vercel.app/">深海魚群（WebGPU）</a></b><br>
-<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 376 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/xingor_dev">@xingor_dev</a> · ♥ 375 · <a href="https://x.com/xingor_dev/status/2104170801205567960">▶ 影片</a></sub><br>
 <sub>用 three.js WebGPU 做的寫實水下魚群模擬，群游動作自然。</sub>
 </td>
 <td width="33%" valign="top">
@@ -213,7 +213,7 @@
 <td width="33%" valign="top">
 <a href="https://jfk-live-3d.jfk-live-3d.workers.dev/"><img src="../assets/gifs/808.gif" width="100%" alt="JFK Live 3D — 甘迺迪機場即時 3D 分身"></a><br>
 <b><a href="https://jfk-live-3d.jfk-live-3d.workers.dev/">JFK Live 3D — 甘迺迪機場即時 3D 分身</a></b><br>
-<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 154 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/KevinVaghasiya5">@KevinVaghasiya5</a> · ♥ 155 · <a href="https://x.com/KevinVaghasiya5/status/2127390984183095364">▶ 影片</a></sub><br>
 <sub>每架飛機都是 JFK 的真實航班，位置和塗裝都是真的。可以跟拍任一航班、在塔台用望遠鏡看，天氣和太陽也是即時的；後來還加了香港。用 Claude Opus 5.5 和 Fable 5.2 製作，瀏覽器就能開。</sub>
 </td>
 <td width="33%" valign="top">
@@ -281,7 +281,7 @@
 <td width="33%" valign="top">
 <a href="http://airsup.ai/lab/terafab-inside"><img src="../assets/gifs/814.gif" width="100%" alt="Terafab Inside — 無人潔淨室裡的晶片巨廠"></a><br>
 <b><a href="http://airsup.ai/lab/terafab-inside">Terafab Inside — 無人潔淨室裡的晶片巨廠</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 13 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 17 · <a href="https://x.com/konstantinsaifo/status/2128389435846799710">▶ 影片</a></sub><br>
 <sub>Opus 5.5 想像 Terafab 內部的樣子，並讓它在無人的潔淨室裡運轉：一個廳裡 720 台設備、48 台 EUV 曝光機，還有它設計的換壞模組機器人（363 個零件）。猜猜瓶頸在哪。</sub>
 </td>
 <td width="33%" valign="top">

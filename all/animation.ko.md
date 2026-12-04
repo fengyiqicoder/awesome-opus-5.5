@@ -39,13 +39,19 @@
 <sub>470줄짜리 HTML 파일 하나로 만든 픽셀 애니메이션. 모든 스프라이트는 코드 속 점 배열이며, 물고기 54마리 떼와 약 15종이 boids와 상태 기계로 스스로 움직입니다. 320×180, 30색.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — 도자기 인형이 바다로 가는 Blender 단편"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — 도자기 인형이 바다로 가는 Blender 단편</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 영상</a></sub><br>
+<sub>3분 30초 분량의 Blender 단편입니다. 공장에서 찍혀 나온 도자기 인형이 버려진 도형들의 구덩이에 떨어졌다가 기어 나와 평원, 폐허, 초원, 밤을 지나 새벽 바다에 이르러 사람이 됩니다. 세트, 숏, 연기, 사운드는 모두 저장소의 Python 스크립트로 만들었고 Blender MCP, Opus 5.5, fal MCP를 썼습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="../assets/gifs/091.gif" width="100%" alt="SwiftUI Agent Thinking Text Animations"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent Thinking Text Animations</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ 영상</a></sub><br>
 <sub>Opus 5.5로 만든 iOS, macOS, visionOS, watchOS용 SwiftUI 텍스트 애니메이션 184개. Xcode 프로젝트 포함.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph, 컬러풀"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, 컬러풀</a></b><br>
@@ -55,22 +61,16 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel — 해질녘과 블루아워의 몽생미셸</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ 영상</a></sub><br>
 <sub>해질녘부터 블루아워까지의 몽생미셸을 three.js 코드만으로 만들고 1분짜리 영상으로 오프라인 렌더링했습니다. Opus 5.5로 만들었고 소스가 공개되어 있습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="../assets/gifs/120.gif" width="100%" alt="1분 호러"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">1분 호러</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ 영상</a></sub><br>
 <sub>Three.js로 만든 1분짜리 호러 영화. 발견된 비디오테이프의 마지막 1분을 핸드헬드 1인칭으로 담았습니다. 영상과 소리 모두 코드이며, 프롬프트는 게시물에 있습니다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — 도자기 인형이 바다로 가는 Blender 단편"></a><br>
-<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — 도자기 인형이 바다로 가는 Blender 단편</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ 영상</a></sub><br>
-<sub>3분 30초 분량의 Blender 단편입니다. 공장에서 찍혀 나온 도자기 인형이 버려진 도형들의 구덩이에 떨어졌다가 기어 나와 평원, 폐허, 초원, 밤을 지나 새벽 바다에 이르러 사람이 됩니다. 세트, 숏, 연기, 사운드는 모두 저장소의 Python 스크립트로 만들었고 Blender MCP, Opus 5.5, fal MCP를 썼습니다.</sub>
 </td>
 </tr>
 </table>

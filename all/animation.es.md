@@ -39,13 +39,19 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Una animación pixel art en un único HTML de 470 líneas. Todos los sprites son arrays de puntos en el código; un banco de 54 peces y unas 15 especies se mueven solos con boids y máquinas de estados, en 30 colores a 320×180.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — un corto en Blender sobre una figura de porcelana"></a><br>
+<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — un corto en Blender sobre una figura de porcelana</a></b><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 444 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
+<sub>Un corto de tres minutos y medio en Blender: una figura de porcelana sale de una fábrica, cae en un foso de formas desechadas, sale trepando y cruza llanuras, ruinas, un prado y la noche hasta llegar al mar al amanecer, ya convertida en hombre. Cada decorado, plano, actuación y sonido sale de los scripts de Python del repositorio, hecho con Blender MCP, Opus 5.5 y fal MCP.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations"><img src="../assets/gifs/091.gif" width="100%" alt="SwiftUI Agent Thinking Text Animations"></a><br>
 <b><a href="https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations">SwiftUI Agent Thinking Text Animations</a></b><br>
 <sub><a href="https://x.com/amos_gyamfi">@amos_gyamfi</a> · ♥ 294 · <a href="https://x.com/amos_gyamfi/status/2104216792877154656">▶ Video</a></sub><br>
 <sub>184 animaciones de texto en SwiftUI hechas con Opus 5.5 para iOS, macOS, visionOS y watchOS, con el proyecto de Xcode.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427"><img src="../assets/gifs/092.gif" width="100%" alt="UI Morph, colorido"></a><br>
 <b><a href="https://gist.github.com/remorses/3d467b50a0519ef7859823046dc9c427">UI Morph, colorido</a></b><br>
@@ -55,22 +61,16 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mont-saint-michel"><img src="../assets/gifs/811.gif" width="100%" alt="Mont Saint-Michel al atardecer y en la hora azul"></a><br>
 <b><a href="https://github.com/Leonxlnx/mont-saint-michel">Mont Saint-Michel al atardecer y en la hora azul</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 190 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 193 · <a href="https://x.com/LexnLin/status/2128153123193495954">▶ Video</a></sub><br>
 <sub>El Mont-Saint-Michel del atardecer a la hora azul, construido íntegramente en código con three.js y renderizado offline en un cortometraje de un minuto. Hecho con Opus 5.5; el código es público.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre"><img src="../assets/gifs/120.gif" width="100%" alt="Terror de un minuto"></a><br>
 <b><a href="https://claude.ai/artifact/Fpv9AhZFCPNUG5SpsEQSre">Terror de un minuto</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 102 · <a href="https://x.com/akakuma0219/status/2105628049169658335">▶ Video</a></sub><br>
 <sub>Una película de terror de un minuto en Three.js, planteada como el último minuto de una cinta de vídeo encontrada, en primera persona y cámara en mano. Imagen y sonido son código; el prompt está en la publicación.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/ilkerzg/noise-blender"><img src="../assets/gifs/812.gif" width="100%" alt="NOISE — un corto en Blender sobre una figura de porcelana"></a><br>
-<b><a href="https://github.com/ilkerzg/noise-blender">NOISE — un corto en Blender sobre una figura de porcelana</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 29 · <a href="https://x.com/ailker/status/2128287911657247095">▶ Video</a></sub><br>
-<sub>Un corto de tres minutos y medio en Blender: una figura de porcelana sale de una fábrica, cae en un foso de formas desechadas, sale trepando y cruza llanuras, ruinas, un prado y la noche hasta llegar al mar al amanecer, ya convertida en hombre. Cada decorado, plano, actuación y sonido sale de los scripts de Python del repositorio, hecho con Blender MCP, Opus 5.5 y fal MCP.</sub>
 </td>
 </tr>
 </table>
