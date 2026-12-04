@@ -1,0 +1,73 @@
+# Opus List
+
+> A hand-checked index of 195 live works and 621 video demos that 626 creators built with Claude Opus 5.5 (Anthropic, released 2026-09-22): browser games, 3D worlds, web tools and code-driven films. Every link is opened before it is added; updated every 12 hours. Last updated 2026-12-04.
+
+Each work has a detail page with the creator, the live link, the original X post, like count and a GIF preview. The site is available in 10 languages (/zh/, /zh-tw/, /ja/, /ko/, /es/, /pt/, /fr/, /de/, /ru/). Source list: https://github.com/fengyiqicoder/awesome-opus-5.5
+
+## Sections
+
+- [Games](https://opuslist.000ooo.ooo/games/): 103 entries
+- [3D Worlds & Scenes](https://opuslist.000ooo.ooo/3d-worlds/): 42 entries
+- [Web Pages & Tools](https://opuslist.000ooo.ooo/web-and-tools/): 40 entries
+- [Animation & Film](https://opuslist.000ooo.ooo/animation/): 10 entries
+- [Motion Graphics & Promos](https://opuslist.000ooo.ooo/video-motion-graphics/): 224 entries
+- [Explainers & Education](https://opuslist.000ooo.ooo/video-explainers/): 86 entries
+- [3D & Simulations](https://opuslist.000ooo.ooo/video-3d/): 82 entries
+- [Gameplay Videos](https://opuslist.000ooo.ooo/video-gameplay/): 76 entries
+- [Music, MVs & Short Films](https://opuslist.000ooo.ooo/video-music-and-film/): 153 entries
+
+## Facts
+
+- What is Claude Opus 5.5? Claude Opus 5.5 is an AI model from Anthropic, released on 2026-09-22. Within days people used it to build complete browser games, 3D worlds, tools and code-driven films from prompts. Opus List tracks them: 195 live works and 621 video demos from 626 creators so far.
+- What have people built with Claude Opus 5.5? By section: Games 103, 3D Worlds & Scenes 42, Web Pages & Tools 40, Animation & Film 10, Motion Graphics & Promos 224, Explainers & Education 86, 3D & Simulations 82, Gameplay Videos 76, Music, MVs & Short Films 153. The most-liked entry is HackerTube by @karpathy, with 52,942 likes on X.
+- How much does it cost to build something with Claude Opus 5.5? It varies a lot. Creators report everything from a single prompt finished in minutes to Agent runs that went on for many hours; where a creator posted the time or cost, it is in their original post, linked from every card.
+- Where can I find the prompts behind these works? Some creators shared their prompts in the original post or in their own replies. Every card links to the original post.
+- How is the list checked and updated? Every link is opened before it is added. The list refreshes every 12 hours with new works and current like counts from X, and anyone can submit a work on GitHub.
+
+## Most-liked works
+
+- [HackerTube](https://opuslist.000ooo.ooo/w/hackertube/): by @karpathy, 52,942 likes, Web Pages & Tools. A video site built from 43M Hacker News comments over 20 years, filtered down to 6,454 videos people keep recommending. No login; the creator says it took about 2 hours with Opus 5.5.
+- [usaciv: the United States as a strategy game](https://opuslist.000ooo.ooo/w/usaciv-the-united-states-as-a-strategy-game/): by @karpathy, 29,575 likes, Games. A Civilization-style map of the US filled with real data. Opus 5.5 pulled and reconciled 31 public sources (Census, BEA, BLS, NOAA, FAA and more) onto one 25 km hex grid over 7 hours and 45K lines of code.
+- [Warehouse software that plays like a strategy game](https://opuslist.000ooo.ooo/w/warehouse-software-that-plays-like-a-strategy-game/): by @DilumSanjaya, 25,436 likes, Motion Graphics & Promos.
+- [A cow that runs on its udder](https://opuslist.000ooo.ooo/w/a-cow-that-runs-on-its-udder/): by @AIMind_Ai, 24,662 likes, Music, MVs & Short Films.
+- [A 15-second motion-design showreel from one prompt](https://opuslist.000ooo.ooo/w/a-15-second-motion-design-showreel-from-one/): by @stephanlivera, 17,240 likes, Motion Graphics & Promos.
+- [The Little Prince: Across the Stars](https://opuslist.000ooo.ooo/w/the-little-prince-across-the-stars/): by @Saccc_c, 17,222 likes, Games. A 3D story game that turns every planet in The Little Prince into an explorable scene. Built over 16 days with Opus 5.5, Tripo and Blender.
+- [An overnight film from a prompt and a moodboard](https://opuslist.000ooo.ooo/w/an-overnight-film-from-a-prompt-and-a/): by @anabology, 16,512 likes, Music, MVs & Short Films.
+- [The Plane of Focus: an interactive lens lab](https://opuslist.000ooo.ooo/w/the-plane-of-focus-an-interactive-lens-lab/): by @RyanSael, 16,362 likes, Web Pages & Tools. An interactive lens lab that explains camera focus: turn the focus ring and watch the glass elements shift the sharp plane through the scene. One shot, 1 h 26 min, $25.66 in API cost.
+- [A full original game in 24 hours](https://opuslist.000ooo.ooo/w/a-full-original-game-in-24-hours/): by @xikhar, 15,792 likes, Gameplay Videos.
+- [Learn Arduino: interactive 3D lessons](https://opuslist.000ooo.ooo/w/learn-arduino-interactive-3d-lessons/): by @DilumSanjaya, 14,586 likes, Web Pages & Tools. An interactive 3D Arduino course that walks beginners through one circuit at a time, made with Opus 5.5.
+- [UI motion design, all in code](https://opuslist.000ooo.ooo/w/ui-motion-design-all-in-code/): by @twoclipping, 12,888 likes, Motion Graphics & Promos.
+- [A music video from 5 minutes of talking and 12 hours of Claude](https://opuslist.000ooo.ooo/w/a-music-video-from-5-minutes-of-talking/): by @donaldjewkes, 11,345 likes, Music, MVs & Short Films.
+- [Gigacity](https://opuslist.000ooo.ooo/w/gigacity/): by @RyanSael, 11,292 likes, 3D Worlds & Scenes. An endless, fully procedural city running in the browser on WebGPU. The creator says 100% of the code was written by Opus 5.5.
+- [A field of physics, audited by machine](https://opuslist.000ooo.ooo/w/a-field-of-physics-audited-by-machine/): by @CJHandmer, 10,494 likes, Web Pages & Tools. The creator had Opus 5.5 audit theoretical astrophysics: about 150,000 papers indexed, 50,000 audited, and nearly 1,000 major, widely cited errors found. The results are a browsable site with .md context files.
+- [A world in orbit, pure JS](https://opuslist.000ooo.ooo/w/a-world-in-orbit-pure-js/): by @devteamdrew, 9,854 likes, Music, MVs & Short Films.
+- [The Clodyssey](https://opuslist.000ooo.ooo/w/the-clodyssey/): by @anabology, 9,728 likes, Music, MVs & Short Films.
+- [Pixel-art animation of a neural network training](https://opuslist.000ooo.ooo/w/pixel-art-animation-of-a-neural-network-training/): by @DotCSV, 9,325 likes, Explainers & Education.
+- [A browser 3D game, third iteration](https://opuslist.000ooo.ooo/w/a-browser-3d-game-third-iteration/): by @xikhar, 8,920 likes, Gameplay Videos.
+- [A buildable LEGO Microduck](https://opuslist.000ooo.ooo/w/a-buildable-lego-microduck/): by @victormustar, 8,635 likes, 3D & Simulations.
+- [Raptor 3 rocket engine you can take apart](https://opuslist.000ooo.ooo/w/raptor-3-rocket-engine-you-can-take-apart/): by @konstantinsaifo, 8,377 likes, Web Pages & Tools. An interactive Raptor 3 in the browser: cut it open, follow the oxygen and methane through both turbopumps, then throttle it and watch the shock diamonds move.
+- [How the Tesla Roadster could fly](https://opuslist.000ooo.ooo/w/how-the-tesla-roadster-could-fly/): by @enes_code, 8,320 likes, Explainers & Education.
+- [Call of Duty: World at War zombies map, ported to the web](https://opuslist.000ooo.ooo/w/call-of-duty-world-at-war-zombies-map/): by @p_e_cooper, 7,719 likes, Gameplay Videos.
+- [Attack on Titan in Minecraft, multiplayer](https://opuslist.000ooo.ooo/w/attack-on-titan-in-minecraft-multiplayer/): by @nicksaraev, 6,858 likes, Gameplay Videos.
+- [A portfolio site from 3 prompts](https://opuslist.000ooo.ooo/w/a-portfolio-site-from-3-prompts/): by @cambreedesigns, 6,568 likes, Motion Graphics & Promos.
+- [Sakura River Valley](https://opuslist.000ooo.ooo/w/sakura-river-valley/): by @MengTo, 6,557 likes, 3D Worlds & Scenes. A playable boat ride through Japanese landscapes with dynamic weather, day and night lighting, realistic textures and 3D characters, including water reflections and physics.
+- [An animation where a girl asks Claude what it loves](https://opuslist.000ooo.ooo/w/an-animation-where-a-girl-asks-claude-what/): by @kevin_t_ngo, 6,184 likes, Music, MVs & Short Films.
+- [An intro video for a programming language](https://opuslist.000ooo.ooo/w/an-intro-video-for-a-programming-language/): by @VictorTaelin, 6,167 likes, Motion Graphics & Promos.
+- [A coastal island town worth $1,874 of tokens](https://opuslist.000ooo.ooo/w/a-coastal-island-town-worth-1-874-of/): by @dangreenheck, 5,803 likes, 3D & Simulations.
+- [A short film for your doomer friend](https://opuslist.000ooo.ooo/w/a-short-film-for-your-doomer-friend/): by @_brightmirror, 5,763 likes, Music, MVs & Short Films.
+- [A 3Blue1Brown-style video from a research paper](https://opuslist.000ooo.ooo/w/a-3blue1brown-style-video-from-a-research-paper/): by @deedydas, 5,532 likes, Explainers & Education.
+- [A Blender scene modeled mostly by Opus 5.5 itself](https://opuslist.000ooo.ooo/w/a-blender-scene-modeled-mostly-by-opus-5/): by @arafune, 5,466 likes, 3D & Simulations.
+- [A video predicting the next 50 years](https://opuslist.000ooo.ooo/w/a-video-predicting-the-next-50-years/): by @andrewjiang, 5,436 likes, Music, MVs & Short Films.
+- [An airplane simulator game](https://opuslist.000ooo.ooo/w/an-airplane-simulator-game/): by @karankendre, 5,433 likes, Gameplay Videos.
+- [Kid Goku: Beyond the Clouds](https://opuslist.000ooo.ooo/w/kid-goku-beyond-the-clouds/): by @aniketjart, 5,424 likes, Games. A Dragon Ball fan runner game set on Mount Paozu, a tribute to the first episode. Made with Opus 5.5, Crayon and three.js.
+- [A moody laundromat in Blender, prompts only](https://opuslist.000ooo.ooo/w/a-moody-laundromat-in-blender-prompts-only/): by @hayashimon1, 5,390 likes, 3D & Simulations.
+- [Inkwave, a Splatoon-style game](https://opuslist.000ooo.ooo/w/inkwave-a-splatoon-style-game/): by @JaydenDavisNC, 5,379 likes, Gameplay Videos.
+- [Minecraft inside Red Dead Redemption 2](https://opuslist.000ooo.ooo/w/minecraft-inside-red-dead-redemption-2/): by @0xAidanAi, 5,229 likes, Gameplay Videos.
+- [One prompt plus music, 12 hours later](https://opuslist.000ooo.ooo/w/one-prompt-plus-music-12-hours-later/): by @minchoi, 5,223 likes, Music, MVs & Short Films.
+- [The Minecraft test, in the browser](https://opuslist.000ooo.ooo/w/the-minecraft-test-in-the-browser/): by @noahwachnik, 5,216 likes, Gameplay Videos.
+- [Claude shows the inside of its own mind](https://opuslist.000ooo.ooo/w/claude-shows-the-inside-of-its-own-mind/): by @trikcode, 5,215 likes, Music, MVs & Short Films.
+
+## Optional
+
+- [All works as JSON](https://github.com/fengyiqicoder/awesome-opus-5.5/blob/main/data/works.json)
+- [Sitemap](https://opuslist.000ooo.ooo/sitemap.xml)
